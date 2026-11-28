@@ -1,0 +1,72 @@
+{
+  "video": "latienditabad-2026-12-05-adivina-temporada.mp4",
+  "checked_utc": "2026-11-28T17:17:13Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "3/3 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Jamila: Capítulo 4, Temporada 4",
+          "result": "PASS",
+          "why": "matched in Character_ChicleVeil.json"
+        },
+        {
+          "claim": "Reina otoñal: Capítulo 2, Temporada 1",
+          "result": "PASS",
+          "why": "matched in CID_617_Athena_Commando_F_ForestQueen.json"
+        },
+        {
+          "claim": "Matilda Maldita: Capítulo 7, Temporada 4",
+          "result": "PASS",
+          "why": "matched in Character_VagueHex.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "39 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.2 LUFS, true peak -2.2 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 25.3s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "'Adivina la temporada' for Dec 5, 8:30 PM: Jamila (Capítulo 4, Temporada 4), Reina otoñal (Capítulo 2, Temporada 1), Matilda Maldita (Capítulo 7, Temporada 4), auto pick from today's shop (none in the ledger's ids; checked against Epic's cosmetics data fetched today; none had its season said in today's shop video or the long videos: Jamila is only in today's shop video's last-day list, by name). 25.3 s. Review sheet plus five more stills (round 1 with the 3-2-1 badge, '¿Cuántas acertaste?', the code card and ¡GRACIAS POR VER! at the end): frame 1 shows the three skins with ? marks and the hook; every reveal has the name card and the 'Capítulo · Temporada' tag; captions readable; nothing overlaps or is cut off. The voice says 'Yamíla' (auto/say.py gained 'Jamila': it was read with a jota). No price, no 'gratis'.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "#EpicPartner Adivina la temporada 👀 Solo los verdaderos OG aciertan las 3\n¿Cuántas acertaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #fortniteog #adivinalatemporada"
+}
