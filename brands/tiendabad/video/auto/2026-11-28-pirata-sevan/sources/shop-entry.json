@@ -1,0 +1,821 @@
+{
+ "date": "2026-11-28T00:00:00Z",
+ "entries": [
+  {
+   "regularPrice": 7600,
+   "finalPrice": 3600,
+   "devName": "[VIRTUAL]1 x Famous Addison Rae, 1 x Fame Scepter, 1 x Addison Rae, 1 x Aquamarine the Turtle, 1 x Addison's Sundae, 1 x Addison's Mic, 1 x Addison's Mic, 1 x Addison's Mic, 1 x Diet Pepsi, 1 x Fame is a Gun, 1 x Addison's Biggest Fan, 1 x Addison, 1 x It's Addison, 1 x TBD (SID_Placeholder_780), 1 x TBD (SID_Placeholder_851) for -1 MtxCurrency",
+   "offerId": "v2:/9fbb555722b35c01b3182e870ab3459d9fa5b7beb2d70cad319c71068a49cf5d",
+   "inDate": "2026-11-25T00:00:00Z",
+   "outDate": "2026-11-28T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Addison Rae",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/38fd8e740ba4159a/renderimage_0.png"
+   },
+   "banner": {
+    "value": "4000 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "AddisonRaeICONSDUPE.99",
+   "layout": {
+    "id": "AddisonRaeICONSDUPE",
+    "name": "Addison Rae",
+    "category": "Íconos",
+    "index": 48,
+    "rank": 169,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "c8803eff",
+    "color2": "ff91c2ff",
+    "color3": "e9c088ff",
+    "textBackgroundColor": "c8803eff"
+   },
+   "tileBackgroundMaterial": "ShopTile_GlowLine",
+   "tileSize": "Size_3_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Sprintluck_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S41/DAv2_Bundle_Featured_Sprintluck",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_SprintLuck",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__38fd8e740ba4159a_cdcfa3af5f89f242.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/38fd8e740ba4159a/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__38fd8e740ba4159a_ec6c873c4979be39.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/38fd8e740ba4159a/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__38fd8e740ba4159a_97db49bdd3b3634c.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/38fd8e740ba4159a/renderimage_2.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__38fd8e740ba4159a_59c4a94e74468fb5.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/38fd8e740ba4159a/renderimage_3.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__38fd8e740ba4159a_5e8973315e5d540f.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/38fd8e740ba4159a/renderimage_4.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__38fd8e740ba4159a_5c3e7b6dd5dc6b6d.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/38fd8e740ba4159a/renderimage_5.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__38fd8e740ba4159a_82007b84f0c096f2.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/38fd8e740ba4159a/renderimage_6.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_SprintLuckSlaw",
+     "name": "Addison Rae famosa",
+     "description": "Vas a quedar en la historia.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Addison Rae",
+      "text": "Pieza del conjunto Addison Rae.",
+      "backendValue": "GlacierPepper"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "3",
+      "text": "Introducido en Capítulo 7, Temporada 3.",
+      "backendValue": 41
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_sprintluckslaw/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_sprintluckslaw/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_sprintluckslaw/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_sprintluckslaw/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_sprintluckslaw/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_sprintluckslaw/wide.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Material",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "Addison Rae famosa",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_sprintluckslaw/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "Fama oscura ",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_sprintluckslaw/variants/material/mat2.png"
+        },
+        {
+         "tag": "Mat3",
+         "name": "Fama radiante",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_sprintluckslaw/variants/material/mat3.png"
+        }
+       ]
+      },
+      {
+       "channel": "Parts",
+       "type": "Accesorio",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_sprintluckslaw/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_sprintluckslaw/variants/parts/stage2.png"
+        }
+       ]
+      },
+      {
+       "channel": "Emissive",
+       "type": "reactividad",
+       "options": [
+        {
+         "tag": "Emissive1",
+         "name": "sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_sprintluckslaw/variants/emissive/emissive1.png"
+        },
+        {
+         "tag": "Emissive2",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_sprintluckslaw/variants/emissive/emissive2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "JqVKjKmlBac",
+     "added": "2026-08-06T15:01:08Z"
+    },
+    {
+     "id": "Pickaxe_SprintLuckSweat",
+     "name": "Cetro de diva",
+     "description": "La fama es un arma.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Addison Rae",
+      "text": "Pieza del conjunto Addison Rae.",
+      "backendValue": "GlacierPepper"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "3",
+      "text": "Introducido en Capítulo 7, Temporada 3.",
+      "backendValue": 41
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintlucksweat/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintlucksweat/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintlucksweat/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Particle",
+       "type": "Boa",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintlucksweat/variants/particle/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintlucksweat/variants/particle/mat2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2026-08-06T15:01:08Z"
+    },
+    {
+     "id": "Character_SprintLuckSweat",
+     "name": "Addison Rae",
+     "description": "La chica de tus sueños.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Addison Rae",
+      "text": "Pieza del conjunto Addison Rae.",
+      "backendValue": "GlacierPepper"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "3",
+      "text": "Introducido en Capítulo 7, Temporada 3.",
+      "backendValue": 41
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_sprintlucksweat/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_sprintlucksweat/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_sprintlucksweat/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_sprintlucksweat/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_sprintlucksweat/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_sprintlucksweat/wide.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "Gafas",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_sprintlucksweat/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_sprintlucksweat/variants/parts/stage2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "3SJszR4fmKE",
+     "added": "2026-08-06T15:01:08Z"
+    },
+    {
+     "id": "Backpack_SprintLuckSweat",
+     "name": "Aquamarine la tortuga",
+     "description": "Su fama llega hasta la luna.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Addison Rae",
+      "text": "Pieza del conjunto Addison Rae.",
+      "backendValue": "GlacierPepper"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "3",
+      "text": "Introducido en Capítulo 7, Temporada 3.",
+      "backendValue": 41
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_sprintlucksweat/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_sprintlucksweat/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_sprintlucksweat/featured.png"
+     },
+     "added": "2026-08-06T15:01:08Z"
+    },
+    {
+     "id": "Backpack_SprintLuckSlaw",
+     "name": "Helado de Addison",
+     "description": "¿Quieres compartirlo?",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Addison Rae",
+      "text": "Pieza del conjunto Addison Rae.",
+      "backendValue": "GlacierPepper"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "3",
+      "text": "Introducido en Capítulo 7, Temporada 3.",
+      "backendValue": 41
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_sprintluckslaw/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_sprintluckslaw/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_sprintluckslaw/featured.png"
+     },
+     "added": "2026-08-06T15:01:08Z"
+    },
+    {
+     "id": "Backpack_SprintLuckSweat_Mic",
+     "name": "Voz de Addison",
+     "description": "¡Díselo en la cara!",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Addison Rae",
+      "text": "Pieza del conjunto Addison Rae.",
+      "backendValue": "GlacierPepper"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "3",
+      "text": "Introducido en Capítulo 7, Temporada 3.",
+      "backendValue": 41
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_sprintlucksweat_mic/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_sprintlucksweat_mic/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_sprintlucksweat_mic/featured.png"
+     },
+     "added": "2026-08-06T15:01:08Z"
+    },
+    {
+     "id": "Pickaxe_SprintLuckSweat_Mic",
+     "name": "Voz de Addison",
+     "description": "¡Díselo en la cara!",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Addison Rae",
+      "text": "Pieza del conjunto Addison Rae.",
+      "backendValue": "GlacierPepper"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "3",
+      "text": "Introducido en Capítulo 7, Temporada 3.",
+      "backendValue": 41
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintlucksweat_mic/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintlucksweat_mic/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintlucksweat_mic/featured.png"
+     },
+     "added": "2026-08-06T15:01:08Z"
+    },
+    {
+     "id": "EID_SodaPop",
+     "name": "Diet Pepsi",
+     "description": "¿Quieres dar una vuelta?",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Addison Rae",
+      "text": "Pieza del conjunto Addison Rae.",
+      "backendValue": "GlacierPepper"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "3",
+      "text": "Introducido en Capítulo 7, Temporada 3.",
+      "backendValue": 41
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_sodapop/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_sodapop/icon.png"
+     },
+     "showcaseVideo": "Ilsj0f_V66U",
+     "added": "2026-08-06T15:01:08Z"
+    },
+    {
+     "id": "EID_SprintLuckSlaw",
+     "name": "Fame is a Gun",
+     "description": "Prueba el glamur.",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Addison Rae",
+      "text": "Pieza del conjunto Addison Rae.",
+      "backendValue": "GlacierPepper"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "3",
+      "text": "Introducido en Capítulo 7, Temporada 3.",
+      "backendValue": 41
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_sprintluckslaw/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_sprintluckslaw/icon.png"
+     },
+     "showcaseVideo": "eUb1Oac65sw",
+     "added": "2026-08-06T15:01:08Z"
+    },
+    {
+     "id": "Pickaxe_SprintLuckSlaw",
+     "name": "Abanicos de Addison",
+     "description": "Para abanicar tu fama.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Addison Rae",
+      "text": "Pieza del conjunto Addison Rae.",
+      "backendValue": "GlacierPepper"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "3",
+      "text": "Introducido en Capítulo 7, Temporada 3.",
+      "backendValue": 41
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintluckslaw/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintluckslaw/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintluckslaw/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Particle",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Particle1",
+         "name": "Abanicos de Addison",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintluckslaw/variants/particle/particle1.png"
+        },
+        {
+         "tag": "Particle2",
+         "name": "Fama oscura ",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintluckslaw/variants/particle/particle2.png"
+        },
+        {
+         "tag": "Particle3",
+         "name": "Fama radiante",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sprintluckslaw/variants/particle/particle3.png"
+        }
+       ]
+      }
+     ],
+     "added": "2026-08-06T15:01:08Z"
+    },
+    {
+     "id": "Wrap_SprintLuckSweat",
+     "name": "Addison",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Addison Rae",
+      "text": "Pieza del conjunto Addison Rae.",
+      "backendValue": "GlacierPepper"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "3",
+      "text": "Introducido en Capítulo 7, Temporada 3.",
+      "backendValue": 41
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_sprintlucksweat/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_sprintlucksweat/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_sprintlucksweat/featured.png"
+     },
+     "added": "2026-08-06T15:01:08Z"
+    },
+    {
+     "id": "LoadingScreen_SprintLuckKeyArt",
+     "name": "Es Addison",
+     "description": "Más famosa que nunca.",
+     "type": {
+      "value": "loadingscreen",
+      "displayValue": "Pantalla de carga",
+      "backendValue": "AthenaLoadingScreen"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Addison Rae",
+      "text": "Pieza del conjunto Addison Rae.",
+      "backendValue": "GlacierPepper"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "3",
+      "text": "Introducido en Capítulo 7, Temporada 3.",
+      "backendValue": 41
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_sprintluckkeyart/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_sprintluckkeyart/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_sprintluckkeyart/featured.png",
+      "other": {
+       "background": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_sprintluckkeyart/background.png"
+      }
+     },
+     "added": "2026-08-06T15:01:08Z"
+    }
+   ],
+   "tracks": [
+    {
+     "id": "sid_placeholder_780",
+     "devName": "dietpepsi",
+     "title": "Diet Pepsi",
+     "artist": "Addison Rae",
+     "releaseYear": 2025,
+     "bpm": 150,
+     "duration": 167,
+     "difficulty": {
+      "vocals": 3,
+      "guitar": 1,
+      "bass": 0,
+      "plasticBass": 0,
+      "drums": 2,
+      "plasticDrums": 2
+     },
+     "albumArt": "https://cdn.fortnite-api.com/tracks/65fb56d561152bf8.jpg",
+     "added": "2026-08-06T14:01:16Z"
+    },
+    {
+     "id": "sid_placeholder_851",
+     "devName": "fameisagun",
+     "title": "Fame is a Gun",
+     "artist": "Addison Rae",
+     "releaseYear": 2025,
+     "bpm": 138,
+     "duration": 186,
+     "difficulty": {
+      "vocals": 3,
+      "guitar": 1,
+      "bass": 1,
+      "plasticBass": 1,
+      "drums": 2,
+      "plasticDrums": 1
+     },
+     "albumArt": "https://cdn.fortnite-api.com/tracks/38061ca5e4a4cf76.jpg",
+     "added": "2026-08-06T14:01:16Z"
+    }
+   ],
+   "instruments": [
+    {
+     "id": "Sparks_SprintLuckSweat_Mic",
+     "name": "Voz de Addison",
+     "description": "¡Díselo en la cara!",
+     "type": {
+      "value": "mic",
+      "displayValue": "Micrófono",
+      "backendValue": "SparksMic"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_sprintlucksweat_mic/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_sprintlucksweat_mic/large.png"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "added": "2026-08-06T15:01:08Z"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2534 @@
+{
+ "date": "2026-11-28T00:00:00Z",
+ "entries": [
+  {
+   "regularPrice": 9500,
+   "finalPrice": 4500,
+   "devName": "[VIRTUAL]1 x Sung Jinwoo, 1 x Godly Statuette, 1 x Venom Fang & Knight Killer, 1 x Blood-Red Commander Igris, 1 x Igris' Cloak, 1 x Demon King's Longsword, 1 x Cha Hae-In, 1 x Wings of Light, 1 x Sword of Light, 1 x Shadow Summoner, 1 x S-Rank Scent, 1 x Kaisel, 1 x Kamish's Wrath for -1 MtxCurrency",
+   "offerId": "v2:/e9e0581cab99bc5b3073ded858d9a36e9bc96b09d6ccd2e10afe842bb7e8da4d",
+   "inDate": "2026-11-28T00:00:00Z",
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Solo Leveling: ARISE",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dda87a9ec47b5bc4/renderimage_0.png"
+   },
+   "banner": {
+    "value": "5000 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "SoloLeveling.99",
+   "layout": {
+    "id": "SoloLeveling",
+    "name": "Solo Leveling:ARISE",
+    "index": 2,
+    "rank": 194,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "04872fff",
+    "color2": "cbfbceff",
+    "color3": "96da78ff",
+    "textBackgroundColor": "0e512bff"
+   },
+   "tileBackgroundMaterial": "ShopTile_SketchedBorder",
+   "tileSize": "Size_3_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_RampCanal_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S39/DAv2_Bundle_Featured_RampCanal",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_RampCanal",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__dda87a9ec47b5bc4_45ec7674fa9e047c.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dda87a9ec47b5bc4/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__dda87a9ec47b5bc4_ac2cae1481378f20.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dda87a9ec47b5bc4/renderimage_1.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_RampCanal",
+     "name": "Sung Jinwoo",
+     "description": "Un jugador absoluto.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_rampcanal/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_rampcanal/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_rampcanal/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Sung Jinwoo",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_rampcanal/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Listo para el combate",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_rampcanal/variants/parts/stage2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "D-UhXjNhdjc",
+     "added": "2026-02-19T09:26:27Z"
+    },
+    {
+     "id": "Backpack_RampCanal",
+     "name": "Busto divino",
+     "description": "Haz una reverencia.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_rampcanal/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_rampcanal/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_rampcanal/featured.png"
+     },
+     "added": "2026-02-19T09:26:27Z"
+    },
+    {
+     "id": "Pickaxe_RampCanal",
+     "name": "Colmillo venenoso y Asesino de caballeros",
+     "description": "Una proviene de una contienda y la otra de la tienda del sistema.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rampcanal/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rampcanal/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rampcanal/featured.png"
+     },
+     "added": "2026-02-19T09:26:27Z"
+    },
+    {
+     "id": "Character_BirchPalace",
+     "name": "Igris Comandante Escarlata",
+     "description": "Honor sin piedad.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_birchpalace/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_birchpalace/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_birchpalace/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Material",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "Igris Comandante Escarlata",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_birchpalace/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "Sombra",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_birchpalace/variants/material/mat2.png"
+        }
+       ]
+      }
+     ],
+     "builtInEmoteIds": [
+      "EID_BirchPalace"
+     ],
+     "showcaseVideo": "hNmJ1ybbzOQ",
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "Backpack_BirchPalace",
+     "name": "Capa de Igris",
+     "description": "Envuelto en honor.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_birchpalace/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_birchpalace/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_birchpalace/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Material",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "Capa de Igris",
+         "image": "https://fortnite-api.com/images/cosmetics/br/backpack_birchpalace/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "Sombría",
+         "image": "https://fortnite-api.com/images/cosmetics/br/backpack_birchpalace/variants/material/mat2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "Pickaxe_BirchPalace",
+     "name": "Espada larga del Rey Demonio",
+     "description": "Forjada en las llamas blancas.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_birchpalace/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_birchpalace/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_birchpalace/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Particle",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Particle1",
+         "name": "Espada larga del Rey Demonio",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_birchpalace/variants/particle/particle1.png"
+        },
+        {
+         "tag": "Particle2",
+         "name": "Espada sombría",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_birchpalace/variants/particle/particle2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "Character_QuirkLuster",
+     "name": "Cha Hae-In",
+     "description": "Absolutamente radiante.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_quirkluster/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_quirkluster/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_quirkluster/featured.png"
+     },
+     "showcaseVideo": "tIbgyi6UsXc",
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "Backpack_QuirkLuster",
+     "name": "Alas de luz",
+     "description": "Un aura imponente.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_quirkluster/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_quirkluster/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_quirkluster/featured.png"
+     },
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "Pickaxe_QuirkLuster",
+     "name": "Espada de luz",
+     "description": "Atraviesa la oscuridad.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_quirkluster/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_quirkluster/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_quirkluster/featured.png"
+     },
+     "metaTags": [
+      "Cosmetics.MetaTags.QuirkLuster"
+     ],
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "EID_RampCanal",
+     "name": "Invocador de sombras",
+     "description": "¡Despertar!",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_rampcanal/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_rampcanal/icon.png"
+     },
+     "showcaseVideo": "eVBG2qMseaw",
+     "added": "2026-02-19T09:26:27Z"
+    },
+    {
+     "id": "EID_QuirkLuster",
+     "name": "Esencia de rango S",
+     "description": "Huele a maná.",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_quirkluster/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_quirkluster/icon.png"
+     },
+     "showcaseVideo": "0LcdHCm_71c",
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "Glider_RampCanal",
+     "name": "Kaisel",
+     "description": "Emprende el vuelo sobre un dragón sombra.",
+     "type": {
+      "value": "glider",
+      "displayValue": "Planeador",
+      "backendValue": "AthenaGlider"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_rampcanal/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/glider_rampcanal/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/glider_rampcanal/featured.png"
+     },
+     "added": "2026-02-19T09:26:27Z"
+    },
+    {
+     "id": "Wrap_RampCanal",
+     "name": "Ira de Kamish",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Solo Leveling: ARISE",
+      "text": "Pieza del conjunto Solo Leveling: ARISE.",
+      "backendValue": "PolarStorm"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_rampcanal/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_rampcanal/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_rampcanal/featured.png"
+     },
+     "added": "2026-02-19T10:00:25Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 7700,
+   "finalPrice": 3200,
+   "devName": "[VIRTUAL]1 x GM08, 1 x TB3, 1 x Get Lucky, 1 x Around the World, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x TBD (SID_Placeholder_665), 1 x Gold Battery, 1 x Silver Battery, 1 x Daft Punk, 1 x Daft Punk Future for -1 MtxCurrency",
+   "offerId": "v2:/ae5ce48da5125eb7bf80cd7f47a28770a1c3982f6379ebfee39cec09e99f8bc6",
+   "inDate": "2026-11-28T00:00:00Z",
+   "outDate": "2026-12-01T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Daft Punk",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_0.png"
+   },
+   "banner": {
+    "value": "4500 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "offerTag": {
+    "id": "itemmusic",
+    "text": "¡Los objetos reaccionan a la música!"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -2,
+   "layoutId": "DP1.99",
+   "layout": {
+    "id": "DP1",
+    "name": "Daft Punk",
+    "category": "Íconos",
+    "index": 5,
+    "rank": 173,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "171e46ff",
+    "color2": "448d8fff",
+    "color3": "426887ff",
+    "textBackgroundColor": "448d8fff"
+   },
+   "tileBackgroundMaterial": "ShopTile_GlowLine",
+   "tileSize": "Size_1_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_StrideMice_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S37/DAv2_Bundle_Featured_StrideMice",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_StrideMice",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__deef762216711187_c56000e1ef519d20.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__deef762216711187_1ea33050df53a4a0.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__deef762216711187_326d1c0582dd687d.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_2.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__deef762216711187_1c29af605a67eb6b.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_3.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__deef762216711187_478a1b1fd7fe5111.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_4.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_StrideMiceDeep",
+     "name": "GM08",
+     "description": "Un poquito humano.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicedeep/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicedeep/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicedeep/wide.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "GM08",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Dorado",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/parts/stage2.png"
+        },
+        {
+         "tag": "Stage3",
+         "name": "Afortunado",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/parts/stage3.png"
+        }
+       ]
+      },
+      {
+       "channel": "Emissive",
+       "type": "reactivo",
+       "options": [
+        {
+         "tag": "Emissive1",
+         "name": "sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/emissive/emissive1.png"
+        },
+        {
+         "tag": "Emissive2",
+         "name": "no",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/emissive/emissive2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "8_u0Q4F-EmM",
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Character_StrideMiceGiant",
+     "name": "TB3",
+     "description": "Construye un universo.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicegiant/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicegiant/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicegiant/wide.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "TB3",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Plateado",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/parts/stage2.png"
+        },
+        {
+         "tag": "Stage3",
+         "name": "Afortunado",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/parts/stage3.png"
+        }
+       ]
+      },
+      {
+       "channel": "Particle",
+       "type": "reactivo",
+       "options": [
+        {
+         "tag": "Particle1",
+         "name": "sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/particle/particle1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "no",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/particle/stage2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "ze-q5Ir56SQ",
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "EID_StrideMiceDeep",
+     "name": "Get Lucky",
+     "description": "¿Te sientes con suerte?",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_stridemicedeep/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_stridemicedeep/icon.png"
+     },
+     "showcaseVideo": "vRxBd6HxkFE",
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "EID_StrideMiceGiant",
+     "name": "Around the World",
+     "description": "Gira sin parar.",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_stridemicegiant/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_stridemicegiant/icon.png"
+     },
+     "showcaseVideo": "5Lmvsu9kW1k",
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Backpack_StrideMice_Bass",
+     "name": "Base de cinco cuerdas",
+     "description": "Viaja a través de la música.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_bass/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_bass/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_bass/featured.png"
+     },
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Backpack_StrideMice_Guitar",
+     "name": "Daft Punk doble mástil",
+     "description": "Toca toda la noche.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_guitar/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_guitar/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_guitar/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Particle",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Particle1",
+         "name": "Predeterminado",
+         "image": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_guitar/variants/particle/particle1.png"
+        },
+        {
+         "tag": "Particle2",
+         "name": "Sin efectos especiales de inactividad",
+         "image": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_guitar/variants/particle/particle2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Pickaxe_StrideMice_Bass",
+     "name": "Base de cinco cuerdas",
+     "description": "Viaja a través de la música.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_bass/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_bass/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_bass/featured.png"
+     },
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Pickaxe_StrideMice_Guitar",
+     "name": "Daft Punk doble mástil",
+     "description": "Toca toda la noche.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_guitar/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_guitar/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_guitar/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Particle",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Particle1",
+         "name": "Predeterminado",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_guitar/variants/particle/particle1.png"
+        },
+        {
+         "tag": "Particle2",
+         "name": "Sin efectos especiales de inactividad",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_guitar/variants/particle/particle2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Backpack_StrideMiceDeep",
+     "name": "Batería dorada",
+     "description": "Descubre algo audaz.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemicedeep/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemicedeep/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemicedeep/featured.png"
+     },
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Backpack_StrideMiceGiant",
+     "name": "Batería plateada",
+     "description": "Descubre algo nuevo.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemicegiant/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemicegiant/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemicegiant/featured.png"
+     },
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Wrap_StrideMiceDeep",
+     "name": "Daft Punk",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_stridemicedeep/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_stridemicedeep/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_stridemicedeep/featured.png"
+     },
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Wrap_StrideMiceGiant",
+     "name": "Futuro Daft Punk",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_stridemicegiant/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_stridemicegiant/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_stridemicegiant/featured.png"
+     },
+     "added": "2025-09-25T13:37:50Z"
+    }
+   ],
+   "tracks": [
+    {
+     "id": "sid_placeholder_665",
+     "devName": "getlucky",
+     "title": "Get Lucky",
+     "artist": "Daft Punk ft. Pharrell Williams and Nile Rodgers",
+     "releaseYear": 2013,
+     "bpm": 116,
+     "duration": 386,
+     "difficulty": {
+      "vocals": 3,
+      "guitar": 4,
+      "bass": 4,
+      "plasticBass": 4,
+      "drums": 3,
+      "plasticDrums": 4
+     },
+     "albumArt": "https://cdn.fortnite-api.com/tracks/b20aba41b71ef0ec.jpg",
+     "added": "2025-09-23T15:31:15Z"
+    }
+   ],
+   "instruments": [
+    {
+     "id": "Sparks_StrideMice_Bass",
+     "name": "Base de cinco cuerdas",
+     "description": "Viaja a través de la música.",
+     "type": {
+      "value": "bass",
+      "displayValue": "Bajo",
+      "backendValue": "SparksBass"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_stridemice_bass/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_stridemice_bass/large.png"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "added": "2025-09-25T13:37:10Z"
+    },
+    {
+     "id": "Sparks_StrideMice_Guitar",
+     "name": "Daft Punk doble mástil",
+     "description": "Toca toda la noche.",
+     "type": {
+      "value": "guitar",
+      "displayValue": "Guitarra",
+      "backendValue": "SparksGuitar"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_stridemice_guitar/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_stridemice_guitar/large.png"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "added": "2025-09-25T13:37:10Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 5400,
+   "finalPrice": 2800,
+   "devName": "[VIRTUAL]1 x Clix, 1 x Sparx, 1 x 2-Ply TP Hammer, 1 x Soggy Snap, 1 x Clix Groove, 1 x Clixy Keys, 1 x Clix Bear, 1 x Chain Linx, 1 x XSET for -1 MtxCurrency",
+   "offerId": "v2:/81292d92a783c1e5428ac2961cc41f220cbd7f5913799a65ac7949f62360c7f7",
+   "inDate": "2026-11-28T00:00:00Z",
+   "outDate": "2026-11-30T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Clix",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/daeae9be4edf84b0/renderimage_0.png"
+   },
+   "banner": {
+    "value": "2600 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "ClixBundle.99",
+   "layout": {
+    "id": "ClixBundle",
+    "name": "Clix",
+    "category": "Íconos",
+    "index": 29,
+    "rank": 171,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "cecdcdff",
+    "color2": "616161ff",
+    "color3": "979797ff",
+    "textBackgroundColor": "666464ff"
+   },
+   "tileSize": "Size_2_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_TwilightSpot_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S34/DAv2_Bundle_Featured_TwilightSpot",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_TwilightSpot",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__daeae9be4edf84b0_4f101b628604bac4.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/daeae9be4edf84b0/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__daeae9be4edf84b0_846346ad32b948c8.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/daeae9be4edf84b0/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__daeae9be4edf84b0_c67661e20efc3c15.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/daeae9be4edf84b0/renderimage_2.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__daeae9be4edf84b0_f726a558433bda62.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/daeae9be4edf84b0/renderimage_3.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__daeae9be4edf84b0_1ada9aa36ff0bb71.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/daeae9be4edf84b0/renderimage_4.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_TwilightSpotSpell",
+     "name": "Clix",
+     "description": "Haz que parezca fácil. ",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Clix",
+      "text": "Pieza del conjunto Clix.",
+      "backendValue": "TinySnap"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Clix",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Clix (con toalla)",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/variants/parts/stage2.png"
+        },
+        {
+         "tag": "Stage3",
+         "name": "Ropa de gamer",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/variants/parts/stage3.png"
+        }
+       ]
+      },
+      {
+       "channel": "Material",
+       "type": "Accesorios",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "sin gafas",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "con gafas",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/variants/material/mat2.png"
+        },
+        {
+         "tag": "Mat3",
+         "name": "con máscara",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/variants/material/mat3.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "gFlLgVHSdp4",
+     "added": "2025-03-19T10:25:06Z"
+    },
+    {
+     "id": "Character_TwilightSpotShine",
+     "name": "Bujía streamer",
+     "description": "Una versión moderna y con un toque de Clix del personaje original.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Clix",
+      "text": "Pieza del conjunto Clix.",
+      "backendValue": "TinySnap"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotshine/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotshine/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotshine/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "Gafas",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotshine/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "no",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotshine/variants/parts/stage2.png"
+        },
+        {
+         "tag": "Stage3",
+         "name": "con máscara",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotshine/variants/parts/stage3.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "Mw-O28dscSA",
+     "added": "2025-03-19T10:25:06Z"
+    },
+    {
+     "id": "Pickaxe_TwilightSpotSpell",
+     "name": "Martillo higiénico",
+     "description": "Que no quede rastro.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Clix",
+      "text": "Pieza del conjunto Clix.",
+      "backendValue": "TinySnap"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_twilightspotspell/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_twilightspotspell/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_twilightspotspell/featured.png"
+     },
+     "showcaseVideo": "VUleAhG6G28",
+     "added": "2025-03-19T10:25:06Z"
+    },
+    {
+     "id": "EID_TwilightSpot",
+     "name": "Toallazo",
+     "description": "¡Auch! ",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Clix",
+      "text": "Pieza del conjunto Clix.",
+      "backendValue": "TinySnap"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_twilightspot/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_twilightspot/icon.png"
+     },
+     "showcaseVideo": "j_8l6MMRav4",
+     "added": "2025-03-19T10:25:06Z"
+    },
+    {
+     "id": "EID_TwilightSpot_Hand",
+     "name": "Ritmo de Clix",
+     "description": "Fácil de aprender, difícil de dominar. ",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Clix",
+      "text": "Pieza del conjunto Clix.",
+      "backendValue": "TinySnap"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_twilightspot_hand/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_twilightspot_hand/icon.png"
+     },
+     "showcaseVideo": "m16T3h9eYMA",
+     "added": "2025-03-19T10:25:06Z"
+    },
+    {
+     "id": "Backpack_TwilightSpotShine",
+     "name": "Teclado de Clix",
+     "description": "No hay escape. ",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Clix",
+      "text": "Pieza del conjunto Clix.",
+      "backendValue": "TinySnap"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_twilightspotshine/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_twilightspotshine/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_twilightspotshine/featured.png"
+     },
+     "showcaseVideo": "hANvfYZpgF4",
+     "added": "2025-03-19T10:25:06Z"
+    },
+    {
+     "id": "Backpack_TwilightSpotSpell",
+     "name": "Oso de Clix",
+     "description": "Debes ser cuidadoso.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Clix",
+      "text": "Pieza del conjunto Clix.",
+      "backendValue": "TinySnap"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_twilightspotspell/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_twilightspotspell/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_twilightspotspell/featured.png"
+     },
+     "showcaseVideo": "s6aYeFVfZmE",
+     "added": "2025-03-19T10:25:06Z"
+    },
+    {
+     "id": "Wrap_TwilightSpot",
+     "name": "Encadenado",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Clix",
+      "text": "Pieza del conjunto Clix.",
+      "backendValue": "TinySnap"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_twilightspot/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_twilightspot/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_twilightspot/featured.png"
+     },
+     "showcaseVideo": "64AExq_6_vI",
+     "added": "2025-03-19T10:25:06Z"
+    },
+    {
+     "id": "Emoji_S34_TwilightSpot",
+     "name": "XSET",
+     "description": "Exprésate en el campo de batalla.",
+     "type": {
+      "value": "emoji",
+      "displayValue": "Emoticono",
+      "backendValue": "AthenaEmoji"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Clix",
+      "text": "Pieza del conjunto Clix.",
+      "backendValue": "TinySnap"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoji_s34_twilightspot/smallicon.png"
+     },
+     "added": "2025-03-19T10:25:06Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 2500,
+   "finalPrice": 2300,
+   "devName": "[VIRTUAL]1 x Oro, 1 x Radiant Mantle, 1 x Hail To The King for -1 MtxCurrency",
+   "offerId": "v2:/aff6dfd78531b888f5c63750144fcff6f54717eb2179be7fb09b4c9ec7c6244a",
+   "inDate": "2026-11-28T00:00:00Z",
+   "outDate": "2026-11-29T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Hail To The King",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/857bf9aadc50591b/renderimage_0.png"
+   },
+   "banner": {
+    "value": "200 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "BR112826.99",
+   "layout": {
+    "id": "BR112826",
+    "name": "Energía de protagonista ",
+    "index": 21,
+    "rank": 177,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "290f07ff",
+    "color3": "824100ff",
+    "textBackgroundColor": "824100ff"
+   },
+   "tileSize": "Size_2_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Jam_TheGoldenSkeleton_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S37/DAv2_Bundle_Featured_Jam_TheGoldenSkeleton",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_Jam_TheGoldenSkeleton",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__857bf9aadc50591b_99a52ccd5a9255c7.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/857bf9aadc50591b/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__857bf9aadc50591b_049c04bf7db272bb.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/857bf9aadc50591b/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__857bf9aadc50591b_ec3a5ff902ba83ca.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/857bf9aadc50591b/renderimage_2.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__857bf9aadc50591b_8372ffb4cd628b5e.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/857bf9aadc50591b/renderimage_3.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "CID_675_Athena_Commando_M_TheGoldenSkeleton",
+     "name": "Oro",
+     "description": "Un tesoro dorado, una obsesión eterna.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "legendary",
+      "displayValue": "Legendario",
+      "backendValue": "EFortRarity::Legendary"
+     },
+     "set": {
+      "value": "Venganza de Midas",
+      "text": "Pieza del conjunto Venganza de Midas.",
+      "backendValue": "GoldScore"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "2",
+      "text": "Introducido en Capítulo 2, Temporada 2.",
+      "backendValue": 12
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_675_athena_commando_m_thegoldenskeleton/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/cid_675_athena_commando_m_thegoldenskeleton/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/cid_675_athena_commando_m_thegoldenskeleton/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/cid_675_athena_commando_m_thegoldenskeleton/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/cid_675_athena_commando_m_thegoldenskeleton/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_675_athena_commando_m_thegoldenskeleton/wide.png"
+      },
+      "bean": {
+       "small": "https://fortnite-api.com/images/cosmetics/beans/bean_thegoldenskeletona/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/beans/bean_thegoldenskeletona/large.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "ESTILO",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "REY DORADO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_675_athena_commando_m_thegoldenskeleton/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "SIN BRILLO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_675_athena_commando_m_thegoldenskeleton/variants/parts/stage2.png"
+        },
+        {
+         "tag": "Stage3",
+         "name": "REY ESQUELETO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_675_athena_commando_m_thegoldenskeleton/variants/parts/stage3.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "CLM-ZX3d6Ag",
+     "added": "2020-01-15T09:35:51Z"
+    },
+    {
+     "id": "BID_458_TheGoldenSkeleton",
+     "name": "Túnica radiante",
+     "description": "Los rayos congelados de una estrella antigua.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "legendary",
+      "displayValue": "Legendario",
+      "backendValue": "EFortRarity::Legendary"
+     },
+     "set": {
+      "value": "Venganza de Midas",
+      "text": "Pieza del conjunto Venganza de Midas.",
+      "backendValue": "GoldScore"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "2",
+      "text": "Introducido en Capítulo 2, Temporada 2.",
+      "backendValue": 12
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_458_thegoldenskeleton/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/bid_458_thegoldenskeleton/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/bid_458_thegoldenskeleton/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "ESTILO",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "REY DORADO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_458_thegoldenskeleton/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "SIN BRILLO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_458_thegoldenskeleton/variants/parts/stage2.png"
+        },
+        {
+         "tag": "Stage3",
+         "name": "REY ESQUELETO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_458_thegoldenskeleton/variants/parts/stage3.png"
+        }
+       ]
+      }
+     ],
+     "added": "2020-01-15T09:35:49Z"
+    }
+   ],
+   "tracks": [
+    {
+     "id": "sid_placeholder_208",
+     "devName": "hailtotheking",
+     "title": "Hail To The King",
+     "artist": "Avenged Sevenfold",
+     "releaseYear": 2013,
+     "bpm": 118,
+     "duration": 307,
+     "difficulty": {
+      "vocals": 1,
+      "guitar": 6,
+      "bass": 1,
+      "plasticBass": 1,
+      "drums": 1,
+      "plasticDrums": 1
+     },
+     "albumArt": "https://cdn.fortnite-api.com/tracks/9eae77e1113bbeb0.jpg",
+     "added": "2024-05-14T14:56:14Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 2200,
+   "finalPrice": 2200,
+   "devName": "[VIRTUAL]1 x Sung Jinwoo, 1 x Igris, 1 x Solo Leveling:ARISE, 1 x Mercedes-Benz CLA, 1 x Flames, 1 x Stripes, 1 x S-Tire for -1 MtxCurrency",
+   "offerId": "v2:/1920044ecbf9088e9121ec8318e153c6dd45a0dff1f64ffcbce3d5f575c91bf7",
+   "inDate": "2026-11-28T00:00:00Z",
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "bundle": {
+    "name": "Mercedes-Benz CLA + Solo Leveling: ARISE",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fa32627e544bfc76/renderimage_0.png"
+   },
+   "offerTag": {
+    "id": "econ",
+    "text": "Las calcomanías de este lote solo están disponibles para la carrocería Mercedes-Benz CLA."
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "SoloLeveling.95",
+   "layout": {
+    "id": "SoloLeveling",
+    "name": "Solo Leveling:ARISE",
+    "index": 2,
+    "rank": 194,
+    "showIneligibleOffers": "always",
+    "useWidePreview": true,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "04872fff",
+    "color2": "cbfbceff",
+    "color3": "96da78ff",
+    "textBackgroundColor": "0e512bff"
+   },
+   "tileBackgroundMaterial": "ShopTile_SketchedBorder",
+   "tileSize": "Size_3_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Econ_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S39/DAv2_Bundle_Featured_Econ",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_Econ",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__fa32627e544bfc76_c46488471623ba11.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fa32627e544bfc76/renderimage_0.png"
+     }
+    ]
+   },
+   "cars": [
+    {
+     "id": "CarSkin_EconLivery01",
+     "vehicleId": "VCID_CarSkin_EconLivery01",
+     "name": "Sung Jinwoo",
+     "description": "Calcomanía personalizada de Mercedes-Benz CLA.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_econlivery01/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_econlivery01/large.png"
+     },
+     "series": {
+      "value": "SERIE DE LEYENDAS DEL JUEGO",
+      "colors": [
+       "e7f4ffff",
+       "c2cdd6ff",
+       "a2acb4ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_GamingLegends"
+     },
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "CarSkin_EconLivery02",
+     "vehicleId": "VCID_CarSkin_EconLivery02",
+     "name": "Igris",
+     "description": "Calcomanía personalizada de Mercedes-Benz CLA.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_econlivery02/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_econlivery02/large.png"
+     },
+     "series": {
+      "value": "SERIE DE LEYENDAS DEL JUEGO",
+      "colors": [
+       "e7f4ffff",
+       "c2cdd6ff",
+       "a2acb4ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_GamingLegends"
+     },
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "CarSkin_EconLivery03",
+     "vehicleId": "VCID_CarSkin_EconLivery03",
+     "name": "Solo Leveling: ARISE",
+     "description": "Calcomanía personalizada de Mercedes-Benz CLA.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_econlivery03/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_econlivery03/large.png"
+     },
+     "series": {
+      "value": "SERIE DE LEYENDAS DEL JUEGO",
+      "colors": [
+       "e7f4ffff",
+       "c2cdd6ff",
+       "a2acb4ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_GamingLegends"
+     },
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "CarBody_Econ",
+     "vehicleId": "VCID_Body_Econ",
+     "name": "Mercedes-Benz CLA",
+     "description": "Excelencia intuitiva en la pista.",
+     "type": {
+      "value": "body",
+      "displayValue": "Carrocería",
+      "backendValue": "VehicleCosmetics_Body"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_econ/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_econ/large.png"
+     },
+     "series": {
+      "value": "SERIE MERCEDES-BENZ",
+      "colors": [
+       "c8c8c8ff"
+      ],
+      "backendValue": "Series_Mercedes"
+     },
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "CarSkin_EconFlames",
+     "vehicleId": "VCID_Skin_EconFlames",
+     "name": "Llamas",
+     "description": "Calcomanía personalizada de Mercedes-Benz CLA.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_econflames/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_econflames/large.png"
+     },
+     "series": {
+      "value": "SERIE MERCEDES-BENZ",
+      "colors": [
+       "c8c8c8ff"
+      ],
+      "backendValue": "Series_Mercedes"
+     },
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "CarSkin_EconStripes",
+     "vehicleId": "VCID_Skin_EconStripes",
+     "name": "Rayas",
+     "description": "Calcomanía personalizada de Mercedes-Benz CLA.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_econstripes/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_econstripes/large.png"
+     },
+     "series": {
+      "value": "SERIE MERCEDES-BENZ",
+      "colors": [
+       "c8c8c8ff"
+      ],
+      "backendValue": "Series_Mercedes"
+     },
+     "added": "2026-02-19T10:00:25Z"
+    },
+    {
+     "id": "Wheel_Econ01",
+     "vehicleId": "VCID_Wheel_Econ01",
+     "name": "Llantas rango S",
+     "description": "Solo tracción todoterreno.",
+     "type": {
+      "value": "wheel",
+      "displayValue": "Rueda",
+      "backendValue": "VehicleCosmetics_Wheel"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_econ01/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_econ01/large.png"
+     },
+     "series": {
+      "value": "SERIE DE LEYENDAS DEL JUEGO",
+      "colors": [
+       "e7f4ffff",
+       "c2cdd6ff",
+       "a2acb4ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_GamingLegends"
+     },
+     "added": "2026-02-19T10:00:25Z"
+    }
+   ]
+  }
+ ]
+}
