@@ -810,6 +810,26 @@
    "format": "Tienda Pirata diaria (cuenta)",
    "topic": "Quedan 7 días · dato: Horas del Tesoro 2026-11-28",
    "folder": "video/auto/2026-11-28-pirata-cuenta"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": "13:00",
+   "format": "Noticia del juego",
+   "topic": "Sábado 5/12: Evento de final de capítulo (se acaba el Capítulo 7 el sábado 5 dic; aventura previa 12:20 MX, evento Sin tiempo 13:00 MX; si entras antes recibes 1 de los 5 atuendos de capitanes dorados que no tengas)",
+   "folder": "video/auto/2026-11-29-noticia-final-capitulo"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Cody Rhodes (C6 T2), Oro (C2 T2), Sung Jinwoo (C7 T1)",
+   "folder": "video/auto/2026-12-06-adivina-temporada",
+   "ids": [
+    "Character_ButtonCase",
+    "CID_675_Athena_Commando_M_TheGoldenSkeleton",
+    "Character_RampCanal"
+   ],
+   "note": "Every map place has had its '¿Dónde está?', so this 8:30 PM slot got the other evergreen format again; whether to repeat places instead is still a question for the owner."
   }
  ]
 }

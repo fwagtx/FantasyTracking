@@ -3,7 +3,7 @@
  * last voice line. Beats are tied to the voice: "p" is a phrase index in vo.json (P[p].t0 = when it starts).
  *   TPL.guess({ title, rounds: [{id, name, img, rarity, chapter, season}] })      Guess the Season
  *   TPL.map({ title, map, shots, pins, toasts })                                  a place / Easter egg on the map
- *   TPL.news({ kicker, tile, quote: [{p, text}], points: [{p, label, text}], hook?, hookY? })    an in-game news tile explained
+ *   TPL.news({ kicker, tile, quote: [{p, text}], points: [{p, label, text}], hook?, hookY?, quoteSize? })    an in-game news tile explained
  *   TPL.drop({ title, cards, name, contents, price, when, tone })                 a shop listing: new today / leaving tonight
  *   TPL.guide({ kicker, title, facts: [{p, label, text}] })                        a feature explained: each fact lands on its voice line
  * Each takes caption and claims too (see make_short.py and the pre-post checklist).
@@ -191,7 +191,8 @@
            <div style="font-family:Montserrat;font-weight:900;font-size:${cfg.tileSize || 62}px;line-height:1.02;text-transform:uppercase;color:#fff;-webkit-text-stroke:3px ${INK};paint-order:stroke fill">${cfg.tile}</div>
            <div class="q" style="margin-top:22px;min-height:120px"></div></div>`, `${cfg.kicker || "NOTICIAS DEL JUEGO"} / ${cfg.tile}`.toUpperCase());
       const q = panel.querySelector(".q");
-      const lines = cfg.quote.map((l) => { const d = document.createElement("div"); d.style.cssText = `font:700 40px/1.25 Montserrat;color:#C9D6FF;margin-top:10px;opacity:0`; d.textContent = `“${l.text}”`; d.dataset.text = l.text.toUpperCase(); q.appendChild(d); return { ...l, d }; });
+      // quoteSize: a long tile (2026-11-29, the Chapter 7 finale: 333 characters) ran its last line under the captions at 40 px
+      const lines = cfg.quote.map((l) => { const d = document.createElement("div"); d.style.cssText = `font:700 ${cfg.quoteSize || 40}px/1.25 Montserrat;color:#C9D6FF;margin-top:10px;opacity:0`; d.textContent = `“${l.text}”`; d.dataset.text = l.text.toUpperCase(); q.appendChild(d); return { ...l, d }; });
       // hookY can put the hook inside the panel's empty lower part (the quote lines hold their space before they are read);
       // it is gone before the first line shows
       const hook = cfg.hook ? S.title(stage, cfg.hook, { y: cfg.hookY || 950, size: cfg.hookSize || 78 }) : null;

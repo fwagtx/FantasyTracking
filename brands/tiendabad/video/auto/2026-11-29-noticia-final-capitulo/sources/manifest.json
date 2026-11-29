@@ -1,0 +1,11 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's in-game news, es-419), fetched by fetch_sources.py on 2026-11-29 (the tile is new in today's feed).",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-11-29T17:08:45Z"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow",
+ "phrases": [
+  {
+   "text": "¡Noticia nueva en Fortnite! Esto dice el juego:",
+   "pause": 0.2
+  },
+  {
+   "text": "Se acaba el tiempo. Únete a Hope, Jonesy y más héroes de la realidad para la conclusión épica del Capítulo 7 de Batalla campal,",
+   "pause": 0.1,
+   "say": "Se acaba el tiempo. Únete a Jóup, Yóunsi y más héroes de la realidad para la conclusión épica del Capítulo siete de Batalla campal,"
+  },
+  {
+   "text": "que arranca con una aventura preliminar a las 12:20 MX y 15:20 AR.",
+   "pause": 0.15,
+   "say": "que arranca con una aventura preliminar a las doce y veinte en México, y a las tres y veinte en Argentina."
+  },
+  {
+   "text": "Únete al evento de final Sin tiempo antes de que empiece a las 13:00 MX y 16:00 AR",
+   "pause": 0.1,
+   "say": "Únete al evento de final Sin tiempo antes de que empiece, a la una de la tarde en México, y a las cuatro en Argentina,"
+  },
+  {
+   "text": "para recibir 1 de los 5 atuendos de capitanes dorados que todavía no hayas obtenido.",
+   "pause": 0.3,
+   "say": "para recibir uno de los cinco atuendos de capitanes dorados que todavía no hayas obtenido."
+  },
+  {
+   "text": "O sea: el sábado 5 de diciembre se acaba el Capítulo 7.",
+   "pause": 0.2,
+   "say": "O sea: el sábado cinco de diciembre se acaba el Capítulo siete."
+  },
+  {
+   "text": "Empieza a la 1 de la tarde, hora de México.",
+   "say": "Empieza a la una de la tarde, hora de México.",
+   "pause": 0.2
+  },
+  {
+   "text": "Y si entras antes, recibes un atuendo de capitán dorado que no tengas.",
+   "pause": 0.25
+  },
+  {
+   "text": "¿Vas a estar ahí? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.25,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.2
+  }
+ ]
+}
