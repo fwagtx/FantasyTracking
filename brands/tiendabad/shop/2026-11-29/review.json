@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "Tienda 29 nov, 29.3 s. Frame 1: 'TIENDA DE HOY 29 NOV' with three real items at once (Joker (P5R) OFERTA, Asediacielos OG, Asaltador agresivo ÚLTIMO DÍA). 1 · MEJOR OFERTA: Lote Persona 5 Royal (Joker and Panther (P5R) tiles), 3800 with 9600 struck, -60% / AHORRAS 5800, 'SE VA EL 29 NOV' (outDate 23:59 UTC = 5:59 PM CDMX); it was the Nov 25 deal, allowed again since shop_pick only skips the last three videos' deals, and it is the biggest saving in today's shop. 2 · REGRESO OG: Asediacielos 2000, CAPÍTULO 1 · TEMPORADA 4 (279 days since its last shop day, from history.json). 3 · ÚLTIMO DÍA: six tiles with names and 1500 prices, 'SE VAN EL 29 NOV, 6 PM', '+47 más' (53 skins, 24 epic). Ends on the code card with ¡GRACIAS POR VER!. Prices and names readable, nothing cut off or overlapping. Voice lines read right; the first is 'Esta es la tienda de objetos de hoy, 29 de noviembre.'; 'Persona 5 Róial' from auto/say.py."
+}

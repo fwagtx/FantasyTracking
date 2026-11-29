@@ -1,0 +1,108 @@
+{
+ "duration": 29.3,
+ "caption": "#EpicPartner Tienda de objetos de Fortnite, 29 de noviembre: el Lote Persona 5 Royal cuesta 3800 V-Bucks en vez de 9600 (ahorras 5800), Asediacielos está en la tienda (Capítulo 1, Temporada 4, 279 días sin salir) y 53 skins se van el 29 de noviembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda",
+ "claims": [
+  {
+   "text": "Lote Persona 5 Royal: 3800 V-Bucks, regular 9600",
+   "source": "shop.json",
+   "match": [
+    "Lote Persona 5 Royal",
+    "\"finalPrice\": 3800",
+    "\"regularPrice\": 9600"
+   ]
+  },
+  {
+   "text": "Asediacielos: Capítulo 1, Temporada 4",
+   "source": "history.json",
+   "match": [
+    "Asediacielos",
+    "\"chapter\": 1",
+    "\"season\": 4"
+   ]
+  },
+  {
+   "text": "279 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 279"
+   ]
+  },
+  {
+   "text": "53 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 53"
+   ]
+  }
+ ],
+ "text": [
+  "JOKER (P5R)",
+  "ASEDIACIELOS",
+  "ASALTADOR AGRESIVO",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 29 NOV",
+  "1 · MEJOR OFERTA",
+  "PANTHER (P5R)",
+  "3800",
+  "9600",
+  "LOTE PERSONA 5 ROYAL · SE VA EL 29 NOV",
+  "-60% / AHORRAS 5800",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 4",
+  "¡279 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "ASALTANTE DE LA ALINEACIÓN",
+  "BANDOLERA DE LA BANDA",
+  "DIOS DEL DESMARQUE",
+  "ESCALOFRÍO",
+  "ESTILISTA DE ENVOLTORIOS",
+  "+47 MÁS",
+  "SE VAN EL 29 NOV, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "29 DE NOVIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE PERSONA",
+  "5 ROYAL:",
+  "3800 PAVOS,",
+  "EN VEZ DE",
+  "9600.",
+  "¡TE AHORRAS",
+  "5800!",
+  "ESTÁ EN LA",
+  "TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 4,",
+  "Y NO SALÍA",
+  "DESDE HACE 279",
+  "DÍAS.",
+  "Y 53 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "24 DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

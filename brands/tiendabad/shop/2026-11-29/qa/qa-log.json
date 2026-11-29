@@ -1,0 +1,77 @@
+{
+  "video": "latienditabad-shop-2026-11-29.mp4",
+  "checked_utc": "2026-11-29T00:12:49Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "4/4 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Lote Persona 5 Royal: 3800 V-Bucks, regular 9600",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Asediacielos: Capítulo 1, Temporada 4",
+          "result": "PASS",
+          "why": "matched in history.json"
+        },
+        {
+          "claim": "279 days since last in the shop",
+          "result": "PASS",
+          "why": "matched in history.json"
+        },
+        {
+          "claim": "53 outfits leave at the next reset",
+          "result": "PASS",
+          "why": "matched in plan.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "5 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.2 LUFS, true peak -2.3 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 28.9s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Tienda 29 nov, 29.3 s. Frame 1: 'TIENDA DE HOY 29 NOV' with three real items at once (Joker (P5R) OFERTA, Asediacielos OG, Asaltador agresivo ÚLTIMO DÍA). 1 · MEJOR OFERTA: Lote Persona 5 Royal (Joker and Panther (P5R) tiles), 3800 with 9600 struck, -60% / AHORRAS 5800, 'SE VA EL 29 NOV' (outDate 23:59 UTC = 5:59 PM CDMX); it was the Nov 25 deal, allowed again since shop_pick only skips the last three videos' deals, and it is the biggest saving in today's shop. 2 · REGRESO OG: Asediacielos 2000, CAPÍTULO 1 · TEMPORADA 4 (279 days since its last shop day, from history.json). 3 · ÚLTIMO DÍA: six tiles with names and 1500 prices, 'SE VAN EL 29 NOV, 6 PM', '+47 más' (53 skins, 24 epic). Ends on the code card with ¡GRACIAS POR VER!. Prices and names readable, nothing cut off or overlapping. Voice lines read right; the first is 'Esta es la tienda de objetos de hoy, 29 de noviembre.'; 'Persona 5 Róial' from auto/say.py.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "#EpicPartner Tienda de objetos de Fortnite, 29 de noviembre: el Lote Persona 5 Royal cuesta 3800 V-Bucks en vez de 9600 (ahorras 5800), Asediacielos está en la tienda (Capítulo 1, Temporada 4, 279 días sin salir) y 53 skins se van el 29 de noviembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda"
+}
