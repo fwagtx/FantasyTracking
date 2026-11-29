@@ -63,7 +63,7 @@ POOL = [
      {"source": "vgc-odds-confirmed.json", "match": ["during a recent Treasure Hour, Pirate Shop Access was boosted to 2x"]}),
     ("14 DÍAS", "Todo lo que cuesta pavos, gratis", ["Cuando la activas, todo lo que cuesta pavos es gratis para ti por 14 días."],
      {"source": "vgc-odds-confirmed.json", "match": ["becomes entirely free to that player for the next 14 days"]}),
-    ("ACTÍVALA", "La de 2026, antes del 15 de diciembre", ["La ficha de 2026 la puedes activar hasta el 15 de diciembre."],
+    ("ACTÍVALA", "La de 2026, hasta el 15 de diciembre", ["La ficha de 2026 la puedes activar hasta el 15 de diciembre."],
      {"source": "vgc-odds-confirmed.json", "match": ["activated at any point in 2026 between November 1 and December 15"]}),
     ("POR COFRE", "Un 0.00073 % por cofre", ["Eso es más o menos un 0.00073 por ciento por cofre."],
      {"source": "vice-treasure-hours.json", "match": ["That works out to about 0.00073% per chest"]},
@@ -220,20 +220,23 @@ def sevan(folder, src_dir):
              for t, n in sorted(counts.items(), key=lambda kv: order.get(kv[0], 9)) if t in TYPES]
     contents = (", ".join(parts[:-1]) + " y " + parts[-1]) if len(parts) > 1 else (parts[0] if parts else "")
     json.dump({"date": shop["date"], "entries": [e]}, open(os.path.join(folder, "sources", "shop-entry.json"), "w"), indent=1, ensure_ascii=False)
-    copy_sources(folder, src_dir, ["vgc-odds-confirmed.json"], [{"file": "shop-entry.json", "source": f"Epic's item shop for {day}: this listing (es-419)", "url": API, "fetched_utc": now}])
+    # 2026-11-29: a listing with a sidekick (Lote Persona 5 Royal) gets the caros caveat too: the token claims only one free sidekick (VGC)
+    sidekick = any(i["type"]["value"] == "sidekick" for i in items)
+    copy_sources(folder, src_dir, ["vgc-odds-confirmed.json"] + (["vgc-guide.json"] if sidekick else []),
+                 [{"file": "shop-entry.json", "source": f"Epic's item shop for {day}: this listing (es-419)", "url": API, "fetched_utc": now}])
     f, r = e["finalPrice"], e["regularPrice"]
     ph = [{"text": "¿Y si hoy te sale la Tienda Pirata? Esto se va hoy de la tienda.", "pause": 0.2},
           {"text": f"El {name}." if not name.lower().startswith(("el ", "la ", "los ", "las ")) else f"{name}.", "pause": 0.2},
           {"text": f"Trae {contents}.", "pause": 0.2},
           {"text": f"Cuesta {f} pavos" + (f", y normalmente {r}." if r > f else "."), "pause": 0.2},
           {"text": "Y se va hoy a las 6 de la tarde, hora de la Ciudad de México.", "pause": 0.2},
-          {"text": "Con la Tienda Pirata, te lo llevarías sin gastar ni un pavo. ¿Te lo llevarías?", "pause": 0.25},
+          {"text": "Con la Tienda Pirata, te lo llevarías sin gastar ni un pavo" + (", pero solo puedes reclamar un compañero." if sidekick else ".") + " ¿Te lo llevarías?", "pause": 0.25},
           {"text": CODE[0], "say": CODE[1], "pause": 0.25},
           {"text": THANKS, "pause": 0.3}]
     sp = spoken(name)
     if sp != name:
         ph[1]["say"] = ph[1]["text"].replace(name, sp)
-    body = f"Se va HOY de la tienda ⏰ {name}: {f} pavos" + (f" (normalmente {r})" if r > f else "") + "… y con la Tienda Pirata, 0 pavos 🏴‍☠️\n¿Te lo llevarías? 👇\nUsa el código BAD en la tienda de objetos 💛"
+    body = f"Se va HOY de la tienda ⏰ {name}: {f} pavos" + (f" (normalmente {r})" if r > f else "") + "… y con la Tienda Pirata, 0 pavos 🏴‍☠️" + (" (ojo: solo puedes reclamar 1 compañero)" if sidekick else "") + "\n¿Te lo llevarías? 👇\nUsa el código BAD en la tienda de objetos 💛"
     cfg = {"title": ["¡Se va HOY! ⏰", "¿y la Tienda Pirata? 🏴‍☠️"], "cards": cards, "name": name, "contents": contents[0].upper() + contents[1:],
            "price": {"final": f, "regular": r}, "when": "se va hoy · 6 PM (CDMX)", "tone": "last", "ask": ["¿Te lo", "llevarías?"],
            "caption": f"#EpicPartner {body}\n#fortnite #tiendapirata #tiendafortnite",
@@ -241,7 +244,8 @@ def sevan(folder, src_dir):
                        "match": [*names_of(e), f'"finalPrice": {f}', f'"regularPrice": {r}', f'"date": "{shop["date"]}"']},
                       {"text": f"Se va hoy a las 6 PM (CDMX): outDate {e['outDate']}", "source": "shop-entry.json", "match": [f'"outDate": "{e["outDate"]}"'],
                        "visual": "23:59 UTC is 5:59 PM in Mexico City (UTC-6): it leaves at the 6 PM reset"},
-                      {"text": f"Trae {contents}", "source": "shop-entry.json", "match": [i["name"] for i in items]}, FREE]}
+                      {"text": f"Trae {contents}", "source": "shop-entry.json", "match": [i["name"] for i in items]}, FREE]
+                     + ([{"text": "Solo puedes reclamar un compañero (sidekick)", "source": "vgc-guide.json", "match": ["you can only claim one free sidekick"]}] if sidekick else [])}
     write(folder, "sevan", cfg, ph, posts(body, "#fortnite #tiendapirata #tiendafortnite", "#Fortnite #TiendaPirata #Shorts",
                                           f"Se va HOY de la tienda de Fortnite ⏰ {name} #Shorts"[:100], "Se va HOY ⏰", f"Se va hoy: {name}"[:90],
                                           ["fortnite", "tienda fortnite", "tienda pirata", "tienda fortnite hoy", "fortnite español"]),

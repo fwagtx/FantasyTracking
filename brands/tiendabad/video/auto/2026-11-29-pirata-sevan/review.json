@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "3:45 PM 'Se va HOY': Lote Persona 5 Royal, 3800 pavos (normalmente 9600), se va hoy 6 PM CDMX; 2 skins, 4 mochilas, 4 picos, un gesto, un compañero, un calzado y 2 envoltorios (checked against today's shop entry). 27.6 s. The lote has a sidekick, so the closing line now says '…sin gastar ni un pavo, pero solo puedes reclamar un compañero' and the caption '(ojo: solo puedes reclamar 1 compañero)' (VGC guide; new_pirata.py's sevan gained the caveat caros already had). Review sheet plus five stills over the closing line: the three tiles (Joker (P5R), Panther (P5R), Bolso del instituto Shujin) under '¡SE VA HOY! ¿Y LA TIENDA PIRATA?', the name, the contents line, 3800 with 9600 struck, 'SE VA HOY · 6 PM (CDMX)', the closing question with the top title cleared, captions one line each ('PERO SOLO', 'COMPAÑERO.'), the code card. Voice says 'Persona 5 Róial' (auto/say.py)."
+}

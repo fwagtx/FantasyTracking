@@ -1,0 +1,895 @@
+{
+ "date": "2026-11-29T00:00:00Z",
+ "entries": [
+  {
+   "regularPrice": 9600,
+   "finalPrice": 3800,
+   "devName": "[VIRTUAL]1 x Joker (P5R), 1 x Shujin Academy Backpack, 1 x Silver Dagger, 1 x Panther (P5R), 1 x Carmen's Heart, 1 x Carmen's Heart Flail, 1 x Morgana (P5R), 1 x Morgana Slippers, 1 x Panther's Showtime, 1 x Carmen's Microphone, 1 x Carmen's Microphone, 1 x Carmen's Microphone, 1 x Phantom Thieves Guitar, 1 x Phantom Thieves Guitar, 1 x Phantom Thieves Guitar, 1 x TBD (SID_Placeholder_930), 1 x Panther's Eyes, 1 x Joker's Eyes for -1 MtxCurrency",
+   "offerId": "v2:/2d371ce5a745334f33757ecce7da10d0269b4e8e5ce49af6178dda3d4b9f6c29",
+   "inDate": "2026-11-25T00:00:00Z",
+   "outDate": "2026-11-29T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Persona 5 Royal",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6c84a21503112671/renderimage_0.png"
+   },
+   "banner": {
+    "value": "5800 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "Persona5NOWHEELVIOLATOR.99",
+   "layout": {
+    "id": "Persona5NOWHEELVIOLATOR",
+    "name": "Persona 5 Royal",
+    "index": 18,
+    "rank": 188,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "ff5d5dff",
+    "color2": "ffd1f7ff",
+    "color3": "f8afcfff",
+    "textBackgroundColor": "ff5d5dff"
+   },
+   "tileBackgroundMaterial": "ShopTile_Pirates_Brush",
+   "tileSize": "Size_2_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Cosmictrellis_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S42/DAv2_Bundle_Featured_Cosmictrellis",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_CosmicTrellis",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__6c84a21503112671_29c0c4191e61fb71.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6c84a21503112671/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__6c84a21503112671_d2e71b6320aa32c2.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6c84a21503112671/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__6c84a21503112671_e0559e464b07edd9.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6c84a21503112671/renderimage_2.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__6c84a21503112671_1289a263ea7b677a.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6c84a21503112671/renderimage_3.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_CosmicTrellis",
+     "name": "Joker (P5R)",
+     "description": "Líder de los Ladrones Fantasma de Corazones.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_cosmictrellis/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_cosmictrellis/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_cosmictrellis/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Joker (P5R)",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_cosmictrellis/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Ren Amamiya",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_cosmictrellis/variants/parts/stage2.png"
+        }
+       ]
+      },
+      {
+       "channel": "Material",
+       "type": "Accesorio",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_cosmictrellis/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_cosmictrellis/variants/material/mat2.png"
+        }
+       ]
+      }
+     ],
+     "builtInEmoteIds": [
+      "EID_CosmicTrellis"
+     ],
+     "showcaseVideo": "-U54paLgz7g",
+     "added": "2026-09-24T16:00:38Z"
+    },
+    {
+     "id": "Backpack_CosmicTrellis",
+     "name": "Bolso del Instituto Shujin",
+     "description": "¡Calma el corazón de los adultos corruptos!",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_cosmictrellis/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_cosmictrellis/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_cosmictrellis/featured.png"
+     },
+     "added": "2026-09-24T16:00:38Z"
+    },
+    {
+     "id": "Pickaxe_CosmicTrellis",
+     "name": "Daga de plata",
+     "description": "Lista para cortar.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cosmictrellis/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cosmictrellis/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cosmictrellis/featured.png"
+     },
+     "added": "2026-09-24T16:00:38Z"
+    },
+    {
+     "id": "Character_DebitScent",
+     "name": "Panther (P5R)",
+     "description": "La \"talentosa\" actriz de los Ladrones Fantasma.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_debitscent/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_debitscent/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_debitscent/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "Estilo ",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Panther (P5R)",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_debitscent/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Panther (P5R) sin máscara",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_debitscent/variants/parts/stage2.png"
+        },
+        {
+         "tag": "Stage3",
+         "name": "Ann Takamaki",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_debitscent/variants/parts/stage3.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "wj88sByszTY",
+     "added": "2026-09-25T13:00:42Z"
+    },
+    {
+     "id": "Backpack_DebitScent",
+     "name": "Corazón de Carmen",
+     "description": "¡Baila, Carmen!",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_debitscent/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_debitscent/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_debitscent/featured.png"
+     },
+     "added": "2026-09-25T13:00:42Z"
+    },
+    {
+     "id": "Pickaxe_DebitScent",
+     "name": "Mangual del corazón de Carmen",
+     "description": "Escucha tu corazón.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_debitscent/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_debitscent/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_debitscent/featured.png"
+     },
+     "added": "2026-09-25T13:00:42Z"
+    },
+    {
+     "id": "Companion_ListDizzy",
+     "name": "Morgana (P5R)",
+     "description": "Guía de los Ladrones Fantasma de Corazones.",
+     "type": {
+      "value": "sidekick",
+      "displayValue": "Compañero",
+      "backendValue": "CosmeticCompanion"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/companion_listdizzy/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/companion_listdizzy/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/companion_listdizzy/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Emote",
+       "type": "Gesto de compañero",
+       "options": [
+        {
+         "tag": "CompanionEmote0",
+         "name": "¡Transformación... de Morgana!",
+         "image": "https://fortnite-api.com/images/cosmetics/br/companion_listdizzy/variants/emote/companionemote0.png"
+        }
+       ]
+      },
+      {
+       "channel": "Outfit",
+       "type": "estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Morgana (P5R)",
+         "image": "https://fortnite-api.com/images/cosmetics/br/companion_listdizzy/variants/outfit/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Morgana (P5D)",
+         "image": "https://fortnite-api.com/images/cosmetics/br/companion_listdizzy/variants/outfit/stage2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2026-09-25T13:00:42Z"
+    },
+    {
+     "id": "Shoes_Cosmictrelliswand",
+     "name": "Pantuflas de Morgana",
+     "description": "Presume tu estilo.",
+     "type": {
+      "value": "shoe",
+      "displayValue": "Calzado",
+      "backendValue": "CosmeticShoes"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/shoes_cosmictrelliswand/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/shoes_cosmictrelliswand/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/shoes_cosmictrelliswand/featured.png"
+     },
+     "added": "2026-09-17T16:17:14Z"
+    },
+    {
+     "id": "EID_DebitScent",
+     "name": "Espectáculo de Panther",
+     "description": "Combate con un toque de gracia.",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_debitscent/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_debitscent/icon.png"
+     },
+     "showcaseVideo": "N2wKpklw4dU",
+     "added": "2026-09-25T13:00:42Z"
+    },
+    {
+     "id": "Backpack_DebitScent_Mic",
+     "name": "Voz de Carmen",
+     "description": "¡Ya no te guardes nada!",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_debitscent_mic/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_debitscent_mic/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_debitscent_mic/featured.png"
+     },
+     "added": "2026-09-25T13:00:42Z"
+    },
+    {
+     "id": "Pickaxe_DebitScent_Mic",
+     "name": "Voz de Carmen",
+     "description": "¡Ya no te guardes nada!",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_debitscent_mic/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_debitscent_mic/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_debitscent_mic/featured.png"
+     },
+     "added": "2026-09-25T13:00:42Z"
+    },
+    {
+     "id": "Backpack_CosmicTrellis_Guitar",
+     "name": "Cuerdas de los Ladrones Fantasma",
+     "description": "¡Toma tu corazón!",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_cosmictrellis_guitar/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_cosmictrellis_guitar/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_cosmictrellis_guitar/featured.png"
+     },
+     "added": "2026-09-24T16:00:38Z"
+    },
+    {
+     "id": "Pickaxe_CosmicTrellis_Guitar",
+     "name": "Cuerdas de los Ladrones Fantasma",
+     "description": "¡Toma tu corazón!",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cosmictrellis_guitar/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cosmictrellis_guitar/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cosmictrellis_guitar/featured.png"
+     },
+     "added": "2026-09-24T16:00:38Z"
+    },
+    {
+     "id": "Wrap_DebitScent",
+     "name": "Ojos de Panther",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_debitscent/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_debitscent/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_debitscent/featured.png"
+     },
+     "added": "2026-09-25T13:00:42Z"
+    },
+    {
+     "id": "Wrap_CosmicTrellis",
+     "name": "Ojos de Joker",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "set": {
+      "value": "Persona 5 Royal",
+      "text": "Pieza del conjunto Persona 5 Royal.",
+      "backendValue": "LatePebble"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_cosmictrellis/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_cosmictrellis/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_cosmictrellis/featured.png"
+     },
+     "added": "2026-09-25T13:00:42Z"
+    }
+   ],
+   "tracks": [
+    {
+     "id": "sid_placeholder_930",
+     "devName": "lifewillchange",
+     "title": "Life Will Change",
+     "artist": "Lyn, ATLUS Sound Team, ATLUS GAME MUSIC",
+     "releaseYear": 2016,
+     "bpm": 132,
+     "duration": 254,
+     "difficulty": {
+      "vocals": 2,
+      "guitar": 3,
+      "bass": 5,
+      "plasticBass": 5,
+      "drums": 3,
+      "plasticDrums": 3
+     },
+     "albumArt": "https://cdn.fortnite-api.com/tracks/5d8e262c1f111f3d.jpg",
+     "added": "2026-09-25T13:01:49Z"
+    }
+   ],
+   "instruments": [
+    {
+     "id": "Sparks_DebitScent_Mic",
+     "name": "Voz de Carmen",
+     "description": "¡Ya no te guardes nada!",
+     "type": {
+      "value": "mic",
+      "displayValue": "Micrófono",
+      "backendValue": "SparksMic"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_debitscent_mic/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_debitscent_mic/large.png"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "added": "2026-09-25T13:00:42Z"
+    },
+    {
+     "id": "Sparks_CosmicTrellis_Guitar",
+     "name": "Cuerdas de los Ladrones Fantasma",
+     "description": "¡Toma tu corazón!",
+     "type": {
+      "value": "guitar",
+      "displayValue": "Guitarra",
+      "backendValue": "SparksGuitar"
+     },
+     "rarity": {
+      "value": "gaminglegends",
+      "displayValue": "Leyendas de videojuegos",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_cosmictrellis_guitar/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_cosmictrellis_guitar/large.png"
+     },
+     "series": {
+      "value": "Leyendas de videojuegos",
+      "colors": [
+       "8078ffff",
+       "5328d6ff",
+       "3e1398ff",
+       "28085fff",
+       "0d0027ff"
+      ],
+      "backendValue": "PlatformSeries"
+     },
+     "added": "2026-09-24T16:00:38Z"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1603 @@
+{
+ "date": "2026-11-29T00:00:00Z",
+ "entries": [
+  {
+   "regularPrice": 7000,
+   "finalPrice": 3200,
+   "devName": "[VIRTUAL]1 x Scott Pilgrim, 1 x Scott's 1-UP!, 1 x Ramona Flowers, 1 x Titanium Baseball Bat, 1 x The Power of Love, 1 x Power of Love Portal, 1 x Large Hammer, 1 x Subspace Suitcase, 1 x Love's Level Up, 1 x Scott's Bass, 1 x Scott's Bass, 1 x Scott's Bass, 1 x Ramona's Drums, 1 x Ramona's Drums, 1 x Ramona's Drums, 1 x TBD (SID_Placeholder_927) for -1 MtxCurrency",
+   "offerId": "v2:/7765371ffd83da2ca7e2051df6e818a7b526299c292d1bf7ad4ea6644dcc6090",
+   "inDate": "2026-11-29T00:00:00Z",
+   "outDate": "2026-12-08T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote de Scott Pilgrim",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/185816935dcd6e0b/renderimage_0.png"
+   },
+   "banner": {
+    "value": "3800 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "ScottCedar2.99",
+   "layout": {
+    "id": "ScottCedar2",
+    "name": "Scott Pilgrim ",
+    "index": 19,
+    "rank": 198,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "billboard",
+    "textureMetadata": [
+     {
+      "key": "background",
+      "value": "https://cdn2.unrealengine.com/sk-Billboard_CedarHaze_BG-d1f77c7a.png"
+     },
+     {
+      "key": "foreground",
+      "value": "https://cdn2.unrealengine.com/sk-Billboard_CedarHaze_Character-2475c82e.png"
+     },
+     {
+      "key": "foreground_juno",
+      "value": "https://cdn2.unrealengine.com/sk-Billboard_CedarHaze_Figure-4c580abf.png"
+     },
+     {
+      "key": "bodyImage",
+      "value": "https://cdn2.unrealengine.com/sk-Billboard_CedarHaze_ItemStack-e607e65b.png"
+     },
+     {
+      "key": "titleImage",
+      "value": "https://cdn2.unrealengine.com/sk-Billboard_CedarHaze_Logo-5f52307e.png"
+     }
+    ],
+    "stringMetadata": [
+     {
+      "key": "alignment",
+      "value": "left"
+     },
+     {
+      "key": "highlightEnabled",
+      "value": "true"
+     },
+     {
+      "key": "parallaxEnabled",
+      "value": "true"
+     },
+     {
+      "key": "titleColorA",
+      "value": "FFFFFF"
+     },
+     {
+      "key": "titleColorB",
+      "value": "FFFFFF"
+     },
+     {
+      "key": "displayMode",
+      "value": "billboard"
+     }
+    ],
+    "textMetadata": [
+     {
+      "key": "cta",
+      "value": "Ver oferta"
+     },
+     {
+      "key": "subtitle",
+      "value": "Lote de 12 objetos"
+     }
+    ]
+   },
+   "colors": {
+    "color1": "b20d0dff",
+    "color2": "000000ff",
+    "color3": "5f0000ff",
+    "textBackgroundColor": "230000ff"
+   },
+   "tileBackgroundMaterial": "ShopTile_GlowLine",
+   "tileSize": "Size_4_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Cedarhaze_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S43/DAv2_Bundle_Featured_Cedarhaze",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_CedarHaze",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__185816935dcd6e0b_29c0c4191e61fb71.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/185816935dcd6e0b/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__185816935dcd6e0b_d2e71b6320aa32c2.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/185816935dcd6e0b/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__185816935dcd6e0b_e0559e464b07edd9.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/185816935dcd6e0b/renderimage_2.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__185816935dcd6e0b_c87b2239ea7b1fc6.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/185816935dcd6e0b/renderimage_3.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_CedarHaze",
+     "name": "Scott Pilgrim",
+     "description": "Clasificación: fabuloso.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Scott Pilgrim",
+      "text": "Pieza del conjunto Scott Pilgrim.",
+      "backendValue": "HazelGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_cedarhaze/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_cedarhaze/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_cedarhaze/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_cedarhaze/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_cedarhaze/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_cedarhaze/wide.png"
+      }
+     },
+     "showcaseVideo": "wjbsQszPZxA",
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "Backpack_CedarHazeWreck",
+     "name": "¡Vida extra para Scott!",
+     "description": "Otra oportunidad.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Scott Pilgrim",
+      "text": "Pieza del conjunto Scott Pilgrim.",
+      "backendValue": "HazelGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_cedarhazewreck/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_cedarhazewreck/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_cedarhazewreck/featured.png"
+     },
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "Character_HeaterVilla",
+     "name": "Ramona Flowers",
+     "description": "¿Conoces a esa chica con el pelo así?",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Scott Pilgrim",
+      "text": "Pieza del conjunto Scott Pilgrim.",
+      "backendValue": "HazelGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_heatervilla/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_heatervilla/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_heatervilla/wide.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "Gafas",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/variants/parts/stage2.png"
+        }
+       ]
+      },
+      {
+       "channel": "Particle",
+       "type": "Color del cabello",
+       "options": [
+        {
+         "tag": "Stage3",
+         "name": "Rosa",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/variants/particle/stage3.png"
+        },
+        {
+         "tag": "Stage4",
+         "name": "Verde",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/variants/particle/stage4.png"
+        },
+        {
+         "tag": "Stage5",
+         "name": "Azul",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/variants/particle/stage5.png"
+        }
+       ]
+      }
+     ],
+     "metaTags": [
+      "Cosmetics.Emote.CharacterGroup.Skirts"
+     ],
+     "showcaseVideo": "QLzqihmWDg8",
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "Pickaxe_HeaterVillaMiss",
+     "name": "Bate de béisbol de titanio",
+     "description": "La mejor bateada de la historia.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heatervillamiss/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heatervillamiss/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heatervillamiss/featured.png"
+     },
+     "metaTags": [
+      "Cosmetics.MetaTags.PumpkinPunk"
+     ],
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "Pickaxe_CedarHaze",
+     "name": "El poder del amor",
+     "description": "Para derrotar a los malvados exes.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cedarhaze/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cedarhaze/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cedarhaze/featured.png"
+     },
+     "metaTags": [
+      "Cosmetics.Metatag.CedarHaze"
+     ],
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "Backpack_CedarHaze",
+     "name": "Portal del poder del amor",
+     "description": "Obtuviste el poder del amor.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Scott Pilgrim",
+      "text": "Pieza del conjunto Scott Pilgrim.",
+      "backendValue": "HazelGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_cedarhaze/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_cedarhaze/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_cedarhaze/featured.png"
+     },
+     "metaTags": [
+      "Cosmetics.Metatag.CedarHaze"
+     ],
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "Pickaxe_HeaterVilla",
+     "name": "Martillo enorme",
+     "description": "¡Créelo!",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heatervilla/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heatervilla/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heatervilla/featured.png"
+     },
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "Backpack_HeaterVilla",
+     "name": "Maleta subespacial",
+     "description": "Capacidad de almacenamiento: desconocida.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Scott Pilgrim",
+      "text": "Pieza del conjunto Scott Pilgrim.",
+      "backendValue": "HazelGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_heatervilla/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_heatervilla/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_heatervilla/featured.png"
+     },
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "EID_CedarHaze",
+     "name": "Amor al siguiente nivel",
+     "description": "Obtuviste el poder del amor.",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "set": {
+      "value": "Scott Pilgrim",
+      "text": "Pieza del conjunto Scott Pilgrim.",
+      "backendValue": "HazelGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_cedarhaze/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_cedarhaze/icon.png"
+     },
+     "showcaseVideo": "WoHl8KzD4R8",
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "Backpack_CedarHaze_Bass",
+     "name": "Acordes de Scott",
+     "description": "¡Piensen en la muerte, pónganse tristes y todo eso!",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Scott Pilgrim",
+      "text": "Pieza del conjunto Scott Pilgrim.",
+      "backendValue": "HazelGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_cedarhaze_bass/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_cedarhaze_bass/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_cedarhaze_bass/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Particle",
+       "type": "Reactividad",
+       "options": [
+        {
+         "tag": "Particle1",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/backpack_cedarhaze_bass/variants/particle/particle1.png"
+        },
+        {
+         "tag": "Particle2",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/backpack_cedarhaze_bass/variants/particle/particle2.png"
+        }
+       ]
+      }
+     ],
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "Pickaxe_CedarHaze_Bass",
+     "name": "Acordes de Scott",
+     "description": "¡Piensen en la muerte, pónganse tristes y todo eso!",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Scott Pilgrim",
+      "text": "Pieza del conjunto Scott Pilgrim.",
+      "backendValue": "HazelGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cedarhaze_bass/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cedarhaze_bass/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cedarhaze_bass/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Particle",
+       "type": "Reactividad",
+       "options": [
+        {
+         "tag": "Particle0",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cedarhaze_bass/variants/particle/particle0.png"
+        },
+        {
+         "tag": "Particle1",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_cedarhaze_bass/variants/particle/particle1.png"
+        }
+       ]
+      }
+     ],
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "Pickaxe_HeaterVilla_DrumStick",
+     "name": "Baquetas de Ramona",
+     "description": "Mantén el ritmo. No te detengas.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Scott Pilgrim",
+      "text": "Pieza del conjunto Scott Pilgrim.",
+      "backendValue": "HazelGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heatervilla_drumstick/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heatervilla_drumstick/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heatervilla_drumstick/featured.png"
+     },
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "Backpack_HeaterVilla_DrumStick",
+     "name": "Baquetas de Ramona",
+     "description": "Mantén el ritmo. No te detengas.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Scott Pilgrim",
+      "text": "Pieza del conjunto Scott Pilgrim.",
+      "backendValue": "HazelGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "5",
+      "text": "Introducido en Capítulo 7, Temporada 5.",
+      "backendValue": 43
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_heatervilla_drumstick/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_heatervilla_drumstick/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_heatervilla_drumstick/featured.png"
+     },
+     "dynamicPakId": "1015",
+     "added": "2026-11-24T18:00:21Z"
+    }
+   ],
+   "tracks": [
+    {
+     "id": "sid_placeholder_927",
+     "devName": "blacksheep",
+     "title": "Black Sheep",
+     "artist": "Metric",
+     "releaseYear": 2010,
+     "bpm": 124,
+     "duration": 250,
+     "difficulty": {
+      "vocals": 2,
+      "guitar": 2,
+      "bass": 2,
+      "plasticBass": 3,
+      "drums": 4,
+      "plasticDrums": 4
+     },
+     "albumArt": "https://cdn.fortnite-api.com/tracks/524a9b697ce78897.jpg",
+     "added": "2026-11-24T14:51:34Z"
+    }
+   ],
+   "instruments": [
+    {
+     "id": "Sparks_CedarHaze_Bass",
+     "name": "Acordes de Scott",
+     "description": "¡Piensen en la muerte, pónganse tristes y todo eso!",
+     "type": {
+      "value": "bass",
+      "displayValue": "Bajo",
+      "backendValue": "SparksBass"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_cedarhaze_bass/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_cedarhaze_bass/large.png"
+     },
+     "added": "2026-11-24T18:00:21Z"
+    },
+    {
+     "id": "Sparks_HeaterVilla_DrumKit",
+     "name": "Kit de Ramona",
+     "description": "Mantén el ritmo. No te detengas.",
+     "type": {
+      "value": "drum",
+      "displayValue": "Batería",
+      "backendValue": "SparksDrum"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_heatervilla_drumkit/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_heatervilla_drumkit/large.png"
+     },
+     "added": "2026-11-24T18:00:21Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 6300,
+   "finalPrice": 2800,
+   "devName": "[VIRTUAL]1 x Cody Rhodes, 1 x Undertaker, 1 x Cody's Cutlass, 1 x Taker's Shovel, 1 x Nightmare Mantle, 1 x The Urn, 1 x WOOOAAHH!, 1 x Urn'd Respect, 1 x American Nightmare for -1 MtxCurrency",
+   "offerId": "v2:/89e67d6967321fae9bff1f8c144b74067b2eae25b522e300e28eb550c0b0f31a",
+   "inDate": "2026-11-29T00:00:00Z",
+   "outDate": "2026-12-01T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote The Undertaker y Cody Rhodes",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3e280a5fd0c20467/renderimage_0.png"
+   },
+   "banner": {
+    "value": "3500 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "WWE29-01.99",
+   "layout": {
+    "id": "WWE29-01",
+    "name": "WWE",
+    "index": 24,
+    "rank": 192,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "51e5ffff",
+    "color2": "0b81b3ff",
+    "color3": "2eb3d9ff",
+    "textBackgroundColor": "006989ff"
+   },
+   "tileSize": "Size_2_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_ButtonCaseCombCrater_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S34/DAv2_Bundle_Featured_ButtonCaseCombCrater",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_ButtonCaseCombCrater",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__3e280a5fd0c20467_d278cf9ed3616093.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3e280a5fd0c20467/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__3e280a5fd0c20467_4b17edb59c527961.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3e280a5fd0c20467/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__3e280a5fd0c20467_bf8301daef9b8438.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3e280a5fd0c20467/renderimage_2.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__3e280a5fd0c20467_9d0ab761f42be66c.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3e280a5fd0c20467/renderimage_3.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_ButtonCase",
+     "name": "Cody Rhodes",
+     "description": "Terminó su historia por él y su familia.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Cody Rhodes",
+      "text": "Pieza del conjunto Cody Rhodes.",
+      "backendValue": "PoleVault"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_buttoncase/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_buttoncase/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_buttoncase/featured.png"
+     },
+     "metaTags": [
+      "Cosmetics.MetaTags.Special.BodySwap.Medium"
+     ],
+     "showcaseVideo": "pu3QwMmOQ4s",
+     "added": "2025-04-17T19:17:39Z"
+    },
+    {
+     "id": "Character_CombCrater",
+     "name": "Undertaker",
+     "description": "Cava hoyos y recolecta almas.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Undertaker",
+      "text": "Pieza del conjunto Undertaker.",
+      "backendValue": "SkyKickers"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Particle",
+       "type": "estilo",
+       "options": [
+        {
+         "tag": "Particle1",
+         "name": "Equipamiento de entrada",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/variants/particle/particle1.png"
+        },
+        {
+         "tag": "Particle2",
+         "name": "Equipamiento del ring",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/variants/particle/particle2.png"
+        }
+       ]
+      },
+      {
+       "channel": "Parts",
+       "type": "Accesorio",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/variants/parts/stage2.png"
+        }
+       ]
+      },
+      {
+       "channel": "Material",
+       "type": "Ojos blancos",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/variants/material/mat2.png"
+        }
+       ]
+      }
+     ],
+     "metaTags": [
+      "Cosmetics.MetaTags.Special.BigHeadHelm"
+     ],
+     "showcaseVideo": "YR_7zgNo1xo",
+     "added": "2025-04-17T19:17:39Z"
+    },
+    {
+     "id": "Pickaxe_ButtonCase",
+     "name": "Filo de Cody",
+     "description": "Diseñado para el campeón indiscutible de la WWE con el toque de pesadilla americana.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Cody Rhodes",
+      "text": "Pieza del conjunto Cody Rhodes.",
+      "backendValue": "PoleVault"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_buttoncase/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_buttoncase/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_buttoncase/featured.png"
+     },
+     "metaTags": [
+      "Cosmetics.MetaTags.CeremonialGuard"
+     ],
+     "showcaseVideo": "LVnZBDIT4qE",
+     "added": "2025-04-17T19:17:39Z"
+    },
+    {
+     "id": "Pickaxe_CombCrater",
+     "name": "Pala fúnebre",
+     "description": "La herramienta preferida para ajustar cuentas con Mankind.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Undertaker",
+      "text": "Pieza del conjunto Undertaker.",
+      "backendValue": "SkyKickers"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_combcrater/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_combcrater/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_combcrater/featured.png"
+     },
+     "showcaseVideo": "R_qEtuNzFaQ",
+     "added": "2025-04-17T19:17:39Z"
+    },
+    {
+     "id": "Backpack_ButtonCase",
+     "name": "Pesadilla calavérica",
+     "description": "Para ocasiones especiales, como WrestleMania.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Cody Rhodes",
+      "text": "Pieza del conjunto Cody Rhodes.",
+      "backendValue": "PoleVault"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_buttoncase/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_buttoncase/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_buttoncase/featured.png"
+     },
+     "showcaseVideo": "5MNX9GlN0ts",
+     "added": "2025-04-17T19:17:39Z"
+    },
+    {
+     "id": "Backpack_CombCrater",
+     "name": "La urna",
+     "description": "Descansa en paz.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Undertaker",
+      "text": "Pieza del conjunto Undertaker.",
+      "backendValue": "SkyKickers"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_combcrater/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_combcrater/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_combcrater/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "reactivo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/backpack_combcrater/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "no",
+         "image": "https://fortnite-api.com/images/cosmetics/br/backpack_combcrater/variants/parts/stage2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "K47TDWUt3Yo",
+     "added": "2025-04-17T19:17:39Z"
+    },
+    {
+     "id": "EID_ButtonCase",
+     "name": "¡UOOOOOH!",
+     "description": "La lucha libre tiene más de una familia real.",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "set": {
+      "value": "Cody Rhodes",
+      "text": "Pieza del conjunto Cody Rhodes.",
+      "backendValue": "PoleVault"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_buttoncase/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_buttoncase/icon.png"
+     },
+     "showcaseVideo": "pA3Jl2ndj8c",
+     "added": "2025-04-17T19:17:39Z"
+    },
+    {
+     "id": "EID_CombCrater",
+     "name": "Urna del respeto",
+     "description": "Honra a quienes ya no están.",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "set": {
+      "value": "Undertaker",
+      "text": "Pieza del conjunto Undertaker.",
+      "backendValue": "SkyKickers"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_combcrater/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_combcrater/icon.png"
+     },
+     "showcaseVideo": "QY9rwQ-NN_8",
+     "added": "2025-04-17T19:17:39Z"
+    },
+    {
+     "id": "Wrap_ButtonCase",
+     "name": "Pesadilla americana",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "set": {
+      "value": "Cody Rhodes",
+      "text": "Pieza del conjunto Cody Rhodes.",
+      "backendValue": "PoleVault"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "2",
+      "text": "Introducido en Capítulo 6, Temporada 2.",
+      "backendValue": 34
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_buttoncase/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_buttoncase/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_buttoncase/featured.png"
+     },
+     "showcaseVideo": "Vmt7l-E1ErM",
+     "added": "2025-04-17T19:17:39Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 2700,
+   "finalPrice": 2000,
+   "devName": "[VIRTUAL]1 x Stone Cold Steve Austin, 1 x Stone Cold Skull, 1 x Stone Cold Celebration, 1 x Skull Slurp Club for -1 MtxCurrency",
+   "offerId": "v2:/c740c67006f6e4c5c2c9498b67528c1511c47ab3a7163e6de21aed4e72506884",
+   "inDate": "2026-11-29T00:00:00Z",
+   "outDate": "2026-12-01T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Stone Cold Steve Austin",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/af824a67b039e169/renderimage_0.png"
+   },
+   "banner": {
+    "value": "700 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -5,
+   "layoutId": "WWE29-01.97",
+   "layout": {
+    "id": "WWE29-01",
+    "name": "WWE",
+    "index": 24,
+    "rank": 192,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "51e5ffff",
+    "color2": "0b81b3ff",
+    "color3": "2eb3d9ff",
+    "textBackgroundColor": "006989ff"
+   },
+   "tileSize": "Size_1_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_CrossWiper_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S40/DAv2_Bundle_Featured_CrossWiper",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_CrossWiper",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__af824a67b039e169_dfcf7e08109c7cfe.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/af824a67b039e169/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__af824a67b039e169_55438321f77624de.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/af824a67b039e169/renderimage_1.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_CrossWiper",
+     "name": "Stone Cold Steve Austin",
+     "description": "La serpiente de cascabel de Texas que no confía en nadie.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Stone Cold Steve Austin",
+      "text": "Pieza del conjunto Stone Cold Steve Austin.",
+      "backendValue": "YellowDesk"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_crosswiper/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_crosswiper/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_crosswiper/featured.png"
+     },
+     "showcaseVideo": "KM9lBkQEwXQ",
+     "added": "2026-04-16T19:01:22Z"
+    },
+    {
+     "id": "Backpack_CrossWiper",
+     "name": "Calavera de Stone Cold",
+     "description": "¿Es la qué de Stone Cold? ¿Una calavera que echa humo?",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Stone Cold Steve Austin",
+      "text": "Pieza del conjunto Stone Cold Steve Austin.",
+      "backendValue": "YellowDesk"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_crosswiper/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_crosswiper/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_crosswiper/featured.png"
+     },
+     "added": "2026-04-16T19:01:22Z"
+    },
+    {
+     "id": "EID_CrossWiper",
+     "name": "Celebración de Stone Cold",
+     "description": "¡Porque Stone Cold lo dice y punto!",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "set": {
+      "value": "Stone Cold Steve Austin",
+      "text": "Pieza del conjunto Stone Cold Steve Austin.",
+      "backendValue": "YellowDesk"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_crosswiper/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_crosswiper/icon.png"
+     },
+     "showcaseVideo": "rOobmPQpNjM",
+     "added": "2026-04-16T19:01:22Z"
+    },
+    {
+     "id": "Pickaxe_CrossWiper",
+     "name": "Sorbate rompecráneos",
+     "description": "Dale un refrescante batazo a tus enemigos.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Stone Cold Steve Austin",
+      "text": "Pieza del conjunto Stone Cold Steve Austin.",
+      "backendValue": "YellowDesk"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_crosswiper/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_crosswiper/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_crosswiper/featured.png"
+     },
+     "added": "2026-04-16T19:01:22Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 2000,
+   "finalPrice": 2000,
+   "devName": "[VIRTUAL]1 x Sky Stalker, 1 x Last Gasp for -1 MtxCurrency",
+   "offerId": "v2:/b20f625830150c532abf4ae335e1abfc0fd2105df3ede6a7da055d0c3639e7e3",
+   "inDate": "2026-11-29T00:00:00Z",
+   "outDate": "2026-11-29T23:59:59.999Z",
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "BR112926.97",
+   "layout": {
+    "id": "BR112926",
+    "name": "Energía de protagonista ",
+    "index": 43,
+    "rank": 180,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "290f07ff",
+    "color3": "824100ff",
+    "textBackgroundColor": "824100ff"
+   },
+   "tileSize": "Size_1_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_CID_142_Athena_Commando_M_WWIIPilot",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/DAv2_CID_142_M_WWIIPilot",
+   "newDisplayAsset": {
+    "id": "DAv2_CID_142_M_WWIIPilot",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__dcc4ef84a30c72a8_828128eb381480c1.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dcc4ef84a30c72a8/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__dcc4ef84a30c72a8_784484a42c6d534e.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dcc4ef84a30c72a8/renderimage_1.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "CID_142_Athena_Commando_M_WWIIPilot",
+     "name": "Asediacielos",
+     "description": "Vuela en espiral y atraviesa a la competencia.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "legendary",
+      "displayValue": "Legendario",
+      "backendValue": "EFortRarity::Legendary"
+     },
+     "set": {
+      "value": "Asediacielos",
+      "text": "Pieza del conjunto Asediacielos.",
+      "backendValue": "WWIIPilot"
+     },
+     "introduction": {
+      "chapter": "1",
+      "season": "4",
+      "text": "Introducido en Capítulo 1, Temporada 4.",
+      "backendValue": 4
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_142_athena_commando_m_wwiipilot/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/cid_142_athena_commando_m_wwiipilot/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/cid_142_athena_commando_m_wwiipilot/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/cid_142_athena_commando_m_wwiipilot/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/cid_142_athena_commando_m_wwiipilot/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_142_athena_commando_m_wwiipilot/wide.png"
+      }
+     },
+     "showcaseVideo": "IpUToRbtVas",
+     "added": "2019-11-20T12:50:23Z"
+    },
+    {
+     "id": "BID_059_WWIIPilot",
+     "name": "Último aliento",
+     "description": "Presurizada para las alturas.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "legendary",
+      "displayValue": "Legendario",
+      "backendValue": "EFortRarity::Legendary"
+     },
+     "set": {
+      "value": "Asediacielos",
+      "text": "Pieza del conjunto Asediacielos.",
+      "backendValue": "WWIIPilot"
+     },
+     "introduction": {
+      "chapter": "1",
+      "season": "4",
+      "text": "Introducido en Capítulo 1, Temporada 4.",
+      "backendValue": 4
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_059_wwiipilot/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/bid_059_wwiipilot/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/bid_059_wwiipilot/featured.png"
+     },
+     "showcaseVideo": "CmpAaRvDl1Q",
+     "added": "2019-11-20T12:50:40Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 2300,
+   "finalPrice": 1800,
+   "devName": "[VIRTUAL]1 x Liv Morgan, 1 x Liv's Eye, 1 x Watch Me Staff for -1 MtxCurrency",
+   "offerId": "v2:/8bdce4fdcc390b54ef3f3c5105f53c0c5d9143e4eefe714744b8edc51b133adf",
+   "inDate": "2026-11-29T00:00:00Z",
+   "outDate": "2026-12-01T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Liv Morgan",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9ae5e2687fd9634e/renderimage_0.png"
+   },
+   "banner": {
+    "value": "500 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "WWE29-01.96",
+   "layout": {
+    "id": "WWE29-01",
+    "name": "WWE",
+    "index": 24,
+    "rank": 192,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "51e5ffff",
+    "color2": "0b81b3ff",
+    "color3": "2eb3d9ff",
+    "textBackgroundColor": "006989ff"
+   },
+   "tileSize": "Size_1_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_ToothGreek_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S40/DAv2_Bundle_Featured_ToothGreek",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_ToothGreek",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__9ae5e2687fd9634e_e6bee5ba1d300cb3.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9ae5e2687fd9634e/renderimage_0.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_ToothGreek",
+     "name": "Liv Morgan",
+     "description": "No le quites el ojo de encima.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Liv Morgan",
+      "text": "Pieza del conjunto Liv Morgan.",
+      "backendValue": "BunnyDusk"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_toothgreek/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_toothgreek/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_toothgreek/featured.png"
+     },
+     "showcaseVideo": "9kekwfMuWYA",
+     "added": "2026-04-16T19:01:22Z"
+    },
+    {
+     "id": "Backpack_ToothGreek",
+     "name": "Ojo de Liv",
+     "description": "Deja que vigile tu retaguardia.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Liv Morgan",
+      "text": "Pieza del conjunto Liv Morgan.",
+      "backendValue": "BunnyDusk"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_toothgreek/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_toothgreek/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_toothgreek/featured.png"
+     },
+     "added": "2026-04-16T19:01:22Z"
+    },
+    {
+     "id": "Pickaxe_ToothGreek",
+     "name": "Baculojo",
+     "description": "La herramienta perfecta para una gira de venganza.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Liv Morgan",
+      "text": "Pieza del conjunto Liv Morgan.",
+      "backendValue": "BunnyDusk"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_toothgreek/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_toothgreek/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_toothgreek/featured.png"
+     },
+     "added": "2026-04-16T19:01:22Z"
+    }
+   ]
+  }
+ ]
+}

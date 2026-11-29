@@ -830,6 +830,27 @@
     "Character_RampCanal"
    ],
    "note": "Every map place has had its '¿Dónde está?', so this 8:30 PM slot got the other evergreen format again; whether to repeat places instead is still a question for the owner."
+  },
+  {
+   "date": "2026-11-29",
+   "slot": "15:45",
+   "format": "Tienda Pirata diaria (sevan)",
+   "topic": "Se va hoy (2026-11-29): Lote Persona 5 Royal, 3800 pavos (normalmente 9600)",
+   "folder": "video/auto/2026-11-29-pirata-sevan"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": "17:15",
+   "format": "Tienda Pirata diaria (caros)",
+   "topic": "Lo nuevo más caro de hoy (2026-11-29): Lote de Scott Pilgrim 3200, Lote The Undertaker y Cody Rhodes 2800, Lote Stone Cold Steve Austin 2000, Asediacielos 2000, Lote Liv Morgan 1800",
+   "folder": "video/auto/2026-11-29-pirata-caros"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": "19:30",
+   "format": "Tienda Pirata diaria (cuenta)",
+   "topic": "Quedan 6 días · dato: actívala",
+   "folder": "video/auto/2026-11-29-pirata-cuenta"
   }
  ]
 }

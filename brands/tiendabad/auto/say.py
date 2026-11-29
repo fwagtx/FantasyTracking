@@ -39,7 +39,9 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        "Daft Punk": "Daft Pank",               # 2026-11-28: "punk" was read with a Spanish u; in Spanish it is said "pank"
        "Hope": "Jóup", "Jonesy": "Yóunsi",     # 2026-11-29: read "o-pe" and "Jo-né-si" (Chapter 7 finale tile)
        "Cody Rhodes": "Kóudi Róuds",           # 2026-11-29: "Rhodes" was read "erre-ódes"
-       "Sung Jinwoo": "Sung Yin-Wu", "Cha Hae-In": "Cha Jeín"}   # 2026-11-29 (the Nov 28 long video had them locally): jota, "a-e-ín"
+       "Sung Jinwoo": "Sung Yin-Wu", "Cha Hae-In": "Cha Jeín",   # 2026-11-29 (the Nov 28 long video had them locally): jota, "a-e-ín"
+       "The Undertaker": "De Ánderteiker",     # 2026-11-29: was "te undertakér"
+       "Stone Cold Steve Austin": "Stóun Cóuld Stív Óstin"}   # 2026-11-29: was read with Spanish vowels ("estóne", "estébe")
 
 
 def say_names(s):
