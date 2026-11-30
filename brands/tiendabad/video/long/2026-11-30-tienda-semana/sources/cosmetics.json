@@ -1,0 +1,4700 @@
+{
+ "Character_RookGeckoRod": {
+  "id": "Character_RookGeckoRod",
+  "name": "Lil Uzi Vert",
+  "description": "Uzi contra la isla.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "Lil Uzi Vert",
+   "text": "Pieza del conjunto Lil Uzi Vert.",
+   "backendValue": "TwinWillow"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_rookgeckorod/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_rookgeckorod/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_rookgeckorod/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Emissive",
+    "type": "Reactividad",
+    "options": [
+     {
+      "tag": "Emissive0",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_rookgeckorod/variants/emissive/emissive0.png"
+     },
+     {
+      "tag": "Emissive1",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_rookgeckorod/variants/emissive/emissive1.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "gdhv9FOxpFQ",
+  "dynamicPakId": "1042",
+  "added": "2026-11-12T14:00:23Z",
+  "shopHistory": [
+   "2026-11-13T00:00:00Z",
+   "2026-11-14T00:00:00Z",
+   "2026-11-15T00:00:00Z",
+   "2026-11-16T00:00:00Z",
+   "2026-11-17T00:00:00Z",
+   "2026-11-18T00:00:00Z",
+   "2026-11-19T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_RookGeckoRye": {
+  "id": "Character_RookGeckoRye",
+  "name": "Lil Uzi Vert de gira",
+  "description": "Un diamante en bruto.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "Lil Uzi Vert",
+   "text": "Pieza del conjunto Lil Uzi Vert.",
+   "backendValue": "TwinWillow"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_rookgeckorye/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_rookgeckorye/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_rookgeckorye/featured.png"
+  },
+  "showcaseVideo": "8rP4Cn3BGbY",
+  "dynamicPakId": "1042",
+  "added": "2026-11-01T23:10:43Z",
+  "shopHistory": [
+   "2026-11-13T00:00:00Z",
+   "2026-11-14T00:00:00Z",
+   "2026-11-15T00:00:00Z",
+   "2026-11-16T00:00:00Z",
+   "2026-11-17T00:00:00Z",
+   "2026-11-18T00:00:00Z",
+   "2026-11-19T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "CID_929_Athena_Commando_M_NauticalPajamas_C": {
+  "id": "CID_929_Athena_Commando_M_NauticalPajamas_C",
+  "name": "Sargento siesta",
+  "description": "Tírate al suelo y duerme media hora.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "rare",
+   "displayValue": "Raro",
+   "backendValue": "EFortRarity::Rare"
+  },
+  "set": {
+   "value": "Pelotón perezoso",
+   "text": "Pieza del conjunto Pelotón perezoso.",
+   "backendValue": "SleepyArmy"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "4",
+   "text": "Introducido en Capítulo 2, Temporada 4.",
+   "backendValue": 14
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_929_athena_commando_m_nauticalpajamas_c/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_929_athena_commando_m_nauticalpajamas_c/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_929_athena_commando_m_nauticalpajamas_c/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_929_athena_commando_m_nauticalpajamas_c/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_929_athena_commando_m_nauticalpajamas_c/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_929_athena_commando_m_nauticalpajamas_c/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_nauticalpajamas_c/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_nauticalpajamas_c/large.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "ESTILO",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "PREDETERMINADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_929_athena_commando_m_nauticalpajamas_c/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "PIJAMA CARNOSO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_929_athena_commando_m_nauticalpajamas_c/variants/parts/stage2.png"
+     },
+     {
+      "tag": "Stage3",
+      "name": "PIJAMA NÁUTICO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_929_athena_commando_m_nauticalpajamas_c/variants/parts/stage3.png"
+     }
+    ]
+   },
+   {
+    "channel": "Material",
+    "type": "MÁSCARA",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "ACTIVADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_929_athena_commando_m_nauticalpajamas_c/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "DESACTIVADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_929_athena_commando_m_nauticalpajamas_c/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "ChhYdefPhro",
+  "added": "2020-12-01T00:00:00Z",
+  "shopHistory": [
+   "2020-12-01T00:00:00Z",
+   "2021-01-15T00:00:00Z",
+   "2021-02-16T00:00:00Z",
+   "2021-03-27T00:00:00Z",
+   "2021-05-18T00:00:00Z",
+   "2022-11-29T00:00:00Z",
+   "2022-11-30T00:00:00Z",
+   "2024-06-25T00:00:00Z",
+   "2025-10-08T00:00:00Z",
+   "2025-10-09T00:00:00Z",
+   "2025-10-10T00:00:00Z",
+   "2025-10-11T00:00:00Z",
+   "2025-10-12T00:00:00Z",
+   "2025-11-16T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_TrackWaver": {
+  "id": "Character_TrackWaver",
+  "name": "Mercy",
+  "description": "El ángel de la guarda de Overwatch en el campo de batalla.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Overwatch",
+   "text": "Pieza del conjunto Overwatch.",
+   "backendValue": "AlpineSaturn"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "2",
+   "text": "Introducido en Capítulo 7, Temporada 2.",
+   "backendValue": 40
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_trackwaver/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_trackwaver/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_trackwaver/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_trackwaver/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_trackwaver/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_trackwaver/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Mercy",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_trackwaver/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Diabla",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_trackwaver/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "--mkpe1Tu9A",
+  "added": "2026-05-14T09:00:00Z",
+  "shopHistory": [
+   "2026-05-14T00:00:00Z",
+   "2026-05-15T00:00:00Z",
+   "2026-05-16T00:00:00Z",
+   "2026-05-17T00:00:00Z",
+   "2026-05-18T00:00:00Z",
+   "2026-05-19T00:00:00Z",
+   "2026-05-20T00:00:00Z",
+   "2026-05-21T00:00:00Z",
+   "2026-05-22T00:00:00Z",
+   "2026-05-23T00:00:00Z",
+   "2026-05-24T00:00:00Z",
+   "2026-05-25T00:00:00Z",
+   "2026-05-26T00:00:00Z",
+   "2026-05-27T00:00:00Z",
+   "2026-05-28T00:00:00Z",
+   "2026-05-29T00:00:00Z",
+   "2026-05-30T00:00:00Z",
+   "2026-05-31T00:00:00Z",
+   "2026-06-01T00:00:00Z",
+   "2026-06-02T00:00:00Z",
+   "2026-06-03T00:00:00Z",
+   "2026-06-04T00:00:00Z",
+   "2026-06-05T00:00:00Z",
+   "2026-06-06T00:00:00Z",
+   "2026-06-07T00:00:00Z",
+   "2026-06-08T00:00:00Z",
+   "2026-09-12T00:00:00Z",
+   "2026-09-13T00:00:00Z",
+   "2026-09-14T00:00:00Z",
+   "2026-09-15T00:00:00Z",
+   "2026-09-16T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "CID_A_377_Athena_Commando_F_LittleEgg_OMNB5": {
+  "id": "CID_A_377_Athena_Commando_F_LittleEgg_OMNB5",
+  "name": "Chica",
+  "description": "Prepárense para ganar, pollos. ",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "Chica",
+   "text": "Pieza del conjunto Chica.",
+   "backendValue": "TentPetty"
+  },
+  "introduction": {
+   "chapter": "3",
+   "season": "2",
+   "text": "Introducido en Capítulo 3, Temporada 2.",
+   "backendValue": 20
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_377_athena_commando_f_littleegg_omnb5/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_377_athena_commando_f_littleegg_omnb5/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_377_athena_commando_f_littleegg_omnb5/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_377_athena_commando_f_littleegg_omnb5/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_377_athena_commando_f_littleegg_omnb5/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_377_athena_commando_f_littleegg_omnb5/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Chica",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_377_athena_commando_f_littleegg_omnb5/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Espectro prismático",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_377_athena_commando_f_littleegg_omnb5/variants/parts/stage2.png"
+     },
+     {
+      "tag": "Stage3",
+      "name": "Espectro real",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_377_athena_commando_f_littleegg_omnb5/variants/parts/stage3.png"
+     }
+    ]
+   },
+   {
+    "channel": "Material",
+    "type": "accesorio",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "predeterminado",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_377_athena_commando_f_littleegg_omnb5/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "Gafas de sol",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_377_athena_commando_f_littleegg_omnb5/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "Máscara de cazadora",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_377_athena_commando_f_littleegg_omnb5/variants/material/mat3.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "o66sTCnlnOg",
+  "added": "2022-05-04T16:00:03Z",
+  "shopHistory": [
+   "2022-05-08T00:00:00Z",
+   "2022-05-09T00:00:00Z",
+   "2022-05-10T00:00:00Z",
+   "2022-05-11T00:00:00Z",
+   "2022-05-12T00:00:00Z",
+   "2022-05-13T00:00:00Z",
+   "2022-05-14T00:00:00Z",
+   "2022-05-15T00:00:00Z",
+   "2022-05-16T00:00:00Z",
+   "2022-09-13T00:00:00Z",
+   "2022-09-14T00:00:00Z",
+   "2022-09-15T00:00:00Z",
+   "2022-09-16T00:00:00Z",
+   "2022-09-30T00:00:00Z",
+   "2022-10-01T00:00:00Z",
+   "2022-10-02T00:00:00Z",
+   "2022-12-19T00:00:00Z",
+   "2022-12-20T00:00:00Z",
+   "2022-12-21T00:00:00Z",
+   "2022-12-22T00:00:00Z",
+   "2022-12-23T00:00:00Z",
+   "2022-12-24T00:00:00Z",
+   "2023-02-05T00:00:00Z",
+   "2023-02-06T00:00:00Z",
+   "2023-02-07T00:00:00Z",
+   "2023-02-08T00:00:00Z",
+   "2023-03-04T00:00:00Z",
+   "2023-05-14T00:00:00Z",
+   "2023-05-15T00:00:00Z",
+   "2023-05-16T00:00:00Z",
+   "2023-05-17T00:00:00Z",
+   "2023-05-18T00:00:00Z",
+   "2023-05-19T00:00:00Z",
+   "2023-05-20T00:00:00Z",
+   "2023-07-14T00:00:00Z",
+   "2023-07-15T00:00:00Z",
+   "2023-07-16T00:00:00Z",
+   "2023-07-17T00:00:00Z",
+   "2023-08-16T00:00:00Z",
+   "2023-08-17T00:00:00Z",
+   "2023-08-18T00:00:00Z",
+   "2023-10-10T00:00:00Z",
+   "2023-10-11T00:00:00Z",
+   "2023-10-12T00:00:00Z",
+   "2023-10-13T00:00:00Z",
+   "2023-10-14T00:00:00Z",
+   "2024-01-24T00:00:00Z",
+   "2024-01-31T00:00:00Z",
+   "2024-02-01T00:00:00Z",
+   "2024-02-02T00:00:00Z",
+   "2024-02-03T00:00:00Z",
+   "2024-02-04T00:00:00Z",
+   "2024-02-05T00:00:00Z",
+   "2024-04-29T00:00:00Z",
+   "2024-04-30T00:00:00Z",
+   "2024-05-01T00:00:00Z",
+   "2024-06-17T00:00:00Z",
+   "2024-06-18T00:00:00Z",
+   "2024-06-19T00:00:00Z",
+   "2024-07-25T00:00:00Z",
+   "2024-07-26T00:00:00Z",
+   "2024-07-27T00:00:00Z",
+   "2024-08-23T00:00:00Z",
+   "2024-08-24T00:00:00Z",
+   "2024-08-25T00:00:00Z",
+   "2024-10-08T00:00:00Z",
+   "2024-10-09T00:00:00Z",
+   "2024-10-10T00:00:00Z",
+   "2024-11-25T00:00:00Z",
+   "2024-11-26T00:00:00Z",
+   "2024-11-27T00:00:00Z",
+   "2025-01-10T00:00:00Z",
+   "2025-01-11T00:00:00Z",
+   "2025-02-23T00:00:00Z",
+   "2025-02-24T00:00:00Z",
+   "2025-02-25T00:00:00Z",
+   "2025-05-05T00:00:00Z",
+   "2025-05-06T00:00:00Z",
+   "2025-07-21T00:00:00Z",
+   "2025-07-22T00:00:00Z",
+   "2025-09-05T00:00:00Z",
+   "2025-09-06T00:00:00Z",
+   "2025-12-06T00:00:00Z",
+   "2025-12-07T00:00:00Z",
+   "2025-12-08T00:00:00Z",
+   "2026-03-22T00:00:00Z",
+   "2026-03-23T00:00:00Z",
+   "2026-03-24T00:00:00Z",
+   "2026-06-14T00:00:00Z",
+   "2026-06-15T00:00:00Z",
+   "2026-06-16T00:00:00Z",
+   "2026-09-02T00:00:00Z",
+   "2026-09-03T00:00:00Z",
+   "2026-09-04T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "CID_225_Athena_Commando_M_Octoberfest": {
+  "id": "CID_225_Athena_Commando_M_Octoberfest",
+  "name": "Ludwig",
+  "description": "Guten morgen, camaradas.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Oktoberfest",
+   "text": "Pieza del conjunto Oktoberfest.",
+   "backendValue": "Octoberfest"
+  },
+  "introduction": {
+   "chapter": "1",
+   "season": "6",
+   "text": "Introducido en Capítulo 1, Temporada 6.",
+   "backendValue": 6
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_225_athena_commando_m_octoberfest/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_225_athena_commando_m_octoberfest/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_225_athena_commando_m_octoberfest/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_225_athena_commando_m_octoberfest/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_225_athena_commando_m_octoberfest/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_225_athena_commando_m_octoberfest/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_octoberfesta/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_octoberfesta/large.png"
+   }
+  },
+  "showcaseVideo": "pXDPzBS1JjQ",
+  "added": "2019-11-20T12:50:16Z",
+  "shopHistory": [
+   "2018-09-28T00:00:00Z",
+   "2018-09-29T00:00:00Z",
+   "2018-10-30T00:00:00Z",
+   "2019-09-25T00:00:00Z",
+   "2020-09-21T00:00:00Z",
+   "2020-10-21T00:00:00Z",
+   "2021-09-23T00:00:00Z",
+   "2023-09-30T00:00:00Z",
+   "2023-10-01T00:00:00Z",
+   "2023-10-02T00:00:00Z",
+   "2023-10-03T00:00:00Z",
+   "2024-05-13T00:00:00Z",
+   "2024-07-26T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_MimicGlean": {
+  "id": "Character_MimicGlean",
+  "name": "Asta",
+  "description": "Su magia es no rendirse.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Black Clover",
+   "text": "Pieza del conjunto Black Clover.",
+   "backendValue": "JollyGeyser"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "4",
+   "text": "Introducido en Capítulo 7, Temporada 4.",
+   "backendValue": 42
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_mimicglean/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_mimicglean/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_mimicglean/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_mimicglean/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_mimicglean/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_mimicglean/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Asta",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_mimicglean/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Asta unión diabólica",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_mimicglean/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "builtInEmoteIds": [
+   "EID_MimicGlean"
+  ],
+  "showcaseVideo": "Kmm4RGUiFJc",
+  "added": "2026-10-03T13:00:46Z",
+  "shopHistory": [
+   "2026-10-04T00:00:00Z",
+   "2026-10-05T00:00:00Z",
+   "2026-10-06T00:00:00Z",
+   "2026-10-07T00:00:00Z",
+   "2026-10-08T00:00:00Z",
+   "2026-10-09T00:00:00Z",
+   "2026-10-10T00:00:00Z",
+   "2026-10-11T00:00:00Z",
+   "2026-10-12T00:00:00Z",
+   "2026-10-13T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_HornedWretch": {
+  "id": "Character_HornedWretch",
+  "name": "Akultura",
+  "description": "Las cartas han hablado. ",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Arcanos eternos",
+   "text": "Pieza del conjunto Arcanos eternos.",
+   "backendValue": "UnseenForce"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_hornedwretch/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_hornedwretch/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_hornedwretch/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_hornedwretch/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_hornedwretch/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_hornedwretch/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_hornedwretch/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_hornedwretch/large.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Akultura",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hornedwretch/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Sombreado plano",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hornedwretch/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "added": "2026-01-22T14:03:14Z",
+  "shopHistory": [
+   "2026-02-01T00:00:00Z",
+   "2026-02-02T00:00:00Z",
+   "2026-02-03T00:00:00Z",
+   "2026-02-04T00:00:00Z",
+   "2026-02-05T00:00:00Z",
+   "2026-02-06T00:00:00Z",
+   "2026-02-07T00:00:00Z",
+   "2026-03-01T00:00:00Z",
+   "2026-03-02T00:00:00Z",
+   "2026-03-03T00:00:00Z",
+   "2026-03-04T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_BudBlossom": {
+  "id": "Character_BudBlossom",
+  "name": "Rosalinda",
+  "description": "Siembra las semillas del dominio de El Jardín.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Rosas y ruinas",
+   "text": "Pieza del conjunto Rosas y ruinas.",
+   "backendValue": "GlassRange"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "2",
+   "text": "Introducido en Capítulo 7, Temporada 2.",
+   "backendValue": 40
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_budblossom/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_budblossom/icon.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_budblossom/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_budblossom/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_budblossom/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "Gafas",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_budblossom/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_budblossom/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "gyLS5UfCbVw",
+  "added": "2026-03-19T06:29:28Z",
+  "shopHistory": [
+   "2026-03-28T00:00:00Z",
+   "2026-03-29T00:00:00Z",
+   "2026-03-30T00:00:00Z",
+   "2026-03-31T00:00:00Z",
+   "2026-04-01T00:00:00Z",
+   "2026-05-31T00:00:00Z",
+   "2026-06-01T00:00:00Z",
+   "2026-06-02T00:00:00Z",
+   "2026-06-03T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_RoseJewel": {
+  "id": "Character_RoseJewel",
+  "name": "Sanni",
+  "description": "La rosa salvaje de El Jardín.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Rosas y ruinas",
+   "text": "Pieza del conjunto Rosas y ruinas.",
+   "backendValue": "GlassRange"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "2",
+   "text": "Introducido en Capítulo 7, Temporada 2.",
+   "backendValue": 40
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_rosejewel/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_rosejewel/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_rosejewel/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_rosejewel/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_rosejewel/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_rosejewel/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "gafas",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_rosejewel/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_rosejewel/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "gor432ohce4",
+  "added": "2026-03-19T06:29:28Z",
+  "shopHistory": [
+   "2026-03-28T00:00:00Z",
+   "2026-03-29T00:00:00Z",
+   "2026-03-30T00:00:00Z",
+   "2026-03-31T00:00:00Z",
+   "2026-04-01T00:00:00Z",
+   "2026-05-31T00:00:00Z",
+   "2026-06-01T00:00:00Z",
+   "2026-06-02T00:00:00Z",
+   "2026-06-03T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_ThornyPoint": {
+  "id": "Character_ThornyPoint",
+  "name": "Aranza",
+  "description": "La delicada espina de El Jardín.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Rosas y ruinas",
+   "text": "Pieza del conjunto Rosas y ruinas.",
+   "backendValue": "GlassRange"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "2",
+   "text": "Introducido en Capítulo 7, Temporada 2.",
+   "backendValue": 40
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_thornypoint/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_thornypoint/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_thornypoint/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_thornypoint/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_thornypoint/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_thornypoint/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "gafas",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_thornypoint/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_thornypoint/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "BhqzFuD4Azg",
+  "added": "2026-03-19T06:29:28Z",
+  "shopHistory": [
+   "2026-03-28T00:00:00Z",
+   "2026-03-29T00:00:00Z",
+   "2026-03-30T00:00:00Z",
+   "2026-03-31T00:00:00Z",
+   "2026-04-01T00:00:00Z",
+   "2026-05-31T00:00:00Z",
+   "2026-06-01T00:00:00Z",
+   "2026-06-02T00:00:00Z",
+   "2026-06-03T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_ToothGreek": {
+  "id": "Character_ToothGreek",
+  "name": "Liv Morgan",
+  "description": "No le quites el ojo de encima.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Liv Morgan",
+   "text": "Pieza del conjunto Liv Morgan.",
+   "backendValue": "BunnyDusk"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "2",
+   "text": "Introducido en Capítulo 7, Temporada 2.",
+   "backendValue": 40
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_toothgreek/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_toothgreek/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_toothgreek/featured.png"
+  },
+  "showcaseVideo": "9kekwfMuWYA",
+  "added": "2026-04-16T19:01:22Z",
+  "shopHistory": [
+   "2026-04-17T00:00:00Z",
+   "2026-04-18T00:00:00Z",
+   "2026-04-19T00:00:00Z",
+   "2026-04-20T00:00:00Z",
+   "2026-04-21T00:00:00Z",
+   "2026-04-22T00:00:00Z",
+   "2026-04-23T00:00:00Z",
+   "2026-08-01T00:00:00Z",
+   "2026-08-02T00:00:00Z",
+   "2026-08-03T00:00:00Z",
+   "2026-08-04T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_SlumpAfter": {
+  "id": "Character_SlumpAfter",
+  "name": "Noelle",
+  "description": "¡Pero ella es de la realeza!",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Black Clover",
+   "text": "Pieza del conjunto Black Clover.",
+   "backendValue": "JollyGeyser"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "4",
+   "text": "Introducido en Capítulo 7, Temporada 4.",
+   "backendValue": 42
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_slumpafter/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_slumpafter/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_slumpafter/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_slumpafter/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_slumpafter/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_slumpafter/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Mesh",
+    "type": "estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Noelle",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_slumpafter/variants/mesh/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Vestido de Valquiria de Noelle",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_slumpafter/variants/mesh/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "QrvpYQi2lGE",
+  "added": "2026-10-03T13:00:46Z",
+  "shopHistory": [
+   "2026-10-04T00:00:00Z",
+   "2026-10-05T00:00:00Z",
+   "2026-10-06T00:00:00Z",
+   "2026-10-07T00:00:00Z",
+   "2026-10-08T00:00:00Z",
+   "2026-10-09T00:00:00Z",
+   "2026-10-10T00:00:00Z",
+   "2026-10-11T00:00:00Z",
+   "2026-10-12T00:00:00Z",
+   "2026-10-13T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_SwornSnout": {
+  "id": "Character_SwornSnout",
+  "name": "Yuno",
+  "description": "De lengua filosa y carácter competitivo.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Black Clover",
+   "text": "Pieza del conjunto Black Clover.",
+   "backendValue": "JollyGeyser"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "4",
+   "text": "Introducido en Capítulo 7, Temporada 4.",
+   "backendValue": 42
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_swornsnout/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_swornsnout/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_swornsnout/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_swornsnout/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_swornsnout/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_swornsnout/wide.png"
+   }
+  },
+  "showcaseVideo": "XrFpZbIXZ1o",
+  "added": "2026-10-03T13:00:46Z",
+  "shopHistory": [
+   "2026-10-04T00:00:00Z",
+   "2026-10-05T00:00:00Z",
+   "2026-10-06T00:00:00Z",
+   "2026-10-07T00:00:00Z",
+   "2026-10-08T00:00:00Z",
+   "2026-10-09T00:00:00Z",
+   "2026-10-10T00:00:00Z",
+   "2026-10-11T00:00:00Z",
+   "2026-10-12T00:00:00Z",
+   "2026-10-13T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "CID_A_315_Athena_Commando_M_NightCapsule_B31L1": {
+  "id": "CID_A_315_Athena_Commando_M_NightCapsule_B31L1",
+  "name": "Foráneo frígido",
+  "description": "Descongelado y listo para vengarse.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "rare",
+   "displayValue": "Raro",
+   "backendValue": "EFortRarity::Rare"
+  },
+  "set": {
+   "value": "Renegados árticos",
+   "text": "Pieza del conjunto Renegados árticos.",
+   "backendValue": "FrozenTraitor"
+  },
+  "introduction": {
+   "chapter": "3",
+   "season": "1",
+   "text": "Introducido en Capítulo 3, Temporada 1.",
+   "backendValue": 19
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_315_athena_commando_m_nightcapsule_b31l1/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_315_athena_commando_m_nightcapsule_b31l1/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_315_athena_commando_m_nightcapsule_b31l1/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_315_athena_commando_m_nightcapsule_b31l1/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_315_athena_commando_m_nightcapsule_b31l1/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_315_athena_commando_m_nightcapsule_b31l1/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_nightcapsulea/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_nightcapsulea/large.png"
+   }
+  },
+  "showcaseVideo": "Ug0aDqGtmQQ",
+  "added": "2021-12-22T16:10:25Z",
+  "shopHistory": [
+   "2021-12-24T00:00:00Z",
+   "2021-12-25T00:00:00Z",
+   "2021-12-26T00:00:00Z",
+   "2021-12-27T00:00:00Z",
+   "2022-01-27T00:00:00Z",
+   "2022-02-28T00:00:00Z",
+   "2022-05-25T00:00:00Z",
+   "2022-07-01T00:00:00Z",
+   "2022-08-03T00:00:00Z",
+   "2022-09-12T00:00:00Z",
+   "2022-10-30T00:00:00Z",
+   "2022-11-27T00:00:00Z",
+   "2023-01-10T00:00:00Z",
+   "2023-02-17T00:00:00Z",
+   "2023-03-24T00:00:00Z",
+   "2023-05-13T00:00:00Z",
+   "2023-06-20T00:00:00Z",
+   "2023-08-08T00:00:00Z",
+   "2023-09-10T00:00:00Z",
+   "2024-05-01T00:00:00Z",
+   "2024-06-16T00:00:00Z",
+   "2024-11-02T00:00:00Z",
+   "2024-11-03T00:00:00Z",
+   "2024-12-24T00:00:00Z",
+   "2025-05-21T00:00:00Z",
+   "2025-08-21T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_LoomRise": {
+  "id": "Character_LoomRise",
+  "name": "Usopp",
+  "description": "Francotirador y mitómano.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "One Piece",
+   "text": "Pieza del conjunto One Piece.",
+   "backendValue": "FrailShark"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_loomrise/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_loomrise/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_loomrise/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_loomrise/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_loomrise/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_loomrise/wide.png"
+   }
+  },
+  "showcaseVideo": "tTSfkTgvsio",
+  "added": "2026-11-01T05:00:00Z",
+  "shopHistory": [
+   "2026-11-01T00:00:00Z",
+   "2026-11-02T00:00:00Z",
+   "2026-11-03T00:00:00Z",
+   "2026-11-04T00:00:00Z",
+   "2026-11-05T00:00:00Z",
+   "2026-11-06T00:00:00Z",
+   "2026-11-07T00:00:00Z",
+   "2026-11-08T00:00:00Z",
+   "2026-11-09T00:00:00Z",
+   "2026-11-10T00:00:00Z",
+   "2026-11-11T00:00:00Z",
+   "2026-11-12T00:00:00Z",
+   "2026-11-13T00:00:00Z",
+   "2026-11-14T00:00:00Z",
+   "2026-11-15T00:00:00Z",
+   "2026-11-16T00:00:00Z",
+   "2026-11-17T00:00:00Z",
+   "2026-11-18T00:00:00Z",
+   "2026-11-19T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_CedarHaze": {
+  "id": "Character_CedarHaze",
+  "name": "Scott Pilgrim",
+  "description": "Clasificación: fabuloso.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Scott Pilgrim",
+   "text": "Pieza del conjunto Scott Pilgrim.",
+   "backendValue": "HazelGeyser"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_cedarhaze/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_cedarhaze/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_cedarhaze/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_cedarhaze/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_cedarhaze/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_cedarhaze/wide.png"
+   }
+  },
+  "showcaseVideo": "wjbsQszPZxA",
+  "dynamicPakId": "1015",
+  "added": "2026-11-24T18:00:21Z",
+  "shopHistory": [
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_QuirkLuster": {
+  "id": "Character_QuirkLuster",
+  "name": "Cha Hae-In",
+  "description": "Absolutamente radiante.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Solo Leveling: ARISE",
+   "text": "Pieza del conjunto Solo Leveling: ARISE.",
+   "backendValue": "PolarStorm"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_quirkluster/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_quirkluster/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_quirkluster/featured.png"
+  },
+  "showcaseVideo": "tIbgyi6UsXc",
+  "added": "2026-02-19T10:00:25Z",
+  "shopHistory": [
+   "2026-02-21T00:00:00Z",
+   "2026-02-22T00:00:00Z",
+   "2026-02-23T00:00:00Z",
+   "2026-02-24T00:00:00Z",
+   "2026-02-25T00:00:00Z",
+   "2026-02-26T00:00:00Z",
+   "2026-02-27T00:00:00Z",
+   "2026-02-28T00:00:00Z",
+   "2026-03-01T00:00:00Z",
+   "2026-03-02T00:00:00Z",
+   "2026-05-09T00:00:00Z",
+   "2026-05-10T00:00:00Z",
+   "2026-05-11T00:00:00Z",
+   "2026-05-12T00:00:00Z",
+   "2026-07-23T00:00:00Z",
+   "2026-07-24T00:00:00Z",
+   "2026-07-25T00:00:00Z",
+   "2026-07-26T00:00:00Z",
+   "2026-07-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_PeonyPizza": {
+  "id": "Character_PeonyPizza",
+  "name": "Capitana Hatsune Miku",
+  "description": "¡Todos a bordo del barco de la amistad!",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "La travesía de Miku",
+   "text": "Pieza del conjunto La travesía de Miku.",
+   "backendValue": "CoarseCaravan"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_peonypizza/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_peonypizza/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_peonypizza/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_peonypizza/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_peonypizza/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_peonypizza/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Emissive",
+    "type": "Reactividad",
+    "options": [
+     {
+      "tag": "Emissive0",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_peonypizza/variants/emissive/emissive0.png"
+     },
+     {
+      "tag": "Emissive1",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_peonypizza/variants/emissive/emissive1.png"
+     }
+    ]
+   }
+  ],
+  "metaTags": [
+   "Cosmetics.Emote.CharacterGroup.Skirts"
+  ],
+  "showcaseVideo": "I4clf571seM",
+  "added": "2026-11-12T13:09:30Z",
+  "shopHistory": [
+   "2026-11-15T00:00:00Z",
+   "2026-11-16T00:00:00Z",
+   "2026-11-17T00:00:00Z",
+   "2026-11-18T00:00:00Z",
+   "2026-11-19T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_MileAhoy": {
+  "id": "Character_MileAhoy",
+  "name": "Sayori",
+  "description": "... Solo quiere que la incluyan.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Doki Doki Literature Club!",
+   "text": "Pieza del conjunto Doki Doki Literature Club!.",
+   "backendValue": "AlienBalboa"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_mileahoy/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_mileahoy/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_mileahoy/featured.png"
+  },
+  "metaTags": [
+   "Cosmetics.Emote.CharacterGroup.Skirts"
+  ],
+  "dynamicPakId": "1014",
+  "added": "2026-11-28T00:00:00Z",
+  "shopHistory": [
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "CID_620_Athena_Commando_L_BigChuggus": {
+  "id": "CID_620_Athena_Commando_L_BigChuggus",
+  "name": "Gran Sorbus",
+  "description": "Los sorbos pequeños no aplican.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "slurp",
+   "displayValue": "Serie pegajosa",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie pegajosa",
+   "colors": [
+    "1df9f7ff",
+    "37daadff",
+    "00c3f1ff",
+    "1b91ffff",
+    "1c8bdaff"
+   ],
+   "backendValue": "SlurpSeries"
+  },
+  "set": {
+   "value": "Patrulla pegajosa",
+   "text": "Pieza del conjunto Patrulla pegajosa.",
+   "backendValue": "Goo"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "1",
+   "text": "Introducido en Capítulo 2, Temporada 1.",
+   "backendValue": 11
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_620_athena_commando_l_bigchuggus/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_620_athena_commando_l_bigchuggus/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_620_athena_commando_l_bigchuggus/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_620_athena_commando_l_bigchuggus/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_620_athena_commando_l_bigchuggus/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_620_athena_commando_l_bigchuggus/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_bigchuggus/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_bigchuggus/large.png"
+   }
+  },
+  "metaTags": [
+   "Cosmetics.MetaTags.Special.Large",
+   "Cosmetics.MetaTags.Special.BodySwap.Medium"
+  ],
+  "showcaseVideo": "x891SnIN-wA",
+  "added": "2019-11-20T12:51:18Z",
+  "shopHistory": [
+   "2019-11-22T00:00:00Z",
+   "2019-11-23T00:00:00Z",
+   "2020-01-14T00:00:00Z",
+   "2020-03-02T00:00:00Z",
+   "2020-04-01T00:00:00Z",
+   "2020-05-27T08:00:00Z",
+   "2020-05-28T00:00:00Z",
+   "2020-06-28T00:00:00Z",
+   "2020-08-08T00:00:00Z",
+   "2020-09-15T00:00:00Z",
+   "2020-11-11T00:00:00Z",
+   "2021-02-03T00:00:00Z",
+   "2021-03-30T00:00:00Z",
+   "2021-04-30T00:00:00Z",
+   "2021-05-01T00:00:00Z",
+   "2021-05-02T00:00:00Z",
+   "2022-01-09T00:00:00Z",
+   "2022-02-21T00:00:00Z",
+   "2022-04-05T00:00:00Z",
+   "2022-05-21T00:00:00Z",
+   "2022-06-28T00:00:00Z",
+   "2022-08-13T00:00:00Z",
+   "2022-09-16T00:00:00Z",
+   "2022-10-10T00:00:00Z",
+   "2022-10-11T00:00:00Z",
+   "2023-03-22T00:00:00Z",
+   "2023-04-25T00:00:00Z",
+   "2023-05-31T00:00:00Z",
+   "2023-07-19T00:00:00Z",
+   "2023-07-20T00:00:00Z",
+   "2023-07-21T00:00:00Z",
+   "2023-07-22T00:00:00Z",
+   "2023-07-23T00:00:00Z",
+   "2023-07-24T00:00:00Z",
+   "2024-04-06T00:00:00Z",
+   "2024-07-06T00:00:00Z",
+   "2024-07-08T00:00:00Z",
+   "2024-07-09T00:00:00Z",
+   "2024-07-10T00:00:00Z",
+   "2024-07-11T00:00:00Z",
+   "2024-07-12T00:00:00Z",
+   "2024-07-13T00:00:00Z",
+   "2024-07-14T00:00:00Z",
+   "2024-12-17T00:00:00Z",
+   "2025-02-13T00:00:00Z",
+   "2025-03-04T00:00:00Z",
+   "2025-04-16T00:00:00Z",
+   "2025-04-17T00:00:00Z",
+   "2025-04-18T00:00:00Z",
+   "2025-09-06T00:00:00Z",
+   "2025-11-03T00:00:00Z",
+   "2025-11-20T00:00:00Z",
+   "2025-11-21T00:00:00Z",
+   "2025-11-22T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-02-21T00:00:00Z",
+   "2026-02-22T00:00:00Z",
+   "2026-03-17T00:00:00Z",
+   "2026-05-08T00:00:00Z",
+   "2026-05-09T00:00:00Z",
+   "2026-05-10T00:00:00Z",
+   "2026-05-11T00:00:00Z",
+   "2026-05-12T00:00:00Z",
+   "2026-05-13T00:00:00Z",
+   "2026-05-14T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_ToteYurt": {
+  "id": "Character_ToteYurt",
+  "name": "La muerte (El gato con botas)",
+  "description": "Si lo oyes silbar, mejor huye.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "El gato con botas",
+   "text": "Pieza del conjunto El gato con botas.",
+   "backendValue": "InfiniteMaple"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_toteyurt/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_toteyurt/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_toteyurt/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_toteyurt/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_toteyurt/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_toteyurt/wide.png"
+   }
+  },
+  "showcaseVideo": "OWm-wRUgw2Y",
+  "dynamicPakId": "1029",
+  "added": "2026-11-25T14:00:36Z",
+  "shopHistory": [
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_BirchPalace": {
+  "id": "Character_BirchPalace",
+  "name": "Igris Comandante Escarlata",
+  "description": "Honor sin piedad.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Solo Leveling: ARISE",
+   "text": "Pieza del conjunto Solo Leveling: ARISE.",
+   "backendValue": "PolarStorm"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_birchpalace/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_birchpalace/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_birchpalace/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "Estilo",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "Igris Comandante Escarlata",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_birchpalace/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "Sombra",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_birchpalace/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "builtInEmoteIds": [
+   "EID_BirchPalace"
+  ],
+  "showcaseVideo": "hNmJ1ybbzOQ",
+  "added": "2026-02-19T10:00:25Z",
+  "shopHistory": [
+   "2026-02-21T00:00:00Z",
+   "2026-02-22T00:00:00Z",
+   "2026-02-23T00:00:00Z",
+   "2026-02-24T00:00:00Z",
+   "2026-02-25T00:00:00Z",
+   "2026-02-26T00:00:00Z",
+   "2026-02-27T00:00:00Z",
+   "2026-02-28T00:00:00Z",
+   "2026-03-01T00:00:00Z",
+   "2026-03-02T00:00:00Z",
+   "2026-05-09T00:00:00Z",
+   "2026-05-10T00:00:00Z",
+   "2026-05-11T00:00:00Z",
+   "2026-05-12T00:00:00Z",
+   "2026-07-23T00:00:00Z",
+   "2026-07-24T00:00:00Z",
+   "2026-07-25T00:00:00Z",
+   "2026-07-26T00:00:00Z",
+   "2026-07-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "CID_930_Athena_Commando_M_NauticalPajamas_D": {
+  "id": "CID_930_Athena_Commando_M_NauticalPajamas_D",
+  "name": "Dormilón",
+  "description": "El mejor a la hora de descansar.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "rare",
+   "displayValue": "Raro",
+   "backendValue": "EFortRarity::Rare"
+  },
+  "set": {
+   "value": "Pelotón perezoso",
+   "text": "Pieza del conjunto Pelotón perezoso.",
+   "backendValue": "SleepyArmy"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "4",
+   "text": "Introducido en Capítulo 2, Temporada 4.",
+   "backendValue": 14
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_930_athena_commando_m_nauticalpajamas_d/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_930_athena_commando_m_nauticalpajamas_d/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_930_athena_commando_m_nauticalpajamas_d/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_930_athena_commando_m_nauticalpajamas_d/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_930_athena_commando_m_nauticalpajamas_d/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_930_athena_commando_m_nauticalpajamas_d/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_nauticalpajamas_d/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_nauticalpajamas_d/large.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "ESTILO",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "PREDETERMINADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_930_athena_commando_m_nauticalpajamas_d/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "PIJAMA CARNOSO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_930_athena_commando_m_nauticalpajamas_d/variants/parts/stage2.png"
+     },
+     {
+      "tag": "Stage3",
+      "name": "PIJAMA NÁUTICO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_930_athena_commando_m_nauticalpajamas_d/variants/parts/stage3.png"
+     }
+    ]
+   },
+   {
+    "channel": "Material",
+    "type": "MÁSCARA",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "ACTIVADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_930_athena_commando_m_nauticalpajamas_d/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "DESACTIVADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_930_athena_commando_m_nauticalpajamas_d/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "KqRe1IesOZw",
+  "added": "2020-12-01T00:00:00Z",
+  "shopHistory": [
+   "2020-12-01T00:00:00Z",
+   "2021-01-15T00:00:00Z",
+   "2021-02-16T00:00:00Z",
+   "2021-03-27T00:00:00Z",
+   "2021-05-18T00:00:00Z",
+   "2022-11-29T00:00:00Z",
+   "2022-11-30T00:00:00Z",
+   "2024-06-25T00:00:00Z",
+   "2025-06-20T00:00:00Z",
+   "2025-10-08T00:00:00Z",
+   "2025-10-09T00:00:00Z",
+   "2025-10-10T00:00:00Z",
+   "2025-10-11T00:00:00Z",
+   "2025-10-12T00:00:00Z",
+   "2025-11-20T00:00:00Z",
+   "2026-01-01T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "CID_226_Athena_Commando_F_Octoberfest": {
+  "id": "CID_226_Athena_Commando_F_Octoberfest",
+  "name": "Heidi",
+  "description": "Celebra con la mejor.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Oktoberfest",
+   "text": "Pieza del conjunto Oktoberfest.",
+   "backendValue": "Octoberfest"
+  },
+  "introduction": {
+   "chapter": "1",
+   "season": "6",
+   "text": "Introducido en Capítulo 1, Temporada 6.",
+   "backendValue": 6
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_226_athena_commando_f_octoberfest/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_226_athena_commando_f_octoberfest/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_226_athena_commando_f_octoberfest/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_226_athena_commando_f_octoberfest/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_226_athena_commando_f_octoberfest/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_226_athena_commando_f_octoberfest/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_octoberfestb/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_octoberfestb/large.png"
+   }
+  },
+  "metaTags": [
+   "Cosmetics.Emote.CharacterGroup.Skirts"
+  ],
+  "showcaseVideo": "1Ybop02gRjo",
+  "added": "2019-11-20T12:50:16Z",
+  "shopHistory": [
+   "2018-09-28T00:00:00Z",
+   "2018-09-29T00:00:00Z",
+   "2018-10-30T00:00:00Z",
+   "2019-09-25T00:00:00Z",
+   "2020-09-21T00:00:00Z",
+   "2020-10-21T00:00:00Z",
+   "2021-09-23T00:00:00Z",
+   "2023-09-30T00:00:00Z",
+   "2023-10-01T00:00:00Z",
+   "2023-10-02T00:00:00Z",
+   "2024-06-18T00:00:00Z",
+   "2024-07-26T00:00:00Z",
+   "2025-02-01T00:00:00Z",
+   "2025-02-02T00:00:00Z",
+   "2025-02-03T00:00:00Z",
+   "2025-02-14T00:00:00Z",
+   "2025-10-27T00:00:00Z",
+   "2025-10-28T00:00:00Z",
+   "2025-10-29T00:00:00Z",
+   "2025-11-05T00:00:00Z",
+   "2026-06-23T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_CeleryStitch": {
+  "id": "Character_CeleryStitch",
+  "name": "Monkey D. Luffy",
+  "description": "¡Será el nuevo rey de los piratas!",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "One Piece",
+   "text": "Pieza del conjunto One Piece.",
+   "backendValue": "FrailShark"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_celerystitch/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_celerystitch/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_celerystitch/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_celerystitch/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_celerystitch/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_celerystitch/wide.png"
+   }
+  },
+  "showcaseVideo": "U4dZqudChDw",
+  "added": "2026-11-01T05:00:00Z",
+  "shopHistory": [
+   "2026-11-01T00:00:00Z",
+   "2026-11-02T00:00:00Z",
+   "2026-11-03T00:00:00Z",
+   "2026-11-04T00:00:00Z",
+   "2026-11-05T00:00:00Z",
+   "2026-11-06T00:00:00Z",
+   "2026-11-07T00:00:00Z",
+   "2026-11-08T00:00:00Z",
+   "2026-11-09T00:00:00Z",
+   "2026-11-10T00:00:00Z",
+   "2026-11-11T00:00:00Z",
+   "2026-11-12T00:00:00Z",
+   "2026-11-13T00:00:00Z",
+   "2026-11-14T00:00:00Z",
+   "2026-11-15T00:00:00Z",
+   "2026-11-16T00:00:00Z",
+   "2026-11-17T00:00:00Z",
+   "2026-11-18T00:00:00Z",
+   "2026-11-19T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_BoastJoint": {
+  "id": "Character_BoastJoint",
+  "name": "Nami",
+  "description": "Ladrona, navegante y cartógrafa.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "One Piece",
+   "text": "Pieza del conjunto One Piece.",
+   "backendValue": "FrailShark"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_boastjoint/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_boastjoint/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_boastjoint/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_boastjoint/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_boastjoint/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_boastjoint/wide.png"
+   }
+  },
+  "metaTags": [
+   "Cosmetics.Emote.CharacterGroup.Skirts"
+  ],
+  "showcaseVideo": "M37HpMEFGR0",
+  "added": "2026-11-01T05:00:00Z",
+  "shopHistory": [
+   "2026-11-01T00:00:00Z",
+   "2026-11-02T00:00:00Z",
+   "2026-11-03T00:00:00Z",
+   "2026-11-04T00:00:00Z",
+   "2026-11-05T00:00:00Z",
+   "2026-11-06T00:00:00Z",
+   "2026-11-07T00:00:00Z",
+   "2026-11-08T00:00:00Z",
+   "2026-11-09T00:00:00Z",
+   "2026-11-10T00:00:00Z",
+   "2026-11-11T00:00:00Z",
+   "2026-11-12T00:00:00Z",
+   "2026-11-13T00:00:00Z",
+   "2026-11-14T00:00:00Z",
+   "2026-11-15T00:00:00Z",
+   "2026-11-16T00:00:00Z",
+   "2026-11-17T00:00:00Z",
+   "2026-11-18T00:00:00Z",
+   "2026-11-19T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_HeaterVilla": {
+  "id": "Character_HeaterVilla",
+  "name": "Ramona Flowers",
+  "description": "¿Conoces a esa chica con el pelo así?",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Scott Pilgrim",
+   "text": "Pieza del conjunto Scott Pilgrim.",
+   "backendValue": "HazelGeyser"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_heatervilla/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_heatervilla/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_heatervilla/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Gafas",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "Color del cabello",
+    "options": [
+     {
+      "tag": "Stage3",
+      "name": "Rosa",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/variants/particle/stage3.png"
+     },
+     {
+      "tag": "Stage4",
+      "name": "Verde",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/variants/particle/stage4.png"
+     },
+     {
+      "tag": "Stage5",
+      "name": "Azul",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_heatervilla/variants/particle/stage5.png"
+     }
+    ]
+   }
+  ],
+  "metaTags": [
+   "Cosmetics.Emote.CharacterGroup.Skirts"
+  ],
+  "showcaseVideo": "QLzqihmWDg8",
+  "dynamicPakId": "1015",
+  "added": "2026-11-24T18:00:21Z",
+  "shopHistory": [
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_FlipperBalm": {
+  "id": "Character_FlipperBalm",
+  "name": "Buggy",
+  "description": "El extravagante presidente de Cross Guild.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "One Piece",
+   "text": "Pieza del conjunto One Piece.",
+   "backendValue": "FrailShark"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_flipperbalm/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_flipperbalm/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_flipperbalm/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_flipperbalm/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_flipperbalm/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_flipperbalm/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Sombrero",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_flipperbalm/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_flipperbalm/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "7UNyvf-mtWw",
+  "added": "2026-11-01T23:10:43Z",
+  "shopHistory": [
+   "2026-11-14T00:00:00Z",
+   "2026-11-15T00:00:00Z",
+   "2026-11-16T00:00:00Z",
+   "2026-11-17T00:00:00Z",
+   "2026-11-18T00:00:00Z",
+   "2026-11-19T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_CreamDecoy": {
+  "id": "Character_CreamDecoy",
+  "name": "Reina de marfil",
+  "description": "Domina el tablero.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Reino del ajedrez",
+   "text": "Pieza del conjunto Reino del ajedrez.",
+   "backendValue": "GreenFire"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "3",
+   "text": "Introducido en Capítulo 7, Temporada 3.",
+   "backendValue": 41
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_creamdecoy/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_creamdecoy/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_creamdecoy/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_creamdecoy/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_creamdecoy/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_creamdecoy/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Progressive",
+    "type": "Estilo",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "Reina de marfil",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_creamdecoy/variants/progressive/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "Jaque mate",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_creamdecoy/variants/progressive/mat2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "plJCl3zyiZ4",
+  "added": "2026-07-16T08:32:04Z",
+  "shopHistory": [
+   "2026-07-27T00:00:00Z",
+   "2026-07-28T00:00:00Z",
+   "2026-07-29T00:00:00Z",
+   "2026-07-30T00:00:00Z",
+   "2026-07-31T00:00:00Z",
+   "2026-10-04T00:00:00Z",
+   "2026-10-05T00:00:00Z",
+   "2026-10-06T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_StrideMiceDeep": {
+  "id": "Character_StrideMiceDeep",
+  "name": "GM08",
+  "description": "Un poquito humano.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "Daft Punk",
+   "text": "Pieza del conjunto Daft Punk.",
+   "backendValue": "BleakFeather"
+  },
+  "introduction": {
+   "chapter": "6",
+   "season": "5",
+   "text": "Introducido en Capítulo 6, Temporada 5.",
+   "backendValue": 37
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicedeep/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicedeep/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicedeep/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "GM08",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Dorado",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/parts/stage2.png"
+     },
+     {
+      "tag": "Stage3",
+      "name": "Afortunado",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/parts/stage3.png"
+     }
+    ]
+   },
+   {
+    "channel": "Emissive",
+    "type": "reactivo",
+    "options": [
+     {
+      "tag": "Emissive1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/emissive/emissive1.png"
+     },
+     {
+      "tag": "Emissive2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/emissive/emissive2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "8_u0Q4F-EmM",
+  "added": "2025-09-25T13:37:50Z",
+  "shopHistory": [
+   "2025-09-26T00:00:00Z",
+   "2025-09-27T00:00:00Z",
+   "2025-09-28T00:00:00Z",
+   "2025-09-29T00:00:00Z",
+   "2025-09-30T00:00:00Z",
+   "2025-10-01T00:00:00Z",
+   "2025-10-02T00:00:00Z",
+   "2025-10-03T00:00:00Z",
+   "2025-10-04T00:00:00Z",
+   "2025-12-16T00:00:00Z",
+   "2025-12-17T00:00:00Z",
+   "2025-12-18T00:00:00Z",
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2026-02-22T00:00:00Z",
+   "2026-02-23T00:00:00Z",
+   "2026-02-24T00:00:00Z",
+   "2026-02-25T00:00:00Z",
+   "2026-07-02T00:00:00Z",
+   "2026-07-03T00:00:00Z",
+   "2026-07-04T00:00:00Z",
+   "2026-07-05T00:00:00Z",
+   "2026-07-06T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_BrandCreed": {
+  "id": "Character_BrandCreed",
+  "name": "Roronoa Zoro",
+  "description": "Maestro espadachín de los Sombrero de paja.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "One Piece",
+   "text": "Pieza del conjunto One Piece.",
+   "backendValue": "FrailShark"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_brandcreed/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_brandcreed/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_brandcreed/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_brandcreed/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_brandcreed/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_brandcreed/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Bandana",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_brandcreed/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_brandcreed/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "metaTags": [
+   "Cosmetics.MetaTags.BrandCreed"
+  ],
+  "showcaseVideo": "cn8i4g7rASA",
+  "added": "2026-11-01T23:10:43Z",
+  "shopHistory": [
+   "2026-11-08T00:00:00Z",
+   "2026-11-09T00:00:00Z",
+   "2026-11-10T00:00:00Z",
+   "2026-11-11T00:00:00Z",
+   "2026-11-12T00:00:00Z",
+   "2026-11-13T00:00:00Z",
+   "2026-11-14T00:00:00Z",
+   "2026-11-15T00:00:00Z",
+   "2026-11-16T00:00:00Z",
+   "2026-11-17T00:00:00Z",
+   "2026-11-18T00:00:00Z",
+   "2026-11-19T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_InsightBawl": {
+  "id": "Character_InsightBawl",
+  "name": "Sanji",
+  "description": "Chef en busca del All Blue.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "One Piece",
+   "text": "Pieza del conjunto One Piece.",
+   "backendValue": "FrailShark"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_insightbawl/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_insightbawl/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_insightbawl/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_insightbawl/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_insightbawl/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_insightbawl/wide.png"
+   }
+  },
+  "showcaseVideo": "CtBK2RxgQRU",
+  "added": "2026-11-01T23:10:43Z",
+  "shopHistory": [
+   "2026-11-08T00:00:00Z",
+   "2026-11-09T00:00:00Z",
+   "2026-11-10T00:00:00Z",
+   "2026-11-11T00:00:00Z",
+   "2026-11-12T00:00:00Z",
+   "2026-11-13T00:00:00Z",
+   "2026-11-14T00:00:00Z",
+   "2026-11-15T00:00:00Z",
+   "2026-11-16T00:00:00Z",
+   "2026-11-17T00:00:00Z",
+   "2026-11-18T00:00:00Z",
+   "2026-11-19T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_DerbySwarm": {
+  "id": "Character_DerbySwarm",
+  "name": "Gaga platino",
+  "description": "Protectora platino de los Kindness Punks.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "Lady Gaga",
+   "text": "Pieza del conjunto Lady Gaga.",
+   "backendValue": "FlowerRelate"
+  },
+  "introduction": {
+   "chapter": "6",
+   "season": "1",
+   "text": "Introducido en Capítulo 6, Temporada 1.",
+   "backendValue": 33
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_derbyswarm/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_derbyswarm/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_derbyswarm/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_derbyswarm/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_derbyswarm/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_derbyswarm/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Particle",
+    "type": "reactivo",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_derbyswarm/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_derbyswarm/variants/particle/particle2.png"
+     }
+    ]
+   }
+  ],
+  "metaTags": [
+   "Cosmetics.MetaTags.DerbySwarm"
+  ],
+  "showcaseVideo": "44mmeX5GpwM",
+  "added": "2024-12-13T00:00:00Z",
+  "shopHistory": [
+   "2024-12-13T00:00:00Z",
+   "2024-12-14T00:00:00Z",
+   "2024-12-15T00:00:00Z",
+   "2024-12-16T00:00:00Z",
+   "2024-12-17T00:00:00Z",
+   "2024-12-18T00:00:00Z",
+   "2024-12-19T00:00:00Z",
+   "2025-09-20T00:00:00Z",
+   "2025-09-21T00:00:00Z",
+   "2025-09-22T00:00:00Z",
+   "2025-11-17T00:00:00Z",
+   "2025-11-18T00:00:00Z",
+   "2025-11-19T00:00:00Z",
+   "2025-11-20T00:00:00Z",
+   "2026-01-31T00:00:00Z",
+   "2026-02-01T00:00:00Z",
+   "2026-02-02T00:00:00Z",
+   "2026-02-03T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_StrideMiceGiant": {
+  "id": "Character_StrideMiceGiant",
+  "name": "TB3",
+  "description": "Construye un universo.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "Daft Punk",
+   "text": "Pieza del conjunto Daft Punk.",
+   "backendValue": "BleakFeather"
+  },
+  "introduction": {
+   "chapter": "6",
+   "season": "5",
+   "text": "Introducido en Capítulo 6, Temporada 5.",
+   "backendValue": 37
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicegiant/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicegiant/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicegiant/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "TB3",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Plateado",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/parts/stage2.png"
+     },
+     {
+      "tag": "Stage3",
+      "name": "Afortunado",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/parts/stage3.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "reactivo",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/particle/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "ze-q5Ir56SQ",
+  "added": "2025-09-25T13:37:50Z",
+  "shopHistory": [
+   "2025-09-26T00:00:00Z",
+   "2025-09-27T00:00:00Z",
+   "2025-09-28T00:00:00Z",
+   "2025-09-29T00:00:00Z",
+   "2025-09-30T00:00:00Z",
+   "2025-10-01T00:00:00Z",
+   "2025-10-02T00:00:00Z",
+   "2025-10-03T00:00:00Z",
+   "2025-10-04T00:00:00Z",
+   "2025-12-16T00:00:00Z",
+   "2025-12-17T00:00:00Z",
+   "2025-12-18T00:00:00Z",
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2026-02-22T00:00:00Z",
+   "2026-02-23T00:00:00Z",
+   "2026-02-24T00:00:00Z",
+   "2026-02-25T00:00:00Z",
+   "2026-07-02T00:00:00Z",
+   "2026-07-03T00:00:00Z",
+   "2026-07-04T00:00:00Z",
+   "2026-07-05T00:00:00Z",
+   "2026-07-06T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_MatteDecoy": {
+  "id": "Character_MatteDecoy",
+  "name": "Rey de obsidiana",
+  "description": "Sé la última pieza en pie.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Reino del ajedrez",
+   "text": "Pieza del conjunto Reino del ajedrez.",
+   "backendValue": "GreenFire"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "3",
+   "text": "Introducido en Capítulo 7, Temporada 3.",
+   "backendValue": 41
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_mattedecoy/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_mattedecoy/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_mattedecoy/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_mattedecoy/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_mattedecoy/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_mattedecoy/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "Estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Rey de obsidiana",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_mattedecoy/variants/material/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Jaque mate",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_mattedecoy/variants/material/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "mbyJqscCnoc",
+  "added": "2026-07-16T08:32:04Z",
+  "shopHistory": [
+   "2026-07-27T00:00:00Z",
+   "2026-07-28T00:00:00Z",
+   "2026-07-29T00:00:00Z",
+   "2026-07-30T00:00:00Z",
+   "2026-07-31T00:00:00Z",
+   "2026-10-04T00:00:00Z",
+   "2026-10-05T00:00:00Z",
+   "2026-10-06T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_ButtonCase": {
+  "id": "Character_ButtonCase",
+  "name": "Cody Rhodes",
+  "description": "Terminó su historia por él y su familia.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Cody Rhodes",
+   "text": "Pieza del conjunto Cody Rhodes.",
+   "backendValue": "PoleVault"
+  },
+  "introduction": {
+   "chapter": "6",
+   "season": "2",
+   "text": "Introducido en Capítulo 6, Temporada 2.",
+   "backendValue": 34
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_buttoncase/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_buttoncase/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_buttoncase/featured.png"
+  },
+  "metaTags": [
+   "Cosmetics.MetaTags.Special.BodySwap.Medium"
+  ],
+  "showcaseVideo": "pu3QwMmOQ4s",
+  "added": "2025-04-17T19:17:39Z",
+  "shopHistory": [
+   "2025-04-19T00:00:00Z",
+   "2025-04-20T00:00:00Z",
+   "2025-04-21T00:00:00Z",
+   "2025-04-22T00:00:00Z",
+   "2025-04-23T00:00:00Z",
+   "2025-04-24T00:00:00Z",
+   "2025-04-25T00:00:00Z",
+   "2025-08-01T00:00:00Z",
+   "2025-08-02T00:00:00Z",
+   "2025-08-03T00:00:00Z",
+   "2025-08-04T00:00:00Z",
+   "2026-01-12T00:00:00Z",
+   "2026-01-13T00:00:00Z",
+   "2026-01-14T00:00:00Z",
+   "2026-04-19T00:00:00Z",
+   "2026-04-20T00:00:00Z",
+   "2026-04-21T00:00:00Z",
+   "2026-04-22T00:00:00Z",
+   "2026-04-23T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_CombCrater": {
+  "id": "Character_CombCrater",
+  "name": "Undertaker",
+  "description": "Cava hoyos y recolecta almas.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Undertaker",
+   "text": "Pieza del conjunto Undertaker.",
+   "backendValue": "SkyKickers"
+  },
+  "introduction": {
+   "chapter": "6",
+   "season": "2",
+   "text": "Introducido en Capítulo 6, Temporada 2.",
+   "backendValue": 34
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Particle",
+    "type": "estilo",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "Equipamiento de entrada",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "Equipamiento del ring",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/variants/particle/particle2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "Accesorio",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Material",
+    "type": "Ojos blancos",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_combcrater/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "metaTags": [
+   "Cosmetics.MetaTags.Special.BigHeadHelm"
+  ],
+  "showcaseVideo": "YR_7zgNo1xo",
+  "added": "2025-04-17T19:17:39Z",
+  "shopHistory": [
+   "2025-04-19T00:00:00Z",
+   "2025-04-20T00:00:00Z",
+   "2025-04-21T00:00:00Z",
+   "2025-04-22T00:00:00Z",
+   "2025-04-23T00:00:00Z",
+   "2025-04-24T00:00:00Z",
+   "2025-04-25T00:00:00Z",
+   "2025-08-01T00:00:00Z",
+   "2025-08-02T00:00:00Z",
+   "2025-08-03T00:00:00Z",
+   "2025-08-04T00:00:00Z",
+   "2026-01-12T00:00:00Z",
+   "2026-01-13T00:00:00Z",
+   "2026-01-14T00:00:00Z",
+   "2026-04-19T00:00:00Z",
+   "2026-04-20T00:00:00Z",
+   "2026-04-21T00:00:00Z",
+   "2026-04-22T00:00:00Z",
+   "2026-04-23T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_ShoneStays": {
+  "id": "Character_ShoneStays",
+  "name": "Widowmaker",
+  "description": "Una puntería devastadora.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Overwatch",
+   "text": "Pieza del conjunto Overwatch.",
+   "backendValue": "AlpineSaturn"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_shonestays/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_shonestays/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_shonestays/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_shonestays/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_shonestays/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_shonestays/wide.png"
+   }
+  },
+  "showcaseVideo": "aWMquVEHIp0",
+  "dynamicPakId": "1035",
+  "added": "2026-11-19T14:12:42Z",
+  "shopHistory": [
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_DanderClay": {
+  "id": "Character_DanderClay",
+  "name": "Kiriko",
+  "description": "Encontró su propio camino.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Overwatch",
+   "text": "Pieza del conjunto Overwatch.",
+   "backendValue": "AlpineSaturn"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_danderclay/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_danderclay/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_danderclay/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_danderclay/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_danderclay/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_danderclay/wide.png"
+   }
+  },
+  "showcaseVideo": "8FbMKH1OGV4",
+  "dynamicPakId": "1044",
+  "added": "2026-11-19T14:00:37Z",
+  "shopHistory": [
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_PlayfulAero": {
+  "id": "Character_PlayfulAero",
+  "name": "Monika",
+  "description": "La presidenta del club más convincente de todas.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Doki Doki Literature Club!",
+   "text": "Pieza del conjunto Doki Doki Literature Club!.",
+   "backendValue": "AlienBalboa"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_playfulaero/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_playfulaero/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_playfulaero/featured.png"
+  },
+  "metaTags": [
+   "Cosmetics.Emote.CharacterGroup.Skirts"
+  ],
+  "dynamicPakId": "1014",
+  "added": "2026-11-28T00:00:00Z",
+  "shopHistory": [
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_TonicMailYam": {
+  "id": "Character_TonicMailYam",
+  "name": "Rocky Rugahand",
+  "description": "De la mansión al yate.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "A$AP Rocky",
+   "text": "Pieza del conjunto A$AP Rocky.",
+   "backendValue": "MutedVolunteer"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_tonicmailyam/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_tonicmailyam/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_tonicmailyam/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Particle",
+    "type": "Reactividad",
+    "options": [
+     {
+      "tag": "Particle0",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_tonicmailyam/variants/particle/particle0.png"
+     },
+     {
+      "tag": "Particle1",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_tonicmailyam/variants/particle/particle1.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "pgNNMVqTgy0",
+  "added": "2026-11-01T23:10:43Z",
+  "shopHistory": [
+   "2026-11-06T00:00:00Z",
+   "2026-11-07T00:00:00Z",
+   "2026-11-08T00:00:00Z",
+   "2026-11-09T00:00:00Z",
+   "2026-11-10T00:00:00Z",
+   "2026-11-11T00:00:00Z",
+   "2026-11-12T00:00:00Z",
+   "2026-11-13T00:00:00Z",
+   "2026-11-14T00:00:00Z",
+   "2026-11-15T00:00:00Z",
+   "2026-11-16T00:00:00Z",
+   "2026-11-17T00:00:00Z",
+   "2026-11-18T00:00:00Z",
+   "2026-11-19T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "CID_919_Athena_Commando_F_BabaYaga": {
+  "id": "CID_919_Athena_Commando_F_BabaYaga",
+  "name": "Baba Yaga",
+  "description": "¿Escuchas el sonido de las patas de pollo...?",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "rare",
+   "displayValue": "Raro",
+   "backendValue": "EFortRarity::Rare"
+  },
+  "set": {
+   "value": "Aquelarre original",
+   "text": "Pieza del conjunto Aquelarre original.",
+   "backendValue": "ClanNew"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "4",
+   "text": "Introducido en Capítulo 2, Temporada 4.",
+   "backendValue": 14
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_919_athena_commando_f_babayaga/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_919_athena_commando_f_babayaga/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_919_athena_commando_f_babayaga/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_919_athena_commando_f_babayaga/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_919_athena_commando_f_babayaga/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_919_athena_commando_f_babayaga/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_babayaga/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_babayaga/large.png"
+   }
+  },
+  "metaTags": [
+   "Cosmetics.Emote.CharacterGroup.Skirts"
+  ],
+  "showcaseVideo": "_5OJ14qe8rw",
+  "added": "2020-10-26T00:00:00Z",
+  "shopHistory": [
+   "2020-10-26T00:00:00Z",
+   "2020-10-27T00:00:00Z",
+   "2020-10-28T00:00:00Z",
+   "2020-10-29T00:00:00Z",
+   "2021-10-26T00:00:00Z",
+   "2021-10-27T00:00:00Z",
+   "2021-10-28T00:00:00Z",
+   "2021-10-29T00:00:00Z",
+   "2021-10-31T00:00:00Z",
+   "2022-10-14T00:00:00Z",
+   "2022-10-15T00:00:00Z",
+   "2022-10-16T00:00:00Z",
+   "2022-10-18T00:00:00Z",
+   "2022-10-19T00:00:00Z",
+   "2022-10-20T00:00:00Z",
+   "2022-10-30T00:00:00Z",
+   "2023-10-17T00:00:00Z",
+   "2023-10-18T00:00:00Z",
+   "2023-10-19T00:00:00Z",
+   "2023-10-20T00:00:00Z",
+   "2023-10-21T00:00:00Z",
+   "2023-10-22T00:00:00Z",
+   "2023-10-23T00:00:00Z",
+   "2023-10-29T00:00:00Z",
+   "2023-10-30T00:00:00Z",
+   "2023-10-31T00:00:00Z",
+   "2023-11-01T00:00:00Z",
+   "2023-11-02T00:00:00Z",
+   "2024-10-13T00:00:00Z",
+   "2024-10-14T00:00:00Z",
+   "2024-10-15T00:00:00Z",
+   "2024-10-16T00:00:00Z",
+   "2025-10-11T00:00:00Z",
+   "2025-10-12T00:00:00Z",
+   "2025-10-13T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_RampCanal": {
+  "id": "Character_RampCanal",
+  "name": "Sung Jinwoo",
+  "description": "Un jugador absoluto.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Solo Leveling: ARISE",
+   "text": "Pieza del conjunto Solo Leveling: ARISE.",
+   "backendValue": "PolarStorm"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_rampcanal/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_rampcanal/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_rampcanal/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Sung Jinwoo",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_rampcanal/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Listo para el combate",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_rampcanal/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "D-UhXjNhdjc",
+  "added": "2026-02-19T09:26:27Z",
+  "shopHistory": [
+   "2026-02-21T00:00:00Z",
+   "2026-02-22T00:00:00Z",
+   "2026-02-23T00:00:00Z",
+   "2026-02-24T00:00:00Z",
+   "2026-02-25T00:00:00Z",
+   "2026-02-26T00:00:00Z",
+   "2026-02-27T00:00:00Z",
+   "2026-02-28T00:00:00Z",
+   "2026-03-01T00:00:00Z",
+   "2026-03-02T00:00:00Z",
+   "2026-05-09T00:00:00Z",
+   "2026-05-10T00:00:00Z",
+   "2026-05-11T00:00:00Z",
+   "2026-05-12T00:00:00Z",
+   "2026-07-23T00:00:00Z",
+   "2026-07-24T00:00:00Z",
+   "2026-07-25T00:00:00Z",
+   "2026-07-26T00:00:00Z",
+   "2026-07-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_VeiledSeer": {
+  "id": "Character_VeiledSeer",
+  "name": "Magius",
+  "description": "La justicia es inevitable.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Arcanos eternos",
+   "text": "Pieza del conjunto Arcanos eternos.",
+   "backendValue": "UnseenForce"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_veiledseer/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_veiledseer/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_veiledseer/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_veiledseer/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_veiledseer/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_veiledseer/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_veiledseer/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_veiledseer/large.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "Estilo",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "magius",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_veiledseer/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "Sombreado plano",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_veiledseer/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "added": "2026-01-22T14:03:14Z",
+  "shopHistory": [
+   "2026-02-01T00:00:00Z",
+   "2026-02-02T00:00:00Z",
+   "2026-02-03T00:00:00Z",
+   "2026-02-04T00:00:00Z",
+   "2026-02-05T00:00:00Z",
+   "2026-02-06T00:00:00Z",
+   "2026-02-07T00:00:00Z",
+   "2026-03-01T00:00:00Z",
+   "2026-03-02T00:00:00Z",
+   "2026-03-03T00:00:00Z",
+   "2026-03-04T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_SkullArcana": {
+  "id": "Character_SkullArcana",
+  "name": "Letalia",
+  "description": "Todo destino debe llegar a su fin.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Arcanos eternos",
+   "text": "Pieza del conjunto Arcanos eternos.",
+   "backendValue": "UnseenForce"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_skullarcana/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_skullarcana/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_skullarcana/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_skullarcana/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_skullarcana/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_skullarcana/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_skullarcana/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_skullarcana/large.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Progressive",
+    "type": "Estilo",
+    "options": [
+     {
+      "tag": "Stage0",
+      "name": "Letalia",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_skullarcana/variants/progressive/stage0.png"
+     },
+     {
+      "tag": "Stage1",
+      "name": "Sombreado plano",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_skullarcana/variants/progressive/stage1.png"
+     }
+    ]
+   },
+   {
+    "channel": "MaterialParamSets",
+    "type": "Accesorio",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_skullarcana/variants/materialparamsets/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_skullarcana/variants/materialparamsets/mat2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "Máscara",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_skullarcana/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_skullarcana/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "added": "2026-01-22T14:03:14Z",
+  "shopHistory": [
+   "2026-02-01T00:00:00Z",
+   "2026-02-02T00:00:00Z",
+   "2026-02-03T00:00:00Z",
+   "2026-02-04T00:00:00Z",
+   "2026-02-05T00:00:00Z",
+   "2026-02-06T00:00:00Z",
+   "2026-02-07T00:00:00Z",
+   "2026-03-01T00:00:00Z",
+   "2026-03-02T00:00:00Z",
+   "2026-03-03T00:00:00Z",
+   "2026-03-04T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_TonicMailWeb": {
+  "id": "Character_TonicMailWeb",
+  "name": "Flacko Helicopter",
+  "description": "N/A: Variante",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "A$AP Rocky",
+   "text": "Pieza del conjunto A$AP Rocky.",
+   "backendValue": "MutedVolunteer"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_tonicmailweb/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_tonicmailweb/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_tonicmailweb/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "A$AP Rocky Shirthead",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_tonicmailweb/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "A$AP Rocky Helicopter",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_tonicmailweb/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "pRHfsfVMufI",
+  "added": "2026-11-05T14:00:58Z",
+  "shopHistory": [
+   "2026-11-06T00:00:00Z",
+   "2026-11-07T00:00:00Z",
+   "2026-11-08T00:00:00Z",
+   "2026-11-09T00:00:00Z",
+   "2026-11-10T00:00:00Z",
+   "2026-11-11T00:00:00Z",
+   "2026-11-12T00:00:00Z",
+   "2026-11-13T00:00:00Z",
+   "2026-11-14T00:00:00Z",
+   "2026-11-15T00:00:00Z",
+   "2026-11-16T00:00:00Z",
+   "2026-11-17T00:00:00Z",
+   "2026-11-18T00:00:00Z",
+   "2026-11-19T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-11-25T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_CrossWiper": {
+  "id": "Character_CrossWiper",
+  "name": "Stone Cold Steve Austin",
+  "description": "La serpiente de cascabel de Texas que no confía en nadie.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Stone Cold Steve Austin",
+   "text": "Pieza del conjunto Stone Cold Steve Austin.",
+   "backendValue": "YellowDesk"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "2",
+   "text": "Introducido en Capítulo 7, Temporada 2.",
+   "backendValue": 40
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_crosswiper/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_crosswiper/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_crosswiper/featured.png"
+  },
+  "showcaseVideo": "KM9lBkQEwXQ",
+  "added": "2026-04-16T19:01:22Z",
+  "shopHistory": [
+   "2026-04-17T00:00:00Z",
+   "2026-04-18T00:00:00Z",
+   "2026-04-19T00:00:00Z",
+   "2026-04-20T00:00:00Z",
+   "2026-04-21T00:00:00Z",
+   "2026-04-22T00:00:00Z",
+   "2026-04-23T00:00:00Z",
+   "2026-08-01T00:00:00Z",
+   "2026-08-02T00:00:00Z",
+   "2026-08-03T00:00:00Z",
+   "2026-08-04T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_SolveBade": {
+  "id": "Character_SolveBade",
+  "name": "Natsuki",
+  "description": "Odiar el anime trae sus consecuencias.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Doki Doki Literature Club!",
+   "text": "Pieza del conjunto Doki Doki Literature Club!.",
+   "backendValue": "AlienBalboa"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_solvebade/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_solvebade/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_solvebade/featured.png"
+  },
+  "metaTags": [
+   "Cosmetics.Emote.CharacterGroup.Skirts"
+  ],
+  "dynamicPakId": "1014",
+  "added": "2026-11-28T00:00:00Z",
+  "shopHistory": [
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "CID_927_Athena_Commando_M_NauticalPajamas": {
+  "id": "CID_927_Athena_Commando_M_NauticalPajamas",
+  "name": "Rebelde REM",
+  "description": "No hay nada como una buena siesta.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "rare",
+   "displayValue": "Raro",
+   "backendValue": "EFortRarity::Rare"
+  },
+  "set": {
+   "value": "Pelotón perezoso",
+   "text": "Pieza del conjunto Pelotón perezoso.",
+   "backendValue": "SleepyArmy"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "4",
+   "text": "Introducido en Capítulo 2, Temporada 4.",
+   "backendValue": 14
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_927_athena_commando_m_nauticalpajamas/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_927_athena_commando_m_nauticalpajamas/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_927_athena_commando_m_nauticalpajamas/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_927_athena_commando_m_nauticalpajamas/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_927_athena_commando_m_nauticalpajamas/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_927_athena_commando_m_nauticalpajamas/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_nauticalpajamas/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_nauticalpajamas/large.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "ESTILO",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "PREDETERMINADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_927_athena_commando_m_nauticalpajamas/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "PIJAMA CARNOSO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_927_athena_commando_m_nauticalpajamas/variants/parts/stage2.png"
+     },
+     {
+      "tag": "Stage3",
+      "name": "PIJAMA NÁUTICO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_927_athena_commando_m_nauticalpajamas/variants/parts/stage3.png"
+     }
+    ]
+   },
+   {
+    "channel": "Material",
+    "type": "MÁSCARA",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "ACTIVADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_927_athena_commando_m_nauticalpajamas/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "DESACTIVADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_927_athena_commando_m_nauticalpajamas/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "EQsxEMaj0Mw",
+  "added": "2020-12-01T00:00:00Z",
+  "shopHistory": [
+   "2020-12-01T00:00:00Z",
+   "2021-01-15T00:00:00Z",
+   "2021-02-16T00:00:00Z",
+   "2021-03-27T00:00:00Z",
+   "2021-05-18T00:00:00Z",
+   "2022-11-29T00:00:00Z",
+   "2022-11-30T00:00:00Z",
+   "2024-06-25T00:00:00Z",
+   "2025-10-08T00:00:00Z",
+   "2025-10-09T00:00:00Z",
+   "2025-10-10T00:00:00Z",
+   "2025-10-11T00:00:00Z",
+   "2025-10-12T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_BeepPrime": {
+  "id": "Character_BeepPrime",
+  "name": "Yuri",
+  "description": "Es obvio cuando una chica tímida va en serio.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Doki Doki Literature Club!",
+   "text": "Pieza del conjunto Doki Doki Literature Club!.",
+   "backendValue": "AlienBalboa"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "5",
+   "text": "Introducido en Capítulo 7, Temporada 5.",
+   "backendValue": 43
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_beepprime/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_beepprime/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_beepprime/featured.png"
+  },
+  "metaTags": [
+   "Cosmetics.Emote.CharacterGroup.Skirts"
+  ],
+  "dynamicPakId": "1014",
+  "added": "2026-11-28T00:00:00Z",
+  "shopHistory": [
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "Character_TwilightSpotSpell": {
+  "id": "Character_TwilightSpotSpell",
+  "name": "Clix",
+  "description": "Haz que parezca fácil. ",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "Clix",
+   "text": "Pieza del conjunto Clix.",
+   "backendValue": "TinySnap"
+  },
+  "introduction": {
+   "chapter": "6",
+   "season": "2",
+   "text": "Introducido en Capítulo 6, Temporada 2.",
+   "backendValue": 34
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Clix",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Clix (con toalla)",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/variants/parts/stage2.png"
+     },
+     {
+      "tag": "Stage3",
+      "name": "Ropa de gamer",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/variants/parts/stage3.png"
+     }
+    ]
+   },
+   {
+    "channel": "Material",
+    "type": "Accesorios",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "sin gafas",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "con gafas",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "con máscara",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_twilightspotspell/variants/material/mat3.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "gFlLgVHSdp4",
+  "added": "2025-03-19T10:25:06Z",
+  "shopHistory": [
+   "2025-03-23T00:00:00Z",
+   "2025-03-24T00:00:00Z",
+   "2025-03-25T00:00:00Z",
+   "2025-03-26T00:00:00Z",
+   "2025-03-27T00:00:00Z",
+   "2025-03-28T00:00:00Z",
+   "2025-03-29T00:00:00Z",
+   "2025-03-30T00:00:00Z",
+   "2025-03-31T00:00:00Z",
+   "2025-04-01T00:00:00Z",
+   "2025-07-19T00:00:00Z",
+   "2025-07-20T00:00:00Z",
+   "2025-08-30T00:00:00Z",
+   "2025-08-31T00:00:00Z",
+   "2025-11-29T00:00:00Z",
+   "2025-11-30T00:00:00Z",
+   "2025-12-01T00:00:00Z",
+   "2026-03-19T00:00:00Z",
+   "2026-03-20T00:00:00Z",
+   "2026-03-21T00:00:00Z",
+   "2026-05-01T00:00:00Z",
+   "2026-05-02T00:00:00Z",
+   "2026-05-03T00:00:00Z",
+   "2026-07-07T00:00:00Z",
+   "2026-07-08T00:00:00Z",
+   "2026-07-09T00:00:00Z",
+   "2026-08-30T00:00:00Z",
+   "2026-08-31T00:00:00Z",
+   "2026-09-01T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "CID_928_Athena_Commando_M_NauticalPajamas_B": {
+  "id": "CID_928_Athena_Commando_M_NauticalPajamas_B",
+  "name": "Capitán cansancio",
+  "description": "Nos vemos en tus sueños.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "rare",
+   "displayValue": "Raro",
+   "backendValue": "EFortRarity::Rare"
+  },
+  "set": {
+   "value": "Pelotón perezoso",
+   "text": "Pieza del conjunto Pelotón perezoso.",
+   "backendValue": "SleepyArmy"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "4",
+   "text": "Introducido en Capítulo 2, Temporada 4.",
+   "backendValue": 14
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_928_athena_commando_m_nauticalpajamas_b/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_928_athena_commando_m_nauticalpajamas_b/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_928_athena_commando_m_nauticalpajamas_b/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_928_athena_commando_m_nauticalpajamas_b/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_928_athena_commando_m_nauticalpajamas_b/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_928_athena_commando_m_nauticalpajamas_b/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_nauticalpajamasb/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_nauticalpajamasb/large.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "ESTILO",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "PREDETERMINADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_928_athena_commando_m_nauticalpajamas_b/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "PIJAMA CARNOSO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_928_athena_commando_m_nauticalpajamas_b/variants/parts/stage2.png"
+     },
+     {
+      "tag": "Stage3",
+      "name": "PIJAMA NÁUTICO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_928_athena_commando_m_nauticalpajamas_b/variants/parts/stage3.png"
+     }
+    ]
+   },
+   {
+    "channel": "Material",
+    "type": "MÁSCARA",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "ACTIVADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_928_athena_commando_m_nauticalpajamas_b/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "DESACTIVADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_928_athena_commando_m_nauticalpajamas_b/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "NGecE-WL4rY",
+  "added": "2020-12-01T00:00:00Z",
+  "shopHistory": [
+   "2020-12-01T00:00:00Z",
+   "2021-01-15T00:00:00Z",
+   "2021-02-16T00:00:00Z",
+   "2021-03-27T00:00:00Z",
+   "2021-05-18T00:00:00Z",
+   "2022-11-29T00:00:00Z",
+   "2022-11-30T00:00:00Z",
+   "2024-06-25T00:00:00Z",
+   "2025-10-08T00:00:00Z",
+   "2025-10-09T00:00:00Z",
+   "2025-10-10T00:00:00Z",
+   "2025-10-11T00:00:00Z",
+   "2025-10-12T00:00:00Z",
+   "2026-11-30T00:00:00Z"
+  ]
+ },
+ "CID_A_144_Athena_Commando_M_Pliant_C": {
+  "id": "CID_A_144_Athena_Commando_M_Pliant_C",
+  "name": "Estilista de envoltorios",
+  "description": "Ingeniosamente despeinado y listo para la batalla.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Muestra tu estilo",
+   "text": "Pieza del conjunto Muestra tu estilo.",
+   "backendValue": "PresentForm"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "7",
+   "text": "Introducido en Capítulo 2, Temporada 7.",
+   "backendValue": 17
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_144_athena_commando_m_pliant_c/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_144_athena_commando_m_pliant_c/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_144_athena_commando_m_pliant_c/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_144_athena_commando_m_pliant_c/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_144_athena_commando_m_pliant_c/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_144_athena_commando_m_pliant_c/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_pliantca/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_pliantca/large.png"
+   }
+  },
+  "showcaseVideo": "D0j5aAacevU",
+  "added": "2021-07-20T07:27:39Z",
+  "shopHistory": [
+   "2021-07-25T00:00:00Z",
+   "2021-07-26T00:00:00Z",
+   "2021-08-30T00:00:00Z",
+   "2021-09-30T00:00:00Z",
+   "2021-11-10T00:00:00Z",
+   "2021-12-23T00:00:00Z",
+   "2022-02-03T00:00:00Z",
+   "2022-03-03T00:00:00Z",
+   "2022-04-12T00:00:00Z",
+   "2022-06-22T00:00:00Z",
+   "2022-07-23T00:00:00Z",
+   "2022-08-27T00:00:00Z",
+   "2022-11-30T00:00:00Z",
+   "2023-01-01T00:00:00Z",
+   "2023-02-04T00:00:00Z",
+   "2023-03-19T00:00:00Z",
+   "2023-04-20T00:00:00Z",
+   "2023-04-21T00:00:00Z",
+   "2023-04-22T00:00:00Z",
+   "2023-05-24T00:00:00Z",
+   "2023-05-25T00:00:00Z",
+   "2023-06-24T00:00:00Z",
+   "2023-06-25T00:00:00Z",
+   "2023-06-26T00:00:00Z",
+   "2023-07-29T00:00:00Z",
+   "2023-07-30T00:00:00Z",
+   "2023-09-08T00:00:00Z",
+   "2023-09-09T00:00:00Z",
+   "2023-09-10T00:00:00Z",
+   "2023-11-28T00:00:00Z",
+   "2024-06-03T00:00:00Z",
+   "2024-06-04T00:00:00Z",
+   "2024-06-05T00:00:00Z",
+   "2024-06-06T00:00:00Z",
+   "2025-07-23T00:00:00Z",
+   "2025-07-24T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z",
+   "2026-11-29T00:00:00Z"
+  ]
+ },
+ "Character_BrainMatter": {
+  "id": "Character_BrainMatter",
+  "name": "Bianca Belair",
+  "description": "La ESTrella de la WWE.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Bianca Belair",
+   "text": "Pieza del conjunto Bianca Belair.",
+   "backendValue": "HoverTruth"
+  },
+  "introduction": {
+   "chapter": "4",
+   "season": "3",
+   "text": "Introducido en Capítulo 4, Temporada 3.",
+   "backendValue": 25
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_brainmatter/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_brainmatter/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_brainmatter/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "estilo",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "Bianca Belair",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_brainmatter/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "ESTelar",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_brainmatter/variants/material/mat2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "accesorio",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Equipamiento del ring",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_brainmatter/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Equipamiento de entrada",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_brainmatter/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "h_kQrdUJ7cA",
+  "added": "2023-08-15T22:07:45Z",
+  "shopHistory": [
+   "2023-08-17T00:00:00Z",
+   "2023-08-18T00:00:00Z",
+   "2023-08-19T00:00:00Z",
+   "2023-08-20T00:00:00Z",
+   "2023-08-21T00:00:00Z",
+   "2023-08-22T00:00:00Z",
+   "2023-08-23T00:00:00Z",
+   "2023-08-24T00:00:00Z",
+   "2023-08-25T00:00:00Z",
+   "2023-08-26T00:00:00Z",
+   "2023-08-27T00:00:00Z",
+   "2023-08-28T00:00:00Z",
+   "2023-08-29T00:00:00Z",
+   "2023-08-30T00:00:00Z",
+   "2023-08-31T00:00:00Z",
+   "2023-09-30T00:00:00Z",
+   "2023-10-01T00:00:00Z",
+   "2023-10-02T00:00:00Z",
+   "2023-10-03T00:00:00Z",
+   "2024-01-04T00:00:00Z",
+   "2024-01-05T00:00:00Z",
+   "2024-01-06T00:00:00Z",
+   "2024-04-29T00:00:00Z",
+   "2024-04-30T00:00:00Z",
+   "2024-05-01T00:00:00Z",
+   "2024-06-21T00:00:00Z",
+   "2024-06-22T00:00:00Z",
+   "2024-06-23T00:00:00Z",
+   "2025-03-27T00:00:00Z",
+   "2025-03-28T00:00:00Z",
+   "2025-03-29T00:00:00Z",
+   "2025-03-30T00:00:00Z",
+   "2025-04-23T00:00:00Z",
+   "2025-04-24T00:00:00Z",
+   "2025-04-25T00:00:00Z",
+   "2025-08-01T00:00:00Z",
+   "2025-08-02T00:00:00Z",
+   "2025-08-03T00:00:00Z",
+   "2025-08-04T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z"
+  ]
+ },
+ "Character_RollerBlade": {
+  "id": "Character_RollerBlade",
+  "name": "Becky Lynch",
+  "description": "De \"Becky 2 Belts\" a \"Big Time Becks\" sin perder su esencia.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Becky Lynch",
+   "text": "Pieza del conjunto Becky Lynch.",
+   "backendValue": "SlipJudge"
+  },
+  "introduction": {
+   "chapter": "4",
+   "season": "3",
+   "text": "Introducido en Capítulo 4, Temporada 3.",
+   "backendValue": 25
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_rollerblade/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_rollerblade/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_rollerblade/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "estilo",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "Becky Lynch",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_rollerblade/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "la mejor de todas",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_rollerblade/variants/material/mat2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "accesorio",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "equipamiento del ring",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_rollerblade/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "equipamiento de entrada",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_rollerblade/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "vCgbdssEfng",
+  "added": "2023-08-15T22:07:45Z",
+  "shopHistory": [
+   "2023-08-17T00:00:00Z",
+   "2023-08-18T00:00:00Z",
+   "2023-08-19T00:00:00Z",
+   "2023-08-20T00:00:00Z",
+   "2023-08-21T00:00:00Z",
+   "2023-08-22T00:00:00Z",
+   "2023-08-23T00:00:00Z",
+   "2023-08-24T00:00:00Z",
+   "2023-08-25T00:00:00Z",
+   "2023-08-26T00:00:00Z",
+   "2023-08-27T00:00:00Z",
+   "2023-08-28T00:00:00Z",
+   "2023-08-29T00:00:00Z",
+   "2023-08-30T00:00:00Z",
+   "2023-08-31T00:00:00Z",
+   "2023-09-30T00:00:00Z",
+   "2023-10-01T00:00:00Z",
+   "2023-10-02T00:00:00Z",
+   "2023-10-03T00:00:00Z",
+   "2024-01-04T00:00:00Z",
+   "2024-01-05T00:00:00Z",
+   "2024-01-06T00:00:00Z",
+   "2024-04-29T00:00:00Z",
+   "2024-04-30T00:00:00Z",
+   "2024-05-01T00:00:00Z",
+   "2024-06-21T00:00:00Z",
+   "2024-06-22T00:00:00Z",
+   "2024-06-23T00:00:00Z",
+   "2025-03-27T00:00:00Z",
+   "2025-03-28T00:00:00Z",
+   "2025-03-29T00:00:00Z",
+   "2025-03-30T00:00:00Z",
+   "2025-04-23T00:00:00Z",
+   "2025-04-24T00:00:00Z",
+   "2025-04-25T00:00:00Z",
+   "2025-08-01T00:00:00Z",
+   "2025-08-02T00:00:00Z",
+   "2025-08-03T00:00:00Z",
+   "2025-08-04T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z"
+  ]
+ },
+ "CID_A_454_Athena_Commando_M_Ohana": {
+  "id": "CID_A_454_Athena_Commando_M_Ohana",
+  "name": "John Cena",
+  "description": "El campeón... ya... ¡LLEGÓ!",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "John Cena",
+   "text": "Pieza del conjunto John Cena.",
+   "backendValue": "SpellMovie"
+  },
+  "introduction": {
+   "chapter": "3",
+   "season": "3",
+   "text": "Introducido en Capítulo 3, Temporada 3.",
+   "backendValue": 21
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_454_athena_commando_m_ohana/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_454_athena_commando_m_ohana/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_454_athena_commando_m_ohana/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Equipamiento de entrada",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_454_athena_commando_m_ohana/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Equipamiento del ring",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_454_athena_commando_m_ohana/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "qWpXvjV6M-A",
+  "added": "2022-07-26T14:06:58Z",
+  "shopHistory": [
+   "2022-07-29T00:00:00Z",
+   "2022-07-30T00:00:00Z",
+   "2022-07-31T00:00:00Z",
+   "2022-08-01T00:00:00Z",
+   "2022-08-02T00:00:00Z",
+   "2022-08-03T00:00:00Z",
+   "2022-08-04T00:00:00Z",
+   "2022-08-05T00:00:00Z",
+   "2022-08-06T00:00:00Z",
+   "2022-08-07T00:00:00Z",
+   "2022-11-26T00:00:00Z",
+   "2022-11-27T00:00:00Z",
+   "2022-11-28T00:00:00Z",
+   "2022-11-29T00:00:00Z",
+   "2023-01-16T00:00:00Z",
+   "2023-01-17T00:00:00Z",
+   "2023-01-18T00:00:00Z",
+   "2023-01-19T00:00:00Z",
+   "2023-03-18T00:00:00Z",
+   "2023-03-19T00:00:00Z",
+   "2023-03-20T00:00:00Z",
+   "2023-06-27T00:00:00Z",
+   "2023-06-28T00:00:00Z",
+   "2023-06-29T00:00:00Z",
+   "2023-06-30T00:00:00Z",
+   "2023-07-01T00:00:00Z",
+   "2023-07-02T00:00:00Z",
+   "2023-07-23T00:00:00Z",
+   "2023-07-24T00:00:00Z",
+   "2023-07-25T00:00:00Z",
+   "2023-08-24T00:00:00Z",
+   "2023-08-25T00:00:00Z",
+   "2023-08-26T00:00:00Z",
+   "2023-08-27T00:00:00Z",
+   "2023-08-28T00:00:00Z",
+   "2023-08-29T00:00:00Z",
+   "2023-08-30T00:00:00Z",
+   "2023-08-31T00:00:00Z",
+   "2023-11-28T00:00:00Z",
+   "2024-01-02T00:00:00Z",
+   "2024-01-03T00:00:00Z",
+   "2024-01-04T00:00:00Z",
+   "2024-01-05T00:00:00Z",
+   "2024-01-06T00:00:00Z",
+   "2024-04-29T00:00:00Z",
+   "2024-04-30T00:00:00Z",
+   "2024-05-01T00:00:00Z",
+   "2024-06-21T00:00:00Z",
+   "2024-06-22T00:00:00Z",
+   "2024-06-23T00:00:00Z",
+   "2025-03-27T00:00:00Z",
+   "2025-03-28T00:00:00Z",
+   "2025-03-29T00:00:00Z",
+   "2025-03-30T00:00:00Z",
+   "2025-04-20T00:00:00Z",
+   "2025-04-21T00:00:00Z",
+   "2025-04-22T00:00:00Z",
+   "2025-08-30T00:00:00Z",
+   "2025-08-31T00:00:00Z",
+   "2025-09-01T00:00:00Z",
+   "2025-09-02T00:00:00Z",
+   "2026-11-26T00:00:00Z",
+   "2026-11-27T00:00:00Z",
+   "2026-11-28T00:00:00Z"
+  ]
+ },
+ "CID_743_Athena_Commando_M_Handyman": {
+  "id": "CID_743_Athena_Commando_M_Handyman",
+  "name": "Retorno",
+  "description": "Revivido. Reconstruido. Readmitido para vengarse.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "rare",
+   "displayValue": "Raro",
+   "backendValue": "EFortRarity::Rare"
+  },
+  "set": {
+   "value": "Retorno de la represalia",
+   "text": "Pieza del conjunto Retorno de la represalia.",
+   "backendValue": "RepaymentUpdate"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "2",
+   "text": "Introducido en Capítulo 2, Temporada 2.",
+   "backendValue": 12
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_743_athena_commando_m_handyman/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_743_athena_commando_m_handyman/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_743_athena_commando_m_handyman/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_743_athena_commando_m_handyman/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_743_athena_commando_m_handyman/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_743_athena_commando_m_handyman/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_handyman/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_handyman/large.png"
+   }
+  },
+  "showcaseVideo": "F6t5eM1WUbU",
+  "added": "2020-03-31T06:11:29Z",
+  "shopHistory": [
+   "2020-04-07T00:00:00Z",
+   "2020-05-16T00:00:00Z",
+   "2020-07-16T00:00:00Z",
+   "2022-04-17T00:00:00Z",
+   "2022-05-21T00:00:00Z",
+   "2022-06-28T00:00:00Z",
+   "2023-04-01T00:00:00Z",
+   "2024-01-22T00:00:00Z",
+   "2024-02-21T00:00:00Z",
+   "2024-03-29T00:00:00Z",
+   "2024-04-21T00:00:00Z",
+   "2026-11-25T00:00:00Z"
+  ]
+ }
+}

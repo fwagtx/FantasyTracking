@@ -41,7 +41,13 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        "Cody Rhodes": "Kóudi Róuds",           # 2026-11-29: "Rhodes" was read "erre-ódes"
        "Sung Jinwoo": "Sung Yin-Wu", "Cha Hae-In": "Cha Jeín",   # 2026-11-29 (the Nov 28 long video had them locally): jota, "a-e-ín"
        "The Undertaker": "De Ánderteiker",     # 2026-11-29: was "te undertakér"
-       "Stone Cold Steve Austin": "Stóun Cóuld Stív Óstin"}   # 2026-11-29: was read with Spanish vowels ("estóne", "estébe")
+       "Stone Cold Steve Austin": "Stóun Cóuld Stív Óstin",   # 2026-11-29: was read with Spanish vowels ("estóne", "estébe")
+       # 2026-11-30 (the week's shop): checked with Kokoro's phonemizer; left alone they came out as "Black Clo-BÉR", "No-É-ye",
+       # "Flo-UÉRS", "Literatúre", "Jon Sena" (jota), "Rebelde e-re-e-eme", "Undertakér"
+       "Black Clover": "Blak Clóuver", "Noelle": "Noél", "Ramona Flowers": "Ramona Fláuers",
+       "Doki Doki Literature Club": "Dóki Dóki Líterachur Clab", "John Cena": "Yon Sína", "Rebelde REM": "Rebelde Rem",
+       "Undertaker": "Ánderteiker",            # the outfit's own name; after "The Undertaker" so that one keeps its "De"
+       "Lady Gaga": "Léidi Gaga"}
 
 
 def say_names(s):

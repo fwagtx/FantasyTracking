@@ -1,0 +1,1239 @@
+{
+ "title": "La tienda de la semana: 30 de noviembre",
+ "caption": "#EpicPartner La tienda de Fortnite de la semana (30 de noviembre) 🛒 Lo que llegó, las 5 mejores ofertas nuevas, los regresos más esperados y lo que se va pronto.\n¿Qué te llevarías? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #TiendaFortnite #FortniteEspañol",
+ "claims": [
+  {
+   "text": "Black Clover regresó el 30 nov (Asta, Noelle y Yuno, Capítulo 7, Temporada 4; última vez el 13 oct)",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-10-13T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2026-10-13T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2026-10-13T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"name\": \"Asta\", \"description\": \"Su magia es no rendirse.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Black Clover\", \"text\": \"Pieza del conjunto Black Clover.\", \"backendValue\": \"JollyGeyser\"}, \"introduction\": {\"chapter\": \"7\", \"season\": \"4\", \"text\": \"Introducido en Capítulo 7, Temporada 4.",
+    "\"value\": \"Black Clover\", \"text\": \"Pieza del conjunto Black Clover.\""
+   ]
+  },
+  {
+   "text": "Asta 2000, Noelle 1800, Yuno 1600; Lote Black Clover (los tres, con sus grimorios) 3800 en vez de 5900; hasta el 3 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 2000, \"finalPrice\": 2000, \"devName\": \"[VIRTUAL]1 x Asta, 1 x Asta's Demon-Slayer Sword, 1 x Asta's Devil Wings, 1 x Asta's Grimoire for -1 MtxCurrency\", \"offerId\": \"v2:/33934fe25f6ac10da7a356a582899e874f05cc0100603bfce27e058239a0fb5b\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-03T23:59:59.999Z\"",
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Noelle, 1 x Noelle's Wand, 1 x Noelle's Grimoire for -1 MtxCurrency\", \"offerId\": \"v2:/80c6a0e01d6510d49c7ab1882a77ed1cc66141da1b6877235fface3b3df3c76e\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-03T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Yuno, 1 x Spirit of Boreas, 1 x Yuno's Grimoire for -1 MtxCurrency\", \"offerId\": \"v2:/4cb3214884b9a3ac5232a37c08560ab354975d087d37d5af8c913f5fa0d76d59\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-03T23:59:59.999Z\"",
+    "\"regularPrice\": 5900, \"finalPrice\": 3800, \"devName\": \"[VIRTUAL]1 x Asta, 1 x Asta's Demon-Slayer Sword, 1 x Asta's Devil Wings, 1 x Asta's Grimoire, 1 x Noelle, 1 x Noelle's Wand, 1 x Noelle's Grimoire, 1 x Yuno, 1 x Spirit of Boreas, 1 x Yuno's Grimoire, 1 x Anti-Magic for -1 MtxCurrency\", \"offerId\": \"v2:/68a87323e0090d29d5c6c29377be38fd0f0faae2b71e03aa784416295ba0acd7\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-03T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Black Clover\"",
+    "\"name\": \"Grimorio de Asta\"",
+    "\"name\": \"Grimorio de Noelle\"",
+    "\"name\": \"Grimorio de Yuno\""
+   ]
+  },
+  {
+   "text": "Arcana eterna regresó el 30 nov (Akultura, Magius y Letalia, Capítulo 7, Temporada 1; última vez el 4 mar)",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-03-04T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2026-03-04T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2026-03-04T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"name\": \"Akultura\", \"description\": \"Las cartas han hablado. \", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Arcanos eternos\", \"text\": \"Pieza del conjunto Arcanos eternos.\", \"backendValue\": \"UnseenForce\"}, \"introduction\": {\"chapter\": \"7\", \"season\": \"1\", \"text\": \"Introducido en Capítulo 7, Temporada 1.",
+    "\"name\": \"Magius\", \"description\": \"La justicia es inevitable.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Arcanos eternos\", \"text\": \"Pieza del conjunto Arcanos eternos.\", \"backendValue\": \"UnseenForce\"}, \"introduction\": {\"chapter\": \"7\", \"season\": \"1\", \"text\": \"Introducido en Capítulo 7, Temporada 1.",
+    "\"name\": \"Letalia\", \"description\": \"Todo destino debe llegar a su fin.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Arcanos eternos\", \"text\": \"Pieza del conjunto Arcanos eternos.\", \"backendValue\": \"UnseenForce\"}, \"introduction\": {\"chapter\": \"7\", \"season\": \"1\", \"text\": \"Introducido en Capítulo 7, Temporada 1."
+   ]
+  },
+  {
+   "text": "Akultura, Magius y Letalia 1200 cada uno; Lote Arcana eterna 2600 en vez de 6900; hasta el 2 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Akultura, 1 x The Devil for -1 MtxCurrency\", \"offerId\": \"v2:/344ec091603d022a72f0f3a12dd55b790b5a53ce01632df5888840b0a4aba872\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Akultura\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Magius, 1 x Justice for -1 MtxCurrency\", \"offerId\": \"v2:/6a318d9285ddd113ec7a243fbda00c2fcf6367f295897ac2100a658b1c97ef88\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Magius\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Demise, 1 x Death for -1 MtxCurrency\", \"offerId\": \"v2:/6e9be27bbf59d457d125e117a90ae678b9c4e52674d759c44d5719728d67d470\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Letalia\"",
+    "\"regularPrice\": 6900, \"finalPrice\": 2600, \"devName\": \"[VIRTUAL]1 x Akultura, 1 x The Devil, 1 x Occularian Blades, 1 x Dark Arcana, 1 x Magius, 1 x Justice, 1 x Arbiter's Blade, 1 x Fated Arcana, 1 x Demise, 1 x Death, 1 x Starlit Scythe, 1 x Doomed Arcana for -1 MtxCurrency\", \"offerId\": \"v2:/4d21506a35c513173606b917cd298a38d0cc558bd4bb462194717a40da05a6e3\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Arcana eterna\""
+   ]
+  },
+  {
+   "text": "Lote Reino del ajedrez (Reina de marfil y Rey de obsidiana) 2100 en vez de 6000; Lote Rosas y ruinas (Rosalinda, Sanni y Aranza) 2500 en vez de 6400; hasta el 2 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 6000, \"finalPrice\": 2100, \"devName\": \"[VIRTUAL]1 x Ivory Queen, 1 x Queen's Piece, 1 x Obsidian King, 1 x King's Piece, 1 x Falsetto Fianchetto, 1 x Falsetto Fianchetto, 1 x Falsetto Fianchetto, 1 x Knight Fall, 1 x Knight Fall, 1 x Knight Fall, 1 x Royal Ride, 1 x Ivory Chessboard, 1 x Obsidian Chessboard, 1 x Board Walkers for -1 MtxCurrency\", \"offerId\": \"v2:/555a25d906c301b2c3793b2aa8c52acb514924d648172194f2c332f2cc50f77d\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Reino del ajedrez\"",
+    "\"regularPrice\": 6400, \"finalPrice\": 2500, \"devName\": \"[VIRTUAL]1 x Rosalind, 1 x Rosalind's Rose Bag, 1 x Blossom's Bite, 1 x Sanni, 1 x Sanni's Ops Kit, 1 x Six-Seed Shooter, 1 x Aranza, 1 x Aranza's Heartcase, 1 x The Final Thorn, 1 x Rose Step, 1 x Dark Garden, 1 x Rooted Runners, 1 x The Roses of Vengeance for -1 MtxCurrency\", \"offerId\": \"v2:/30fe16b604c383e5a678d2dc4a74faf2183ce46d557c823b64f85f24deee8078\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Rosas y ruinas\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Ivory Queen, 1 x Queen's Piece for -1 MtxCurrency\", \"offerId\": \"v2:/ce37399208b2fda2c4433ec960e6f526ff509367be9d356377f449cbcd75f7ef\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Obsidian King, 1 x King's Piece for -1 MtxCurrency\", \"offerId\": \"v2:/2431397cae6ce387abfda62fb6ed09cdf5714af193e03ce5df0c3e5319300916\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Rosalind, 1 x Rosalind's Rose Bag for -1 MtxCurrency\", \"offerId\": \"v2:/2b9a8e0d1aa957d398d7527dc2e27983b7668029c4722318ed41190671f74bd6\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Rosalinda\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Sanni for 800 MtxCurrency\", \"offerId\": \"v2:/6de0003b3c8b00861cabd5a5a32fe482173b5eb013ee223597c40fd2bee0d076\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Aranza for 800 MtxCurrency\", \"offerId\": \"v2:/ae95e45b975ef2a2b18480e114e75b164bbb9fa41054a70a24cb4889756ae1ed\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\"",
+    "\"name\": \"Reina de marfil\"",
+    "\"name\": \"Rey de obsidiana\"",
+    "\"name\": \"Rosalinda\"",
+    "\"name\": \"Sanni\"",
+    "\"name\": \"Aranza\""
+   ]
+  },
+  {
+   "text": "Pelotón perezoso (Capítulo 2, Temporada 4) regresó el 30 nov; Rebelde REM y Capitán cansancio no salían desde el 12 oct 2025 (414 días)",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2025-10-12T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2025-10-12T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2025-11-16T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2026-01-01T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"name\": \"Rebelde REM\", \"description\": \"No hay nada como una buena siesta.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"rare\", \"displayValue\": \"Raro\", \"backendValue\": \"EFortRarity::Rare\"}, \"set\": {\"value\": \"Pelotón perezoso\", \"text\": \"Pieza del conjunto Pelotón perezoso.\", \"backendValue\": \"SleepyArmy\"}, \"introduction\": {\"chapter\": \"2\", \"season\": \"4\", \"text\": \"Introducido en Capítulo 2, Temporada 4.",
+    "\"value\": \"Pelotón perezoso\", \"text\": \"Pieza del conjunto Pelotón perezoso.\""
+   ]
+  },
+  {
+   "text": "Rebelde REM, Capitán cansancio, Sargento siesta y Dormilón 1200 cada uno, hasta el 2 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x REM Raider for 1200 MtxCurrency\", \"offerId\": \"v2:/9b68dcbfcb8d3d9b6399a24ac9a575b4eb72bdbce9539c0ce5dce561e4b8b504\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Nap Cap'n for 1200 MtxCurrency\", \"offerId\": \"v2:/1de2c5b58478da3500a8a0c79e79f62ad4366f93f2571509fe6e741373bc99fa\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Sgt. Snooze for 1200 MtxCurrency\", \"offerId\": \"v2:/242ad8e1959f24446f3d17eee12f649c5781109c4d4ff37ba710fdaac09924bb\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Dozer for 1200 MtxCurrency\", \"offerId\": \"v2:/5d261d789141b7f5aa7635d16f8e257295f59c784ebf1368e5441ba73c7bd75d\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Gaga platino (Lady Gaga) volvió el 30 nov después de 300 días (última vez el 3 feb)",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-02-03T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"value\": \"Lady Gaga\", \"text\": \"Pieza del conjunto Lady Gaga.\""
+   ]
+  },
+  {
+   "text": "Gaga platino 1800, hasta el 3 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Platinum Gaga, 1 x Platinum Chromatica Keytar, 1 x Platinum Chromatica Keytar, 1 x Platinum Chromatica Keytar for -1 MtxCurrency\", \"offerId\": \"v2:/2659c54015139892aa20fb3d04118dcdfda42a7187d13dac4eaed26c65ead3d8\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-03T23:59:59.999Z\", \"bundle\": {\"name\": \"Gaga platino\""
+   ]
+  },
+  {
+   "text": "Scott Pilgrim y Ramona Flowers llegaron a la tienda por primera vez el 29 nov",
+   "source": "cosmetics.json",
+   "match": [
+    "[\"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "[\"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]"
+   ]
+  },
+  {
+   "text": "Scott Pilgrim y Ramona Flowers 1500 cada uno; su lote (con mochilas, picos y más) 3200 en vez de 7000, hasta el 8 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Scott Pilgrim, 1 x Scott's 1-UP! for -1 MtxCurrency\", \"offerId\": \"v2:/0c8b54b387c0a6cfe64037aeb913dface767f4549555985b46d9fbd3c10960a0\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Ramona Flowers, 1 x Titanium Baseball Bat for -1 MtxCurrency\", \"offerId\": \"v2:/a5d945f6efbdbb8a4a992162041e041358d78197c257134a3ee3c9cbf079bc24\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\"",
+    "\"regularPrice\": 7000, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Scott Pilgrim, 1 x Scott's 1-UP!, 1 x Ramona Flowers, 1 x Titanium Baseball Bat, 1 x The Power of Love, 1 x Power of Love Portal, 1 x Large Hammer, 1 x Subspace Suitcase, 1 x Love's Level Up, 1 x Scott's Bass, 1 x Scott's Bass, 1 x Scott's Bass, 1 x Ramona's Drums, 1 x Ramona's Drums, 1 x Ramona's Drums, 1 x TBD (SID_Placeholder_927) for -1 MtxCurrency\", \"offerId\": \"v2:/7765371ffd83da2ca7e2051df6e818a7b526299c292d1bf7ad4ea6644dcc6090\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote de Scott Pilgrim\""
+   ]
+  },
+  {
+   "text": "Undertaker y Cody Rhodes regresaron el 29 nov (última vez el 23 abr); Stone Cold Steve Austin y Liv Morgan también el 29 (última vez el 4 ago)",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-04-23T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2026-04-23T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2026-08-04T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2026-08-04T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]"
+   ]
+  },
+  {
+   "text": "Lote The Undertaker y Cody Rhodes 2800 en vez de 6300; Stone Cold Steve Austin y Liv Morgan 1500 cada uno; los cuatro se van el 1 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 6300, \"finalPrice\": 2800, \"devName\": \"[VIRTUAL]1 x Cody Rhodes, 1 x Undertaker, 1 x Cody's Cutlass, 1 x Taker's Shovel, 1 x Nightmare Mantle, 1 x The Urn, 1 x WOOOAAHH!, 1 x Urn'd Respect, 1 x American Nightmare for -1 MtxCurrency\", \"offerId\": \"v2:/89e67d6967321fae9bff1f8c144b74067b2eae25b522e300e28eb550c0b0f31a\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote The Undertaker y Cody Rhodes\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Undertaker for 1500 MtxCurrency\", \"offerId\": \"v2:/49e697a7f52e6f7681fdeb1b0c920d9ef3e2c779382f27446c2c4a78d82f4c23\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Cody Rhodes for 1500 MtxCurrency\", \"offerId\": \"v2:/43d42bf8ee1ffb2949c09051dc20c9406863692cd206b5403537295296b77ddc\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Stone Cold Steve Austin, 1 x Stone Cold Skull for -1 MtxCurrency\", \"offerId\": \"v2:/1dbdf3b40248c60bd18c175b86bea1e1e0ac595182f3ce2512ec4ba40f499e04\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\", \"bundle\": {\"name\": \"Stone Cold Steve Austin\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Liv Morgan, 1 x Liv's Eye for -1 MtxCurrency\", \"offerId\": \"v2:/869cdeea75810de090d0c3038410610ddbbfeff29ac0a838c5e44cd5d11325c4\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\", \"bundle\": {\"name\": \"Liv Morgan\"",
+    "\"regularPrice\": 2700, \"finalPrice\": 2000, \"devName\": \"[VIRTUAL]1 x Stone Cold Steve Austin, 1 x Stone Cold Skull, 1 x Stone Cold Celebration, 1 x Skull Slurp Club for -1 MtxCurrency\", \"offerId\": \"v2:/c740c67006f6e4c5c2c9498b67528c1511c47ab3a7163e6de21aed4e72506884\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Stone Cold Steve Austin\"",
+    "\"regularPrice\": 2300, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Liv Morgan, 1 x Liv's Eye, 1 x Watch Me Staff for -1 MtxCurrency\", \"offerId\": \"v2:/8bdce4fdcc390b54ef3f3c5105f53c0c5d9143e4eefe714744b8edc51b133adf\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Liv Morgan\""
+   ]
+  },
+  {
+   "text": "Solo Leveling regresó el 28 nov (Sung Jinwoo, Igris Comandante Escarlata y Cha Hae-In; última vez el 27 jul)",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-07-27T00:00:00Z\", \"2026-11-28T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2026-07-27T00:00:00Z\", \"2026-11-28T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2026-07-27T00:00:00Z\", \"2026-11-28T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"value\": \"Solo Leveling: ARISE\", \"text\": \"Pieza del conjunto Solo Leveling: ARISE.\""
+   ]
+  },
+  {
+   "text": "Sung Jinwoo, Igris y Cha Hae-In 1800 cada uno; Lote Solo Leveling: ARISE 4500 en vez de 9500, hasta el 2 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Sung Jinwoo, 1 x Godly Statuette for -1 MtxCurrency\", \"offerId\": \"v2:/7c489bd631a71a30dbd09ab6a5beb0fca87898673148667bfcb5c6e9126bd035\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Blood-Red Commander Igris, 1 x Igris' Cloak for -1 MtxCurrency\", \"offerId\": \"v2:/6968cf0bf5b9380b92b83e63d912a57b1e13626d356f6ec47b18bdbb8defc465\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Cha Hae-In, 1 x Wings of Light, 1 x Sword of Light for -1 MtxCurrency\", \"offerId\": \"v2:/152cd99b628f9728843eece3509ce87ba7709eeba9791ba8e3a03dcf1e5cc5c6\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Cha Hae-In\"",
+    "\"regularPrice\": 9500, \"finalPrice\": 4500, \"devName\": \"[VIRTUAL]1 x Sung Jinwoo, 1 x Godly Statuette, 1 x Venom Fang & Knight Killer, 1 x Blood-Red Commander Igris, 1 x Igris' Cloak, 1 x Demon King's Longsword, 1 x Cha Hae-In, 1 x Wings of Light, 1 x Sword of Light, 1 x Shadow Summoner, 1 x S-Rank Scent, 1 x Kaisel, 1 x Kamish's Wrath for -1 MtxCurrency\", \"offerId\": \"v2:/e9e0581cab99bc5b3073ded858d9a36e9bc96b09d6ccd2e10afe842bb7e8da4d\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Solo Leveling: ARISE\""
+   ]
+  },
+  {
+   "text": "Daft Punk regresó el 28 nov (GM08 y TB3; última vez el 6 jul)",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-07-06T00:00:00Z\", \"2026-11-28T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2026-07-06T00:00:00Z\", \"2026-11-28T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"value\": \"Daft Punk\", \"text\": \"Pieza del conjunto Daft Punk.\""
+   ]
+  },
+  {
+   "text": "GM08 y TB3 1500 cada uno; Lote Daft Punk 3200 en vez de 7700, hasta el 1 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x GM08 for 1500 MtxCurrency\", \"offerId\": \"v2:/0a0fb605d9330ad6458d05396e302754a8b46edd08c923bb3e87bec18c921456\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x TB3 for 1500 MtxCurrency\", \"offerId\": \"v2:/d1e8cb5a2c7a669f81a0af684b199c15c8f8de17952eafa081200bd96d8addaf\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\"",
+    "\"regularPrice\": 7700, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x GM08, 1 x TB3, 1 x Get Lucky, 1 x Around the World, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x TBD (SID_Placeholder_665), 1 x Gold Battery, 1 x Silver Battery, 1 x Daft Punk, 1 x Daft Punk Future for -1 MtxCurrency\", \"offerId\": \"v2:/ae5ce48da5125eb7bf80cd7f47a28770a1c3982f6379ebfee39cec09e99f8bc6\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Daft Punk\""
+   ]
+  },
+  {
+   "text": "Yuri, Sayori, Natsuki y Monika llegaron a la tienda por primera vez el 28 nov",
+   "source": "cosmetics.json",
+   "match": [
+    "[\"2026-11-28T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "[\"2026-11-28T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "[\"2026-11-28T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "[\"2026-11-28T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]"
+   ]
+  },
+  {
+   "text": "Yuri, Sayori, Natsuki y Monika 1200 cada una; Lote Doki Doki Literature Club! (Yuri, Sayori y Natsuki) 1800 en vez de 3600; hasta el 4 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Yuri for 1200 MtxCurrency\", \"offerId\": \"v2:/88807f9f8b0f08f456423d69bbbbefad47011c42be4009df36ab335fc09a633a\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-04T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Sayori for 1200 MtxCurrency\", \"offerId\": \"v2:/527e4805ed59d2cb2a61d8c6161a7f7f5eebba0b7de3d2265e76d31eef7c899e\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-04T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Natsuki for 1200 MtxCurrency\", \"offerId\": \"v2:/c7c9addb9024faf715e76addf87ecbf68a80d0aaf63bf828204074ee84757109\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-04T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Monika for 1200 MtxCurrency\", \"offerId\": \"v2:/a748febd6fe2b529360c26945fa2605b953b89aac80319fe40c4ca8ab5a8c138\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-04T23:59:59.999Z\"",
+    "\"regularPrice\": 3600, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Yuri, 1 x Sayori, 1 x Natsuki for -1 MtxCurrency\", \"offerId\": \"v2:/4b13cbfd54663bec0c95ee5498f34fcaf848a288cb686fb7c775647a71b93780\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-04T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Doki Doki Literature Club!\""
+   ]
+  },
+  {
+   "text": "La muerte (El gato con botas) llegó a la tienda por primera vez el 27 nov",
+   "source": "cosmetics.json",
+   "match": [
+    "[\"2026-11-27T00:00:00Z\", \"2026-11-28T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"value\": \"El gato con botas\", \"text\": \"Pieza del conjunto El gato con botas.\""
+   ]
+  },
+  {
+   "text": "La muerte 1500; su lote, con El gato con botas de compañero, 2400 en vez de 4700, hasta el 3 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Death (Puss in Boots), 1 x Death's Sickles for -1 MtxCurrency\", \"offerId\": \"v2:/515acb3c5f16cc59449432bd17a527b769acbbc89c17120f12ce4f25a5bbb5c1\", \"inDate\": \"2026-11-27T00:00:00Z\", \"outDate\": \"2026-12-03T23:59:59.999Z\"",
+    "\"regularPrice\": 4700, \"finalPrice\": 2400, \"devName\": \"[VIRTUAL]1 x Puss in Boots, 1 x Death (Puss in Boots), 1 x Death's Sickles, 1 x Puss in Slippers, 1 x Stalking Death, 1 x Bounty in Boots for -1 MtxCurrency\", \"offerId\": \"v2:/ef6e98b4bf73d9b6bd442a2b213b8bc941c0d899b17c15ea09ebb1abab6e709a\", \"inDate\": \"2026-11-27T00:00:00Z\", \"outDate\": \"2026-12-03T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote de El gato con botas\"",
+    "\"name\": \"El gato con botas\""
+   ]
+  },
+  {
+   "text": "Top 5 de ahorro en lo que llegó del 24 al 30 nov: Solo Leveling 5000, Daft Punk 4500, Arcana eterna 4300, Rosas y ruinas 3900, Reino del ajedrez 3900",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 9500, \"finalPrice\": 4500, \"devName\": \"[VIRTUAL]1 x Sung Jinwoo, 1 x Godly Statuette, 1 x Venom Fang & Knight Killer, 1 x Blood-Red Commander Igris, 1 x Igris' Cloak, 1 x Demon King's Longsword, 1 x Cha Hae-In, 1 x Wings of Light, 1 x Sword of Light, 1 x Shadow Summoner, 1 x S-Rank Scent, 1 x Kaisel, 1 x Kamish's Wrath for -1 MtxCurrency\", \"offerId\": \"v2:/e9e0581cab99bc5b3073ded858d9a36e9bc96b09d6ccd2e10afe842bb7e8da4d\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Solo Leveling: ARISE\"",
+    "\"regularPrice\": 7700, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x GM08, 1 x TB3, 1 x Get Lucky, 1 x Around the World, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x TBD (SID_Placeholder_665), 1 x Gold Battery, 1 x Silver Battery, 1 x Daft Punk, 1 x Daft Punk Future for -1 MtxCurrency\", \"offerId\": \"v2:/ae5ce48da5125eb7bf80cd7f47a28770a1c3982f6379ebfee39cec09e99f8bc6\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Daft Punk\"",
+    "\"regularPrice\": 6900, \"finalPrice\": 2600, \"devName\": \"[VIRTUAL]1 x Akultura, 1 x The Devil, 1 x Occularian Blades, 1 x Dark Arcana, 1 x Magius, 1 x Justice, 1 x Arbiter's Blade, 1 x Fated Arcana, 1 x Demise, 1 x Death, 1 x Starlit Scythe, 1 x Doomed Arcana for -1 MtxCurrency\", \"offerId\": \"v2:/4d21506a35c513173606b917cd298a38d0cc558bd4bb462194717a40da05a6e3\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Arcana eterna\"",
+    "\"regularPrice\": 6400, \"finalPrice\": 2500, \"devName\": \"[VIRTUAL]1 x Rosalind, 1 x Rosalind's Rose Bag, 1 x Blossom's Bite, 1 x Sanni, 1 x Sanni's Ops Kit, 1 x Six-Seed Shooter, 1 x Aranza, 1 x Aranza's Heartcase, 1 x The Final Thorn, 1 x Rose Step, 1 x Dark Garden, 1 x Rooted Runners, 1 x The Roses of Vengeance for -1 MtxCurrency\", \"offerId\": \"v2:/30fe16b604c383e5a678d2dc4a74faf2183ce46d557c823b64f85f24deee8078\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Rosas y ruinas\"",
+    "\"regularPrice\": 6000, \"finalPrice\": 2100, \"devName\": \"[VIRTUAL]1 x Ivory Queen, 1 x Queen's Piece, 1 x Obsidian King, 1 x King's Piece, 1 x Falsetto Fianchetto, 1 x Falsetto Fianchetto, 1 x Falsetto Fianchetto, 1 x Knight Fall, 1 x Knight Fall, 1 x Knight Fall, 1 x Royal Ride, 1 x Ivory Chessboard, 1 x Obsidian Chessboard, 1 x Board Walkers for -1 MtxCurrency\", \"offerId\": \"v2:/555a25d906c301b2c3793b2aa8c52acb514924d648172194f2c332f2cc50f77d\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Reino del ajedrez\""
+   ],
+   "visual": "ranking computed from every offer that arrived Nov 24-30 in the full 2026-11-30 shop (the next one saves 3800)"
+  },
+  {
+   "text": "Top 5 regresos más esperados del 24 al 30 nov: Retorno 948 días, Estilista de envoltorios 491, Bianca Belair y Becky Lynch 479, Foráneo frígido 464, John Cena 450",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2024-04-21T00:00:00Z\", \"2026-11-25T00:00:00Z\"]",
+    "\"2025-07-24T00:00:00Z\", \"2026-11-27T00:00:00Z\", \"2026-11-28T00:00:00Z\", \"2026-11-29T00:00:00Z\"]",
+    "\"2025-08-04T00:00:00Z\", \"2026-11-26T00:00:00Z\", \"2026-11-27T00:00:00Z\", \"2026-11-28T00:00:00Z\"]",
+    "\"2025-08-04T00:00:00Z\", \"2026-11-26T00:00:00Z\", \"2026-11-27T00:00:00Z\", \"2026-11-28T00:00:00Z\"]",
+    "\"2025-08-21T00:00:00Z\", \"2026-11-28T00:00:00Z\", \"2026-11-29T00:00:00Z\", \"2026-11-30T00:00:00Z\"]",
+    "\"2025-09-02T00:00:00Z\", \"2026-11-26T00:00:00Z\", \"2026-11-27T00:00:00Z\", \"2026-11-28T00:00:00Z\"]"
+   ],
+   "visual": "ranking computed from the full shop history of all 215 outfits in the shops of Nov 24-30 (fetched 2026-11-30 11:15 UTC); the next return waited 434 days"
+  },
+  {
+   "text": "Retorno: Capítulo 2, Temporada 2; Estilista de envoltorios: Capítulo 2, Temporada 7; Bianca Belair y Becky Lynch: Capítulo 4, Temporada 3; Foráneo frígido: Capítulo 3, Temporada 1; John Cena: Capítulo 3, Temporada 3",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Retorno\", \"description\": \"Revivido. Reconstruido. Readmitido para vengarse.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"rare\", \"displayValue\": \"Raro\", \"backendValue\": \"EFortRarity::Rare\"}, \"set\": {\"value\": \"Retorno de la represalia\", \"text\": \"Pieza del conjunto Retorno de la represalia.\", \"backendValue\": \"RepaymentUpdate\"}, \"introduction\": {\"chapter\": \"2\", \"season\": \"2\", \"text\": \"Introducido en Capítulo 2, Temporada 2.",
+    "\"name\": \"Estilista de envoltorios\", \"description\": \"Ingeniosamente despeinado y listo para la batalla.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Muestra tu estilo\", \"text\": \"Pieza del conjunto Muestra tu estilo.\", \"backendValue\": \"PresentForm\"}, \"introduction\": {\"chapter\": \"2\", \"season\": \"7\", \"text\": \"Introducido en Capítulo 2, Temporada 7.",
+    "\"name\": \"Bianca Belair\", \"description\": \"La ESTrella de la WWE.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Bianca Belair\", \"text\": \"Pieza del conjunto Bianca Belair.\", \"backendValue\": \"HoverTruth\"}, \"introduction\": {\"chapter\": \"4\", \"season\": \"3\", \"text\": \"Introducido en Capítulo 4, Temporada 3.",
+    "\"name\": \"Becky Lynch\", \"description\": \"De \"Becky 2 Belts\" a \"Big Time Becks\" sin perder su esencia.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Becky Lynch\", \"text\": \"Pieza del conjunto Becky Lynch.\", \"backendValue\": \"SlipJudge\"}, \"introduction\": {\"chapter\": \"4\", \"season\": \"3\", \"text\": \"Introducido en Capítulo 4, Temporada 3.",
+    "\"name\": \"Foráneo frígido\", \"description\": \"Descongelado y listo para vengarse.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"rare\", \"displayValue\": \"Raro\", \"backendValue\": \"EFortRarity::Rare\"}, \"set\": {\"value\": \"Renegados árticos\", \"text\": \"Pieza del conjunto Renegados árticos.\", \"backendValue\": \"FrozenTraitor\"}, \"introduction\": {\"chapter\": \"3\", \"season\": \"1\", \"text\": \"Introducido en Capítulo 3, Temporada 1.",
+    "\"name\": \"John Cena\", \"description\": \"El campeón... ya... ¡LLEGÓ!\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"John Cena\", \"text\": \"Pieza del conjunto John Cena.\", \"backendValue\": \"SpellMovie\"}, \"introduction\": {\"chapter\": \"3\", \"season\": \"3\", \"text\": \"Introducido en Capítulo 3, Temporada 3."
+   ]
+  },
+  {
+   "text": "Foráneo frígido 1200, se va el 30 nov",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Frigid Foregoer for 1200 MtxCurrency\", \"offerId\": \"v2:/dedd707359d38c87074d0628d81147300af34b1e0d6434cad6c5dfa08d4e1beb\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-11-30T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "30 skins se van el 30 nov a las 6 PM CDMX (00:00 UTC)",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 30"
+   ]
+  },
+  {
+   "text": "Se van el 30 nov: Ludwig, Heidi, Baba Yaga, Clix, Chica y Foráneo frígido",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Ludwig, 1 x Clockworks for -1 MtxCurrency\", \"offerId\": \"v2:/8c2b7705f34e3fa8df707aca2811f1ad94e87e22fac51b0461804cc217c5f2fa\", \"inDate\": \"2026-11-23T00:00:00Z\", \"outDate\": \"2026-11-30T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Heidi, 1 x Pretzel Protector for -1 MtxCurrency\", \"offerId\": \"v2:/c1c72d7fcc502398a7a0b9a8c64983d74fbe6dab88f967cf4854aff26d8bc0fa\", \"inDate\": \"2026-11-23T00:00:00Z\", \"outDate\": \"2026-11-30T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Baba Yaga, 1 x Auric for -1 MtxCurrency\", \"offerId\": \"v2:/abb1e71f457f48db7983cf9eaf73d419593fc5adc091ac5e5ff1d4151180c645\", \"inDate\": \"2026-11-23T00:00:00Z\", \"outDate\": \"2026-11-30T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Clix for 1500 MtxCurrency\", \"offerId\": \"v2:/cddb4a4bf0efc91bbd87a6d877818bb08e8191943007606f2bc954cd4a1dbe90\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-11-30T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Chica, 1 x Chica's Star for -1 MtxCurrency\", \"offerId\": \"v2:/5a21805e0558a02e7b7a177be15d053467e2a481c2c4176af40c27051910b287\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-11-30T23:59:59.999Z\"",
+    "\"regularPrice\": 5400, \"finalPrice\": 2800, \"devName\": \"[VIRTUAL]1 x Clix, 1 x Sparx, 1 x 2-Ply TP Hammer, 1 x Soggy Snap, 1 x Clix Groove, 1 x Clixy Keys, 1 x Clix Bear, 1 x Chain Linx, 1 x XSET for -1 MtxCurrency\", \"offerId\": \"v2:/81292d92a783c1e5428ac2961cc41f220cbd7f5913799a65ac7949f62360c7f7\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-11-30T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Clix\"",
+    "\"regularPrice\": 2600, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Chica, 1 x Chica's Star, 1 x Aida's Edge, 1 x The Pollo Dance for -1 MtxCurrency\", \"offerId\": \"v2:/51ba430080cab2a136a9ee35cf68eae315e55805cbdf6d487d16cfdd4317d3a5\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-11-30T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Chica\""
+   ]
+  },
+  {
+   "text": "Se van el 1 dic: Daft Punk, The Undertaker, Cody Rhodes, Stone Cold, Liv Morgan y Gran Sorbus",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 7700, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x GM08, 1 x TB3, 1 x Get Lucky, 1 x Around the World, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x TBD (SID_Placeholder_665), 1 x Gold Battery, 1 x Silver Battery, 1 x Daft Punk, 1 x Daft Punk Future for -1 MtxCurrency\", \"offerId\": \"v2:/ae5ce48da5125eb7bf80cd7f47a28770a1c3982f6379ebfee39cec09e99f8bc6\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Daft Punk\"",
+    "\"regularPrice\": 6300, \"finalPrice\": 2800, \"devName\": \"[VIRTUAL]1 x Cody Rhodes, 1 x Undertaker, 1 x Cody's Cutlass, 1 x Taker's Shovel, 1 x Nightmare Mantle, 1 x The Urn, 1 x WOOOAAHH!, 1 x Urn'd Respect, 1 x American Nightmare for -1 MtxCurrency\", \"offerId\": \"v2:/89e67d6967321fae9bff1f8c144b74067b2eae25b522e300e28eb550c0b0f31a\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote The Undertaker y Cody Rhodes\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Big Chuggus, 1 x Juggus for -1 MtxCurrency\", \"offerId\": \"v2:/9ed77478b563984ae0493041f6225359b2d5617084a2e3b468e3c12389e94e08\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\"",
+    "\"regularPrice\": 4500, \"finalPrice\": 2000, \"devName\": \"[VIRTUAL]1 x Big Chuggus, 1 x Juggus, 1 x Double Tap, 1 x Party Animal, 1 x Slurp for -1 MtxCurrency\", \"offerId\": \"v2:/0516e7be53e03c3f3183e838e2c87551cabfad184438bb39577078221e3771a0\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-01T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Gran Surbus\"",
+    "\"name\": \"Gran Sorbus\""
+   ]
+  },
+  {
+   "text": "Se van el 2 dic: Solo Leveling, Arcana eterna, Reino del ajedrez, Rosas y ruinas y el Pelotón perezoso; el 3: Black Clover, Gaga platino y La muerte",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 9500, \"finalPrice\": 4500, \"devName\": \"[VIRTUAL]1 x Sung Jinwoo, 1 x Godly Statuette, 1 x Venom Fang & Knight Killer, 1 x Blood-Red Commander Igris, 1 x Igris' Cloak, 1 x Demon King's Longsword, 1 x Cha Hae-In, 1 x Wings of Light, 1 x Sword of Light, 1 x Shadow Summoner, 1 x S-Rank Scent, 1 x Kaisel, 1 x Kamish's Wrath for -1 MtxCurrency\", \"offerId\": \"v2:/e9e0581cab99bc5b3073ded858d9a36e9bc96b09d6ccd2e10afe842bb7e8da4d\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Solo Leveling: ARISE\"",
+    "\"regularPrice\": 6900, \"finalPrice\": 2600, \"devName\": \"[VIRTUAL]1 x Akultura, 1 x The Devil, 1 x Occularian Blades, 1 x Dark Arcana, 1 x Magius, 1 x Justice, 1 x Arbiter's Blade, 1 x Fated Arcana, 1 x Demise, 1 x Death, 1 x Starlit Scythe, 1 x Doomed Arcana for -1 MtxCurrency\", \"offerId\": \"v2:/4d21506a35c513173606b917cd298a38d0cc558bd4bb462194717a40da05a6e3\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Arcana eterna\"",
+    "\"regularPrice\": 6000, \"finalPrice\": 2100, \"devName\": \"[VIRTUAL]1 x Ivory Queen, 1 x Queen's Piece, 1 x Obsidian King, 1 x King's Piece, 1 x Falsetto Fianchetto, 1 x Falsetto Fianchetto, 1 x Falsetto Fianchetto, 1 x Knight Fall, 1 x Knight Fall, 1 x Knight Fall, 1 x Royal Ride, 1 x Ivory Chessboard, 1 x Obsidian Chessboard, 1 x Board Walkers for -1 MtxCurrency\", \"offerId\": \"v2:/555a25d906c301b2c3793b2aa8c52acb514924d648172194f2c332f2cc50f77d\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Reino del ajedrez\"",
+    "\"regularPrice\": 6400, \"finalPrice\": 2500, \"devName\": \"[VIRTUAL]1 x Rosalind, 1 x Rosalind's Rose Bag, 1 x Blossom's Bite, 1 x Sanni, 1 x Sanni's Ops Kit, 1 x Six-Seed Shooter, 1 x Aranza, 1 x Aranza's Heartcase, 1 x The Final Thorn, 1 x Rose Step, 1 x Dark Garden, 1 x Rooted Runners, 1 x The Roses of Vengeance for -1 MtxCurrency\", \"offerId\": \"v2:/30fe16b604c383e5a678d2dc4a74faf2183ce46d557c823b64f85f24deee8078\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-02T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Rosas y ruinas\"",
+    "\"regularPrice\": 5900, \"finalPrice\": 3800, \"devName\": \"[VIRTUAL]1 x Asta, 1 x Asta's Demon-Slayer Sword, 1 x Asta's Devil Wings, 1 x Asta's Grimoire, 1 x Noelle, 1 x Noelle's Wand, 1 x Noelle's Grimoire, 1 x Yuno, 1 x Spirit of Boreas, 1 x Yuno's Grimoire, 1 x Anti-Magic for -1 MtxCurrency\", \"offerId\": \"v2:/68a87323e0090d29d5c6c29377be38fd0f0faae2b71e03aa784416295ba0acd7\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-03T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Black Clover\"",
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Platinum Gaga, 1 x Platinum Chromatica Keytar, 1 x Platinum Chromatica Keytar, 1 x Platinum Chromatica Keytar for -1 MtxCurrency\", \"offerId\": \"v2:/2659c54015139892aa20fb3d04118dcdfda42a7187d13dac4eaed26c65ead3d8\", \"inDate\": \"2026-11-30T00:00:00Z\", \"outDate\": \"2026-12-03T23:59:59.999Z\", \"bundle\": {\"name\": \"Gaga platino\"",
+    "\"regularPrice\": 4700, \"finalPrice\": 2400, \"devName\": \"[VIRTUAL]1 x Puss in Boots, 1 x Death (Puss in Boots), 1 x Death's Sickles, 1 x Puss in Slippers, 1 x Stalking Death, 1 x Bounty in Boots for -1 MtxCurrency\", \"offerId\": \"v2:/ef6e98b4bf73d9b6bd442a2b213b8bc941c0d899b17c15ea09ebb1abab6e709a\", \"inDate\": \"2026-11-27T00:00:00Z\", \"outDate\": \"2026-12-03T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote de El gato con botas\""
+   ]
+  },
+  {
+   "text": "Con la Tienda Pirata, todo lo que cuesta pavos es gratis por 14 días; la búsqueda termina el 5 de diciembre",
+   "source": "vgc-odds-confirmed.json",
+   "match": [
+    "every single item in the Fortnite Shop which costs V-Bucks",
+    "becomes entirely free to that player for the next 14 days",
+    "is set to end on December 5"
+   ]
+  },
+  {
+   "text": "Hasta el 4 dic: Doki Doki Literature Club y Overwatch con Widowmaker y Kiriko; hasta el 5 dic: One Piece (Luffy, Nami, Usopp, Zoro, Sanji, Buggy)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 3600, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Yuri, 1 x Sayori, 1 x Natsuki for -1 MtxCurrency\", \"offerId\": \"v2:/4b13cbfd54663bec0c95ee5498f34fcaf848a288cb686fb7c775647a71b93780\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-04T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Doki Doki Literature Club!\"",
+    "\"regularPrice\": 8800, \"finalPrice\": 4200, \"devName\": \"[VIRTUAL]1 x Mercy, 1 x Mercy's Valkyrie Wings, 1 x Mercy's Valkyrie Wings, 1 x Caduceus Pickaxe, 1 x D.Va, 1 x Tokki's Slicer, 1 x Travel Tokki Model, 1 x Tracer, 1 x Tracer's Pulse Knives, 1 x Tracer's Pulse Bomb, 1 x Genji, 1 x Ryū Ichimonji, 1 x Ryū Ichimonji, 1 x Mercy's Reach, 1 x Lil' Tokki, 1 x Blinkin' Amazing, 1 x Mark of Mercy, 1 x Mercy's Medkit for -1 MtxCurrency\", \"offerId\": \"v2:/400a5de6888cb848fef7c6797a9ca721b93ef91ea7e866a0596743d17f7778cd\", \"inDate\": \"2026-11-22T00:00:00Z\", \"outDate\": \"2026-12-04T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Overwatch\"",
+    "\"regularPrice\": 5000, \"finalPrice\": 2400, \"devName\": \"[VIRTUAL]1 x Widowmaker, 1 x Widowmaker's Fang, 1 x Widow's Kiss, 1 x Kiriko, 1 x Kiriko's Kitsune, 1 x Kiriko's Kunai, 1 x Kitsune Slippers, 1 x Ofuda Whirlwind, 1 x Widowmaker's Salute for -1 MtxCurrency\", \"offerId\": \"v2:/38567ddc43e462542d125af3a11a6a5bff1197bcfce1dd84cebf915be90a1034\", \"inDate\": \"2026-11-21T00:00:00Z\", \"outDate\": \"2026-12-04T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote de Widowmaker y Kiriko\"",
+    "\"regularPrice\": 8200, \"finalPrice\": 4000, \"devName\": \"[VIRTUAL]1 x Monkey D. Luffy, 1 x Luffy's Straw Hat, 1 x Gum-Gum Pistol, 1 x Multi-Punches Flex, 1 x Nami, 1 x Nami's Tangerines, 1 x Climate Baton, 1 x Usopp, 1 x Usopp's Kit, 1 x 5 Ton Hammer, 1 x Going Merry, 1 x Roasted Meat, 1 x Giant Meat on the Bone, 1 x Straw Hat Guitar, 1 x Straw Hat Guitar, 1 x Straw Hat Guitar for -1 MtxCurrency\", \"offerId\": \"v2:/8c57975e9814357c059acb6102b3af63c1f7ceec628657d40cbcde2a89738443\", \"inDate\": \"2026-11-01T00:00:00Z\", \"outDate\": \"2026-12-05T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote One Piece\"",
+    "\"regularPrice\": 4900, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Roronoa Zoro, 1 x Zoro's Swords, 1 x Zoro's Training Gear, 1 x Test of Will, 1 x Sanji, 1 x Sanji's Utensils, 1 x Sanji's Utensils, 1 x Tony Tony Chopper for -1 MtxCurrency\", \"offerId\": \"v2:/f3aab314d09d6a4f2b25b377f8f4115ee6e066098dc43be5063be21f193757fe\", \"inDate\": \"2026-11-08T00:00:00Z\", \"outDate\": \"2026-12-05T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Sombrero de paja\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Buggy, 1 x Buggy's Coat, 1 x Buggy Knives for -1 MtxCurrency\", \"offerId\": \"v2:/4431d4a16bd18c613e3ed16fe0c7f5485adb651a7545d313c8d36fae43ab2963\", \"inDate\": \"2026-11-14T00:00:00Z\", \"outDate\": \"2026-12-05T23:59:59.999Z\"",
+    "\"name\": \"Monkey D. Luffy\"",
+    "\"name\": \"Nami\"",
+    "\"name\": \"Usopp\"",
+    "\"name\": \"Roronoa Zoro\"",
+    "\"name\": \"Sanji\"",
+    "\"name\": \"Buggy\"",
+    "\"name\": \"Widowmaker\"",
+    "\"name\": \"Kiriko\""
+   ]
+  },
+  {
+   "text": "Lote A$AP Rocky: la mejor oferta de toda la tienda (ahorras 5600: 3200 en vez de 8800), hasta el 6 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 8800, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Shirthead Flacko, 1 x Hi-Fi Jets, 1 x Rocky Rugahand, 1 x A$AP ROCKY X PUMA Suede 94 ‘Black/White', 1 x Flacko's Chopper, 1 x A$AP's Gauntlets, 1 x A$AP Rockets, 1 x Helicopter, 1 x RIOT (Rowdy Pipe'n), 1 x A$AP ROCKY X PUMA Straycat V6 ‘Red Flash/Black', 1 x Message From Flacko, 1 x Rocky's BOOM Mic, 1 x Rocky's BOOM Mic, 1 x Rocky's BOOM Mic for -1 MtxCurrency\", \"offerId\": \"v2:/ec90ad43e5988096783782d40bdb9acbcc89434bc8b19dc96f88623195ad1fd6\", \"inDate\": \"2026-11-06T00:00:00Z\", \"outDate\": \"2026-12-06T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote A$AP Rocky\"",
+    "\"name\": \"Flacko Helicopter\"",
+    "\"name\": \"Rocky Rugahand\""
+   ],
+   "visual": "the biggest saving of every entry in the full 2026-11-30 shop (next: Solo Leveling 5000)"
+  },
+  {
+   "text": "Scott Pilgrim y Ramona Flowers hasta el 8 dic; los atuendos de Lil Uzi Vert (y su lote) hasta el 12 dic; Capitana Hatsune Miku hasta el 14 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 7000, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Scott Pilgrim, 1 x Scott's 1-UP!, 1 x Ramona Flowers, 1 x Titanium Baseball Bat, 1 x The Power of Love, 1 x Power of Love Portal, 1 x Large Hammer, 1 x Subspace Suitcase, 1 x Love's Level Up, 1 x Scott's Bass, 1 x Scott's Bass, 1 x Scott's Bass, 1 x Ramona's Drums, 1 x Ramona's Drums, 1 x Ramona's Drums, 1 x TBD (SID_Placeholder_927) for -1 MtxCurrency\", \"offerId\": \"v2:/7765371ffd83da2ca7e2051df6e818a7b526299c292d1bf7ad4ea6644dcc6090\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote de Scott Pilgrim\"",
+    "\"regularPrice\": 7100, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Lil Uzi Vert, 1 x Uzi's Wings, 1 x Pink Star Lil Uzi Vert, 1 x Lil Uzi Star, 1 x Picco-Axe, 1 x XO Tour Llif3, 1 x What You Saying, 1 x Uzi's Tour Guitar, 1 x Uzi's Tour Guitar, 1 x Uzi's Tour Guitar, 1 x Vans x Lil Uzi Vert LX Old Skool 36, 1 x Uzi On Tour, 1 x Cap'n Lil Uzi Vert for -1 MtxCurrency\", \"offerId\": \"v2:/68cd6682741636a3ab0b9fae18d0823e04b5975570fc8a58c519e11af496c0f5\", \"inDate\": \"2026-11-13T00:00:00Z\", \"outDate\": \"2026-12-12T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote de Lil' Uzi Vert\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Lil Uzi Vert, 1 x Uzi's Wings for -1 MtxCurrency\", \"offerId\": \"v2:/c1c469b1cd292d375109466b840d0801b409897a9c59766ece261cb586a60a2d\", \"inDate\": \"2026-11-13T00:00:00Z\", \"outDate\": \"2026-12-12T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Pink Star Lil Uzi Vert, 1 x Lil Uzi Star for -1 MtxCurrency\", \"offerId\": \"v2:/26f08b744f58ef13c0939c11f467de60498f568986a42b59eb7fcc02b8f17e34\", \"inDate\": \"2026-11-13T00:00:00Z\", \"outDate\": \"2026-12-12T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Cap'n Hatsune Miku, 1 x Miku's Treasure for -1 MtxCurrency\", \"offerId\": \"v2:/5ea51a4ed7e22ba02c8c0417c9bfde7a0feeff7a96711171f8dc1e4660641288\", \"inDate\": \"2026-11-15T00:00:00Z\", \"outDate\": \"2026-12-14T23:59:59.999Z\"",
+    "\"regularPrice\": 4100, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x Cap'n Hatsune Miku, 1 x Miku's Treasure, 1 x Miku's Anchor Floatie, 1 x Miku Miku ni Shite Ageru♪, 1 x Miku's Mic, 1 x Miku's Mic, 1 x Miku's Mic, 1 x TBD (SID_Placeholder_991) for -1 MtxCurrency\", \"offerId\": \"v2:/8f114946b8d166af6a3f7ae3ed7b1ae75c6a1e9c1d9508c258080c01d88a2365\", \"inDate\": \"2026-11-15T00:00:00Z\", \"outDate\": \"2026-12-14T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Capitana Hatsune Miku\"",
+    "\"name\": \"Capitana Hatsune Miku\""
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "chapter": "Intro",
+   "kicker": "TIENDA DE FORTNITE",
+   "lines": [
+    "La tienda",
+    "de la semana"
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 1,
+   "big": "En este video",
+   "label": "lo que llegó · las ofertas · los regresos · lo que se va"
+  },
+  {
+   "type": "items",
+   "p": 2,
+   "title": "Y al final: lo que se queda hasta diciembre",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_CedarHaze.png",
+     "name": "Scott Pilgrim",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_CeleryStitch.png",
+     "name": "Monkey D. Luffy",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_PeonyPizza.png",
+     "name": "Capitana Hatsune Miku",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 3,
+   "chapter": "Llegó el 30 de noviembre",
+   "title": "Llegó el 30 nov: regresó Black Clover",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_MimicGlean.png",
+     "name": "Asta",
+     "rarity": "epic",
+     "price": 2000
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_SlumpAfter.png",
+     "name": "Noelle",
+     "rarity": "epic",
+     "price": 1800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_SwornSnout.png",
+     "name": "Yuno",
+     "rarity": "epic",
+     "price": 1600
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 5,
+   "big": "3800 pavos",
+   "label": "Lote Black Clover, en vez de 5900 · hasta el 3 dic"
+  },
+  {
+   "type": "items",
+   "p": 6,
+   "title": "Arcana eterna · Capítulo 7, Temporada 1",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_HornedWretch.png",
+     "name": "Akultura",
+     "rarity": "epic",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_VeiledSeer.png",
+     "name": "Magius",
+     "rarity": "epic",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_SkullArcana.png",
+     "name": "Letalia",
+     "rarity": "epic",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 7,
+   "big": "Ahorras 4300",
+   "label": "Lote Arcana eterna: 2600 en vez de 6900"
+  },
+  {
+   "type": "items",
+   "p": 8,
+   "title": "Reino del ajedrez: 2100 (en vez de 6000)",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_CreamDecoy.png",
+     "name": "Reina de marfil",
+     "rarity": "epic",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_MatteDecoy.png",
+     "name": "Rey de obsidiana",
+     "rarity": "epic",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 9,
+   "title": "Rosas y ruinas: 2500 (en vez de 6400)",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_BudBlossom.png",
+     "name": "Rosalinda",
+     "rarity": "epic",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_RoseJewel.png",
+     "name": "Sanni",
+     "rarity": "epic",
+     "price": 800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_ThornyPoint.png",
+     "name": "Aranza",
+     "rarity": "epic",
+     "price": 800
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 10,
+   "title": "Pelotón perezoso · Capítulo 2, Temporada 4",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_927_Athena_Commando_M_NauticalPajamas.png",
+     "name": "Rebelde REM",
+     "rarity": "rare",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_928_Athena_Commando_M_NauticalPajamas_B.png",
+     "name": "Capitán cansancio",
+     "rarity": "rare",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_929_Athena_Commando_M_NauticalPajamas_C.png",
+     "name": "Sargento siesta",
+     "rarity": "rare",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_930_Athena_Commando_M_NauticalPajamas_D.png",
+     "name": "Dormilón",
+     "rarity": "rare",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 11,
+   "big": "414 días",
+   "label": "Rebelde REM y Capitán cansancio sin salir"
+  },
+  {
+   "type": "items",
+   "p": 12,
+   "title": "Gaga platino · 300 días después",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_DerbySwarm.png",
+     "name": "Gaga platino",
+     "rarity": "icon",
+     "price": 1800
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 13,
+   "big": "Hasta el 2 dic",
+   "label": "Arcana eterna, ajedrez, rosas y el Pelotón perezoso"
+  },
+  {
+   "type": "items",
+   "p": 15,
+   "chapter": "Llegó esta semana",
+   "title": "29 nov: por primera vez en la tienda",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_CedarHaze.png",
+     "name": "Scott Pilgrim",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_HeaterVilla.png",
+     "name": "Ramona Flowers",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 16,
+   "big": "3200 pavos",
+   "label": "Lote de Scott Pilgrim, en vez de 7000 · hasta el 8 dic"
+  },
+  {
+   "type": "items",
+   "p": 17,
+   "title": "29 nov: lote Undertaker y Cody Rhodes: 2800 (en vez de 6300)",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_CombCrater.png",
+     "name": "Undertaker",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_ButtonCase.png",
+     "name": "Cody Rhodes",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 18,
+   "title": "También el 29 · se van el 1 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_CrossWiper.png",
+     "name": "Stone Cold Steve Austin",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_ToothGreek.png",
+     "name": "Liv Morgan",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "28 nov: regresó Solo Leveling",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_RampCanal.png",
+     "name": "Sung Jinwoo",
+     "rarity": "gaminglegends",
+     "price": 1800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_BirchPalace.png",
+     "name": "Igris Comandante Escarlata",
+     "rarity": "gaminglegends",
+     "price": 1800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_QuirkLuster.png",
+     "name": "Cha Hae-In",
+     "rarity": "gaminglegends",
+     "price": 1800
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 20,
+   "big": "4500 pavos",
+   "label": "Lote Solo Leveling: ARISE, en vez de 9500"
+  },
+  {
+   "type": "items",
+   "p": 21,
+   "title": "28 nov: Daft Punk · lote 3200 (en vez de 7700)",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_StrideMiceDeep.png",
+     "name": "GM08",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_StrideMiceGiant.png",
+     "name": "TB3",
+     "rarity": "icon",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 22,
+   "title": "28 nov: por primera vez en la tienda",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_BeepPrime.png",
+     "name": "Yuri",
+     "rarity": "gaminglegends",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_MileAhoy.png",
+     "name": "Sayori",
+     "rarity": "gaminglegends",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_SolveBade.png",
+     "name": "Natsuki",
+     "rarity": "gaminglegends",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_PlayfulAero.png",
+     "name": "Monika",
+     "rarity": "gaminglegends",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 23,
+   "big": "1800 pavos",
+   "label": "Yuri, Sayori y Natsuki, en vez de 3600 · hasta el 4 dic"
+  },
+  {
+   "type": "items",
+   "p": 24,
+   "title": "27 nov: por primera vez · lote 2400 (en vez de 4700)",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_ToteYurt.png",
+     "name": "La muerte (El gato con botas)",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 25,
+   "chapter": "Las 5 mejores ofertas nuevas",
+   "kicker": "TOP 5",
+   "lines": [
+    "Las mejores",
+    "ofertas nuevas"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 26,
+   "title": "#5 y #4 · Ahorras 3900 en cada uno",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_CreamDecoy.png",
+     "name": "Reina de marfil",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_MatteDecoy.png",
+     "name": "Rey de obsidiana",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_BudBlossom.png",
+     "name": "Rosalinda",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_RoseJewel.png",
+     "name": "Sanni",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_ThornyPoint.png",
+     "name": "Aranza",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 27,
+   "title": "#3 · Lote Arcana eterna: 2600 (en vez de 6900)",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_HornedWretch.png",
+     "name": "Akultura",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_VeiledSeer.png",
+     "name": "Magius",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_SkullArcana.png",
+     "name": "Letalia",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 28,
+   "title": "#2 · Lote Daft Punk: 3200 (en vez de 7700)",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_StrideMiceDeep.png",
+     "name": "GM08",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_StrideMiceGiant.png",
+     "name": "TB3",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 29,
+   "big": "#1",
+   "label": "La mejor oferta nueva"
+  },
+  {
+   "type": "items",
+   "p": 30,
+   "title": "#1 · Lote Solo Leveling: ARISE: 4500 (en vez de 9500)",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_RampCanal.png",
+     "name": "Sung Jinwoo",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_BirchPalace.png",
+     "name": "Igris Comandante Escarlata",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_QuirkLuster.png",
+     "name": "Cha Hae-In",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 31,
+   "big": "Ahorras 5000",
+   "label": "#1 · Lote Solo Leveling: ARISE · hasta el 2 dic"
+  },
+  {
+   "type": "code",
+   "p": 32,
+   "chapter": "Código BAD",
+   "wide": true
+  },
+  {
+   "type": "title",
+   "p": 33,
+   "chapter": "Los regresos más esperados",
+   "kicker": "REGRESOS",
+   "lines": [
+    "Los regresos",
+    "más esperados"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 34,
+   "title": "#5 · 450 días · Capítulo 3, Temporada 3",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_A_454_Athena_Commando_M_Ohana.png",
+     "name": "John Cena",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 35,
+   "title": "#4 · 464 días · Capítulo 3, Temporada 1",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_A_315_Athena_Commando_M_NightCapsule_B31L1.png",
+     "name": "Foráneo frígido",
+     "rarity": "rare",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 36,
+   "title": "#3 · 479 días · Capítulo 4, Temporada 3",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_BrainMatter.png",
+     "name": "Bianca Belair",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_RollerBlade.png",
+     "name": "Becky Lynch",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 37,
+   "title": "#2 · 491 días · Capítulo 2, Temporada 7",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_A_144_Athena_Commando_M_Pliant_C.png",
+     "name": "Estilista de envoltorios",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 38,
+   "big": "#1",
+   "label": "El regreso más esperado"
+  },
+  {
+   "type": "items",
+   "p": 39,
+   "title": "#1 · 948 días · Capítulo 2, Temporada 2",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_743_Athena_Commando_M_Handyman.png",
+     "name": "Retorno",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 40,
+   "big": "Solo 1 día",
+   "label": "Retorno estuvo en la tienda el 25 nov"
+  },
+  {
+   "type": "stat",
+   "p": 41,
+   "chapter": "Se van pronto",
+   "big": "30 skins",
+   "label": "Se van el 30 nov a las 6 PM (CDMX)"
+  },
+  {
+   "type": "items",
+   "p": 42,
+   "title": "Se van hoy, 30 nov",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_225_Athena_Commando_M_Octoberfest.png",
+     "name": "Ludwig",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_226_Athena_Commando_F_Octoberfest.png",
+     "name": "Heidi",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_919_Athena_Commando_F_BabaYaga.png",
+     "name": "Baba Yaga",
+     "rarity": "rare",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_TwilightSpotSpell.png",
+     "name": "Clix",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_A_377_Athena_Commando_F_LittleEgg_OMNB5.png",
+     "name": "Chica",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_A_315_Athena_Commando_M_NightCapsule_B31L1.png",
+     "name": "Foráneo frígido",
+     "rarity": "rare",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 43,
+   "title": "Se van el 1 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_StrideMiceDeep.png",
+     "name": "GM08",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_CombCrater.png",
+     "name": "Undertaker",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_ButtonCase.png",
+     "name": "Cody Rhodes",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_CrossWiper.png",
+     "name": "Stone Cold Steve Austin",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_ToothGreek.png",
+     "name": "Liv Morgan",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_620_Athena_Commando_L_BigChuggus.png",
+     "name": "Gran Sorbus",
+     "rarity": "slurp",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 44,
+   "title": "Se van el 2 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_RampCanal.png",
+     "name": "Sung Jinwoo",
+     "rarity": "gaminglegends",
+     "price": 1800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_HornedWretch.png",
+     "name": "Akultura",
+     "rarity": "epic",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_CreamDecoy.png",
+     "name": "Reina de marfil",
+     "rarity": "epic",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_BudBlossom.png",
+     "name": "Rosalinda",
+     "rarity": "epic",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/CID_927_Athena_Commando_M_NauticalPajamas.png",
+     "name": "Rebelde REM",
+     "rarity": "rare",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 45,
+   "title": "Se van el 3 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_MimicGlean.png",
+     "name": "Asta",
+     "rarity": "epic",
+     "price": 2000
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_DerbySwarm.png",
+     "name": "Gaga platino",
+     "rarity": "icon",
+     "price": 1800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_ToteYurt.png",
+     "name": "La muerte (El gato con botas)",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 46,
+   "big": "14 días",
+   "label": "Con la Tienda Pirata, todo lo que cuesta pavos es gratis"
+  },
+  {
+   "type": "title",
+   "p": 47,
+   "chapter": "Hasta diciembre",
+   "kicker": "SE QUEDAN",
+   "lines": [
+    "Hasta",
+    "diciembre"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 48,
+   "title": "Hasta el 4 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_PlayfulAero.png",
+     "name": "Monika",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_ShoneStays.png",
+     "name": "Widowmaker",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_DanderClay.png",
+     "name": "Kiriko",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 49,
+   "title": "Hasta el 5 dic: One Piece",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_CeleryStitch.png",
+     "name": "Monkey D. Luffy",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_BoastJoint.png",
+     "name": "Nami",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_LoomRise.png",
+     "name": "Usopp",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_BrandCreed.png",
+     "name": "Roronoa Zoro",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_InsightBawl.png",
+     "name": "Sanji",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_FlipperBalm.png",
+     "name": "Buggy",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 50,
+   "title": "Hasta el 6 dic · Ahorras 5600",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_TonicMailWeb.png",
+     "name": "Flacko Helicopter",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_TonicMailYam.png",
+     "name": "Rocky Rugahand",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 51,
+   "title": "Hasta el 8 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_CedarHaze.png",
+     "name": "Scott Pilgrim",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_HeaterVilla.png",
+     "name": "Ramona Flowers",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 52,
+   "title": "Hasta el 12 y el 14 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_RookGeckoRod.png",
+     "name": "Lil Uzi Vert",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_RookGeckoRye.png",
+     "name": "Lil Uzi Vert de gira",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-11-30-tienda-semana/img/Character_PeonyPizza.png",
+     "name": "Capitana Hatsune Miku",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 53,
+   "chapter": "Final",
+   "kicker": "TU TURNO",
+   "lines": [
+    "¿Qué te",
+    "llevarías?"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 54
+  }
+ ]
+}
