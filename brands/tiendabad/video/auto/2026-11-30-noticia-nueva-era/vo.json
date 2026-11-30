@@ -1,0 +1,49 @@
+{
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow",
+ "phrases": [
+  {
+   "text": "¡Noticia nueva en Fortnite! Esto dice el juego:",
+   "pause": 0.2
+  },
+  {
+   "text": "¡Batalla campal evoluciona!",
+   "pause": 0.15
+  },
+  {
+   "text": "Prepárate para Infinito, el 5 de diciembre.",
+   "say": "Prepárate para Infinito, el cinco de diciembre.",
+   "pause": 0.3
+  },
+  {
+   "text": "O sea: el sábado 5 de diciembre llega Infinito.",
+   "say": "O sea: el sábado cinco de diciembre llega Infinito.",
+   "pause": 0.2
+  },
+  {
+   "text": "Es el mismo día en que se acaba el Capítulo 7, con el evento Sin tiempo a la 1 de la tarde, hora de México.",
+   "say": "Es el mismo día en que se acaba el Capítulo siete, con el evento Sin tiempo a la una de la tarde, hora de México.",
+   "pause": 0.2
+  },
+  {
+   "text": "Y si entras antes de que empiece, recibes un atuendo de capitán dorado que no tengas.",
+   "pause": 0.25
+  },
+  {
+   "text": "¿Qué crees que traiga Infinito? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.25
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.2
+  }
+ ]
+}

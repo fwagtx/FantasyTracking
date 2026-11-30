@@ -1,0 +1,4748 @@
+{
+ "duration": 28.6,
+ "samples": [
+  {
+   "t": 0,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 73.58200073242188,
+     "y": 339.4337158203125,
+     "w": 812.8359375,
+     "h": 436.288818359375
+    },
+    {
+     "text": "¡LLEGA / INFINITO!",
+     "x": 112.79998779296875,
+     "y": 829.545654296875,
+     "w": 774.4000244140625,
+     "h": 140.00250244140625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 47.99272537231445,
+     "y": 326.01885986328125,
+     "w": 864.0145263671875,
+     "h": 463.1185302734375
+    },
+    {
+     "text": "¡LLEGA / INFINITO!",
+     "x": 60.24444580078125,
+     "y": 820.044189453125,
+     "w": 879.5111083984375,
+     "h": 159.00537109375
+    },
+    {
+     "text": "¡NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.09614944458008,
+     "y": 326.3819580078125,
+     "w": 863.8077392578125,
+     "h": 462.392333984375
+    },
+    {
+     "text": "¡LLEGA / INFINITO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "¡NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.30179214477539,
+     "y": 326.7747802734375,
+     "w": 863.3963623046875,
+     "h": 461.606689453125
+    },
+    {
+     "text": "¡LLEGA / INFINITO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "¡NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.48131561279297,
+     "y": 327.1173095703125,
+     "w": 863.037353515625,
+     "h": 460.921630859375
+    },
+    {
+     "text": "¡LLEGA / INFINITO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "EN FORTNITE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.62742233276367,
+     "y": 327.39581298828125,
+     "w": 862.7451171875,
+     "h": 460.3646240234375
+    },
+    {
+     "text": "¡LLEGA / INFINITO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "EN FORTNITE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.73414993286133,
+     "y": 327.5990905761719,
+     "w": 862.53173828125,
+     "h": 459.9580993652344
+    },
+    {
+     "text": "¡LLEGA / INFINITO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "ESTO DICE EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.79713821411133,
+     "y": 327.718994140625,
+     "w": 862.40576171875,
+     "h": 459.71826171875
+    },
+    {
+     "text": "¡LLEGA / INFINITO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "ESTO DICE EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.81380081176758,
+     "y": 327.7507019042969,
+     "w": 862.3724365234375,
+     "h": 459.6548767089844
+    },
+    {
+     "text": "¡LLEGA / INFINITO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "ESTO DICE EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.78345489501953,
+     "y": 327.69293212890625,
+     "w": 862.43310546875,
+     "h": 459.7703857421875
+    },
+    {
+     "text": "¡LLEGA / INFINITO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "JUEGO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.707340240478516,
+     "y": 327.54803466796875,
+     "w": 862.5853271484375,
+     "h": 460.0601806640625
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.16385650634766,
+     "y": 582.9285888671875,
+     "w": 780.2728271484375,
+     "h": 54.45361328125
+    },
+    {
+     "text": "¡BATALLA CAMPAL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.588584899902344,
+     "y": 327.3218078613281,
+     "w": 862.8228759765625,
+     "h": 460.5126647949219
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.17964172363281,
+     "y": 582.72265625,
+     "w": 780.2967529296875,
+     "h": 54.86517333984375
+    },
+    {
+     "text": "¡BATALLA CAMPAL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.43204116821289,
+     "y": 327.0233459472656,
+     "w": 863.1358642578125,
+     "h": 461.1095886230469
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.20063781738281,
+     "y": 582.4508666992188,
+     "w": 780.3280029296875,
+     "h": 55.40826416015625
+    },
+    {
+     "text": "¡BATALLA CAMPAL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.244083404541016,
+     "y": 326.66461181640625,
+     "w": 863.5118408203125,
+     "h": 461.8270263671875
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.22613525390625,
+     "y": 582.1240234375,
+     "w": 780.3650512695312,
+     "h": 56.061279296875
+    },
+    {
+     "text": "EVOLUCIONA!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 48.032344818115234,
+     "y": 326.25994873046875,
+     "w": 863.935302734375,
+     "h": 462.6363525390625
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.25524139404297,
+     "y": 581.7552490234375,
+     "w": 780.40625,
+     "h": 56.79803466796875
+    },
+    {
+     "text": "EVOLUCIONA!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 47.80536651611328,
+     "y": 325.82562255859375,
+     "w": 864.3892822265625,
+     "h": 463.5050048828125
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.2868881225586,
+     "y": 581.359130859375,
+     "w": 780.44970703125,
+     "h": 57.58929443359375
+    },
+    {
+     "text": "EVOLUCIONA!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 47.572269439697266,
+     "y": 325.3789367675781,
+     "w": 864.85546875,
+     "h": 464.3984069824219
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.31986999511719,
+     "y": 580.9514770507812,
+     "w": 780.4935302734375,
+     "h": 58.4034423828125
+    },
+    {
+     "text": "EVOLUCIONA!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 47.34235382080078,
+     "y": 324.93768310546875,
+     "w": 865.3153076171875,
+     "h": 465.2808837890625
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.35289001464844,
+     "y": 580.5485229492188,
+     "w": 780.5360717773438,
+     "h": 59.2081298828125
+    },
+    {
+     "text": "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+     "x": 91.06147003173828,
+     "y": 640.5443725585938,
+     "w": 781.1265869140625,
+     "h": 109.20458984375
+    },
+    {
+     "text": "PREPÁRATE PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 47.1247444152832,
+     "y": 324.5195007324219,
+     "w": 865.75048828125,
+     "h": 466.1172790527344
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.38458251953125,
+     "y": 580.1664428710938,
+     "w": 780.5756225585938,
+     "h": 59.9710693359375
+    },
+    {
+     "text": "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+     "x": 91.15190124511719,
+     "y": 640.1614990234375,
+     "w": 781.215087890625,
+     "h": 109.96697998046875
+    },
+    {
+     "text": "PREPÁRATE PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 46.92802810668945,
+     "y": 324.14093017578125,
+     "w": 866.1439208984375,
+     "h": 466.8743896484375
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.41360473632812,
+     "y": 579.8203125,
+     "w": 780.61083984375,
+     "h": 60.66204833984375
+    },
+    {
+     "text": "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+     "x": 91.23412322998047,
+     "y": 639.814697265625,
+     "w": 781.2945556640625,
+     "h": 110.6573486328125
+    },
+    {
+     "text": "PREPÁRATE PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 46.75991439819336,
+     "y": 323.8170471191406,
+     "w": 866.480224609375,
+     "h": 467.5221252441406
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.43869018554688,
+     "y": 579.5241088867188,
+     "w": 780.6405029296875,
+     "h": 61.25335693359375
+    },
+    {
+     "text": "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+     "x": 91.30474090576172,
+     "y": 639.517822265625,
+     "w": 781.3621215820312,
+     "h": 111.2481689453125
+    },
+    {
+     "text": "INFINITO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 46.62697219848633,
+     "y": 323.5606994628906,
+     "w": 866.74609375,
+     "h": 468.0348815917969
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.4587173461914,
+     "y": 579.2894897460938,
+     "w": 780.66357421875,
+     "h": 61.72161865234375
+    },
+    {
+     "text": "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+     "x": 91.3608169555664,
+     "y": 639.28271484375,
+     "w": 781.415283203125,
+     "h": 111.7159423828125
+    },
+    {
+     "text": "EL 5 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 46.53437042236328,
+     "y": 323.3819885253906,
+     "w": 866.9312744140625,
+     "h": 468.3923034667969
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.47276306152344,
+     "y": 579.1259155273438,
+     "w": 780.6795654296875,
+     "h": 62.048095703125
+    },
+    {
+     "text": "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+     "x": 91.4000015258789,
+     "y": 639.1187744140625,
+     "w": 781.4522094726562,
+     "h": 112.0421142578125
+    },
+    {
+     "text": "EL 5 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 46.48569869995117,
+     "y": 323.28802490234375,
+     "w": 867.028564453125,
+     "h": 468.5802001953125
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.48017883300781,
+     "y": 579.0399169921875,
+     "w": 780.6879272460938,
+     "h": 62.21978759765625
+    },
+    {
+     "text": "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+     "x": 91.42063903808594,
+     "y": 639.0325317382812,
+     "w": 781.4715576171875,
+     "h": 112.213623046875
+    },
+    {
+     "text": "DICIEMBRE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 46.48284149169922,
+     "y": 323.2825012207031,
+     "w": 867.0343017578125,
+     "h": 468.5912780761719
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.4806137084961,
+     "y": 579.0348510742188,
+     "w": 780.6884155273438,
+     "h": 62.2298583984375
+    },
+    {
+     "text": "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+     "x": 91.4218521118164,
+     "y": 639.0274658203125,
+     "w": 781.4727172851562,
+     "h": 112.2237548828125
+    },
+    {
+     "text": "DICIEMBRE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 46.525901794433594,
+     "y": 323.3656311035156,
+     "w": 866.9482421875,
+     "h": 468.4249572753906
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.47405242919922,
+     "y": 579.1109619140625,
+     "w": 780.6809692382812,
+     "h": 62.07794189453125
+    },
+    {
+     "text": "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+     "x": 91.4035873413086,
+     "y": 639.103759765625,
+     "w": 781.4556274414062,
+     "h": 112.07196044921875
+    },
+    {
+     "text": "DICIEMBRE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 46.613224029541016,
+     "y": 323.5341491699219,
+     "w": 866.7735595703125,
+     "h": 468.0879211425781
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.46080017089844,
+     "y": 579.2651977539062,
+     "w": 780.6659545898438,
+     "h": 61.77008056640625
+    },
+    {
+     "text": "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+     "x": 91.36663055419922,
+     "y": 639.2583618164062,
+     "w": 781.4208374023438,
+     "h": 111.764404296875
+    },
+    {
+     "text": "DICIEMBRE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 46.741416931152344,
+     "y": 323.7814025878906,
+     "w": 866.5172119140625,
+     "h": 467.5934753417969
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.44146728515625,
+     "y": 579.491455078125,
+     "w": 780.6436767578125,
+     "h": 61.3184814453125
+    },
+    {
+     "text": "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+     "x": 91.31253051757812,
+     "y": 639.485107421875,
+     "w": 781.3695068359375,
+     "h": 111.313232421875
+    },
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 121.7913818359375,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "O SEA: EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+     "x": 46.90550231933594,
+     "y": 324.0975646972656,
+     "w": 866.18896484375,
+     "h": 466.9611511230469
+    },
+    {
+     "text": "¡BATALLA CAMPAL EVOLUCIONA!",
+     "x": 90.41695404052734,
+     "y": 579.7806396484375,
+     "w": 780.6148071289062,
+     "h": 60.7412109375
+    },
+    {
+     "text": "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+     "x": 91.24356079101562,
+     "y": 639.7749633789062,
+     "w": 781.3037109375,
+     "h": 110.7364501953125
+    },
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "O SEA: EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "SÁBADO 5 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "SÁBADO 5 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "SÁBADO 5 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DICIEMBRE LLEGA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DICIEMBRE LLEGA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DICIEMBRE LLEGA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "INFINITO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "INFINITO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "INFINITO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ES EL MISMO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "ES EL MISMO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DÍA EN QUE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DÍA EN QUE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SE ACABA EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SE ACABA EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CAPÍTULO 7,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CAPÍTULO 7,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CON EL EVENTO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CON EL EVENTO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CON EL EVENTO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SIN TIEMPO A",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SIN TIEMPO A",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "LA 1 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "LA 1 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "LA TARDE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "HORA DE MÉXICO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "HORA DE MÉXICO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "HORA DE MÉXICO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "HORA DE MÉXICO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 139.7926025390625,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "Y SI ENTRAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "Y SI ENTRAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "ANTES DE QUE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "ANTES DE QUE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "EMPIECE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "RECIBES UN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "RECIBES UN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "ATUENDO DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "ATUENDO DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CAPITÁN DORADO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CAPITÁN DORADO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CAPITÁN DORADO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUE NO TENGAS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUE NO TENGAS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUE NO TENGAS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUE NO TENGAS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¿QUÉ CREES QUE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¿QUÉ CREES QUE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TRAIGA INFINITO?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TRAIGA INFINITO?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TRAIGA INFINITO?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 164.875244140625,
+     "y": 355.72467041015625,
+     "w": 750.24951171875,
+     "h": 625.8944091796875
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "LE AYUDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 166.3004150390625,
+     "y": 1009.4050903320312,
+     "w": 747.399169921875,
+     "h": 120.18988037109375
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "VER!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / COMIENZA UNA NUEVA ERA",
+  "¡BATALLA CAMPAL EVOLUCIONA!",
+  "PREPÁRATE PARA INFINITO, EL 5 DE DICIEMBRE.",
+  "¡LLEGA / INFINITO!",
+  "SÁBADO 5 DE DICIEMBRE / LLEGA INFINITO",
+  "EL MISMO DÍA · 13:00 MX / TERMINA EL CAPÍTULO 7 (EVENTO SIN TIEMPO)",
+  "SI ENTRAS ANTES / 1 DE LOS 5 ATUENDOS DE CAPITANES DORADOS",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¡NOTICIA NUEVA",
+  "EN FORTNITE!",
+  "ESTO DICE EL",
+  "JUEGO:",
+  "¡BATALLA CAMPAL",
+  "EVOLUCIONA!",
+  "PREPÁRATE PARA",
+  "INFINITO,",
+  "EL 5 DE",
+  "DICIEMBRE.",
+  "O SEA: EL",
+  "SÁBADO 5 DE",
+  "DICIEMBRE LLEGA",
+  "INFINITO.",
+  "ES EL MISMO",
+  "DÍA EN QUE",
+  "SE ACABA EL",
+  "CAPÍTULO 7,",
+  "CON EL EVENTO",
+  "SIN TIEMPO A",
+  "LA 1 DE",
+  "LA TARDE,",
+  "HORA DE MÉXICO.",
+  "Y SI ENTRAS",
+  "ANTES DE QUE",
+  "EMPIECE,",
+  "RECIBES UN",
+  "ATUENDO DE",
+  "CAPITÁN DORADO",
+  "QUE NO TENGAS.",
+  "¿QUÉ CREES QUE",
+  "TRAIGA INFINITO?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

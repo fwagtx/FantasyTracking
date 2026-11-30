@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "CID_A_377_Athena_Commando_F_LittleEgg_OMNB5.json",
+   "source": "Epic cosmetics data for Chica (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_A_377_Athena_Commando_F_LittleEgg_OMNB5?language=es-419",
+   "fetched_utc": "2026-11-30T17:12:15Z"
+  },
+  {
+   "file": "CID_433_Athena_Commando_F_TacticalDesert.json",
+   "source": "Epic cosmetics data for Dominadora del desierto (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_433_Athena_Commando_F_TacticalDesert?language=es-419",
+   "fetched_utc": "2026-11-30T17:12:15Z"
+  },
+  {
+   "file": "Character_MatteDecoy.json",
+   "source": "Epic cosmetics data for Rey de obsidiana (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_MatteDecoy?language=es-419",
+   "fetched_utc": "2026-11-30T17:12:15Z"
+  }
+ ]
+}
