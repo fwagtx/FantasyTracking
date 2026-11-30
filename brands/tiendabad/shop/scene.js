@@ -195,7 +195,7 @@
   const og = D.og.outfits.map((o) => o.name).join(" y ");
   window.SCENE = {
     duration: DUR, build, cues,
-    caption: `#EpicPartner Tienda de objetos de Fortnite, ${D.dateLong}: el ${D.deal.name} cuesta ${num(D.deal.final)} V-Bucks en vez de ${num(D.deal.regular)} (ahorras ${num(D.deal.saving)}), ${og} ${D.og.outfits.length > 1 ? "están" : "está"} en la tienda (Capítulo ${D.og.chapter}, Temporada ${D.og.season}${D.og.gapDays >= 30 ? `, ${D.og.gapDays} días sin salir` : ""}) y ${D.last.count} skins se van el ${D.dateLong} a las ${D.resetLabel} (${D.resetZone}).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda`,
+    caption: `Tienda de objetos de Fortnite, ${D.dateLong}: el ${D.deal.name} cuesta ${num(D.deal.final)} V-Bucks en vez de ${num(D.deal.regular)} (ahorras ${num(D.deal.saving)}), ${og} ${D.og.outfits.length > 1 ? "están" : "está"} en la tienda (Capítulo ${D.og.chapter}, Temporada ${D.og.season}${D.og.gapDays >= 30 ? `, ${D.og.gapDays} días sin salir` : ""}) y ${D.last.count} skins se van el ${D.dateLong} a las ${D.resetLabel} (${D.resetZone}).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner`,
     claims: [
       { text: `${D.deal.name}: ${D.deal.final} V-Bucks, regular ${D.deal.regular}`, source: "shop.json", match: [D.deal.name, `"finalPrice": ${D.deal.final}`, `"regularPrice": ${D.deal.regular}`] },
       ...D.og.outfits.map((o) => ({ text: `${o.name}: Capítulo ${D.og.chapter}, Temporada ${D.og.season}`, source: "history.json", match: [o.name, `"chapter": ${D.og.chapter}`, `"season": ${D.og.season}`] })),

@@ -202,15 +202,16 @@ def disclosure(meta, boxes):
     lines = cap.split("\n")
     items = []
     tags = re.findall(r"#\w+", cap)
-    if "#EpicPartner" not in " ".join(lines[:2]): items.append({"issue": "#EpicPartner not in the first two lines of the caption", "result": "FAIL"})
-    if not tags or tags[0] != "#EpicPartner": items.append({"issue": "#EpicPartner is not the first hashtag", "result": "FAIL"})
+    # owner, 2026-11-30: #EpicPartner goes last in the caption (it stays on screen in every frame)
+    if not tags or tags[-1] != "#EpicPartner" or tags.count("#EpicPartner") != 1 or not cap.rstrip().endswith("#EpicPartner"):
+        items.append({"issue": "#EpicPartner is not the last word of the caption (once)", "result": "FAIL"})
     missing_t = [s["t"] for s in boxes["samples"] if not any(b["text"] == "#EPICPARTNER" for b in s["boxes"])]
     if missing_t: items.append({"issue": f"on-screen #EpicPartner missing at {missing_t[:6]}s", "result": "FAIL"})
     alltext = (cap + " " + " ".join(meta["text"])).lower()
     for pat in BANNED:
         if re.search(pat, alltext): items.append({"issue": f"banned wording: {pat}", "result": "FAIL"})
     st = "PASS" if not items else "FAIL"
-    return check("6. Disclosure and wording", st, "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.", items)
+    return check("6. Disclosure and wording", st, "#EpicPartner is the last word of the caption and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.", items)
 
 
 def human(review):

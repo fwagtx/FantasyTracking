@@ -80,12 +80,12 @@ def made_cover(folder, src_mp4, t, out_jpg):
 
 
 def caption_problems(c):
-    """Every caption starts with #EpicPartner and says código BAD; no banned wording; platform limits."""
+    """Every caption ends with #EpicPartner (owner, 2026-11-30: last, not first) and says código BAD; no banned wording; platform limits."""
     bad = []
     for k in ("tiktok", "instagram", "facebook", "youtube", "threads"):
         txt = c.get(k) or (c.get("facebook") if k == "threads" else "") or ""
-        if not txt.startswith("#EpicPartner"):
-            bad.append(f"{k}: must start with #EpicPartner")
+        if not txt.rstrip().endswith("#EpicPartner") or txt.count("#EpicPartner") != 1:
+            bad.append(f"{k}: #EpicPartner must be the last word, once")
         if not re.search(r"c[oó]digo BAD", txt):
             bad.append(f"{k}: must say código BAD")
         if BANNED.search(txt):

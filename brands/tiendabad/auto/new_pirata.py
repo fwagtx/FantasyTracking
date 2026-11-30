@@ -183,9 +183,9 @@ def write(folder, kind, cfg, phrases, post, topic):
 
 
 def posts(body, tags3, yt_tags_line, ytitle, ttitle, ftitle, tags):
-    return {"tiktok": f"#EpicPartner {body}\n{tags3}", "tiktokTitle": ttitle, "instagram": f"#EpicPartner {body}\n{tags3}", "facebook": f"#EpicPartner {body}",
-            "facebookTitle": ftitle, "youtube": f"#EpicPartner {body}\n{yt_tags_line}", "youtubeTitle": ytitle,
-            "threads": f"#EpicPartner {body}\n" + " ".join(tags3.split()[:2]), "tags": tags, "cover_t": 1.2}
+    return {"tiktok": f"{body}\n{tags3} #EpicPartner", "tiktokTitle": ttitle, "instagram": f"{body}\n{tags3} #EpicPartner", "facebook": f"{body}\n#EpicPartner",
+            "facebookTitle": ftitle, "youtube": f"{body}\n{yt_tags_line} #EpicPartner", "youtubeTitle": ytitle,
+            "threads": f"{body}\n" + " ".join(tags3.split()[:2]) + " #EpicPartner", "tags": tags, "cover_t": 1.2}
 
 
 def img_rel(folder, name):
@@ -239,7 +239,7 @@ def sevan(folder, src_dir):
     body = f"Se va HOY de la tienda ⏰ {name}: {f} pavos" + (f" (normalmente {r})" if r > f else "") + "… y con la Tienda Pirata, 0 pavos 🏴‍☠️" + (" (ojo: solo puedes reclamar 1 compañero)" if sidekick else "") + "\n¿Te lo llevarías? 👇\nUsa el código BAD en la tienda de objetos 💛"
     cfg = {"title": ["¡Se va HOY! ⏰", "¿y la Tienda Pirata? 🏴‍☠️"], "cards": cards, "name": name, "contents": contents[0].upper() + contents[1:],
            "price": {"final": f, "regular": r}, "when": "se va hoy · 6 PM (CDMX)", "tone": "last", "ask": ["¿Te lo", "llevarías?"],
-           "caption": f"#EpicPartner {body}\n#fortnite #tiendapirata #tiendafortnite",
+           "caption": f"{body}\n#fortnite #tiendapirata #tiendafortnite #EpicPartner",
            "claims": [{"text": f"{name}: {f} pavos (normalmente {r}) en la tienda de hoy ({day})", "source": "shop-entry.json",
                        "match": [*names_of(e), f'"finalPrice": {f}', f'"regularPrice": {r}', f'"date": "{shop["date"]}"']},
                       {"text": f"Se va hoy a las 6 PM (CDMX): outDate {e['outDate']}", "source": "shop-entry.json", "match": [f'"outDate": "{e["outDate"]}"'],
@@ -336,7 +336,7 @@ def caros(folder, src_dir):
     one = pick[0]
     body = (f"{what} 💸 El #1: {name_of(one)}, {one['finalPrice']} pavos… y con la Tienda Pirata te lo llevarías sin gastar ni un pavo 🏴‍☠️\n"
             "¿Cuál te llevarías? 👇\nUsa el código BAD en la tienda de objetos 💛")
-    cfg = {"hook": hook, "items": items, "tease": tease, "recap": recap, "caption": f"#EpicPartner {body}\n#fortnite #tiendapirata #tiendafortnite", "claims": claims}
+    cfg = {"hook": hook, "items": items, "tease": tease, "recap": recap, "caption": f"{body}\n#fortnite #tiendapirata #tiendafortnite #EpicPartner", "claims": claims}
     write(folder, "caros", cfg, ph, posts(body, "#fortnite #tiendapirata #tiendafortnite", "#Fortnite #TiendaPirata #Shorts",
                                           ("Lo NUEVO más caro" if new else "Lo MÁS CARO") + " de la tienda de Fortnite HOY 💸 ¿y con la Tienda Pirata? #Shorts",
                                           "Lo nuevo más caro de hoy 💸" if new else "Lo más caro de hoy 💸", what,
@@ -419,7 +419,7 @@ def cuenta(folder, src_dir, day=None):
     body = f"{head} 🏴‍☠️ La búsqueda termina el 5 de diciembre\n{dato}\n¿Ya te salió? 👇\nUsa el código BAD en la tienda de objetos 💛"
     for f in facts:
         f["text"] = nobreak(f["text"])
-    cfg = {"kicker": "TIENDA PIRATA", "title": title, "coin": coin, "facts": facts[:4], "caption": f"#EpicPartner {body}\n#fortnite #tiendapirata #fortniteespañol", "claims": claims}
+    cfg = {"kicker": "TIENDA PIRATA", "title": title, "coin": coin, "facts": facts[:4], "caption": f"{body}\n#fortnite #tiendapirata #fortniteespañol #EpicPartner", "claims": claims}
     yt = ("Tienda Pirata: ¡HOY es el último día! 🏴‍☠️ #Shorts" if left == 0 else "Tienda Pirata: ¡queda 1 día! 🏴‍☠️ #Shorts" if left == 1
           else f"Tienda Pirata de Fortnite: ¡quedan {left} días! 🏴‍☠️ #Shorts")
     write(folder, "cuenta", cfg, ph, posts(body, "#fortnite #tiendapirata #fortniteespañol", "#Fortnite #TiendaPirata #Shorts", yt,

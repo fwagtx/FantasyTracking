@@ -103,8 +103,8 @@ def main(folder, ids):
         rounds.append({"id": d["id"], "name": d["name"].strip(), "rarity": d["rarity"]["value"], "chapter": int(ch), "season": int(se), "intro": intro.get("text", "")})
     json.dump({"via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)", "files": files}, open(os.path.join(folder, "sources", "manifest.json"), "w"), indent=1, ensure_ascii=False)
     slug = os.path.basename(folder.rstrip("/"))
-    caption = ("#EpicPartner Adivina la temporada 👀 Solo los verdaderos OG aciertan las 3\n¿Cuántas acertaste? 👇\n"
-               "Usa el código BAD en la tienda de objetos 💛\n#fortnite #fortniteog #adivinalatemporada")
+    caption = ("Adivina la temporada 👀 Solo los verdaderos OG aciertan las 3\n¿Cuántas acertaste? 👇\n"
+               "Usa el código BAD en la tienda de objetos 💛\n#fortnite #fortniteog #adivinalatemporada #EpicPartner")
     cfg = {"title": ["Adivina la temporada", f"{len(rounds)} skins · sin trampa"],
            "rounds": [{**{k: r[k] for k in ("id", "name", "rarity", "chapter", "season")}, "img": f"../../tiendabad/video/auto/{slug}/img/{r['id']}.png"} for r in rounds],
            "caption": caption,
@@ -126,10 +126,10 @@ def main(folder, ids):
             ph["say"] = s
     json.dump({"phrases": phrases}, open(os.path.join(folder, "vo.json"), "w"), indent=1, ensure_ascii=False)
     body = "Adivina la temporada 👀 Solo los verdaderos OG aciertan las 3\n¿Cuántas acertaste? 👇\nUsa el código BAD en la tienda de objetos 💛"
-    json.dump({"tiktok": f"#EpicPartner {body}\n#fortnite #fortniteog #adivinalatemporada", "tiktokTitle": "Adivina la temporada 👀",
-               "instagram": f"#EpicPartner {body}\n#fortnite #fortniteog #adivinalatemporada", "facebook": f"#EpicPartner {body}",
-               "facebookTitle": "Adivina la temporada", "youtube": f"#EpicPartner {body}\n#Fortnite #FortniteOG #Shorts",
-               "youtubeTitle": "Adivina la TEMPORADA de estas skins de Fortnite 👀 #Shorts", "threads": f"#EpicPartner {body}\n#fortnite #fortniteog",
+    json.dump({"tiktok": f"{body}\n#fortnite #fortniteog #adivinalatemporada #EpicPartner", "tiktokTitle": "Adivina la temporada 👀",
+               "instagram": f"{body}\n#fortnite #fortniteog #adivinalatemporada #EpicPartner", "facebook": f"{body}\n#EpicPartner",
+               "facebookTitle": "Adivina la temporada", "youtube": f"{body}\n#Fortnite #FortniteOG #Shorts #EpicPartner",
+               "youtubeTitle": "Adivina la TEMPORADA de estas skins de Fortnite 👀 #Shorts", "threads": f"{body}\n#fortnite #fortniteog #EpicPartner",
                "tags": ["fortnite", "fortnite og", "adivina la temporada", "quiz fortnite", "skins fortnite", "fortnite español"], "cover_t": 0.6},
               open(os.path.join(folder, "post.json"), "w"), indent=1, ensure_ascii=False)
     print(json.dumps({"ids": [r["id"] for r in rounds], "rounds": [(r["name"], r["chapter"], r["season"]) for r in rounds]}, ensure_ascii=False))

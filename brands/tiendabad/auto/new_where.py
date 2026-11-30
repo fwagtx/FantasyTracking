@@ -69,17 +69,17 @@ def main(folder, name):
     (x0, y0, z0), (x2, y2, z2), (xe, ye, ze) = close_shots(x, y, *px(nq), name, near, ".POI." in me[0]["id"], top=90 if split else 0)
     d = direction(x, y, cx, cy)
     wx, wy = min(max(1010, x - 291), x + 436), min(max(1010, y - 145), y + 709)
-    head = f"#EpicPartner ¿No encuentras {name} en Fortnite? 📍 Está {d}, cerca de {near}\n¿Ya lo visitaste? 👇\nUsa el código BAD en la tienda de objetos 💛"
+    head = f"¿No encuentras {name} en Fortnite? 📍 Está {d}, cerca de {near}\n¿Ya lo visitaste? 👇\nUsa el código BAD en la tienda de objetos 💛"
     tag = "".join(ch for ch in name.lower() if ch.isalnum())
     post = {
-        "tiktok": head + f"\n#fortnite #mapafortnite #{tag}",
+        "tiktok": head + f"\n#fortnite #mapafortnite #{tag} #EpicPartner",
         "tiktokTitle": f"¿Dónde está {name}? 📍",
-        "instagram": head + f"\n#fortnite #mapafortnite #{tag}",
-        "facebook": head,
+        "instagram": head + f"\n#fortnite #mapafortnite #{tag} #EpicPartner",
+        "facebook": head + "\n#EpicPartner",
         "facebookTitle": f"¿Dónde está {name} en Fortnite?",
-        "youtube": head + "\n#Fortnite #MapaFortnite #Shorts",
+        "youtube": head + "\n#Fortnite #MapaFortnite #Shorts #EpicPartner",
         "youtubeTitle": f"¿Dónde está {name} en Fortnite? 📍 Ubicación exacta #Shorts",
-        "threads": head + "\n#fortnite #mapafortnite",
+        "threads": head + "\n#fortnite #mapafortnite #EpicPartner",
         "tags": ["fortnite", f"{name.lower()} fortnite", f"donde esta {name.lower()}", "mapa fortnite", "fortnite español"],
         "cover_t": 1.0,
     }

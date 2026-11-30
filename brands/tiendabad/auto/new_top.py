@@ -148,14 +148,14 @@ def main(folder, mode):
         body = (f"Las 5 skins más OG de la tienda de hoy 🧓 La #1 llegó a la tienda en {MES[int(one['first'][5:7]) - 1]} de {one['first'][:4]} 😳\n"
                 "¿Cuál es tu favorita? 👇\nUsa el código BAD en la tienda de objetos 💛")
         tags, yt, ytitle, ttitle = "#fortnite #fortniteog #tiendafortnite", "#Fortnite #FortniteOG #Shorts", "Las skins MÁS OG de la tienda de Fortnite de hoy 🧓 #Shorts", "Las skins más OG de hoy 🧓"
-    cfg = {"hook": hook, "items": items, "tease": tease, "recap": recap, "caption": f"#EpicPartner {body}\n{tags}", "claims": claims}
+    cfg = {"hook": hook, "items": items, "tease": tease, "recap": recap, "caption": f"{body}\n{tags} #EpicPartner", "claims": claims}
     open(os.path.join(folder, "scene.js"), "w").write(f"/* LA TIENDITA BAD · Top 5 ({mode}) from the {day} item shop. Facts: sources/. */\n"
                                                       "window.SCENE = TPL.top(" + json.dumps(cfg, indent=1, ensure_ascii=False) + ");\n")
     json.dump({"phrases": ph}, open(os.path.join(folder, "vo.json"), "w"), indent=1, ensure_ascii=False)
     yt_tags = ["fortnite", "tienda fortnite", "tienda de objetos fortnite", "skins fortnite", "fortnite español"]
-    json.dump({"tiktok": f"#EpicPartner {body}\n{tags}", "tiktokTitle": ttitle, "instagram": f"#EpicPartner {body}\n{tags}", "facebook": f"#EpicPartner {body}",
-               "facebookTitle": ttitle.rstrip(" ⏳🧓"), "youtube": f"#EpicPartner {body}\n{yt}",
-               "youtubeTitle": ytitle, "threads": f"#EpicPartner {body}\n" + " ".join(tags.split()[:2]), "tags": yt_tags, "cover_t": 1.4},
+    json.dump({"tiktok": f"{body}\n{tags} #EpicPartner", "tiktokTitle": ttitle, "instagram": f"{body}\n{tags} #EpicPartner", "facebook": f"{body}\n#EpicPartner",
+               "facebookTitle": ttitle.rstrip(" ⏳🧓"), "youtube": f"{body}\n{yt} #EpicPartner",
+               "youtubeTitle": ytitle, "threads": f"{body}\n" + " ".join(tags.split()[:2]) + " #EpicPartner", "tags": yt_tags, "cover_t": 1.4},
               open(os.path.join(folder, "post.json"), "w"), indent=1, ensure_ascii=False)
     print(json.dumps({"day": day, "mode": mode, "top": [(5 - k, r["name"], r["gap"] if mode == "regresos" else r["first"]) for k, r in enumerate(pick)],
                       "ids": [r["id"] for r in pick]}, ensure_ascii=False))

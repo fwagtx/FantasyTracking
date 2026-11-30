@@ -75,7 +75,7 @@ def num(n):
 
 
 def captions(p):
-    """Hook first, one question to pull comments, the code ask, and #EpicPartner as the only disclosure."""
+    """Hook first, one question to pull comments, the code ask, and #EpicPartner last (owner, 2026-11-30) as the only disclosure."""
     d = datetime.date.fromisoformat(p["date"])
     long_day, short_day = f"{d.day} de {MES[d.month - 1]}", f"{d.day} {MES[d.month - 1][:3]}"
     deal, fin, reg = p["deal"]["name"], p["deal"]["final"], p["deal"]["regular"]
@@ -88,19 +88,19 @@ def captions(p):
     body = f"{deal}: {price} 👀\n{og_line}{last}"
     ask = "¿Cuál te vas a llevar? 👇"
     code = "Usa el código BAD en la tienda de objetos 💛"
-    head = f"#EpicPartner Esta es la tienda de objetos de hoy, {long_day} 🛒"
+    head = f"Esta es la tienda de objetos de hoy, {long_day} 🛒"
     yt_title = f"Tienda de Fortnite HOY ({long_day}) 👀 {deal} por {num(fin)} pavos #Shorts"
     if len(yt_title) > 100:
         yt_title = f"Tienda de Fortnite HOY ({long_day}) 👀 #Shorts"
     return {
-        "tiktok": f"{head}\n{body}\n{ask}\n{code}\n#fortnite #tiendafortnite #fortniteespañol",
+        "tiktok": f"{head}\n{body}\n{ask}\n{code}\n#fortnite #tiendafortnite #fortniteespañol #EpicPartner",
         "tiktokTitle": f"Tienda de hoy · {short_day}",
-        "instagram": f"{head}\n{body}\n{ask}\n{code}\n#fortnite #tiendafortnite #fortniteespañol",
-        "facebook": f"{head}\n{body}\n{ask}\n{code}",
+        "instagram": f"{head}\n{body}\n{ask}\n{code}\n#fortnite #tiendafortnite #fortniteespañol #EpicPartner",
+        "facebook": f"{head}\n{body}\n{ask}\n{code}\n#EpicPartner",
         "facebookTitle": f"Tienda de hoy · {short_day}",
-        "youtube": f"{head}\n{body}\n{ask}\n{code}\n#Fortnite #TiendaFortnite #Shorts",
+        "youtube": f"{head}\n{body}\n{ask}\n{code}\n#Fortnite #TiendaFortnite #Shorts #EpicPartner",
         "youtubeTitle": yt_title,
-        "threads": f"{head}\n{body}\n{ask}\n{code}\n#fortnite #tiendafortnite",
+        "threads": f"{head}\n{body}\n{ask}\n{code}\n#fortnite #tiendafortnite #EpicPartner",
         "tags": ["fortnite", "tienda fortnite", "tienda de objetos fortnite", "tienda fortnite hoy", "fortnite español", f"tienda fortnite {long_day}"],
     }
 

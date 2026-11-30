@@ -104,8 +104,8 @@ def ship():
         raise SystemExit("STOP: review.json is missing or not PASS.")
     c = json.load(open(os.path.join(d, "post.json")))
     desc = c["youtube"].replace("{chapters}", chapters(d))
-    if not desc.startswith("#EpicPartner") or not re.search(r"c[oó]digo BAD", desc) or BANNED.search(desc) or not c.get("youtubeTitle") or len(c["youtubeTitle"]) > 100:
-        raise SystemExit("STOP: post.json: description must start with #EpicPartner and say código BAD; title 1-100 characters; no banned wording.")
+    if not desc.rstrip().endswith("#EpicPartner") or desc.count("#EpicPartner") != 1 or not re.search(r"c[oó]digo BAD", desc) or BANNED.search(desc) or not c.get("youtubeTitle") or len(c["youtubeTitle"]) > 100:
+        raise SystemExit("STOP: post.json: description must end with #EpicPartner (once) and say código BAD; title 1-100 characters; no banned wording.")
     mp4 = os.path.join(d, f"latienditabad-{slug}.mp4")
     run([sys.executable, QA, SCENE, mp4, os.path.join(d, "sources"), os.path.join(d, "qa"),
          "--review", rv, "--data", os.path.join(d, "data.js"), "--landscape", "--autopilot"], BRAND)

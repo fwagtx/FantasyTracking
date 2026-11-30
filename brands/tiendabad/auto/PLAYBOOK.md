@@ -10,7 +10,8 @@ A skipped slot costs nothing; a wrong post costs the channel.
 
 1. **Metricool brand `7065085` (LA TIENDITA BAD) only.** Never read, write or mention any other brand.
    Don't call getBrandSettings. Times are America/Mexico_City (CDMX).
-2. **Disclosure:** every caption starts with `#EpicPartner`, and `#EpicPartner` is on screen in every frame. The code
+2. **Disclosure:** every caption ends with `#EpicPartner` (owner, 2026-11-30: "remove the #EpicPartner from being first in every
+   caption please make it last"), and `#EpicPartner` is on screen in every frame. The code
    ask is exactly "Usa el código BAD en la tienda de objetos". Never call the code a discount (descuento) or free,
    never promise rewards or giveaways, never imply Epic sponsors or endorses the channel.
 3. **Facts only from saved sources:** `brands/tiendabad/sources/` (fetch_sources.py: official map, places and in-game
@@ -90,7 +91,8 @@ Nov 17-19, then the 1:00 PM short and the shop video only (rule 10).
 
 3. D = `date -u +%F`. **Already posted?** getScheduledPosts (brandId 7065085, timezone America/Mexico_City, D-1 12:00
    to D 23:59): if every network the shop goes to (rule 10: no TikTok on a video posted Nov 17-19 CDMX) already has a
-   post whose text starts `#EpicPartner Esta es la tienda de objetos de hoy, <día> de <mes>` for D, stop and log "shop
+   post whose text starts `Esta es la tienda de objetos de hoy, <día> de <mes>` for D (posts made before Nov 30 start
+   `#EpicPartner Esta es…`), stop and log "shop
    already posted". Otherwise `python3 brands/tiendabad/auto/shop_daily.py build D`
    (it waits up to 25 min for the shop to turn over).
 4. Open `brands/tiendabad/shop/D/qa/review-sheet.png` and look hard: frame 1 shows the date and three items at once,
