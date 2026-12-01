@@ -891,6 +891,27 @@
     "Character_SwornSnout"
    ],
    "note": "Every map place has had its '¿Dónde está?', so this 8:30 PM slot got the other evergreen format again; whether to repeat places instead is still a question for the owner."
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "15:45",
+   "format": "Tienda Pirata diaria (sevan)",
+   "topic": "Se va hoy (2026-12-01): Lote Daft Punk, 3200 pavos (normalmente 7700)",
+   "folder": "video/auto/2026-12-01-pirata-sevan"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "17:15",
+   "format": "Tienda Pirata diaria (caros)",
+   "topic": "Lo nuevo más caro de hoy (2026-12-01): Lote Ironmouse 3400, LOTE ALI-A 2400, Lote Gelatino 2000, Lote Ninja 2000, Valquiria 2000",
+   "folder": "video/auto/2026-12-01-pirata-caros"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "19:30",
+   "format": "Tienda Pirata diaria (cuenta)",
+   "topic": "Quedan 4 días · dato: premio supremo",
+   "folder": "video/auto/2026-12-01-pirata-cuenta"
   }
  ]
 }

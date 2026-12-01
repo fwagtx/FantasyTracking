@@ -31,7 +31,9 @@ TREASURE_HOURS = [datetime.date(2026, 11, 14), datetime.date(2026, 11, 21), date
 TH_ROW = {datetime.date(2026, 11, 14): "November 14", datetime.date(2026, 11, 21): "November 21", datetime.date(2026, 11, 28): "November 28", datetime.date(2026, 12, 5): "December 5"}
 TYPES = {"outfit": ("skin", "skins"), "backpack": ("mochila", "mochilas"), "pickaxe": ("pico", "picos"), "glider": ("planeador", "planeadores"),
          "emote": ("gesto", "gestos"), "wrap": ("envoltorio", "envoltorios"), "shoe": ("calzado", "calzados"), "sidekick": ("compañero", "compañeros"),
-         "contrail": ("estela", "estelas"), "loadingscreen": ("pantalla de carga", "pantallas de carga"), "spray": ("grafiti", "grafitis"), "emoji": ("emoticono", "emoticonos")}
+         "contrail": ("estela", "estelas"), "loadingscreen": ("pantalla de carga", "pantallas de carga"), "spray": ("grafiti", "grafitis"), "emoji": ("emoticono", "emoticonos"),
+         # 2026-12-01: Festival instruments and Jam Tracks are listed outside brItems (Epic's es-419 shop: "Pistas de improvisación")
+         "instrument": ("instrumento", "instrumentos"), "track": ("pista de improvisación", "pistas de improvisación")}
 CODE = ("Usa el código BAD en la tienda de objetos.", "Usa el código bad, en la tienda de objetos.")
 THANKS = "¡Gracias por ver! Síguenos para más contenido diario."
 FREE = {"text": "Con la Tienda Pirata, todo lo que cuesta pavos es gratis por 14 días", "source": "vgc-odds-confirmed.json",
@@ -215,7 +217,13 @@ def sevan(folder, src_dir):
     counts = {}
     for i in items:
         counts[i["type"]["value"]] = counts.get(i["type"]["value"], 0) + 1
-    una = ("skin", "mochila", "estela", "pantalla de carga")
+    # 2026-12-01: Lote Daft Punk also had a bass, a guitar and the Jam Track "Get Lucky", which the line left out
+    extra = [i["name"] for i in e.get("instruments") or []] + [t["title"] for t in e.get("tracks") or []]
+    if e.get("instruments"):
+        counts["instrument"] = len(e["instruments"])
+    if e.get("tracks"):
+        counts["track"] = len(e["tracks"])
+    una = ("skin", "mochila", "estela", "pantalla de carga", "pista de improvisación")
     parts = [(f"{n} {TYPES[t][1]}" if n > 1 else ("una " if TYPES[t][0] in una else "un ") + TYPES[t][0])
              for t, n in sorted(counts.items(), key=lambda kv: order.get(kv[0], 9)) if t in TYPES]
     contents = (", ".join(parts[:-1]) + " y " + parts[-1]) if len(parts) > 1 else (parts[0] if parts else "")
@@ -237,14 +245,16 @@ def sevan(folder, src_dir):
     if sp != name:
         ph[1]["say"] = ph[1]["text"].replace(name, sp)
     body = f"Se va HOY de la tienda ⏰ {name}: {f} pavos" + (f" (normalmente {r})" if r > f else "") + "… y con la Tienda Pirata, 0 pavos 🏴‍☠️" + (" (ojo: solo puedes reclamar 1 compañero)" if sidekick else "") + "\n¿Te lo llevarías? 👇\nUsa el código BAD en la tienda de objetos 💛"
-    cfg = {"title": ["¡Se va HOY! ⏰", "¿y la Tienda Pirata? 🏴‍☠️"], "cards": cards, "name": name, "contents": contents[0].upper() + contents[1:],
+    cfg = {"title": ["¡Se va HOY! ⏰", "¿y la Tienda Pirata? 🏴‍☠️"], "cards": cards, "name": name,
+           # 2026-12-01: a count stays with its noun on screen (the Daft Punk line wrapped as "2 picos, 2" / "gestos")
+           "contents": re.sub(r"\b(\d+|una?) ", "\\1\u00a0", contents[0].upper() + contents[1:], flags=re.I),
            "price": {"final": f, "regular": r}, "when": "se va hoy · 6 PM (CDMX)", "tone": "last", "ask": ["¿Te lo", "llevarías?"],
            "caption": f"{body}\n#fortnite #tiendapirata #tiendafortnite #EpicPartner",
            "claims": [{"text": f"{name}: {f} pavos (normalmente {r}) en la tienda de hoy ({day})", "source": "shop-entry.json",
                        "match": [*names_of(e), f'"finalPrice": {f}', f'"regularPrice": {r}', f'"date": "{shop["date"]}"']},
                       {"text": f"Se va hoy a las 6 PM (CDMX): outDate {e['outDate']}", "source": "shop-entry.json", "match": [f'"outDate": "{e["outDate"]}"'],
                        "visual": "23:59 UTC is 5:59 PM in Mexico City (UTC-6): it leaves at the 6 PM reset"},
-                      {"text": f"Trae {contents}", "source": "shop-entry.json", "match": [i["name"] for i in items]}, FREE]
+                      {"text": f"Trae {contents}", "source": "shop-entry.json", "match": [i["name"] for i in items] + extra}, FREE]
                      + ([{"text": "Solo puedes reclamar un compañero (sidekick)", "source": "vgc-guide.json", "match": ["you can only claim one free sidekick"]}] if sidekick else [])}
     write(folder, "sevan", cfg, ph, posts(body, "#fortnite #tiendapirata #tiendafortnite", "#Fortnite #TiendaPirata #Shorts",
                                           f"Se va HOY de la tienda de Fortnite ⏰ {name} #Shorts"[:100], "Se va HOY ⏰", f"Se va hoy: {name}"[:90],

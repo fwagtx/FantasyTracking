@@ -1,0 +1,825 @@
+{
+ "date": "2026-12-01T00:00:00Z",
+ "entries": [
+  {
+   "regularPrice": 7700,
+   "finalPrice": 3200,
+   "devName": "[VIRTUAL]1 x GM08, 1 x TB3, 1 x Get Lucky, 1 x Around the World, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x TBD (SID_Placeholder_665), 1 x Gold Battery, 1 x Silver Battery, 1 x Daft Punk, 1 x Daft Punk Future for -1 MtxCurrency",
+   "offerId": "v2:/ae5ce48da5125eb7bf80cd7f47a28770a1c3982f6379ebfee39cec09e99f8bc6",
+   "inDate": "2026-11-28T00:00:00Z",
+   "outDate": "2026-12-01T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Daft Punk",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_0.png"
+   },
+   "banner": {
+    "value": "4500 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "offerTag": {
+    "id": "itemmusic",
+    "text": "¡Los objetos reaccionan a la música!"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -2,
+   "layoutId": "DP1.99",
+   "layout": {
+    "id": "DP1",
+    "name": "Daft Punk",
+    "category": "Íconos",
+    "index": 20,
+    "rank": 174,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "171e46ff",
+    "color2": "448d8fff",
+    "color3": "426887ff",
+    "textBackgroundColor": "448d8fff"
+   },
+   "tileBackgroundMaterial": "ShopTile_GlowLine",
+   "tileSize": "Size_1_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_StrideMice_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S37/DAv2_Bundle_Featured_StrideMice",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_StrideMice",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__deef762216711187_c56000e1ef519d20.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__deef762216711187_1ea33050df53a4a0.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__deef762216711187_326d1c0582dd687d.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_2.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__deef762216711187_1c29af605a67eb6b.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_3.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__deef762216711187_478a1b1fd7fe5111.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_4.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_StrideMiceDeep",
+     "name": "GM08",
+     "description": "Un poquito humano.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicedeep/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicedeep/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicedeep/wide.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "GM08",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Dorado",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/parts/stage2.png"
+        },
+        {
+         "tag": "Stage3",
+         "name": "Afortunado",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/parts/stage3.png"
+        }
+       ]
+      },
+      {
+       "channel": "Emissive",
+       "type": "reactivo",
+       "options": [
+        {
+         "tag": "Emissive1",
+         "name": "sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/emissive/emissive1.png"
+        },
+        {
+         "tag": "Emissive2",
+         "name": "no",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicedeep/variants/emissive/emissive2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "8_u0Q4F-EmM",
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Character_StrideMiceGiant",
+     "name": "TB3",
+     "description": "Construye un universo.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicegiant/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicegiant/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_stridemicegiant/wide.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "TB3",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Plateado",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/parts/stage2.png"
+        },
+        {
+         "tag": "Stage3",
+         "name": "Afortunado",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/parts/stage3.png"
+        }
+       ]
+      },
+      {
+       "channel": "Particle",
+       "type": "reactivo",
+       "options": [
+        {
+         "tag": "Particle1",
+         "name": "sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/particle/particle1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "no",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_stridemicegiant/variants/particle/stage2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "ze-q5Ir56SQ",
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "EID_StrideMiceDeep",
+     "name": "Get Lucky",
+     "description": "¿Te sientes con suerte?",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_stridemicedeep/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_stridemicedeep/icon.png"
+     },
+     "showcaseVideo": "vRxBd6HxkFE",
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "EID_StrideMiceGiant",
+     "name": "Around the World",
+     "description": "Gira sin parar.",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_stridemicegiant/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_stridemicegiant/icon.png"
+     },
+     "showcaseVideo": "5Lmvsu9kW1k",
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Backpack_StrideMice_Bass",
+     "name": "Base de cinco cuerdas",
+     "description": "Viaja a través de la música.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_bass/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_bass/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_bass/featured.png"
+     },
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Backpack_StrideMice_Guitar",
+     "name": "Daft Punk doble mástil",
+     "description": "Toca toda la noche.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_guitar/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_guitar/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_guitar/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Particle",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Particle1",
+         "name": "Predeterminado",
+         "image": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_guitar/variants/particle/particle1.png"
+        },
+        {
+         "tag": "Particle2",
+         "name": "Sin efectos especiales de inactividad",
+         "image": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemice_guitar/variants/particle/particle2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Pickaxe_StrideMice_Bass",
+     "name": "Base de cinco cuerdas",
+     "description": "Viaja a través de la música.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_bass/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_bass/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_bass/featured.png"
+     },
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Pickaxe_StrideMice_Guitar",
+     "name": "Daft Punk doble mástil",
+     "description": "Toca toda la noche.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_guitar/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_guitar/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_guitar/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Particle",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Particle1",
+         "name": "Predeterminado",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_guitar/variants/particle/particle1.png"
+        },
+        {
+         "tag": "Particle2",
+         "name": "Sin efectos especiales de inactividad",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_stridemice_guitar/variants/particle/particle2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Backpack_StrideMiceDeep",
+     "name": "Batería dorada",
+     "description": "Descubre algo audaz.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemicedeep/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemicedeep/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemicedeep/featured.png"
+     },
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Backpack_StrideMiceGiant",
+     "name": "Batería plateada",
+     "description": "Descubre algo nuevo.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemicegiant/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemicegiant/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_stridemicegiant/featured.png"
+     },
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Wrap_StrideMiceDeep",
+     "name": "Daft Punk",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_stridemicedeep/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_stridemicedeep/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_stridemicedeep/featured.png"
+     },
+     "added": "2025-09-25T13:37:50Z"
+    },
+    {
+     "id": "Wrap_StrideMiceGiant",
+     "name": "Futuro Daft Punk",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Daft Punk",
+      "text": "Pieza del conjunto Daft Punk.",
+      "backendValue": "BleakFeather"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "5",
+      "text": "Introducido en Capítulo 6, Temporada 5.",
+      "backendValue": 37
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_stridemicegiant/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_stridemicegiant/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_stridemicegiant/featured.png"
+     },
+     "added": "2025-09-25T13:37:50Z"
+    }
+   ],
+   "tracks": [
+    {
+     "id": "sid_placeholder_665",
+     "devName": "getlucky",
+     "title": "Get Lucky",
+     "artist": "Daft Punk ft. Pharrell Williams and Nile Rodgers",
+     "releaseYear": 2013,
+     "bpm": 116,
+     "duration": 386,
+     "difficulty": {
+      "vocals": 3,
+      "guitar": 4,
+      "bass": 4,
+      "plasticBass": 4,
+      "drums": 3,
+      "plasticDrums": 4
+     },
+     "albumArt": "https://cdn.fortnite-api.com/tracks/b20aba41b71ef0ec.jpg",
+     "added": "2025-09-23T15:31:15Z"
+    }
+   ],
+   "instruments": [
+    {
+     "id": "Sparks_StrideMice_Bass",
+     "name": "Base de cinco cuerdas",
+     "description": "Viaja a través de la música.",
+     "type": {
+      "value": "bass",
+      "displayValue": "Bajo",
+      "backendValue": "SparksBass"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_stridemice_bass/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_stridemice_bass/large.png"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "added": "2025-09-25T13:37:10Z"
+    },
+    {
+     "id": "Sparks_StrideMice_Guitar",
+     "name": "Daft Punk doble mástil",
+     "description": "Toca toda la noche.",
+     "type": {
+      "value": "guitar",
+      "displayValue": "Guitarra",
+      "backendValue": "SparksGuitar"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_stridemice_guitar/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_stridemice_guitar/large.png"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "added": "2025-09-25T13:37:10Z"
+    }
+   ]
+  }
+ ]
+}

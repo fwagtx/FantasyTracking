@@ -1,0 +1,117 @@
+{
+ "duration": 37.1,
+ "caption": "Lo nuevo más caro de la tienda de hoy 💸 El #1: Lote Ironmouse, 3400 pavos… y con la Tienda Pirata te lo llevarías sin gastar ni un pavo 🏴‍☠️\n¿Cuál te llevarías? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #tiendapirata #tiendafortnite #EpicPartner",
+ "claims": [
+  {
+   "text": "Valquiria: 2000 pavos en la tienda de hoy (2026-12-01), nuevo hoy",
+   "source": "shop-entries.json",
+   "match": [
+    "Valquiria",
+    "\"finalPrice\": 2000",
+    "\"date\": \"2026-12-01T00:00:00Z\"",
+    "\"inDate\": \"2026-12-01T00:00:00Z\""
+   ]
+  },
+  {
+   "text": "Lote Ninja: 2000 pavos en la tienda de hoy (2026-12-01), nuevo hoy",
+   "source": "shop-entries.json",
+   "match": [
+    "Lote Ninja",
+    "\"finalPrice\": 2000",
+    "\"date\": \"2026-12-01T00:00:00Z\"",
+    "\"inDate\": \"2026-12-01T00:00:00Z\""
+   ]
+  },
+  {
+   "text": "Lote Gelatino: 2000 pavos en la tienda de hoy (2026-12-01), nuevo hoy",
+   "source": "shop-entries.json",
+   "match": [
+    "Lote Gelatino",
+    "\"finalPrice\": 2000",
+    "\"date\": \"2026-12-01T00:00:00Z\"",
+    "\"inDate\": \"2026-12-01T00:00:00Z\""
+   ]
+  },
+  {
+   "text": "LOTE ALI-A: 2400 pavos en la tienda de hoy (2026-12-01), nuevo hoy",
+   "source": "shop-entries.json",
+   "match": [
+    "LOTE ALI-A",
+    "\"finalPrice\": 2400",
+    "\"date\": \"2026-12-01T00:00:00Z\"",
+    "\"inDate\": \"2026-12-01T00:00:00Z\""
+   ]
+  },
+  {
+   "text": "Lote Ironmouse: precio normal 7600 pavos",
+   "source": "shop-entries.json",
+   "match": [
+    "Lote Ironmouse",
+    "\"regularPrice\": 7600"
+   ]
+  },
+  {
+   "text": "Lote Ironmouse: 3400 pavos en la tienda de hoy (2026-12-01), nuevo hoy",
+   "source": "shop-entries.json",
+   "match": [
+    "Lote Ironmouse",
+    "\"finalPrice\": 3400",
+    "\"date\": \"2026-12-01T00:00:00Z\"",
+    "\"inDate\": \"2026-12-01T00:00:00Z\""
+   ]
+  },
+  {
+   "text": "Con la Tienda Pirata, todo lo que cuesta pavos es gratis por 14 días",
+   "source": "vgc-odds-confirmed.json",
+   "match": [
+    "every single item in the Fortnite Shop which costs V-Bucks",
+    "becomes entirely free to that player for the next 14 days"
+   ]
+  }
+ ],
+ "text": [
+  "LO NUEVO DE HOY:",
+  "LO MÁS CARO 💸",
+  "¿CUÁNTO CUESTA? 👀",
+  "¿Y CON LA TIENDA PIRATA? 🏴‍☠️",
+  "#5",
+  "VALQUIRIA",
+  "CUESTA",
+  "???? PAVOS",
+  "600 PAVOS",
+  "1400 PAVOS",
+  "2000 PAVOS",
+  "#4",
+  "LOTE NINJA",
+  "#3",
+  "LOTE GELATINO",
+  "#2",
+  "LOTE ALI-A",
+  "700 PAVOS",
+  "1600 PAVOS",
+  "2400 PAVOS",
+  "#1",
+  "LOTE IRONMOUSE",
+  "PRECIO NORMAL: 7600",
+  "1000 PAVOS",
+  "2300 PAVOS",
+  "3400 PAVOS",
+  "CON LA TIENDA PIRATA: 0 PAVOS 🏴‍☠️",
+  "Y EL #1 ES… 🥁",
+  "LO NUEVO MÁS CARO 💸",
+  "¿CUÁL TE LLEVARÍAS? 👇",
+  "#2 · 2400",
+  "#1 · 3400",
+  "#3 · 2000",
+  "#4 · 2000",
+  "#5 · 2000",
+  "USA EL CÓDIGO BAD EN LA TIENDA DE OBJETOS 🛒",
+  "APOYA A UN CREADOR",
+  "#EPICPARTNER",
+  "ACEPTAR",
+  "✓ APOYANDO A: BAD",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "LA TIENDITA BAD",
+  "USA EL CÓDIGO: BAD"
+ ]
+}

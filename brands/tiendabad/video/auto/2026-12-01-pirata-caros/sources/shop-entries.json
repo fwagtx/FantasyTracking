@@ -1,0 +1,1792 @@
+{
+ "date": "2026-12-01T00:00:00Z",
+ "entries": [
+  {
+   "regularPrice": 7600,
+   "finalPrice": 3400,
+   "devName": "[VIRTUAL]1 x Decora Ironmouse, 1 x Ironmouse Worm, 1 x Ironmouse, 1 x Ironmouse's Blade of Love, 1 x Bubi, 1 x Cry For Me, 1 x Hell Again, 1 x Mouse Mode, 1 x Ironmouse's Bubi Mic, 1 x Ironmouse's Bubi Mic, 1 x Ironmouse's Bubi Mic, 1 x TBD (SID_Placeholder_852), 1 x TBD (SID_Placeholder_854), 1 x TBD (SID_Placeholder_858), 1 x Headstones and an Ironmouse for -1 MtxCurrency",
+   "offerId": "v2:/4b81058798e46288ef59b783edaa49eace7aa1f288587ca83f1900436961ae50",
+   "inDate": "2026-12-01T00:00:00Z",
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Ironmouse",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ba6adb5a83d8467e/renderimage_0.png"
+   },
+   "banner": {
+    "value": "4200 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -2,
+   "layoutId": "IronMouse2.99",
+   "layout": {
+    "id": "IronMouse2",
+    "name": "Ironmouse",
+    "index": 9,
+    "rank": 197,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "e04b87ff",
+    "color2": "ff93b5ff",
+    "color3": "7f4077ff",
+    "textBackgroundColor": "e04b87ff"
+   },
+   "tileBackgroundMaterial": "ShopTile_GlowLine",
+   "tileSize": "Size_3_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_FeelUnion_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S42/DAv2_Bundle_Featured_FeelUnion",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_FeelUnion",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__ba6adb5a83d8467e_29c0c4191e61fb71.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ba6adb5a83d8467e/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__ba6adb5a83d8467e_d2e71b6320aa32c2.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ba6adb5a83d8467e/renderimage_1.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_FeelUnionMoo",
+     "name": "Ironmouse decora",
+     "description": "Reina de los demonios de vacaciones. Termina el stream y se pone la pijama.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ironmouse",
+      "text": "Pieza del conjunto Ironmouse.",
+      "backendValue": "FastSaturn"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_feelunionmoo/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_feelunionmoo/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_feelunionmoo/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Particle",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Stage3",
+         "name": "Ironmouse decora",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_feelunionmoo/variants/particle/stage3.png"
+        },
+        {
+         "tag": "Stage4",
+         "name": "Decora demoníaca",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_feelunionmoo/variants/particle/stage4.png"
+        }
+       ]
+      },
+      {
+       "channel": "Parts",
+       "type": "Cola",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_feelunionmoo/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_feelunionmoo/variants/parts/stage2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "rBw3Gogkr6c",
+     "added": "2026-09-17T16:17:14Z"
+    },
+    {
+     "id": "Backpack_FeelUnionMoo",
+     "name": "Ironmouse lombriz",
+     "description": "¿Seguirías viendo mi stream si fuera una lombriz?",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ironmouse",
+      "text": "Pieza del conjunto Ironmouse.",
+      "backendValue": "FastSaturn"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_feelunionmoo/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_feelunionmoo/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_feelunionmoo/featured.png"
+     },
+     "added": "2026-09-17T16:17:14Z"
+    },
+    {
+     "id": "Character_FeelUnionSki",
+     "name": "Ironmouse",
+     "description": "Cantante. VTuber. Reina de los demonios.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ironmouse",
+      "text": "Pieza del conjunto Ironmouse.",
+      "backendValue": "FastSaturn"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_feelunionski/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_feelunionski/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_feelunionski/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "Cola",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_feelunionski/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_feelunionski/variants/parts/stage2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "yskxRwAU-BA",
+     "added": "2026-09-17T16:17:14Z"
+    },
+    {
+     "id": "Pickaxe_FeelUnionSki",
+     "name": "Espada del amor de Ironmouse",
+     "description": "¡Tan demoníaca como adorable!",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ironmouse",
+      "text": "Pieza del conjunto Ironmouse.",
+      "backendValue": "FastSaturn"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_feelunionski/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_feelunionski/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_feelunionski/featured.png"
+     },
+     "added": "2026-09-17T16:17:14Z"
+    },
+    {
+     "id": "Backpack_FeelUnionSki",
+     "name": "Bubi",
+     "description": "Príncipe del sufrimiento y el tormento.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ironmouse",
+      "text": "Pieza del conjunto Ironmouse.",
+      "backendValue": "FastSaturn"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_feelunionski/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_feelunionski/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_feelunionski/featured.png"
+     },
+     "added": "2026-09-17T16:17:14Z"
+    },
+    {
+     "id": "EID_FeelUnionSki",
+     "name": "Cry For Me",
+     "description": "A ver esas lágrimas.",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ironmouse",
+      "text": "Pieza del conjunto Ironmouse.",
+      "backendValue": "FastSaturn"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_feelunionski/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_feelunionski/icon.png"
+     },
+     "showcaseVideo": "oD23g4YOT9M",
+     "added": "2026-09-17T16:17:14Z"
+    },
+    {
+     "id": "EID_FeelUnionMoo",
+     "name": "Hell Again",
+     "description": "¡Bailen, criaturas!",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ironmouse",
+      "text": "Pieza del conjunto Ironmouse.",
+      "backendValue": "FastSaturn"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_feelunionmoo/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_feelunionmoo/icon.png"
+     },
+     "showcaseVideo": "TBfKvCpHSHw",
+     "added": "2026-09-17T16:17:14Z"
+    },
+    {
+     "id": "Wrap_FeelUnion",
+     "name": "Modo Mouse",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ironmouse",
+      "text": "Pieza del conjunto Ironmouse.",
+      "backendValue": "FastSaturn"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_feelunion/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_feelunion/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_feelunion/featured.png"
+     },
+     "added": "2026-09-17T16:17:14Z"
+    },
+    {
+     "id": "Pickaxe_FeelUnionMoo_Mic",
+     "name": "Bubífono de Ironmouse",
+     "description": "Directo del... bueno, ya sabes de dónde.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ironmouse",
+      "text": "Pieza del conjunto Ironmouse.",
+      "backendValue": "FastSaturn"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_feelunionmoo_mic/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_feelunionmoo_mic/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_feelunionmoo_mic/featured.png"
+     },
+     "added": "2026-09-17T16:17:14Z"
+    },
+    {
+     "id": "Backpack_FeelUnionMoo_Mic",
+     "name": "Bubífono de Ironmouse",
+     "description": "Directo del... bueno, ya sabes de dónde.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ironmouse",
+      "text": "Pieza del conjunto Ironmouse.",
+      "backendValue": "FastSaturn"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_feelunionmoo_mic/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_feelunionmoo_mic/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_feelunionmoo_mic/featured.png"
+     },
+     "added": "2026-09-17T16:17:14Z"
+    },
+    {
+     "id": "LoadingScreen_FeelUnionKeyArt",
+     "name": "Ironmouse sepulcral",
+     "description": "Es hora de un poco de anarquía.",
+     "type": {
+      "value": "loadingscreen",
+      "displayValue": "Pantalla de carga",
+      "backendValue": "AthenaLoadingScreen"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ironmouse",
+      "text": "Pieza del conjunto Ironmouse.",
+      "backendValue": "FastSaturn"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_feelunionkeyart/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_feelunionkeyart/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_feelunionkeyart/featured.png",
+      "other": {
+       "background": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_feelunionkeyart/background.png"
+      }
+     },
+     "added": "2026-09-17T16:17:14Z"
+    }
+   ],
+   "tracks": [
+    {
+     "id": "sid_placeholder_852",
+     "devName": "meow",
+     "title": "Meow",
+     "artist": "Ironmouse, Sleeping Forest, HalaCG",
+     "releaseYear": 2026,
+     "bpm": 123,
+     "duration": 163,
+     "difficulty": {
+      "vocals": 4,
+      "guitar": 3,
+      "bass": 3,
+      "plasticBass": 4,
+      "drums": 3,
+      "plasticDrums": 3
+     },
+     "albumArt": "https://cdn.fortnite-api.com/tracks/5d7ce0400799a13b.jpg",
+     "added": "2026-09-16T14:45:02Z"
+    },
+    {
+     "id": "sid_placeholder_854",
+     "devName": "hellagain",
+     "title": "Hell Again",
+     "artist": "Ironmouse, Shirobeats, HalaCG",
+     "releaseYear": 2025,
+     "bpm": 135,
+     "duration": 155,
+     "difficulty": {
+      "vocals": 4,
+      "guitar": 3,
+      "bass": 0,
+      "plasticBass": 0,
+      "drums": 1,
+      "plasticDrums": 1
+     },
+     "albumArt": "https://cdn.fortnite-api.com/tracks/a7cfa0bbe7736988.jpg",
+     "added": "2026-09-16T14:47:03Z"
+    },
+    {
+     "id": "sid_placeholder_858",
+     "devName": "cryforme",
+     "title": "Cry For Me (Wa Wa Wa)",
+     "artist": "Ironmouse, Shirobeats, HalaCG ft. Bubi",
+     "releaseYear": 2024,
+     "bpm": 124,
+     "duration": 163,
+     "difficulty": {
+      "vocals": 4,
+      "guitar": 3,
+      "bass": 3,
+      "plasticBass": 3,
+      "drums": 5,
+      "plasticDrums": 4
+     },
+     "albumArt": "https://cdn.fortnite-api.com/tracks/ef26575d917dd606.jpg",
+     "added": "2026-09-16T14:46:03Z"
+    }
+   ],
+   "instruments": [
+    {
+     "id": "Sparks_FeelUnionMoo_Mic",
+     "name": "Bubífono de Ironmouse",
+     "description": "Directo del... bueno, ya sabes de dónde.",
+     "type": {
+      "value": "mic",
+      "displayValue": "Micrófono",
+      "backendValue": "SparksMic"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_feelunionmoo_mic/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_feelunionmoo_mic/large.png"
+     },
+     "added": "2026-09-17T16:17:14Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 3600,
+   "finalPrice": 2400,
+   "devName": "[VIRTUAL]1 x Ali-A, 1 x Ali-Tech Backplate, 1 x Ali-Tech Plasmawings, 1 x Ali-Tech Staff, 1 x Lil' Diplodoculus, 1 x The Blue A for -1 MtxCurrency",
+   "offerId": "v2:/c3bf57c62f3f479824b7e33d3f706801ec6178949949d24dd84f8e03d210d4da",
+   "inDate": "2026-12-01T00:00:00Z",
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "bundle": {
+    "name": "LOTE ALI-A",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fe78ed7ba6ba68f8/renderimage_0.png"
+   },
+   "banner": {
+    "value": "1200 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "offerTag": {
+    "id": "promodesc38",
+    "text": "Despliega las <highlight>ALAS PLASMÁTICAS DE ALI-TECH</> de la <highlight>CORAZA DE ALI-TECH</> cuando tengas ambas equipadas. ¡Elige diferentes colores para las luces y actívalas!"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "Ali-A.99",
+   "layout": {
+    "id": "Ali-A",
+    "name": "Ali-A",
+    "category": "Íconos",
+    "index": 17,
+    "rank": 176,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "0d0071ff",
+    "color3": "000000ff",
+    "textBackgroundColor": "000000ff"
+   },
+   "tileSize": "Size_3_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Alfredo_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/DAv2_Featured_AlfredoBundle",
+   "newDisplayAsset": {
+    "id": "DAv2_Featured_AlfredoBundle",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__fe78ed7ba6ba68f8_82583f7b91b862fa.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fe78ed7ba6ba68f8/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__fe78ed7ba6ba68f8_961238eaf8d5f6b2.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fe78ed7ba6ba68f8/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__fe78ed7ba6ba68f8_acfb7cb300190c8b.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fe78ed7ba6ba68f8/renderimage_2.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "CID_A_415_Athena_Commando_M_Alfredo",
+     "name": "Ali-A",
+     "description": "Líder del ejército Ali-A.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ali-A",
+      "text": "Pieza del conjunto Ali-A.",
+      "backendValue": "KneePorter"
+     },
+     "introduction": {
+      "chapter": "3",
+      "season": "2",
+      "text": "Introducido en Capítulo 3, Temporada 2.",
+      "backendValue": 20
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_415_athena_commando_m_alfredo/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_415_athena_commando_m_alfredo/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_415_athena_commando_m_alfredo/wide.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Ali-A",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Superior",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/variants/parts/stage2.png"
+        },
+        {
+         "tag": "Stage3",
+         "name": "Matroix",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/variants/parts/stage3.png"
+        },
+        {
+         "tag": "Stage4",
+         "name": "Matroix ultrarmadura",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/variants/parts/stage4.png"
+        },
+        {
+         "tag": "Stage5",
+         "name": "Paragón de zafiro (desenmascarado)",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/variants/parts/stage5.png"
+        },
+        {
+         "tag": "Stage6",
+         "name": "Paragón de zafiro",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/variants/parts/stage6.png"
+        },
+        {
+         "tag": "Stage7",
+         "name": "Titán de titanio (desenmascarado)",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/variants/parts/stage7.png"
+        },
+        {
+         "tag": "Stage8",
+         "name": "Titán de titanio",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/variants/parts/stage8.png"
+        }
+       ]
+      },
+      {
+       "channel": "Emissive",
+       "type": "Luces",
+       "options": [
+        {
+         "tag": "Emissive1",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/variants/emissive/emissive1.png"
+        },
+        {
+         "tag": "Emissive2",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_415_athena_commando_m_alfredo/variants/emissive/emissive2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "GDwtgx5QC5Y",
+     "added": "2022-05-17T09:35:19Z"
+    },
+    {
+     "id": "BID_A_012_AlfredoMale",
+     "name": "Coraza de Ali-Tech",
+     "description": "Almacenamiento refrigerado por fusión para el campo de batalla.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ali-A",
+      "text": "Pieza del conjunto Ali-A.",
+      "backendValue": "KneePorter"
+     },
+     "introduction": {
+      "chapter": "3",
+      "season": "2",
+      "text": "Introducido en Capítulo 3, Temporada 2.",
+      "backendValue": 20
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_a_012_alfredomale/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/bid_a_012_alfredomale/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/bid_a_012_alfredomale/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Material",
+       "type": "estilo",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "Coraza de Ali-Tech",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_a_012_alfredomale/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "Alas plasmáticas de Ali-Tech",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_a_012_alfredomale/variants/material/mat2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2022-05-17T09:35:19Z"
+    },
+    {
+     "id": "Glider_ID_367_AlfredoMale",
+     "name": "Alas plasmáticas de Ali-Tech",
+     "description": "Vuela hacia una victoria campal.",
+     "type": {
+      "value": "glider",
+      "displayValue": "Planeador",
+      "backendValue": "AthenaGlider"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ali-A",
+      "text": "Pieza del conjunto Ali-A.",
+      "backendValue": "KneePorter"
+     },
+     "introduction": {
+      "chapter": "3",
+      "season": "2",
+      "text": "Introducido en Capítulo 3, Temporada 2.",
+      "backendValue": 20
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_id_367_alfredomale/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/glider_id_367_alfredomale/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/glider_id_367_alfredomale/featured.png"
+     },
+     "added": "2022-05-17T09:35:19Z"
+    },
+    {
+     "id": "Pickaxe_ID_801_AlfredoMale",
+     "name": "Báculo de Ali-Tech",
+     "description": "Dale un giro.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ali-A",
+      "text": "Pieza del conjunto Ali-A.",
+      "backendValue": "KneePorter"
+     },
+     "introduction": {
+      "chapter": "3",
+      "season": "2",
+      "text": "Introducido en Capítulo 3, Temporada 2.",
+      "backendValue": 20
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_801_alfredomale/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_801_alfredomale/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_801_alfredomale/featured.png"
+     },
+     "showcaseVideo": "-i8CNmWsHws",
+     "added": "2022-05-17T09:35:19Z"
+    },
+    {
+     "id": "EID_Alfredo",
+     "name": "¡Un diplodóculus!",
+     "description": "3, 2, 1, dale...",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ali-A",
+      "text": "Pieza del conjunto Ali-A.",
+      "backendValue": "KneePorter"
+     },
+     "introduction": {
+      "chapter": "3",
+      "season": "2",
+      "text": "Introducido en Capítulo 3, Temporada 2.",
+      "backendValue": 20
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_alfredo/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_alfredo/icon.png"
+     },
+     "showcaseVideo": "8WVY0MwJN_k",
+     "added": "2022-05-17T09:35:19Z"
+    },
+    {
+     "id": "Wrap_476_Alfredo",
+     "name": "La A azul",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ali-A",
+      "text": "Pieza del conjunto Ali-A.",
+      "backendValue": "KneePorter"
+     },
+     "introduction": {
+      "chapter": "3",
+      "season": "2",
+      "text": "Introducido en Capítulo 3, Temporada 2.",
+      "backendValue": 20
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_476_alfredo/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_476_alfredo/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_476_alfredo/featured.png"
+     },
+     "showcaseVideo": "_xnWtTG2jaw",
+     "added": "2022-05-17T09:35:19Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 3700,
+   "finalPrice": 2000,
+   "devName": "[VIRTUAL]1 x Jellie, 1 x Shellie, 1 x Scampi, 1 x Man O' War, 1 x Splatter Spectrum for -1 MtxCurrency",
+   "offerId": "v2:/670f9eb7cb8880cee3e90edde741ee93974666c03f872e5dabc89b2b92175178",
+   "inDate": "2026-12-01T00:00:00Z",
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Gelatino",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f21592b0fbb97bc2/renderimage_0.png"
+   },
+   "banner": {
+    "value": "1700 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "BR120126.98",
+   "layout": {
+    "id": "BR120126",
+    "name": "Energía de protagonista ",
+    "index": 24,
+    "rank": 181,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "290f07ff",
+    "color3": "824100ff",
+    "textBackgroundColor": "824100ff"
+   },
+   "tileSize": "Size_2_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Gummi_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S25/DAv2_Bundle_Featured_Gummi",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_Gummi",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__f21592b0fbb97bc2_772ab52b74590a81.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f21592b0fbb97bc2/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__f21592b0fbb97bc2_cd0a6d1c1037b1be.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f21592b0fbb97bc2/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__f21592b0fbb97bc2_5265d2cd8d9c9ff2.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f21592b0fbb97bc2/renderimage_2.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "CID_664_Athena_Commando_M_Gummi",
+     "name": "Gelatino",
+     "description": "La anémona que no quieres como enemigo. ",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Comida de pez",
+      "text": "Pieza del conjunto Comida de pez.",
+      "backendValue": "TeriyakiFish"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "1",
+      "text": "Introducido en Capítulo 2, Temporada 1.",
+      "backendValue": 11
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_664_athena_commando_m_gummi/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/cid_664_athena_commando_m_gummi/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/cid_664_athena_commando_m_gummi/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/cid_664_athena_commando_m_gummi/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/cid_664_athena_commando_m_gummi/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_664_athena_commando_m_gummi/wide.png"
+      },
+      "bean": {
+       "small": "https://fortnite-api.com/images/cosmetics/beans/bean_gummi/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/beans/bean_gummi/large.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Gelatino",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_664_athena_commando_m_gummi/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Gelatino tropical",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_664_athena_commando_m_gummi/variants/parts/stage2.png"
+        }
+       ]
+      }
+     ],
+     "metaTags": [
+      "Cosmetics.MetaTags.Special.Large",
+      "Cosmetics.MetaTags.Special.BodySwap.Medium"
+     ],
+     "showcaseVideo": "suvXaNFiY4I",
+     "added": "2020-01-15T09:35:50Z"
+    },
+    {
+     "id": "BID_454_Gummi",
+     "name": "Caparazón",
+     "description": "Qué caparazón más duro. ",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Comida de pez",
+      "text": "Pieza del conjunto Comida de pez.",
+      "backendValue": "TeriyakiFish"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "1",
+      "text": "Introducido en Capítulo 2, Temporada 1.",
+      "backendValue": 11
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_454_gummi/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/bid_454_gummi/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/bid_454_gummi/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Material",
+       "type": "COLOR",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "PREDETERMINADO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_454_gummi/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "VERDE",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_454_gummi/variants/material/mat2.png"
+        },
+        {
+         "tag": "Mat3",
+         "name": "ARCOÍRIS",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_454_gummi/variants/material/mat3.png"
+        }
+       ]
+      }
+     ],
+     "added": "2020-01-15T09:35:49Z"
+    },
+    {
+     "id": "Pickaxe_ID_342_GummiMale1H",
+     "name": "Scampi",
+     "description": "Fresco y blandito.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Comida de pez",
+      "text": "Pieza del conjunto Comida de pez.",
+      "backendValue": "TeriyakiFish"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "1",
+      "text": "Introducido en Capítulo 2, Temporada 1.",
+      "backendValue": 11
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_342_gummimale1h/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_342_gummimale1h/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_342_gummimale1h/featured.png"
+     },
+     "showcaseVideo": "4skhPtVFwlw",
+     "added": "2020-01-15T09:35:53Z"
+    },
+    {
+     "id": "Glider_ID_155_Jellyfish",
+     "name": "Falsa medusa",
+     "description": "Contempla el esplendor del mar... desde una distancia segura. ",
+     "type": {
+      "value": "glider",
+      "displayValue": "Planeador",
+      "backendValue": "AthenaGlider"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Comida de pez",
+      "text": "Pieza del conjunto Comida de pez.",
+      "backendValue": "TeriyakiFish"
+     },
+     "introduction": {
+      "chapter": "1",
+      "season": "9",
+      "text": "Introducido en Capítulo 1, Temporada 9.",
+      "backendValue": 9
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_id_155_jellyfish/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/glider_id_155_jellyfish/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/glider_id_155_jellyfish/featured.png"
+     },
+     "showcaseVideo": "HyklzOJX1J0",
+     "added": "2019-11-20T12:51:02Z"
+    },
+    {
+     "id": "Wrap_222_ComicWipe",
+     "name": "Espectro de salpicadura",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "2",
+      "text": "Introducido en Capítulo 2, Temporada 2.",
+      "backendValue": 12
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_222_comicwipe/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_222_comicwipe/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_222_comicwipe/featured.png"
+     },
+     "showcaseVideo": "jKh3NvPyy4s",
+     "added": "2020-03-17T11:00:47Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 2600,
+   "finalPrice": 2000,
+   "devName": "[VIRTUAL]1 x Ninja, 1 x Ninja's Edge, 1 x Dual Katanas, 1 x Ninja Style for -1 MtxCurrency",
+   "offerId": "v2:/8b0ebc377f4948e6130a1864ecb419eb96082ce65495302a5b2399315e5f6825",
+   "inDate": "2026-12-01T00:00:00Z",
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Ninja",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c5ba925ce3840788/renderimage_0.png"
+   },
+   "banner": {
+    "value": "600 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "Ninja.99",
+   "layout": {
+    "id": "Ninja",
+    "name": "Ninja",
+    "category": "Íconos",
+    "index": 2,
+    "rank": 177,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "58a7f2ff",
+    "color2": "1e62f4ff",
+    "color3": "3b85f3ff",
+    "textBackgroundColor": "3752cfff"
+   },
+   "tileBackgroundMaterial": "ShopTile_AngleGradient_B",
+   "tileSize": "Size_1_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_NinjaBundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/DAv2_Bundle_Featured_TourBus",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_TourBus",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__c5ba925ce3840788_0c14c707df331c22.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c5ba925ce3840788/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__c5ba925ce3840788_c15113cfd2ad8cb8.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c5ba925ce3840788/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__c5ba925ce3840788_7cedcd30e3bef847.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c5ba925ce3840788/renderimage_2.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__c5ba925ce3840788_af920a3350fffabe.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c5ba925ce3840788/renderimage_3.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "CID_605_Athena_Commando_M_TourBus",
+     "name": "Ninja",
+     "description": "Watch and learn.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ninja",
+      "text": "Pieza del conjunto Ninja.",
+      "backendValue": "TripCarrier"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "1",
+      "text": "Introducido en Capítulo 2, Temporada 1.",
+      "backendValue": 11
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_605_athena_commando_m_tourbus/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/cid_605_athena_commando_m_tourbus/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/cid_605_athena_commando_m_tourbus/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/cid_605_athena_commando_m_tourbus/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/cid_605_athena_commando_m_tourbus/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_605_athena_commando_m_tourbus/wide.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "ESTILO",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "PREDETERMINADO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_605_athena_commando_m_tourbus/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "CON MÁSCARA",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_605_athena_commando_m_tourbus/variants/parts/stage2.png"
+        },
+        {
+         "tag": "Stage3",
+         "name": "CUERVO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_605_athena_commando_m_tourbus/variants/parts/stage3.png"
+        },
+        {
+         "tag": "Stage4",
+         "name": "REACTIVO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_605_athena_commando_m_tourbus/variants/parts/stage4.png"
+        },
+        {
+         "tag": "Stage5",
+         "name": "Jefe de Blitz",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_605_athena_commando_m_tourbus/variants/parts/stage5.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "sana5estWJA",
+     "added": "2020-01-15T14:58:01Z"
+    },
+    {
+     "id": "BID_402_TourBus",
+     "name": "Ninja's Edge",
+     "description": "Keep your skills sharp.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ninja",
+      "text": "Pieza del conjunto Ninja.",
+      "backendValue": "TripCarrier"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "1",
+      "text": "Introducido en Capítulo 2, Temporada 1.",
+      "backendValue": 11
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_402_tourbus/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/bid_402_tourbus/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/bid_402_tourbus/featured.png"
+     },
+     "added": "2020-01-15T14:58:00Z"
+    },
+    {
+     "id": "Pickaxe_ID_302_TourBus1H",
+     "name": "Dual Katanas",
+     "description": "Dos hojas son mejor que una.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ninja",
+      "text": "Pieza del conjunto Ninja.",
+      "backendValue": "TripCarrier"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "1",
+      "text": "Introducido en Capítulo 2, Temporada 1.",
+      "backendValue": 11
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_302_tourbus1h/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_302_tourbus1h/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_302_tourbus1h/featured.png"
+     },
+     "showcaseVideo": "GesWR10y11Y",
+     "added": "2020-01-15T14:58:01Z"
+    },
+    {
+     "id": "EID_TourBus",
+     "name": "Ninja Style",
+     "description": "The moves of a true ninja.",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Ninja",
+      "text": "Pieza del conjunto Ninja.",
+      "backendValue": "TripCarrier"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "1",
+      "text": "Introducido en Capítulo 2, Temporada 1.",
+      "backendValue": 11
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_tourbus/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_tourbus/icon.png"
+     },
+     "showcaseVideo": "zj4PywJCPzw",
+     "added": "2020-01-15T14:58:00Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 2000,
+   "finalPrice": 2000,
+   "devName": "[VIRTUAL]1 x Valkyrie, 1 x Valkyrie Wings for -1 MtxCurrency",
+   "offerId": "v2:/2a5d5aa2c5a727eed185dd46d0c9b74c9f00ad471c53fbdd10aa7feab50f7ddc",
+   "inDate": "2026-12-01T00:00:00Z",
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -2,
+   "layoutId": "WinterTH120126.99",
+   "layout": {
+    "id": "WinterTH120126",
+    "name": "Leyendas invernales",
+    "index": 33,
+    "rank": 191,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "5bd6e6ff",
+    "color2": "ffffffff",
+    "color3": "2987a7ff",
+    "textBackgroundColor": "2591b2ff"
+   },
+   "tileBackgroundMaterial": "ShopTile_GlowLine",
+   "tileSize": "Size_1_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_CID_222_Athena_Commando_F_DarkViking",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/DAv2_CID_222_F_DarkViking",
+   "newDisplayAsset": {
+    "id": "DAv2_CID_222_F_DarkViking",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__2145c7795773a3f3_f6559478192857a2.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2145c7795773a3f3/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__2145c7795773a3f3_f343abc7c3711528.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2145c7795773a3f3/renderimage_1.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "CID_222_Athena_Commando_F_DarkViking",
+     "name": "Valquiria",
+     "description": "Una revelación escalofriante.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "legendary",
+      "displayValue": "Legendario",
+      "backendValue": "EFortRarity::Legendary"
+     },
+     "set": {
+      "value": "Heraldo",
+      "text": "Pieza del conjunto Heraldo.",
+      "backendValue": "DarkViking"
+     },
+     "introduction": {
+      "chapter": "1",
+      "season": "5",
+      "text": "Introducido en Capítulo 1, Temporada 5.",
+      "backendValue": 5
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_222_athena_commando_f_darkviking/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/cid_222_athena_commando_f_darkviking/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/cid_222_athena_commando_f_darkviking/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/cid_222_athena_commando_f_darkviking/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/cid_222_athena_commando_f_darkviking/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_222_athena_commando_f_darkviking/wide.png"
+      },
+      "bean": {
+       "small": "https://fortnite-api.com/images/cosmetics/beans/bean_darkvikingb/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/beans/bean_darkvikingb/large.png"
+      }
+     },
+     "showcaseVideo": "x3Qje_FZh8c",
+     "added": "2019-11-20T12:48:07Z"
+    },
+    {
+     "id": "BID_113_DarkVikingFemale",
+     "name": "Alas de Valquiria",
+     "description": "Los vientos invernales prevalecerán.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "legendary",
+      "displayValue": "Legendario",
+      "backendValue": "EFortRarity::Legendary"
+     },
+     "set": {
+      "value": "Heraldo",
+      "text": "Pieza del conjunto Heraldo.",
+      "backendValue": "DarkViking"
+     },
+     "introduction": {
+      "chapter": "1",
+      "season": "5",
+      "text": "Introducido en Capítulo 1, Temporada 5.",
+      "backendValue": 5
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_113_darkvikingfemale/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/bid_113_darkvikingfemale/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/bid_113_darkvikingfemale/featured.png"
+     },
+     "showcaseVideo": "9dyGT-Loejo",
+     "added": "2019-11-20T12:50:38Z"
+    }
+   ]
+  }
+ ]
+}

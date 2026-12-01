@@ -1,0 +1,72 @@
+{
+ "duration": 21.7,
+ "caption": "¡Quedan 4 días para encontrar la Tienda Pirata! 🏴‍☠️ La búsqueda termina el 5 de diciembre\nLos premios supremos son solo dos: la skin dorada de la semana o la Tienda Pirata.\n¿Ya te salió? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #tiendapirata #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "La búsqueda termina el 5 de diciembre (hoy 2026-12-01: quedan 4 días)",
+   "source": "vgc-odds-confirmed.json",
+   "match": [
+    "is set to end on December 5"
+   ],
+   "visual": "2026-12-01 to 2026-12-05 is 4 days"
+  },
+  {
+   "text": "1 en 137 500 por cofre",
+   "source": "vgc-odds-confirmed.json",
+   "match": [
+    "Pirate Shop Access – 1 in 137,500"
+   ]
+  },
+  {
+   "text": "Dato del día: La skin dorada o la Tienda Pirata",
+   "source": "vgc-guide.json",
+   "match": [
+    "And if it’s Supreme, you’ll get one of two things",
+    "or the Pirate Shop Token"
+   ]
+  }
+ ],
+ "text": [
+  "TIENDA PIRATA",
+  "¡QUEDAN 4 DÍAS! / PARA ENCONTRARLA 🏴‍☠️",
+  "TERMINA / 5 DE DICIEMBRE",
+  "PROBABILIDAD / 1 EN 137 500 POR COFRE",
+  "PREMIO SUPREMO / LA SKIN DORADA O LA TIENDA PIRATA",
+  "QUEDAN / 4 DÍAS",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¡QUEDAN 4 DÍAS",
+  "PARA ENCONTRAR",
+  "LA TIENDA",
+  "PIRATA!",
+  "LA BÚSQUEDA DEL",
+  "TESORO TERMINA",
+  "EL 5 DE",
+  "DICIEMBRE.",
+  "Y RECUERDA: SALE",
+  "EN 1 DE",
+  "CADA 137 500",
+  "COFRES.",
+  "DATO DEL DÍA:",
+  "LOS PREMIOS",
+  "SUPREMOS SON",
+  "SOLO DOS: LA",
+  "SKIN DORADA DE",
+  "LA SEMANA O",
+  "PIRATA.",
+  "¿YA TE SALIÓ?",
+  "DÍMELO EN LOS",
+  "COMENTARIOS.",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
