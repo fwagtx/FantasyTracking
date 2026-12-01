@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "Character_MoralKoreLine.json",
+   "source": "Epic cosmetics data for Kor mercenaria (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_MoralKoreLine?language=es-419",
+   "fetched_utc": "2026-12-01T17:13:01Z"
+  },
+  {
+   "file": "CID_605_Athena_Commando_M_TourBus.json",
+   "source": "Epic cosmetics data for Ninja (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_605_Athena_Commando_M_TourBus?language=es-419",
+   "fetched_utc": "2026-12-01T17:13:01Z"
+  },
+  {
+   "file": "Character_SwornSnout.json",
+   "source": "Epic cosmetics data for Yuno (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_SwornSnout?language=es-419",
+   "fetched_utc": "2026-12-01T17:13:01Z"
+  }
+ ]
+}

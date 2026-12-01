@@ -47,7 +47,8 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        "Black Clover": "Blak Clóuver", "Noelle": "Noél", "Ramona Flowers": "Ramona Fláuers",
        "Doki Doki Literature Club": "Dóki Dóki Líterachur Clab", "John Cena": "Yon Sína", "Rebelde REM": "Rebelde Rem",
        "Undertaker": "Ánderteiker",            # the outfit's own name; after "The Undertaker" so that one keeps its "De"
-       "Lady Gaga": "Léidi Gaga"}
+       "Lady Gaga": "Léidi Gaga",
+       "Ninja": "Nínlla"}                     # 2026-12-01: read with a jota ("NÍN-ja"); said "nín-ya" ("Ninya" comes out "niña")
 
 
 def say_names(s):
