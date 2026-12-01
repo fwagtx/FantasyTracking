@@ -128,7 +128,9 @@ def main():
     deal_out = deal_out.astimezone(MX)
 
     # the voice says only what matters; prices and dates also sit on screen. "say" is how the voice reads it.
-    P = [("intro", f"Esta es la tienda de objetos de hoy, {d0.day} de {MES[d0.month - 1]}.", None, 0.08),
+    # the 1st of a month is said "primero de" in Latin American Spanish (the voice alone would read "uno de", 2026-12-01)
+    P = [("intro", f"Esta es la tienda de objetos de hoy, {d0.day} de {MES[d0.month - 1]}.",
+          f"Esta es la tienda de objetos de hoy, primero de {MES[d0.month - 1]}." if d0.day == 1 else None, 0.08),
          ("hook", "¡Tres cosas antes de gastar un solo pavo!", None, 0.22),
          ("deal_name", f"El {deal['name']}:", None, 0.06),
          ("deal_price", f"{num(deal['final'])} pavos, en vez de {num(deal['regular'])}.", f"{deal['final']} pavos, en vez de {deal['regular']}.", 0.1),
