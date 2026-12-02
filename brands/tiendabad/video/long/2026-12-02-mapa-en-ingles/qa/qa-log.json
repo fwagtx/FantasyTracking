@@ -1,0 +1,242 @@
+{
+  "video": "latienditabad-2026-12-02-mapa-en-ingles.mp4",
+  "checked_utc": "2026-12-02T12:42:14Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "37/37 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "16 lugares en el mapa: 11 con nombre y 5 puntos de referencia",
+          "result": "PASS",
+          "why": "matched in map.json; 11 ids Athena.Location.POI.Generic.* (named places) and 5 ids Athena.Location.UnNamedPOI.Landmark.* (landmarks)"
+        },
+        {
+          "claim": "Se llaman igual en inglés y en español: Arlong Park, Loguetown, The $.$. Rocky, Baratie, Henry",
+          "result": "PASS",
+          "why": "matched in map_en.json; the same ids carry the same names in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.01\", \"name\": \"Arlong Park\"; \"id\": \"Athena.Location.POI.Generic.08\", \"name\": \"Loguetown\"; \"id\": \"Athena.Location.POI.Generic.02\", \"name\": \"The $.$. Rocky\"; \"id\": \"Athena.Location.UnNamedPOI.Landmark.05\", \"name\": \"Baratie\"; \"id\": \"Athena.Location.UnNamedPOI.Landmark.03\", \"name\": \"Henry\""
+        },
+        {
+          "claim": "Resort Relajado se llama Rubber Resort en inglés",
+          "result": "PASS",
+          "why": "matched in map_en.json; same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Resort Relajado\""
+        },
+        {
+          "claim": "El cofre se llama The Chest en inglés",
+          "result": "PASS",
+          "why": "matched in map_en.json; same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.13\", \"name\": \"El cofre\""
+        },
+        {
+          "claim": "Playa de Buggy se llama Buggy's Beachhead en inglés",
+          "result": "PASS",
+          "why": "matched in map_en.json; same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Playa de Buggy\""
+        },
+        {
+          "claim": "Caverna Condenada se llama Cursed Cavern en inglés",
+          "result": "PASS",
+          "why": "matched in map_en.json; same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.04\", \"name\": \"Caverna Condenada\""
+        },
+        {
+          "claim": "La calavera salada se llama The Salty Skull en inglés",
+          "result": "PASS",
+          "why": "matched in map_en.json; same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.04\", \"name\": \"La calavera salada\""
+        },
+        {
+          "claim": "Bahía Bulliciosa se llama Busy Bay en inglés",
+          "result": "PASS",
+          "why": "matched in map_en.json; same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.03\", \"name\": \"Bahía Bulliciosa\""
+        },
+        {
+          "claim": "Puerto Pirata se llama Plunder Port en inglés",
+          "result": "PASS",
+          "why": "matched in map_en.json; same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.11\", \"name\": \"Puerto Pirata\""
+        },
+        {
+          "claim": "Bosque de mandarinas de Nami se llama Nami's Tangerine Grove en inglés",
+          "result": "PASS",
+          "why": "matched in map_en.json; same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.07\", \"name\": \"Bosque de mandarinas de Nami\""
+        },
+        {
+          "claim": "Villa Molino se llama Windmill Village en inglés",
+          "result": "PASS",
+          "why": "matched in map_en.json; same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.05\", \"name\": \"Villa Molino\""
+        },
+        {
+          "claim": "Campo de batalla del gigante se llama Giant's Battlefield en inglés",
+          "result": "PASS",
+          "why": "matched in map_en.json; same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.01\", \"name\": \"Campo de batalla del gigante\""
+        },
+        {
+          "claim": "Frontera Farol se llama Lantern Landing en inglés",
+          "result": "PASS",
+          "why": "matched in map_en.json; same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Frontera Farol\""
+        },
+        {
+          "claim": "Resort Relajado en el mapa: en el norte de la isla",
+          "result": "PASS",
+          "why": "matched in map.json; map pixels 818, 718 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+        },
+        {
+          "claim": "El cofre en el mapa: en el noroeste de la isla",
+          "result": "PASS",
+          "why": "matched in map.json; map pixels 762, 875 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+        },
+        {
+          "claim": "Playa de Buggy en el mapa: en el norte de la isla",
+          "result": "PASS",
+          "why": "matched in map.json; map pixels 1031, 851 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+        },
+        {
+          "claim": "Caverna Condenada en el mapa: en el este de la isla",
+          "result": "PASS",
+          "why": "matched in map.json; map pixels 1184, 1148 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+        },
+        {
+          "claim": "La calavera salada en el mapa: en el este de la isla",
+          "result": "PASS",
+          "why": "matched in map.json; map pixels 1206, 1224 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+        },
+        {
+          "claim": "Bahía Bulliciosa en el mapa: en el sureste de la isla",
+          "result": "PASS",
+          "why": "matched in map.json; map pixels 1388, 1482 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+        },
+        {
+          "claim": "Puerto Pirata en el mapa: en el sur de la isla",
+          "result": "PASS",
+          "why": "matched in map.json; map pixels 1150, 1606 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+        },
+        {
+          "claim": "Bosque de mandarinas de Nami en el mapa: en el suroeste de la isla",
+          "result": "PASS",
+          "why": "matched in map.json; map pixels 710, 1561 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+        },
+        {
+          "claim": "Villa Molino en el mapa: en el suroeste de la isla",
+          "result": "PASS",
+          "why": "matched in map.json; map pixels 754, 1438 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+        },
+        {
+          "claim": "Campo de batalla del gigante en el mapa: cerca del centro de la isla",
+          "result": "PASS",
+          "why": "matched in map.json; map pixels 953, 1243 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+        },
+        {
+          "claim": "Frontera Farol en el mapa: cerca del centro de la isla",
+          "result": "PASS",
+          "why": "matched in map.json; map pixels 899, 1050 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+        },
+        {
+          "claim": "Son los nombres oficiales, los que salen en el juego en inglés",
+          "result": "PASS",
+          "why": "matched in map_en.json; fortnite-api.com /v1/map?language=en, the mirror of Epic's own map data (the same source as every map video), fetched today"
+        },
+        {
+          "claim": "Noticia del juego: Frutas del diablo por toda la isla ('Come la fruta Goma Goma para estirar tus habilidades como Luffy')",
+          "result": "PASS",
+          "why": "matched in news.json"
+        },
+        {
+          "claim": "La guía de VGC sobre la Tienda Pirata (en inglés): algunos jugadores se van directo a Lantern Landing al empezar, porque hay muchos cofres en poco espacio",
+          "result": "PASS",
+          "why": "matched in vgc-guide.json"
+        },
+        {
+          "claim": "Lantern Landing es Frontera Farol",
+          "result": "PASS",
+          "why": "matched in map_en.json; same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Frontera Farol\""
+        },
+        {
+          "claim": "Pero muchos otros jugadores van para allá: más fácil que te eliminen rápido",
+          "result": "PASS",
+          "why": "matched in vgc-guide.json"
+        },
+        {
+          "claim": "Hoy, en las noticias del juego en español, hay un aviso en inglés: Final Treasure Hours This Saturday",
+          "result": "PASS",
+          "why": "matched in news.json; news.json is the es-419 feed (https://fortnite-api.com/v2/news/br?language=es-419) and this tile's title and body are in English there"
+        },
+        {
+          "claim": "Este sábado, de 11:20 a 1:20 hora del este (ET), terminando con el final del capítulo: Tienda Pirata ×10 y skins doradas ×20",
+          "result": "PASS",
+          "why": "matched in news.json"
+        },
+        {
+          "claim": "En hora de México: sábado 5 de diciembre, de 10:20 AM a 12:20 PM",
+          "result": "PASS",
+          "why": "matched in news.json; the tile is live on Wed 2026-12-02 (feed date 2026-12-02T02:59:10Z), so 'this Saturday' is Dec 5; ET in December is UTC-5 and Mexico City UTC-6, so 11:20 AM - 1:20 PM ET is 10:20 AM - 12:20 PM CDMX; the Spanish tile 'Sábado 5/12: Evento de final de capítulo' in the same feed has the finale's pre-show at 12:20 PM CDMX, where these Treasure Hours end"
+        },
+        {
+          "claim": "Dónde están los cinco que se llaman igual: Arlong Park (oeste), Loguetown (sur), The $.$. Rocky (este), Baratie y Henry (sureste)",
+          "result": "PASS",
+          "why": "matched in map.json; Arlong Park: en el oeste de la isla (635, 1123); Loguetown: en el sur de la isla (989, 1382); The $.$. Rocky: en el este de la isla (1416, 1217); Baratie: en el sureste de la isla (1411, 1477); Henry: en el sureste de la isla (1203, 1500)"
+        },
+        {
+          "claim": "Últimas Horas del Tesoro: vehículos dorados ×10",
+          "result": "PASS",
+          "why": "matched in news.json"
+        },
+        {
+          "claim": "El final del capítulo arranca con una aventura preliminar a las 12:20 (hora de México), justo cuando terminan las Horas del Tesoro",
+          "result": "PASS",
+          "why": "matched in news.json; 1:20 PM ET (end of the Treasure Hours) is 12:20 PM CDMX"
+        },
+        {
+          "claim": "Noticia del juego: Únete al evento de final Sin tiempo antes de que empiece a las 13:00 MX y 16:00 AR para recibir 1 de los 5 atuendos de capitanes dorados que todavía no hayas obtenido.",
+          "result": "PASS",
+          "why": "matched in news.json"
+        },
+        {
+          "claim": "Son las últimas Horas del Tesoro; la búsqueda termina el 5 de diciembre",
+          "result": "PASS",
+          "why": "matched in vgc-guide.json; 'the final Treasure Hours' (news.json, tile 13fc7470343d3ab0cfc99a28af2867ae)"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "203 distinct words checked; code written as BAD in all 3 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.2 LUFS, true peak -2.1 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1920x1080 h264 30 fps, aac 48000 Hz, 258.7s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the last word of the caption and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "4:19, 1920x1080, 11 chapters. One frame of all 64 segments checked (review sheet plus 52 frames), then the fixed ones again after the last build. Intro (El mapa en inglés; 16 lugares: 11 con nombre y 5 puntos de referencia); the five same-name places on one map with all five labels clear of each other, the pins and the name card; the 11 others as a loop round the island (norte, este, sur, suroeste, centro), each a map with its pin, the English name on the map and the Spanish name on the card, then a stat with the English name and what it means (word = meaning pairs no longer split across lines); the Goma Goma news quote verbatim; the VGC Lantern Landing tip (English guide, paraphrased in Spanish, no fake quote marks); Epic's tile 'Final Treasure Hours This Saturday' quoted verbatim in English (it is in English in the es-419 feed) and translated: Sat Dec 5, 10:20 AM-12:20 PM CDMX, Tienda Pirata x10, gold outfits x20, gold vehicles x10; Epic's Spanish finale tile quoted verbatim (pre-show 12:20, Sin tiempo at 13:00 MX); a quiz of all 11 names with their pronunciation; code card mid-roll and at the end; #EpicPartner in every frame. Voice: every English name respelled for Kokoro es-419 and checked with phon.py (whole words only, so 'caverna' stays Spanish; 'Tánllerin' so tangerine is not read with ñ). 37 claims, all matching their sources. The first render (3:19) was under 4 minutes; the second added the quiz, the finale and the same-name locations; a third fixed split label pairs, a 1.4 s map flash and short quiz answers.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "El mapa de Fortnite en inglés 🗺️ Los 16 lugares con su nombre oficial en inglés: dónde está cada uno, qué significa y cómo se dice (Frontera Farol = Lantern Landing, Puerto Pirata = Plunder Port, Resort Relajado = Rubber Resort…), y el aviso en inglés de las últimas Horas del Tesoro.\n¿Cuántos te sabías? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #MapaFortnite #FortniteEspañol #EpicPartner"
+}

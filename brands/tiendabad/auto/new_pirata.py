@@ -25,6 +25,11 @@ API = "https://fortnite-api.com/v2/shop?language=es-419"
 MX = ZoneInfo("America/Mexico_City")
 END = datetime.date(2026, 12, 5)
 START = datetime.date(2026, 11, 11)            # first day of the daily trio
+# 2026-12-02: Epic's in-game news tile (in English in the es-419 feed) replaces VICE's Dec 5 rows (1-3 PM and 8-10 PM CDMX, x1.5): the final
+# Treasure Hours are Saturday Dec 5, 11:20 AM - 1:20 PM ET (10:20 AM - 12:20 PM CDMX), ending as the chapter finale starts, Pirate Shop x10
+FINAL_TH = datetime.date(2026, 12, 5)
+FINAL_TH_TILE = "Final Treasure Hours This Saturday"
+NEWS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "sources")
 MES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 NUM = {1: "uno", 2: "dos", 3: "tres", 4: "cuatro", 5: "cinco"}
 TREASURE_HOURS = [datetime.date(2026, 11, 14), datetime.date(2026, 11, 21), datetime.date(2026, 11, 28), datetime.date(2026, 12, 5)]
@@ -362,7 +367,7 @@ def cuenta(folder, src_dir, day=None):
     left = (END - d).days
     sat = d.weekday() == 5 and d in TREASURE_HOURS
     fri = d.weekday() == 4 and (d + datetime.timedelta(days=1)) in TREASURE_HOURS
-    ph, facts, claims = [], [], []
+    ph, facts, claims, extra = [], [], [], []
     quedan = "Último día" if left == 0 else ("Queda 1 día" if left == 1 else f"Quedan {left} días")
 
     def say(text, pause=0.25, sound=None):
@@ -384,7 +389,25 @@ def cuenta(folder, src_dir, day=None):
     facts.append({"p": say("Y recuerda: sale en 1 de cada 137 500 cofres.", 0.25, "Y recuerda: sale en uno de cada ciento treinta y siete mil quinientos cofres."),
                   "label": "PROBABILIDAD", "text": "1 en 137 500 por cofre"})
     claims.append({"text": "1 en 137 500 por cofre", "source": "vgc-odds-confirmed.json", "match": ["Pirate Shop Access – 1 in 137,500"]})
-    if sat or fri or d == START:
+    if fri and d + datetime.timedelta(days=1) == FINAL_TH:
+        feed = json.load(open(os.path.join(NEWS_DIR, "news.json")))
+        tile = [m for m in feed["data"].get("motds") or [] if m.get("title") == FINAL_TH_TILE]
+        if not tile or "From 11:20am ET - 1:20pm ET" not in tile[0].get("body", "") or "10x Pirate Shop Access" not in tile[0].get("body", ""):
+            raise SystemExit("STOP: the in-game news tile 'Final Treasure Hours This Saturday' is gone or changed; check the Dec 5 Treasure Hours first")
+        shutil.copy(os.path.join(NEWS_DIR, "news.json"), os.path.join(folder, "sources", "news.json"))
+        news_m = next(f for f in json.load(open(os.path.join(NEWS_DIR, "manifest.json")))["files"] if f["file"] == "news.json")
+        extra.append({"file": "news.json", "source": news_m["source"], "url": news_m["url"], "fetched_utc": news_m["fetched_utc"]})
+        facts.append({"p": say("Dato del día: mañana son las últimas Horas del Tesoro."), "label": "DATO DEL DÍA", "text": "Mañana: últimas Horas del Tesoro"})
+        facts.append({"p": say("De 10:20 de la mañana a 12:20 del mediodía, hora de la Ciudad de México, la probabilidad de la Tienda Pirata sube 10 veces.", 0.25,
+                               "De diez veinte de la mañana a doce veinte del mediodía, hora de la Ciudad de México, la probabilidad de la Tienda Pirata sube diez veces."),
+                      "label": "HORA CDMX · ×10", "text": "10:20 AM a 12:20 PM"})
+        claims.append({"text": "Mañana (sábado 5 de diciembre): últimas Horas del Tesoro, 10:20 AM a 12:20 PM (CDMX), Tienda Pirata ×10", "source": "news.json",
+                       "match": [FINAL_TH_TILE, "From 11:20am ET - 1:20pm ET", "the final Treasure Hours", "10x Pirate Shop Access"],
+                       "visual": "Epic's in-game news (es-419 feed, this tile in English); ET in December is UTC-5 and Mexico City UTC-6, so 11:20 AM - 1:20 PM ET is "
+                                 "10:20 AM - 12:20 PM CDMX"})
+        dato = "Mañana: últimas Horas del Tesoro, de 10:20 AM a 12:20 PM (CDMX), con la Tienda Pirata ×10 ⏰"
+        topic = f"{quedan} · dato: últimas Horas del Tesoro {FINAL_TH.isoformat()} (Epic, noticias del juego)"
+    elif sat or fri or d == START:
         th = d if sat else (d + datetime.timedelta(days=1) if fri else min(x for x in TREASURE_HOURS if x >= d))
         when = "hoy" if sat else ("mañana" if fri else f"este sábado {th.day}")
         facts.append({"p": say(f"Dato del día: ¡{when} hay Horas del Tesoro!" if sat else f"Dato del día: {when} hay Horas del Tesoro."),
@@ -424,7 +447,7 @@ def cuenta(folder, src_dir, day=None):
     say("¿Ya te salió? Dímelo en los comentarios.", 0.2)        # short enough for one caption line (a 2-line caption runs into the coin)
     say(*CODE[:1], 0.25, CODE[1])
     say(THANKS, 0.3)
-    copy_sources(folder, src_dir, sorted({c["source"] for c in claims}), [])
+    copy_sources(folder, src_dir, sorted({c["source"] for c in claims} - {e["file"] for e in extra}), extra)
     head = "¡Hoy es el último día para encontrar la Tienda Pirata!" if left == 0 else ("¡Mañana es el último día para encontrar la Tienda Pirata!" if left == 1 else f"¡Quedan {left} días para encontrar la Tienda Pirata!")
     body = f"{head} 🏴‍☠️ La búsqueda termina el 5 de diciembre\n{dato}\n¿Ya te salió? 👇\nUsa el código BAD en la tienda de objetos 💛"
     for f in facts:
@@ -443,6 +466,11 @@ if __name__ == "__main__":
         raise SystemExit(__doc__)
     if today_mx() > END:
         raise SystemExit("STOP: the treasure hunt ended on December 5; the daily Tienda Pirata posts are over")
+    if today_mx() == FINAL_TH:
+        # 2026-12-02: Epic's news: the final Treasure Hours end at 12:20 PM CDMX on Dec 5 and the chapter finale starts at 1 PM, before the
+        # 3:45, 5:15 and 7:30 PM slots; "¿y si hoy te sale?" / "hoy es el último día" would be said after the hunt is over. The owner decides.
+        raise SystemExit("STOP: Dec 5: the hunt's last Treasure Hours end at 12:20 PM CDMX and the finale starts at 1 PM, before every pirate slot; "
+                         "posting needs the owner's call (skip, a wrap-up, or an earlier time)")
     out = os.path.abspath(sys.argv[1])
     os.makedirs(os.path.join(out, "sources"), exist_ok=True)
     os.makedirs(os.path.join(out, "img"), exist_ok=True)

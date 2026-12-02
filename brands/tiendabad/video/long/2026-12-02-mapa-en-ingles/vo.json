@@ -1,0 +1,364 @@
+{
+ "phrases": [
+  {
+   "text": "¿Alguna vez viste un stream en inglés, dijeron «Lantern Landing»… y no supiste dónde era?",
+   "pause": 0.4,
+   "say": "¿Alguna vez viste un estrím en inglés, dijeron «Lántern Lánding»… y no supiste dónde era?"
+  },
+  {
+   "text": "Hoy te enseño cómo se llaman en inglés los 16 lugares del mapa de Fortnite.",
+   "pause": 0.4
+  },
+  {
+   "text": "Son los nombres oficiales: los que salen en el juego cuando lo pones en inglés.",
+   "pause": 0.4
+  },
+  {
+   "text": "Te digo dónde está cada uno, qué significa, y cómo se pronuncia.",
+   "pause": 0.4
+  },
+  {
+   "text": "Si ves guías o streams en inglés, esto te va a servir un montón.",
+   "pause": 0.4,
+   "say": "Si ves guías o estríms en inglés, esto te va a servir un montón."
+  },
+  {
+   "text": "Y al final, te traduzco un aviso de las noticias del juego que, en español… ¡salió en inglés! Es sobre la Tienda Pirata.",
+   "pause": 0.6
+  },
+  {
+   "text": "Empecemos por los fáciles: cinco se llaman igual en los dos idiomas.",
+   "pause": 0.4
+  },
+  {
+   "text": "Arlong Park, Loguetown y The $.$. Rocky… y dos puntos de referencia: el Baratie y Henry.",
+   "pause": 0.4,
+   "say": "Arlong Park, Lóguetaun y el ese-ese Róqui… y dos puntos de referencia: el Baratie y Jénri."
+  },
+  {
+   "text": "Arlong Park está en el oeste; Loguetown, en el sur; The $.$. Rocky, en el este; y el Baratie y Henry, en el sureste.",
+   "pause": 0.4,
+   "say": "Arlong Park está en el oeste; Lóguetaun, en el sur; el ese-ese Róqui, en el este; y el Baratie y Jénri, en el sureste."
+  },
+  {
+   "text": "Esos cinco, ¡dilos igual! Ya te sabes cinco.",
+   "pause": 0.6
+  },
+  {
+   "text": "Ahora sí, una vuelta por la isla. Empezamos en el norte: Resort Relajado. En inglés: Rubber Resort.",
+   "pause": 0.4,
+   "say": "Ahora sí, una vuelta por la isla. Empezamos en el norte: Resort Relajado. En inglés: Ráber Risórt."
+  },
+  {
+   "text": "Rubber es goma, o hule, y resort, centro vacacional. ¿Goma? ¡Como la fruta Goma Goma!",
+   "pause": 0.4,
+   "say": "Ráber es goma, o hule, y resort, centro vacacional. ¿Goma? ¡Como la fruta Goma Goma!"
+  },
+  {
+   "text": "Que, por cierto, las noticias del juego dicen:",
+   "pause": 0.4
+  },
+  {
+   "text": "Come la fruta Goma Goma para estirar tus habilidades como Luffy.",
+   "pause": 0.4,
+   "say": "Come la fruta Goma Goma para estirar tus habilidades como Lufi."
+  },
+  {
+   "text": "Al lado, en el noroeste: El cofre. En inglés: The Chest.",
+   "pause": 0.4,
+   "say": "Al lado, en el noroeste: El cofre. En inglés: De Chest."
+  },
+  {
+   "text": "Chest es cofre, y the es el. ¡Exactamente lo mismo!",
+   "pause": 0.4,
+   "say": "Chest es cofre, y de es el. ¡Exactamente lo mismo!"
+  },
+  {
+   "text": "Y también en el norte: Playa de Buggy. En inglés: Buggy's Beachhead.",
+   "pause": 0.4,
+   "say": "Y también en el norte: Playa de Bugui. En inglés: Bóguis Bíchjed."
+  },
+  {
+   "text": "Beachhead es cabeza de playa: el punto de la costa donde desembarca un ejército. O sea, el desembarco de Buggy.",
+   "pause": 0.4,
+   "say": "Bíchjed es cabeza de playa: el punto de la costa donde desembarca un ejército. O sea, el desembarco de Bugui."
+  },
+  {
+   "text": "Nos vamos al este. Caverna Condenada, en inglés: Cursed Cavern.",
+   "pause": 0.4,
+   "say": "Nos vamos al este. Caverna Condenada, en inglés: Kérst Kávern."
+  },
+  {
+   "text": "Cursed es maldita, y cavern, caverna. Casi igual que en español.",
+   "pause": 0.4,
+   "say": "Kérst es maldita, y kávern, caverna. Casi igual que en español."
+  },
+  {
+   "text": "Muy cerca, el punto de referencia La calavera salada. En inglés: The Salty Skull.",
+   "pause": 0.4,
+   "say": "Muy cerca, el punto de referencia La calavera salada. En inglés: De Sólti Skal."
+  },
+  {
+   "text": "Este es igualito: salty es salada, y skull, calavera.",
+   "pause": 0.4,
+   "say": "Este es igualito: sólti es salada, y skal, calavera."
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.4,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "Bajamos al sureste: Bahía Bulliciosa. En inglés: Busy Bay.",
+   "pause": 0.4,
+   "say": "Bajamos al sureste: Bahía Bulliciosa. En inglés: Bísi Béi."
+  },
+  {
+   "text": "Busy es ocupada, con mucho movimiento, y bay, bahía. ¡Bulliciosa le queda perfecto!",
+   "pause": 0.4,
+   "say": "Bísi es ocupada, con mucho movimiento, y béi, bahía. ¡Bulliciosa le queda perfecto!"
+  },
+  {
+   "text": "Y en el sur: Puerto Pirata. En inglés: Plunder Port.",
+   "pause": 0.4,
+   "say": "Y en el sur: Puerto Pirata. En inglés: Plánder Port."
+  },
+  {
+   "text": "Plunder es saqueo, o botín, y port, puerto. Algo así como Puerto Saqueo.",
+   "pause": 0.4,
+   "say": "Plánder es saqueo, o botín, y port, puerto. Algo así como Puerto Saqueo."
+  },
+  {
+   "text": "Dilo conmigo: ¡Plunder Port!",
+   "pause": 0.4,
+   "say": "Dilo conmigo: ¡Plánder Port!"
+  },
+  {
+   "text": "Seguimos al suroeste: el Bosque de mandarinas de Nami. En inglés: Nami's Tangerine Grove.",
+   "pause": 0.4,
+   "say": "Seguimos al suroeste: el Bosque de mandarinas de Nami. En inglés: Námis Tánllerin Gróuv."
+  },
+  {
+   "text": "Tangerine es mandarina, y grove, huerto o arboleda: el huerto de mandarinas de Nami.",
+   "pause": 0.4,
+   "say": "Tánllerin es mandarina, y gróuv, huerto o arboleda: el huerto de mandarinas de Nami."
+  },
+  {
+   "text": "Y al lado: Villa Molino. En inglés: Windmill Village.",
+   "pause": 0.4,
+   "say": "Y al lado: Villa Molino. En inglés: Uíndmil Vílich."
+  },
+  {
+   "text": "Windmill es molino de viento, y village, pueblo: el pueblo del molino.",
+   "pause": 0.4,
+   "say": "Uíndmil es molino de viento, y vílich, pueblo: el pueblo del molino."
+  },
+  {
+   "text": "Y terminamos en el centro. El Campo de batalla del gigante, en inglés: Giant's Battlefield.",
+   "pause": 0.4,
+   "say": "Y terminamos en el centro. El Campo de batalla del gigante, en inglés: Yáiants Bátelfild."
+  },
+  {
+   "text": "Significa lo mismo: giant es gigante, y battlefield, campo de batalla.",
+   "pause": 0.4,
+   "say": "Significa lo mismo: yáiant es gigante, y bátelfild, campo de batalla."
+  },
+  {
+   "text": "Y el que estabas esperando: Frontera Farol, cerca del centro de la isla… en inglés: ¡Lantern Landing!",
+   "pause": 0.4,
+   "say": "Y el que estabas esperando: Frontera Farol, cerca del centro de la isla… en inglés: ¡Lántern Lánding!"
+  },
+  {
+   "text": "Lantern es farol, o linterna, y landing, desembarco: el lugar donde llegas a tierra.",
+   "pause": 0.4,
+   "say": "Lántern es farol, o linterna, y lánding, desembarco: el lugar donde llegas a tierra."
+  },
+  {
+   "text": "Dilo conmigo: ¡Lantern Landing!",
+   "pause": 0.4,
+   "say": "Dilo conmigo: ¡Lántern Lánding!"
+  },
+  {
+   "text": "¿Y por qué importa? La guía de VGC sobre la Tienda Pirata está en inglés…",
+   "pause": 0.4,
+   "say": "¿Y por qué importa? La guía de ve ge ce sobre la Tienda Pirata está en inglés…"
+  },
+  {
+   "text": "y dice que algunos jugadores se van directo a Lantern Landing al empezar la partida, porque hay muchos cofres en poco espacio.",
+   "pause": 0.4,
+   "say": "y dice que algunos jugadores se van directo a Lántern Lánding al empezar la partida, porque hay muchos cofres en poco espacio."
+  },
+  {
+   "text": "O sea… ¡a Frontera Farol! Aquí, cerca del centro de la isla.",
+   "pause": 0.4
+  },
+  {
+   "text": "Pero también avisa: muchos otros jugadores van para allá, así que es más fácil que te eliminen rápido.",
+   "pause": 0.4
+  },
+  {
+   "text": "Y el aviso que te prometí. Hoy, en las noticias del juego en español, hay uno en inglés: Final Treasure Hours This Saturday.",
+   "pause": 0.4,
+   "say": "Y el aviso que te prometí. Hoy, en las noticias del juego en español, hay uno en inglés: Fáinal Tréshur Áuers Dis Sáturdei."
+  },
+  {
+   "text": "Dice que este sábado, de 11:20 a 1:20, hora del este de Estados Unidos, terminando con el final del capítulo…",
+   "pause": 0.4,
+   "say": "Dice que este sábado, de once veinte a una veinte, hora del este de Estados Unidos, terminando con el final del capítulo…"
+  },
+  {
+   "text": "las últimas Horas del Tesoro tendrán la Tienda Pirata diez veces más probable, las skins doradas, veinte veces, y los vehículos dorados, diez veces.",
+   "pause": 0.4
+  },
+  {
+   "text": "En hora de México: el sábado 5 de diciembre, de 10:20 de la mañana a 12:20 del mediodía.",
+   "pause": 0.4,
+   "say": "En hora de México: el sábado 5 de diciembre, de diez veinte de la mañana a doce veinte del mediodía."
+  },
+  {
+   "text": "Son las últimas. Y la búsqueda del tesoro termina ese mismo día, el 5 de diciembre.",
+   "pause": 0.4
+  },
+  {
+   "text": "Y justo a las 12:20, cuando terminan, arranca la aventura preliminar del final del capítulo.",
+   "pause": 0.4,
+   "say": "Y justo a las doce veinte, cuando terminan, arranca la aventura preliminar del final del capítulo."
+  },
+  {
+   "text": "Y las noticias del juego, estas sí en español, dicen:",
+   "pause": 0.4
+  },
+  {
+   "text": "Únete al evento de final Sin tiempo antes de que empiece, a las 13:00, hora de México, para recibir 1 de los 5 atuendos de capitanes dorados que todavía no hayas obtenido.",
+   "pause": 0.4,
+   "say": "Únete al evento de final Sin tiempo antes de que empiece, a la una de la tarde, hora de México, para recibir uno de los cinco atuendos de capitanes dorados que todavía no hayas obtenido."
+  },
+  {
+   "text": "Repaso rápido: yo digo el lugar en español, y tú lo dices en inglés.",
+   "pause": 0.4
+  },
+  {
+   "text": "Resort Relajado…",
+   "pause": 1.4
+  },
+  {
+   "text": "¡Rubber Resort!",
+   "pause": 0.8,
+   "say": "¡Ráber Risórt!"
+  },
+  {
+   "text": "Playa de Buggy…",
+   "pause": 1.4,
+   "say": "Playa de Bugui…"
+  },
+  {
+   "text": "¡Buggy's Beachhead!",
+   "pause": 0.8,
+   "say": "¡Bóguis Bíchjed!"
+  },
+  {
+   "text": "Caverna Condenada…",
+   "pause": 1.4
+  },
+  {
+   "text": "¡Cursed Cavern!",
+   "pause": 0.8,
+   "say": "¡Kérst Kávern!"
+  },
+  {
+   "text": "La calavera salada…",
+   "pause": 1.4
+  },
+  {
+   "text": "¡The Salty Skull!",
+   "pause": 0.8,
+   "say": "¡De Sólti Skal!"
+  },
+  {
+   "text": "Bahía Bulliciosa…",
+   "pause": 1.4
+  },
+  {
+   "text": "¡Busy Bay!",
+   "pause": 0.8,
+   "say": "¡Bísi Béi!"
+  },
+  {
+   "text": "Puerto Pirata…",
+   "pause": 1.4
+  },
+  {
+   "text": "¡Plunder Port!",
+   "pause": 0.8,
+   "say": "¡Plánder Port!"
+  },
+  {
+   "text": "Bosque de mandarinas de Nami…",
+   "pause": 1.4
+  },
+  {
+   "text": "¡Nami's Tangerine Grove!",
+   "pause": 0.8,
+   "say": "¡Námis Tánllerin Gróuv!"
+  },
+  {
+   "text": "Villa Molino…",
+   "pause": 1.4
+  },
+  {
+   "text": "¡Windmill Village!",
+   "pause": 0.8,
+   "say": "¡Uíndmil Vílich!"
+  },
+  {
+   "text": "Campo de batalla del gigante…",
+   "pause": 1.4
+  },
+  {
+   "text": "¡Giant's Battlefield!",
+   "pause": 0.8,
+   "say": "¡Yáiants Bátelfild!"
+  },
+  {
+   "text": "El cofre…",
+   "pause": 1.4
+  },
+  {
+   "text": "¡The Chest!",
+   "pause": 0.8,
+   "say": "¡De Chest!"
+  },
+  {
+   "text": "Y el más importante: Frontera Farol…",
+   "pause": 1.4
+  },
+  {
+   "text": "¡Lantern Landing!",
+   "pause": 0.8,
+   "say": "¡Lántern Lánding!"
+  },
+  {
+   "text": "¿Cuántos te sabías? ¿Y cuál nombre en inglés te gustó más? Cuéntame en los comentarios.",
+   "pause": 0.4
+  },
+  {
+   "text": "Y si te sirvió, guárdalo para la próxima vez que veas un stream en inglés.",
+   "pause": 0.4,
+   "say": "Y si te sirvió, guárdalo para la próxima vez que veas un estrím en inglés."
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.4,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.4
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}

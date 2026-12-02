@@ -169,6 +169,13 @@ token. The hunt ends December 5 (VGC citing Epic); the series ends then, or earl
 sevan and caros are about the shop that is live until 6 PM, so they are built and posted before the reset. Each dato is
 used once (the script keeps the order); the last two days say "mañana / hoy es el último día".
 
+**Dec 4-5 (2026-12-02):** Epic's in-game news tile "Final Treasure Hours This Saturday" (in English even in the es-419 feed)
+replaces VICE's Dec 5 rows: the final Treasure Hours are Sat Dec 5, 11:20 AM-1:20 PM ET = 10:20 AM-12:20 PM CDMX, ending as the
+chapter finale starts (pre-show 12:20, event 1:00 PM CDMX), with Pirate Shop Access x10. Friday's `cuenta` (Dec 4) now announces
+them from that tile (`sources/news.json`; STOP if the tile is gone or changed). On Dec 5 `new_pirata.py` stops for every mode: the
+hunt's last window closes before the 3:45, 5:15 and 7:30 PM slots, so "¿y si hoy te sale?" / "hoy es el último día" would be said
+after it is over. That run posts nothing and says so, unless the owner chooses otherwise (skip, a wrap-up, or an earlier time).
+
 1. Setup (above). D = `TZ=America/Mexico_City date +%F`. After 2026-12-05: post nothing, disable the scheduled task
    "LA TIENDITA BAD · PIRATA" and "LA TIENDITA BAD · PIRATA safety" (update_trigger, enabled false) and tell the owner the
    series is over.

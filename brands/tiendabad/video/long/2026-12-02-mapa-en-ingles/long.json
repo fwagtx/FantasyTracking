@@ -1,0 +1,913 @@
+{
+ "title": "El mapa de Fortnite en inglés",
+ "caption": "El mapa de Fortnite en inglés 🗺️ Los 16 lugares con su nombre oficial en inglés: dónde está cada uno, qué significa y cómo se dice (Frontera Farol = Lantern Landing, Puerto Pirata = Plunder Port, Resort Relajado = Rubber Resort…), y el aviso en inglés de las últimas Horas del Tesoro.\n¿Cuántos te sabías? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #MapaFortnite #FortniteEspañol #EpicPartner",
+ "map": "blank",
+ "claims": [
+  {
+   "text": "16 lugares en el mapa: 11 con nombre y 5 puntos de referencia",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Frontera Farol\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.05\", \"name\": \"Baratie\"",
+    "\"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Resort Relajado\"",
+    "\"id\": \"Athena.Location.POI.Generic.11\", \"name\": \"Puerto Pirata\"",
+    "\"id\": \"Athena.Location.POI.Generic.13\", \"name\": \"El cofre\"",
+    "\"id\": \"Athena.Location.POI.Generic.01\", \"name\": \"Arlong Park\"",
+    "\"id\": \"Athena.Location.POI.Generic.05\", \"name\": \"Villa Molino\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.07\", \"name\": \"Bosque de mandarinas de Nami\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.03\", \"name\": \"Henry\"",
+    "\"id\": \"Athena.Location.POI.Generic.02\", \"name\": \"The $.$. Rocky\"",
+    "\"id\": \"Athena.Location.POI.Generic.03\", \"name\": \"Bahía Bulliciosa\"",
+    "\"id\": \"Athena.Location.POI.Generic.04\", \"name\": \"Caverna Condenada\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.01\", \"name\": \"Campo de batalla del gigante\"",
+    "\"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Playa de Buggy\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.04\", \"name\": \"La calavera salada\"",
+    "\"id\": \"Athena.Location.POI.Generic.08\", \"name\": \"Loguetown\""
+   ],
+   "visual": "11 ids Athena.Location.POI.Generic.* (named places) and 5 ids Athena.Location.UnNamedPOI.Landmark.* (landmarks)"
+  },
+  {
+   "text": "Se llaman igual en inglés y en español: Arlong Park, Loguetown, The $.$. Rocky, Baratie, Henry",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.01\", \"name\": \"Arlong Park\"",
+    "\"id\": \"Athena.Location.POI.Generic.08\", \"name\": \"Loguetown\"",
+    "\"id\": \"Athena.Location.POI.Generic.02\", \"name\": \"The $.$. Rocky\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.05\", \"name\": \"Baratie\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.03\", \"name\": \"Henry\""
+   ],
+   "visual": "the same ids carry the same names in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.01\", \"name\": \"Arlong Park\"; \"id\": \"Athena.Location.POI.Generic.08\", \"name\": \"Loguetown\"; \"id\": \"Athena.Location.POI.Generic.02\", \"name\": \"The $.$. Rocky\"; \"id\": \"Athena.Location.UnNamedPOI.Landmark.05\", \"name\": \"Baratie\"; \"id\": \"Athena.Location.UnNamedPOI.Landmark.03\", \"name\": \"Henry\""
+  },
+  {
+   "text": "Resort Relajado se llama Rubber Resort en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Rubber Resort\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Resort Relajado\""
+  },
+  {
+   "text": "El cofre se llama The Chest en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.13\", \"name\": \"The Chest\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.13\", \"name\": \"El cofre\""
+  },
+  {
+   "text": "Playa de Buggy se llama Buggy's Beachhead en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Buggy's Beachhead\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Playa de Buggy\""
+  },
+  {
+   "text": "Caverna Condenada se llama Cursed Cavern en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.04\", \"name\": \"Cursed Cavern\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.04\", \"name\": \"Caverna Condenada\""
+  },
+  {
+   "text": "La calavera salada se llama The Salty Skull en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.04\", \"name\": \"The Salty Skull\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.04\", \"name\": \"La calavera salada\""
+  },
+  {
+   "text": "Bahía Bulliciosa se llama Busy Bay en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.03\", \"name\": \"Busy Bay\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.03\", \"name\": \"Bahía Bulliciosa\""
+  },
+  {
+   "text": "Puerto Pirata se llama Plunder Port en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.11\", \"name\": \"Plunder Port\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.11\", \"name\": \"Puerto Pirata\""
+  },
+  {
+   "text": "Bosque de mandarinas de Nami se llama Nami's Tangerine Grove en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.07\", \"name\": \"Nami's Tangerine Grove\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.07\", \"name\": \"Bosque de mandarinas de Nami\""
+  },
+  {
+   "text": "Villa Molino se llama Windmill Village en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.05\", \"name\": \"Windmill Village\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.05\", \"name\": \"Villa Molino\""
+  },
+  {
+   "text": "Campo de batalla del gigante se llama Giant's Battlefield en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.01\", \"name\": \"Giant's Battlefield\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.01\", \"name\": \"Campo de batalla del gigante\""
+  },
+  {
+   "text": "Frontera Farol se llama Lantern Landing en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Lantern Landing\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Frontera Farol\""
+  },
+  {
+   "text": "Resort Relajado en el mapa: en el norte de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Resort Relajado\""
+   ],
+   "visual": "map pixels 818, 718 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+  },
+  {
+   "text": "El cofre en el mapa: en el noroeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.13\", \"name\": \"El cofre\""
+   ],
+   "visual": "map pixels 762, 875 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+  },
+  {
+   "text": "Playa de Buggy en el mapa: en el norte de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Playa de Buggy\""
+   ],
+   "visual": "map pixels 1031, 851 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+  },
+  {
+   "text": "Caverna Condenada en el mapa: en el este de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.04\", \"name\": \"Caverna Condenada\""
+   ],
+   "visual": "map pixels 1184, 1148 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+  },
+  {
+   "text": "La calavera salada en el mapa: en el este de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.04\", \"name\": \"La calavera salada\""
+   ],
+   "visual": "map pixels 1206, 1224 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+  },
+  {
+   "text": "Bahía Bulliciosa en el mapa: en el sureste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.03\", \"name\": \"Bahía Bulliciosa\""
+   ],
+   "visual": "map pixels 1388, 1482 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+  },
+  {
+   "text": "Puerto Pirata en el mapa: en el sur de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.11\", \"name\": \"Puerto Pirata\""
+   ],
+   "visual": "map pixels 1150, 1606 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+  },
+  {
+   "text": "Bosque de mandarinas de Nami en el mapa: en el suroeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.07\", \"name\": \"Bosque de mandarinas de Nami\""
+   ],
+   "visual": "map pixels 710, 1561 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+  },
+  {
+   "text": "Villa Molino en el mapa: en el suroeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.05\", \"name\": \"Villa Molino\""
+   ],
+   "visual": "map pixels 754, 1438 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+  },
+  {
+   "text": "Campo de batalla del gigante en el mapa: cerca del centro de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.01\", \"name\": \"Campo de batalla del gigante\""
+   ],
+   "visual": "map pixels 953, 1243 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+  },
+  {
+   "text": "Frontera Farol en el mapa: cerca del centro de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Frontera Farol\""
+   ],
+   "visual": "map pixels 899, 1050 (px() of new_where.py); direction from the centre of the 11 named places, as the '¿Dónde está?' shorts"
+  },
+  {
+   "text": "Son los nombres oficiales, los que salen en el juego en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"status\": 200"
+   ],
+   "visual": "fortnite-api.com /v1/map?language=en, the mirror of Epic's own map data (the same source as every map video), fetched today"
+  },
+  {
+   "text": "Noticia del juego: Frutas del diablo por toda la isla ('Come la fruta Goma Goma para estirar tus habilidades como Luffy')",
+   "source": "news.json",
+   "match": [
+    "Frutas del diablo por toda la isla",
+    "Come la fruta Goma Goma para estirar tus habilidades como Luffy"
+   ]
+  },
+  {
+   "text": "La guía de VGC sobre la Tienda Pirata (en inglés): algunos jugadores se van directo a Lantern Landing al empezar, porque hay muchos cofres en poco espacio",
+   "source": "vgc-guide.json",
+   "match": [
+    "Fortnite Pirate Shop Token guide",
+    "Some people say you should head straight for Lantern Landing when you start a game because there are a lot of chests in a small area"
+   ]
+  },
+  {
+   "text": "Lantern Landing es Frontera Farol",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Lantern Landing\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Frontera Farol\""
+  },
+  {
+   "text": "Pero muchos otros jugadores van para allá: más fácil que te eliminen rápido",
+   "source": "vgc-guide.json",
+   "match": [
+    "lots of other players will be heading for Lantern Landing too, meaning your chances of getting killed right away are greater"
+   ]
+  },
+  {
+   "text": "Hoy, en las noticias del juego en español, hay un aviso en inglés: Final Treasure Hours This Saturday",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Final Treasure Hours This Saturday\"",
+    "\"id\": \"13fc7470343d3ab0cfc99a28af2867ae\""
+   ],
+   "visual": "news.json is the es-419 feed (https://fortnite-api.com/v2/news/br?language=es-419) and this tile's title and body are in English there"
+  },
+  {
+   "text": "Este sábado, de 11:20 a 1:20 hora del este (ET), terminando con el final del capítulo: Tienda Pirata ×10 y skins doradas ×20",
+   "source": "news.json",
+   "match": [
+    "From 11:20am ET - 1:20pm ET, culminating in the Out of Time chapter Finale",
+    "10x Pirate Shop Access",
+    "20x Gold Outfits"
+   ]
+  },
+  {
+   "text": "En hora de México: sábado 5 de diciembre, de 10:20 AM a 12:20 PM",
+   "source": "news.json",
+   "match": [
+    "From 11:20am ET - 1:20pm ET",
+    "Final Treasure Hours This Saturday"
+   ],
+   "visual": "the tile is live on Wed 2026-12-02 (feed date 2026-12-02T02:59:10Z), so 'this Saturday' is Dec 5; ET in December is UTC-5 and Mexico City UTC-6, so 11:20 AM - 1:20 PM ET is 10:20 AM - 12:20 PM CDMX; the Spanish tile 'Sábado 5/12: Evento de final de capítulo' in the same feed has the finale's pre-show at 12:20 PM CDMX, where these Treasure Hours end"
+  },
+  {
+   "text": "Dónde están los cinco que se llaman igual: Arlong Park (oeste), Loguetown (sur), The $.$. Rocky (este), Baratie y Henry (sureste)",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.01\", \"name\": \"Arlong Park\"",
+    "\"id\": \"Athena.Location.POI.Generic.08\", \"name\": \"Loguetown\"",
+    "\"id\": \"Athena.Location.POI.Generic.02\", \"name\": \"The $.$. Rocky\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.05\", \"name\": \"Baratie\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.03\", \"name\": \"Henry\""
+   ],
+   "visual": "Arlong Park: en el oeste de la isla (635, 1123); Loguetown: en el sur de la isla (989, 1382); The $.$. Rocky: en el este de la isla (1416, 1217); Baratie: en el sureste de la isla (1411, 1477); Henry: en el sureste de la isla (1203, 1500)"
+  },
+  {
+   "text": "Últimas Horas del Tesoro: vehículos dorados ×10",
+   "source": "news.json",
+   "match": [
+    "10x Gold Vehicles"
+   ]
+  },
+  {
+   "text": "El final del capítulo arranca con una aventura preliminar a las 12:20 (hora de México), justo cuando terminan las Horas del Tesoro",
+   "source": "news.json",
+   "match": [
+    "Sábado 5/12: Evento de final de capítulo",
+    "aventura preliminar a las 12:20 MX"
+   ],
+   "visual": "1:20 PM ET (end of the Treasure Hours) is 12:20 PM CDMX"
+  },
+  {
+   "text": "Noticia del juego: Únete al evento de final Sin tiempo antes de que empiece a las 13:00 MX y 16:00 AR para recibir 1 de los 5 atuendos de capitanes dorados que todavía no hayas obtenido.",
+   "source": "news.json",
+   "match": [
+    "Únete al evento de final Sin tiempo antes de que empiece a las 13:00 MX y 16:00 AR para recibir 1 de los 5 atuendos de capitanes dorados que todavía no hayas obtenido."
+   ]
+  },
+  {
+   "text": "Son las últimas Horas del Tesoro; la búsqueda termina el 5 de diciembre",
+   "source": "vgc-guide.json",
+   "match": [
+    "The season is set to end on December 5"
+   ],
+   "visual": "'the final Treasure Hours' (news.json, tile 13fc7470343d3ab0cfc99a28af2867ae)"
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "chapter": "Intro",
+   "kicker": "MAPA DE FORTNITE",
+   "lines": [
+    "El mapa",
+    "en inglés"
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 1,
+   "big": "16 lugares",
+   "label": "11 con nombre y 5 puntos de referencia"
+  },
+  {
+   "type": "stat",
+   "p": 2,
+   "big": "Oficiales",
+   "label": "los nombres que salen en el juego en inglés"
+  },
+  {
+   "type": "stat",
+   "p": 5,
+   "big": "¡En inglés!",
+   "label": "al final: un aviso de la Tienda Pirata que te traduzco"
+  },
+  {
+   "type": "stat",
+   "p": 6,
+   "big": "5 iguales",
+   "label": "en inglés y en español",
+   "chapter": "Los que se llaman igual"
+  },
+  {
+   "type": "map",
+   "p": 7,
+   "x": 1025.0,
+   "y": 1300.0,
+   "z": 0.8,
+   "name": "Se llaman igual",
+   "sub": "en inglés y en español",
+   "pins": [
+    {
+     "x": 634.8,
+     "y": 1123.2,
+     "label": "Arlong Park",
+     "lx": -120,
+     "ly": -110
+    },
+    {
+     "x": 988.7,
+     "y": 1382.2,
+     "label": "Loguetown",
+     "lx": -340,
+     "ly": -90
+    },
+    {
+     "x": 1415.7,
+     "y": 1216.9,
+     "label": "The $.$. Rocky",
+     "lx": -90,
+     "ly": -100
+    },
+    {
+     "x": 1411.1,
+     "y": 1476.8,
+     "label": "Baratie",
+     "lx": 40,
+     "ly": 60
+    },
+    {
+     "x": 1203.2,
+     "y": 1500.4,
+     "label": "Henry",
+     "lx": -230,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 10,
+   "x": 817.7,
+   "y": 718.0,
+   "z": 2.0,
+   "name": "Resort Relajado",
+   "sub": "En inglés: Rubber Resort",
+   "pins": [
+    {
+     "x": 817.7,
+     "y": 718.0,
+     "label": "Rubber Resort"
+    }
+   ],
+   "chapter": "El norte"
+  },
+  {
+   "type": "stat",
+   "p": 11,
+   "big": "Rubber Resort",
+   "label": "rubber = goma · resort = centro vacacional"
+  },
+  {
+   "type": "quote",
+   "p": 12,
+   "kicker": "NOTICIAS DEL JUEGO",
+   "title": "Frutas del diablo por toda la isla",
+   "lines": [
+    {
+     "p": 13,
+     "text": "Come la fruta Goma Goma para estirar tus habilidades como Luffy"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 14,
+   "x": 762.1,
+   "y": 875.4,
+   "z": 2.0,
+   "name": "El cofre",
+   "sub": "En inglés: The Chest",
+   "pins": [
+    {
+     "x": 762.1,
+     "y": 875.4,
+     "label": "The Chest"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 15,
+   "big": "The Chest",
+   "label": "chest = cofre · the = el"
+  },
+  {
+   "type": "map",
+   "p": 16,
+   "x": 1031.1,
+   "y": 850.9,
+   "z": 2.0,
+   "name": "Playa de Buggy",
+   "sub": "En inglés: Buggy's Beachhead",
+   "pins": [
+    {
+     "x": 1031.1,
+     "y": 850.9,
+     "label": "Buggy's Beachhead"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 17,
+   "big": "Buggy's Beachhead",
+   "label": "beachhead = cabeza de playa"
+  },
+  {
+   "type": "map",
+   "p": 18,
+   "x": 1184.2,
+   "y": 1147.6,
+   "z": 2.0,
+   "name": "Caverna Condenada",
+   "sub": "En inglés: Cursed Cavern",
+   "pins": [
+    {
+     "x": 1184.2,
+     "y": 1147.6,
+     "label": "Cursed Cavern"
+    }
+   ],
+   "chapter": "El este"
+  },
+  {
+   "type": "stat",
+   "p": 19,
+   "big": "Cursed Cavern",
+   "label": "cursed = maldita · cavern = caverna"
+  },
+  {
+   "type": "map",
+   "p": 20,
+   "x": 1206.1,
+   "y": 1224.3,
+   "z": 2.0,
+   "name": "La calavera salada",
+   "sub": "En inglés: The Salty Skull",
+   "pins": [
+    {
+     "x": 1206.1,
+     "y": 1224.3,
+     "label": "The Salty Skull"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 21,
+   "big": "The Salty Skull",
+   "label": "salty = salada · skull = calavera"
+  },
+  {
+   "type": "code",
+   "p": 22,
+   "chapter": "Código BAD",
+   "wide": true
+  },
+  {
+   "type": "map",
+   "p": 23,
+   "x": 1387.9,
+   "y": 1481.5,
+   "z": 2.0,
+   "name": "Bahía Bulliciosa",
+   "sub": "En inglés: Busy Bay",
+   "pins": [
+    {
+     "x": 1387.9,
+     "y": 1481.5,
+     "label": "Busy Bay"
+    }
+   ],
+   "chapter": "El sur"
+  },
+  {
+   "type": "stat",
+   "p": 24,
+   "big": "Busy Bay",
+   "label": "busy = con mucho movimiento · bay = bahía"
+  },
+  {
+   "type": "map",
+   "p": 25,
+   "x": 1150.3,
+   "y": 1606.1,
+   "z": 2.0,
+   "name": "Puerto Pirata",
+   "sub": "En inglés: Plunder Port",
+   "pins": [
+    {
+     "x": 1150.3,
+     "y": 1606.1,
+     "label": "Plunder Port"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 26,
+   "big": "Plunder Port",
+   "label": "plunder = saqueo, botín · port = puerto"
+  },
+  {
+   "type": "map",
+   "p": 28,
+   "x": 710.1,
+   "y": 1560.9,
+   "z": 2.0,
+   "name": "Bosque de mandarinas de Nami",
+   "sub": "En inglés: Nami's Tangerine Grove",
+   "pins": [
+    {
+     "x": 710.1,
+     "y": 1560.9,
+     "label": "Nami's Tangerine Grove"
+    }
+   ],
+   "chapter": "El suroeste"
+  },
+  {
+   "type": "stat",
+   "p": 29,
+   "big": "Nami's Tangerine Grove",
+   "label": "tangerine = mandarina · grove = huerto"
+  },
+  {
+   "type": "map",
+   "p": 30,
+   "x": 754.5,
+   "y": 1437.6,
+   "z": 2.0,
+   "name": "Villa Molino",
+   "sub": "En inglés: Windmill Village",
+   "pins": [
+    {
+     "x": 754.5,
+     "y": 1437.6,
+     "label": "Windmill Village"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 31,
+   "big": "Windmill Village",
+   "label": "windmill = molino de viento · village = pueblo"
+  },
+  {
+   "type": "map",
+   "p": 32,
+   "x": 952.6,
+   "y": 1243.0,
+   "z": 2.0,
+   "name": "Campo de batalla del gigante",
+   "sub": "En inglés: Giant's Battlefield",
+   "pins": [
+    {
+     "x": 952.6,
+     "y": 1243.0,
+     "label": "Giant's Battlefield"
+    }
+   ],
+   "chapter": "El centro"
+  },
+  {
+   "type": "stat",
+   "p": 33,
+   "big": "Giant's Battlefield",
+   "label": "giant = gigante · battlefield = campo de batalla"
+  },
+  {
+   "type": "map",
+   "p": 34,
+   "x": 898.7,
+   "y": 1049.7,
+   "z": 2.0,
+   "name": "Frontera Farol",
+   "sub": "En inglés: Lantern Landing",
+   "pins": [
+    {
+     "x": 898.7,
+     "y": 1049.7,
+     "label": "Lantern Landing"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 35,
+   "big": "Lantern Landing",
+   "label": "lantern = farol · landing = desembarco"
+  },
+  {
+   "type": "stat",
+   "p": 37,
+   "big": "Guía de VGC",
+   "label": "en inglés, sobre la Tienda Pirata",
+   "chapter": "Lantern Landing y la Tienda Pirata"
+  },
+  {
+   "type": "stat",
+   "p": 38,
+   "big": "Muchos cofres",
+   "label": "en poco espacio: algunos van directo a Lantern Landing"
+  },
+  {
+   "type": "map",
+   "p": 39,
+   "x": 898.7,
+   "y": 1049.7,
+   "z": 2.0,
+   "name": "Frontera Farol",
+   "sub": "= Lantern Landing",
+   "pins": [
+    {
+     "x": 898.7,
+     "y": 1049.7,
+     "label": "Lantern Landing"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 40,
+   "big": "¡Ojo!",
+   "label": "mucha gente va para allá: te pueden eliminar rápido"
+  },
+  {
+   "type": "quote",
+   "p": 41,
+   "chapter": "Las últimas Horas del Tesoro",
+   "kicker": "NOTICIAS DEL JUEGO · EN INGLÉS",
+   "title": "Final Treasure Hours This Saturday",
+   "lines": [
+    {
+     "p": 42,
+     "text": "From 11:20am ET - 1:20pm ET, culminating in the Out of Time chapter Finale,"
+    },
+    {
+     "p": 43,
+     "text": "the final Treasure Hours will have these boosted drop rates: 10x Pirate Shop Access, 20x Gold Outfits"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 44,
+   "big": "×10",
+   "label": "Tienda Pirata · sáb 5 dic, de 10:20 AM a 12:20 PM (CDMX)"
+  },
+  {
+   "type": "stat",
+   "p": 45,
+   "big": "Las últimas",
+   "label": "la búsqueda del tesoro termina el 5 de diciembre"
+  },
+  {
+   "type": "stat",
+   "p": 46,
+   "big": "12:20 PM",
+   "label": "arranca el final del capítulo (hora de México)"
+  },
+  {
+   "type": "quote",
+   "p": 47,
+   "kicker": "NOTICIAS DEL JUEGO",
+   "title": "Sábado 5/12: Evento de final de capítulo",
+   "lines": [
+    {
+     "p": 48,
+     "text": "Únete al evento de final Sin tiempo antes de que empiece a las 13:00 MX y 16:00 AR para recibir 1 de los 5 atuendos de capitanes dorados que todavía no hayas obtenido."
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 49,
+   "chapter": "Repaso",
+   "kicker": "REPASO",
+   "lines": [
+    "¿Cómo se dice",
+    "en inglés?"
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 50,
+   "big": "Resort Relajado",
+   "label": "¿en inglés?"
+  },
+  {
+   "type": "stat",
+   "p": 51,
+   "big": "Rubber Resort",
+   "label": "«ráber risórt»"
+  },
+  {
+   "type": "stat",
+   "p": 52,
+   "big": "Playa de Buggy",
+   "label": "¿en inglés?"
+  },
+  {
+   "type": "stat",
+   "p": 53,
+   "big": "Buggy's Beachhead",
+   "label": "«bóguis bíchjed»"
+  },
+  {
+   "type": "stat",
+   "p": 54,
+   "big": "Caverna Condenada",
+   "label": "¿en inglés?"
+  },
+  {
+   "type": "stat",
+   "p": 55,
+   "big": "Cursed Cavern",
+   "label": "«kérst kávern»"
+  },
+  {
+   "type": "stat",
+   "p": 56,
+   "big": "La calavera salada",
+   "label": "¿en inglés?"
+  },
+  {
+   "type": "stat",
+   "p": 57,
+   "big": "The Salty Skull",
+   "label": "«de sólti skal»"
+  },
+  {
+   "type": "stat",
+   "p": 58,
+   "big": "Bahía Bulliciosa",
+   "label": "¿en inglés?"
+  },
+  {
+   "type": "stat",
+   "p": 59,
+   "big": "Busy Bay",
+   "label": "«bísi béi»"
+  },
+  {
+   "type": "stat",
+   "p": 60,
+   "big": "Puerto Pirata",
+   "label": "¿en inglés?"
+  },
+  {
+   "type": "stat",
+   "p": 61,
+   "big": "Plunder Port",
+   "label": "«plánder port»"
+  },
+  {
+   "type": "stat",
+   "p": 62,
+   "big": "Bosque de mandarinas de Nami",
+   "label": "¿en inglés?"
+  },
+  {
+   "type": "stat",
+   "p": 63,
+   "big": "Nami's Tangerine Grove",
+   "label": "«námis tányerin gróuv»"
+  },
+  {
+   "type": "stat",
+   "p": 64,
+   "big": "Villa Molino",
+   "label": "¿en inglés?"
+  },
+  {
+   "type": "stat",
+   "p": 65,
+   "big": "Windmill Village",
+   "label": "«uíndmil vílich»"
+  },
+  {
+   "type": "stat",
+   "p": 66,
+   "big": "Campo de batalla del gigante",
+   "label": "¿en inglés?"
+  },
+  {
+   "type": "stat",
+   "p": 67,
+   "big": "Giant's Battlefield",
+   "label": "«yáiants bátelfild»"
+  },
+  {
+   "type": "stat",
+   "p": 68,
+   "big": "El cofre",
+   "label": "¿en inglés?"
+  },
+  {
+   "type": "stat",
+   "p": 69,
+   "big": "The Chest",
+   "label": "«de chest»"
+  },
+  {
+   "type": "stat",
+   "p": 70,
+   "big": "Frontera Farol",
+   "label": "¿en inglés?"
+  },
+  {
+   "type": "stat",
+   "p": 71,
+   "big": "Lantern Landing",
+   "label": "«lántern lánding»"
+  },
+  {
+   "type": "title",
+   "p": 72,
+   "chapter": "Final",
+   "kicker": "TU TURNO",
+   "lines": [
+    "¿Cuántos",
+    "te sabías?"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 74
+  }
+ ]
+}

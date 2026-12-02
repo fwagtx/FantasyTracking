@@ -1,0 +1,29 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's own data) for the official map in es-419 and in English and for the in-game news (es-419 feed), fetched today; the VGC Pirate Shop Token guide fetched live with Firecrawl (maxAge 0) for the PIRATA run of 2026-12-01, paragraphs copied verbatim. Map positions use the same pixel maths as the '¿Dónde está?' shorts (new_where.py).",
+ "files": [
+  {
+   "file": "map.json",
+   "source": "Official map and its 16 places (es-419)",
+   "url": "https://fortnite-api.com/v1/map?language=es-419",
+   "fetched_utc": "2026-12-02T11:16:27Z"
+  },
+  {
+   "file": "map_en.json",
+   "source": "Official map and its 16 places (English)",
+   "url": "https://fortnite-api.com/v1/map?language=en",
+   "fetched_utc": "2026-12-02T11:16:26Z"
+  },
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-12-02T11:24:06Z"
+  },
+  {
+   "file": "vgc-guide.json",
+   "source": "VGC: Fortnite Pirate Shop Token guide (three paragraphs)",
+   "url": "https://www.videogameschronicle.com/news/fortnite-pirate-shop-access-token-guide/",
+   "fetched_utc": "2026-12-01T19:23:03Z"
+  }
+ ]
+}
