@@ -1,0 +1,109 @@
+{
+ "duration": 27,
+ "caption": "Tienda de objetos de Fortnite, 2 de diciembre: el Lote Solo Leveling: ARISE cuesta 4500 V-Bucks en vez de 9500 (ahorras 5000), Augurio está en la tienda (Capítulo 1, Temporada 4, 208 días sin salir) y 24 skins se van el 2 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Solo Leveling: ARISE: 4500 V-Bucks, regular 9500",
+   "source": "shop.json",
+   "match": [
+    "Lote Solo Leveling: ARISE",
+    "\"finalPrice\": 4500",
+    "\"regularPrice\": 9500"
+   ]
+  },
+  {
+   "text": "Augurio: Capítulo 1, Temporada 4",
+   "source": "history.json",
+   "match": [
+    "Augurio",
+    "\"chapter\": 1",
+    "\"season\": 4"
+   ]
+  },
+  {
+   "text": "208 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 208"
+   ]
+  },
+  {
+   "text": "24 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 24"
+   ]
+  }
+ ],
+ "text": [
+  "SUNG JINWOO",
+  "AUGURIO",
+  "AKULTURA",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 2 DIC",
+  "1 · OFERTA",
+  "IGRIS COMANDANTE ESCARLATA",
+  "CHA HAE-IN",
+  "4500",
+  "9500",
+  "LOTE SOLO LEVELING: ARISE · SE VA EL 2 DIC",
+  "-53% / AHORRAS 5000",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 4",
+  "¡208 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "DUSA",
+  "LETALIA",
+  "LEXA DE LA ORDEN DEL JURAMENTO",
+  "MAGIUS",
+  "ORIN DE LA ORDEN DEL JURAMENTO",
+  "+18 MÁS",
+  "SE VAN EL 2 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "2 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE SOLO",
+  "LEVELING: ARISE:",
+  "4500 PAVOS,",
+  "EN VEZ DE",
+  "9500.",
+  "¡TE AHORRAS",
+  "5000!",
+  "AUGURIO ESTÁ EN",
+  "LA TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 4,",
+  "Y NO SALÍA",
+  "DESDE HACE 208",
+  "DÍAS.",
+  "Y 24 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "13 DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

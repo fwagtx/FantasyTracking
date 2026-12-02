@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-02",
+ "dateLabel": "2 DIC",
+ "dateLong": "2 de diciembre",
+ "resetLabel": "6 PM",
+ "resetZone": "CDMX",
+ "dealOutLabel": "2 DIC",
+ "dealOutTime": "6 PM",
+ "deal": {
+  "name": "Lote Solo Leveling: ARISE",
+  "final": 4500,
+  "regular": 9500,
+  "out": "2026-12-02T23:59:59.999Z",
+  "outfits": [
+   {
+    "id": "Character_RampCanal",
+    "name": "Sung Jinwoo",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_rampcanal/featured.png",
+    "price": 1800,
+    "out": "2026-12-02"
+   },
+   {
+    "id": "Character_BirchPalace",
+    "name": "Igris Comandante Escarlata",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_birchpalace/featured.png",
+    "price": 1800,
+    "out": "2026-12-02"
+   },
+   {
+    "id": "Character_QuirkLuster",
+    "name": "Cha Hae-In",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_quirkluster/featured.png",
+    "price": 1800,
+    "out": null
+   }
+  ],
+  "saving": 5000,
+  "pct": 53
+ },
+ "dealBest": false,
+ "og": {
+  "chapter": 1,
+  "season": 4,
+  "gapDays": 208,
+  "gapName": null,
+  "outfits": [
+   {
+    "id": "CID_141_Athena_Commando_M_DarkEagle",
+    "name": "Augurio",
+    "rarity": "Legendario",
+    "rarityKey": "legendary",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_141_athena_commando_m_darkeagle/featured.png",
+    "price": 2000,
+    "out": "2026-12-02",
+    "gapDays": 208
+   }
+  ]
+ },
+ "last": {
+  "count": 24,
+  "outfits": [
+   {
+    "id": "Character_HornedWretch",
+    "name": "Akultura",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_hornedwretch/featured.png",
+    "price": 1200,
+    "out": null
+   },
+   {
+    "id": "Character_PartyJelly",
+    "name": "Dusa",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_partyjelly/featured.png",
+    "price": 1200,
+    "out": "2026-12-02"
+   },
+   {
+    "id": "Character_SkullArcana",
+    "name": "Letalia",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_skullarcana/featured.png",
+    "price": 1200,
+    "out": null
+   },
+   {
+    "id": "Character_LexaBlitz",
+    "name": "Lexa de la Orden del Juramento",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_lexablitz/featured.png",
+    "price": 1200,
+    "out": null
+   },
+   {
+    "id": "Character_VeiledSeer",
+    "name": "Magius",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_veiledseer/featured.png",
+    "price": 1200,
+    "out": null
+   },
+   {
+    "id": "Character_OrinBlitz",
+    "name": "Orin de la Orden del Juramento",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_orinblitz/featured.png",
+    "price": 1200,
+    "out": null
+   }
+  ]
+ },
+ "roles": [
+  "intro",
+  "hook",
+  "deal_name",
+  "deal_price",
+  "saving",
+  "og_name",
+  "og_era",
+  "last",
+  "ask",
+  "code",
+  "thanks"
+ ],
+ "phrases": [
+  "Esta es la tienda de objetos de hoy, 2 de diciembre.",
+  "¡Tres cosas antes de gastar un solo pavo!",
+  "El Lote Solo Leveling: ARISE:",
+  "4500 pavos, en vez de 9500.",
+  "¡Te ahorras 5000!",
+  "Augurio está en la tienda.",
+  "Es del Capítulo 1, Temporada 4, y no salía desde hace 208 días.",
+  "Y 24 skins están en su último día, 13 de ellas épicas.",
+  "¿Vas a comprar algo hoy?",
+  "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+  "¡Gracias por ver! Síguenos para más contenido diario."
+ ]
+}
