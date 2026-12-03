@@ -1,0 +1,111 @@
+{
+ "duration": 27.5,
+ "caption": "Tienda de objetos de Fortnite, 3 de diciembre: el Lote One Piece cuesta 4000 V-Bucks en vez de 8200 (ahorras 4200), Especialista en reconocimiento está en la tienda (Capítulo 1, Temporada 1, 108 días sin salir) y 17 skins se van el 3 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote One Piece: 4000 V-Bucks, regular 8200",
+   "source": "shop.json",
+   "match": [
+    "Lote One Piece",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 8200"
+   ]
+  },
+  {
+   "text": "Especialista en reconocimiento: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Especialista en reconocimiento",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "108 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 108"
+   ]
+  },
+  {
+   "text": "17 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 17"
+   ]
+  }
+ ],
+ "text": [
+  "MONKEY D. LUFFY",
+  "ESPECIALISTA EN RECONOCIMIENTO",
+  "ASTA",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 3 DIC",
+  "1 · OFERTA",
+  "NAMI",
+  "USOPP",
+  "4000",
+  "8200",
+  "LOTE ONE PIECE · SE VA EL 5 DIC",
+  "-51% / AHORRAS 4200",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 1",
+  "¡108 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "NOELLE",
+  "LÍDER DEL EQUIPO MECHA",
+  "YUNO",
+  "BUITRE",
+  "LA MUERTE (EL GATO CON BOTAS)",
+  "+11 MÁS",
+  "SE VAN EL 3 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "3 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE ONE",
+  "PIECE:",
+  "4000 PAVOS,",
+  "EN VEZ DE",
+  "8200.",
+  "¡TE AHORRAS",
+  "4200!",
+  "ESPECIALISTA EN",
+  "RECONOCIMIENTO",
+  "ESTÁ EN LA",
+  "TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 1,",
+  "Y NO SALÍA",
+  "DESDE HACE 108",
+  "DÍAS.",
+  "Y 17 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "NUEVE DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
