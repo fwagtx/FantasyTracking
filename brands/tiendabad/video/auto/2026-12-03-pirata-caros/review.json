@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "5:15 PM Tienda Pirata diaria (caros), 40.1 s: the 5 most expensive listings new in today's shop (Epic's shop data): #5 Lote Boxeadora gatuna 1200 (tied with Especialista en reconocimiento, named), #4 Paquete Pico de Sombra 1200, #3 Paquete Agente doble 2500, #2 Lote Casillero de Bak 2700, #1 Lote Hoshimachi Suisei 3000 (normally 5100). Checked the review sheet plus 8 frames past it (14.2-36.5 s, the sheet stops at 12.7 s on this 40 s countdown): every card has real art, each price counts up and lands on the right number (#4 shows 300 mid-count on the sheet, 1200 at 14.2 s), the tie line, the 'precio normal: 5100' line, the recap grid with the five prices, and the creator-code card at the end; nothing overlapping except the price pill's brief pop-in; #EpicPartner on every frame. The voice says 'Joshimachi Suiséi' (new respelling in auto/say.py; Kokoro said 'osimáchi SÚI-sei'). Free wording, so no TikTok (rule 10)."
+}

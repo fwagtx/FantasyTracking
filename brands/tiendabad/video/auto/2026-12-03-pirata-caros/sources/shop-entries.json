@@ -1,0 +1,1811 @@
+{
+ "date": "2026-12-03T00:00:00Z",
+ "entries": [
+  {
+   "regularPrice": 5100,
+   "finalPrice": 3000,
+   "devName": "[VIRTUAL]1 x Hoshimachi Suisei, 1 x Suisei's Star Map, 1 x Suisei's Halberd, 1 x Suisei's Penlight Mic, 1 x Suisei's Penlight Mic, 1 x Suisei's Penlight Mic, 1 x BIBBIDIBA, 1 x Suisei's Wink, 1 x TBD (SID_Placeholder_755), 1 x TBD (SID_Placeholder_754) for -1 MtxCurrency",
+   "offerId": "v2:/b9a6402521f098b24a32ed1e89bc342e588d33e753751f9fe224cf2b8f09e9c2",
+   "inDate": "2026-12-03T00:00:00Z",
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Hoshimachi Suisei",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0b3f87e30df8d9b5/renderimage_0.png"
+   },
+   "banner": {
+    "value": "2100 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "Hoshimachi2.99",
+   "layout": {
+    "id": "Hoshimachi2",
+    "name": "Hoshimachi Suisei",
+    "index": 20,
+    "rank": 195,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "84cdffff",
+    "color2": "d9ecf8ff",
+    "color3": "008fe4ff",
+    "textBackgroundColor": "0072b5ff"
+   },
+   "tileBackgroundMaterial": "ShopTile_SketchedBorder",
+   "tileSize": "Size_3_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_FlintTwirl_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S39/DAv2_Bundle_Featured_FlintTwirl",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_FlintTwirl",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__0b3f87e30df8d9b5_155d26712cafa158.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0b3f87e30df8d9b5/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__0b3f87e30df8d9b5_8fd5b6b8784b8c14.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0b3f87e30df8d9b5/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__0b3f87e30df8d9b5_e341458975b98074.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0b3f87e30df8d9b5/renderimage_2.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_FlintTwirl",
+     "name": "Hoshimachi Suisei",
+     "description": "Una estrella fugaz que surgió de un diamante en bruto.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Hoshimachi Suisei",
+      "text": "Pieza del conjunto Hoshimachi Suisei.",
+      "backendValue": "FeverGoat"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_flinttwirl/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_flinttwirl/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_flinttwirl/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_flinttwirl/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_flinttwirl/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_flinttwirl/wide.png"
+      }
+     },
+     "showcaseVideo": "q0qWfcSgPd0",
+     "added": "2026-03-12T09:00:38Z"
+    },
+    {
+     "id": "Backpack_FlintTwirl",
+     "name": "Mapa estelar de Suisei",
+     "description": "Vamos a buscar a Suisei.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Hoshimachi Suisei",
+      "text": "Pieza del conjunto Hoshimachi Suisei.",
+      "backendValue": "FeverGoat"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_flinttwirl/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_flinttwirl/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_flinttwirl/featured.png"
+     },
+     "added": "2026-03-12T09:00:38Z"
+    },
+    {
+     "id": "Pickaxe_FlintTwirl",
+     "name": "Alabarda de Suisei",
+     "description": "Un bosquejo estelar.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Hoshimachi Suisei",
+      "text": "Pieza del conjunto Hoshimachi Suisei.",
+      "backendValue": "FeverGoat"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_flinttwirl/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_flinttwirl/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_flinttwirl/featured.png"
+     },
+     "added": "2026-03-12T09:00:38Z"
+    },
+    {
+     "id": "Backpack_FlintTwirl_Mic",
+     "name": "Vara de Suisei",
+     "description": "La próxima es para los stargazers...",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Hoshimachi Suisei",
+      "text": "Pieza del conjunto Hoshimachi Suisei.",
+      "backendValue": "FeverGoat"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_flinttwirl_mic/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_flinttwirl_mic/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_flinttwirl_mic/featured.png"
+     },
+     "added": "2026-03-12T09:00:38Z"
+    },
+    {
+     "id": "Pickaxe_FlintTwirl_Mic",
+     "name": "Vara de Suisei",
+     "description": "La próxima es para los stargazers...",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Hoshimachi Suisei",
+      "text": "Pieza del conjunto Hoshimachi Suisei.",
+      "backendValue": "FeverGoat"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_flinttwirl_mic/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_flinttwirl_mic/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_flinttwirl_mic/featured.png"
+     },
+     "added": "2026-03-12T09:00:38Z"
+    },
+    {
+     "id": "EID_StoneFly",
+     "name": "BIBBIDIBA",
+     "description": "Ábrete camino bailando hacia el espacio exterior.",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Hoshimachi Suisei",
+      "text": "Pieza del conjunto Hoshimachi Suisei.",
+      "backendValue": "FeverGoat"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_stonefly/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_stonefly/icon.png"
+     },
+     "showcaseVideo": "v1G_YsD9fNI",
+     "added": "2026-03-12T09:00:38Z"
+    },
+    {
+     "id": "Wrap_FlintTwirl",
+     "name": "Guiño de Suisei",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "1",
+      "text": "Introducido en Capítulo 7, Temporada 1.",
+      "backendValue": 39
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_flinttwirl/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_flinttwirl/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_flinttwirl/featured.png"
+     },
+     "added": "2026-03-12T09:00:38Z"
+    }
+   ],
+   "tracks": [
+    {
+     "id": "sid_placeholder_755",
+     "devName": "bibbidiba",
+     "title": "BIBBIDIBA",
+     "artist": "Hoshimachi Suisei",
+     "releaseYear": 2024,
+     "bpm": 120,
+     "duration": 168,
+     "difficulty": {
+      "vocals": 5,
+      "guitar": 4,
+      "bass": 5,
+      "plasticBass": 5,
+      "drums": 4,
+      "plasticDrums": 4
+     },
+     "albumArt": "https://cdn.fortnite-api.com/tracks/7cd2868e71762f85.jpg",
+     "added": "2026-03-10T15:42:33Z"
+    },
+    {
+     "id": "sid_placeholder_754",
+     "devName": "stellarstellar",
+     "title": "Stellar Stellar",
+     "artist": "Hoshimachi Suisei",
+     "releaseYear": 2021,
+     "bpm": 178,
+     "duration": 301,
+     "difficulty": {
+      "vocals": 3,
+      "guitar": 6,
+      "bass": 3,
+      "plasticBass": 3,
+      "drums": 6,
+      "plasticDrums": 6
+     },
+     "albumArt": "https://cdn.fortnite-api.com/tracks/c3115d28530a2d34.jpg",
+     "added": "2026-03-10T15:42:33Z"
+    }
+   ],
+   "instruments": [
+    {
+     "id": "Sparks_FlintTwirl_Mic",
+     "name": "Vara de Suisei",
+     "description": "La próxima es para los stargazers...",
+     "type": {
+      "value": "mic",
+      "displayValue": "Micrófono",
+      "backendValue": "SparksMic"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_flinttwirl_mic/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_flinttwirl_mic/large.png"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "added": "2026-03-12T09:00:38Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 3900,
+   "finalPrice": 2700,
+   "devName": "[VIRTUAL]1 x Dynamo Dancer, 1 x Driver, 1 x Banner Shield, 1 x Dab, 1 x Magma, 1 x The Fly for -1 MtxCurrency",
+   "offerId": "v2:/b274e9d5a74e9ea66292e711f2b4e32f1802a76eff119421dd95829ce2112e40",
+   "inDate": "2026-12-03T00:00:00Z",
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Casillero de Bak",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/523a56f749645c40/renderimage_0.png"
+   },
+   "banner": {
+    "value": "1200 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "BaksLocker.99",
+   "layout": {
+    "id": "BaksLocker",
+    "name": "Casillero de Bak",
+    "category": "Lotes Casillero",
+    "index": 26,
+    "rank": 177,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "001535ff",
+    "color2": "003b8eff",
+    "color3": "002862ff",
+    "textBackgroundColor": "003b8eff"
+   },
+   "tileSize": "Size_3_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Architect_Dab_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S40/DAv2_Bundle_Featured_Architect_Dab",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_Architect_Dab",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__523a56f749645c40_bfea4212e1f77fcc.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/523a56f749645c40/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__523a56f749645c40_7e187d057cad282c.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/523a56f749645c40/renderimage_1.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "CID_860_Athena_Commando_F_Elastic",
+     "name": "Dínamo Danzante",
+     "description": "Ve a donde te lleve tu voluntad.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "legendary",
+      "displayValue": "Legendario",
+      "backendValue": "EFortRarity::Legendary"
+     },
+     "set": {
+      "value": "Sin límite",
+      "text": "Pieza del conjunto Sin límite.",
+      "backendValue": "Endless"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "4",
+      "text": "Introducido en Capítulo 2, Temporada 4.",
+      "backendValue": 14
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/cid_860_athena_commando_f_elastic/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/cid_860_athena_commando_f_elastic/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_860_athena_commando_f_elastic/wide.png"
+      },
+      "bean": {
+       "small": "https://fortnite-api.com/images/cosmetics/beans/bean_elasticab/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/beans/bean_elasticab/large.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Material",
+       "type": "Material principal",
+       "options": [
+        {
+         "tag": "Mat0",
+         "name": "Licra",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/material/mat0.png"
+        },
+        {
+         "tag": "Mat1",
+         "name": "Metálico",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "Plástico",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/material/mat2.png"
+        },
+        {
+         "tag": "Mat3",
+         "name": "Tela",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/material/mat3.png"
+        }
+       ]
+      },
+      {
+       "channel": "JerseyColor",
+       "type": "Material secundario",
+       "options": [
+        {
+         "tag": "Mat0",
+         "name": "Licra",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/jerseycolor/mat0.png"
+        },
+        {
+         "tag": "Mat1",
+         "name": "Metálico",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/jerseycolor/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "Plástico",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/jerseycolor/mat2.png"
+        },
+        {
+         "tag": "Mat3",
+         "name": "Tela",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/jerseycolor/mat3.png"
+        }
+       ]
+      },
+      {
+       "channel": "Pattern",
+       "type": "Diseño de TRAJE",
+       "options": [
+        {
+         "tag": "001",
+         "name": "Intrépido",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pattern/001.png"
+        },
+        {
+         "tag": "002",
+         "name": "Victorioso",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pattern/002.png"
+        },
+        {
+         "tag": "003",
+         "name": "Intenso",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pattern/003.png"
+        },
+        {
+         "tag": "004",
+         "name": "Forjador biónico",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pattern/004.png"
+        },
+        {
+         "tag": "005",
+         "name": "Incondicional",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pattern/005.png"
+        },
+        {
+         "tag": "006",
+         "name": "Dinámico",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pattern/006.png"
+        },
+        {
+         "tag": "007",
+         "name": "Incomparable",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pattern/007.png"
+        }
+       ]
+      },
+      {
+       "channel": "Hair",
+       "type": "ESTILO PARA LA CABEZA",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "PEINADO A",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/hair/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "PEINADO B",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/hair/stage2.png"
+        },
+        {
+         "tag": "Stage3",
+         "name": "PEINADO C",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/hair/stage3.png"
+        },
+        {
+         "tag": "Stage4",
+         "name": "MEDIA MÁSCARA",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/hair/stage4.png"
+        },
+        {
+         "tag": "Stage5",
+         "name": "MÁSCARA COMPLETA",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/hair/stage5.png"
+        }
+       ]
+      },
+      {
+       "channel": "Particle",
+       "type": "Efectos de ojo",
+       "options": [
+        {
+         "tag": "001",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/particle/001.png"
+        },
+        {
+         "tag": "002",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/particle/002.png"
+        }
+       ]
+      },
+      {
+       "channel": "Emissive",
+       "type": "ANTIFAZ",
+       "options": [
+        {
+         "tag": "001",
+         "name": "NO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/emissive/001.png"
+        },
+        {
+         "tag": "003",
+         "name": "SÍ",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/emissive/003.png"
+        }
+       ]
+      },
+      {
+       "channel": "Mesh",
+       "type": "Cinturón",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "No",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/mesh/stage1.png"
+        },
+        {
+         "tag": "Stage0",
+         "name": "Sí",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/mesh/stage0.png"
+        }
+       ]
+      },
+      {
+       "channel": "PetTemperament",
+       "type": "Calcomanía",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "flecha",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "bomba",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat2.png"
+        },
+        {
+         "tag": "Mat3",
+         "name": "mariposa",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat3.png"
+        },
+        {
+         "tag": "Mat4",
+         "name": "pastelito",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat4.png"
+        },
+        {
+         "tag": "Mat5",
+         "name": "disfraz",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat5.png"
+        },
+        {
+         "tag": "Mat6",
+         "name": "perro",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat6.png"
+        },
+        {
+         "tag": "Mat7",
+         "name": "patito",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat7.png"
+        },
+        {
+         "tag": "Mat8",
+         "name": "ojo azul",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat8.png"
+        },
+        {
+         "tag": "Mat9",
+         "name": "ojo verde",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat9.png"
+        },
+        {
+         "tag": "Mat10",
+         "name": "ojo rojo",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat10.png"
+        },
+        {
+         "tag": "Mat11",
+         "name": "fuego",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat11.png"
+        },
+        {
+         "tag": "Mat12",
+         "name": "espina",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat12.png"
+        },
+        {
+         "tag": "Mat13",
+         "name": "frasco",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat13.png"
+        },
+        {
+         "tag": "Mat14",
+         "name": "mosca",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat14.png"
+        },
+        {
+         "tag": "Mat15",
+         "name": "molécula",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat15.png"
+        },
+        {
+         "tag": "Mat16",
+         "name": "calavera pulpoide",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat16.png"
+        },
+        {
+         "tag": "Mat17",
+         "name": "caracol",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat17.png"
+        },
+        {
+         "tag": "Mat18",
+         "name": "araña",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat18.png"
+        },
+        {
+         "tag": "Mat19",
+         "name": "taco",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat19.png"
+        },
+        {
+         "tag": "Mat20",
+         "name": "paraguas",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat20.png"
+        },
+        {
+         "tag": "Mat21",
+         "name": "agua",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat21.png"
+        },
+        {
+         "tag": "Mat22",
+         "name": "telaraña",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_860_athena_commando_f_elastic/variants/pettemperament/mat22.png"
+        }
+       ]
+      }
+     ],
+     "builtInEmoteIds": [
+      "EID_Elastic"
+     ],
+     "showcaseVideo": "e_8qYG3fbPE",
+     "added": "2020-09-10T08:11:37Z"
+    },
+    {
+     "id": "Pickaxe_ID_190_GolfClub",
+     "name": "Conductor",
+     "description": "Apunta al verde.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "set": {
+      "value": "Poder golfista",
+      "text": "Pieza del conjunto Poder golfista.",
+      "backendValue": "Golf"
+     },
+     "introduction": {
+      "chapter": "1",
+      "season": "8",
+      "text": "Introducido en Capítulo 1, Temporada 8.",
+      "backendValue": 8
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_190_golfclub/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_190_golfclub/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_190_golfclub/featured.png"
+     },
+     "showcaseVideo": "_XlvOvjNzbQ",
+     "added": "2019-11-20T12:50:49Z"
+    },
+    {
+     "id": "BID_334_BannerMale",
+     "name": "Escudo estandarte",
+     "description": "Personaliza tu aspecto al elegir un estandarte y un color en el casillero.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Brigada de estandartes",
+      "text": "Pieza del conjunto Brigada de estandartes.",
+      "backendValue": "Banner"
+     },
+     "introduction": {
+      "chapter": "1",
+      "season": "X",
+      "text": "Introducido en Capítulo 1, Temporada X.",
+      "backendValue": 10
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_334_bannermale/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/bid_334_bannermale/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/bid_334_bannermale/featured.png"
+     },
+     "showcaseVideo": "3MfWcUwIW5I",
+     "added": "2019-11-20T12:50:32Z"
+    },
+    {
+     "id": "EID_Dab",
+     "name": "Dab",
+     "description": "Exprésate en el campo de batalla.",
+     "type": {
+      "value": "emote",
+      "displayValue": "Gesto",
+      "backendValue": "AthenaDance"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "introduction": {
+      "chapter": "1",
+      "season": "1",
+      "text": "Introducido en Capítulo 1, Temporada 1.",
+      "backendValue": 1
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_dab/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/eid_dab/icon.png"
+     },
+     "showcaseVideo": "jr97WoNDMbE",
+     "added": "2019-11-20T12:49:45Z"
+    },
+    {
+     "id": "Wrap_018_Magma",
+     "name": "Magma",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "introduction": {
+      "chapter": "1",
+      "season": "8",
+      "text": "Introducido en Capítulo 1, Temporada 8.",
+      "backendValue": 8
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_018_magma/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_018_magma/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_018_magma/featured.png"
+     },
+     "showcaseVideo": "lkiqlvW8r20",
+     "added": "2019-11-20T12:48:38Z"
+    },
+    {
+     "id": "Emoji_S14_Elastic_Fly",
+     "name": "La mosca",
+     "description": "Exprésate en el campo de batalla. ",
+     "type": {
+      "value": "emoji",
+      "displayValue": "Emoticono",
+      "backendValue": "AthenaEmoji"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "set": {
+      "value": "Sin límite",
+      "text": "Pieza del conjunto Sin límite.",
+      "backendValue": "Endless"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "4",
+      "text": "Introducido en Capítulo 2, Temporada 4.",
+      "backendValue": 14
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoji_s14_elastic_fly/smallicon.png"
+     },
+     "added": "2020-09-10T08:11:37Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 3600,
+   "finalPrice": 2500,
+   "devName": "[VIRTUAL]1 x Double Agent Hush, 1 x Double Agent Wildcard, 1 x Chaos Double Agent, 1 x Double Agent Stripe, 1 x Double Agent Hard Case, 1 x Double Agent Ooze Unit for -1 MtxCurrency",
+   "offerId": "v2:/e62b4d217818e0c920b9eeb38f738fd29c128d74a27cc87995f9b0d37c420168",
+   "inDate": "2026-12-03T00:00:00Z",
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "bundle": {
+    "name": "Paquete Agente doble",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d568657967a83a97/renderimage_0.png"
+   },
+   "banner": {
+    "value": "1100 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "BR120326.98",
+   "layout": {
+    "id": "BR120326",
+    "name": "Energía de protagonista ",
+    "index": 31,
+    "rank": 181,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "290f07ff",
+    "color3": "824100ff",
+    "textBackgroundColor": "824100ff"
+   },
+   "tileSize": "Size_2_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_DualLegendsBundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/DAv2_Featured_DoubleAgent_Bundle",
+   "newDisplayAsset": {
+    "id": "DAv2_Featured_DoubleAgent_Bundle",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "T-AthenaSoldiers-CID-Athena-Commando-DoubleAgentGhost_Bling",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d568657967a83a97/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__d568657967a83a97_54daa65c0fccef69.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d568657967a83a97/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "T-AthenaSoldiers-CID-Athena-Commando-DoubleAgentShadow_Bling",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d568657967a83a97/renderimage_2.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__d568657967a83a97_a48172ba8ff32991.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d568657967a83a97/renderimage_3.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__d568657967a83a97_4e87465b53dfbdc9.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d568657967a83a97/renderimage_4.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__d568657967a83a97_54daa65c0fccef69.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d568657967a83a97/renderimage_5.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__d568657967a83a97_a48172ba8ff32991.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d568657967a83a97/renderimage_6.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "CID_786_Athena_Commando_F_CavalryBandit_Ghost",
+     "name": "Silencio agente doble",
+     "description": "Atormenta a tu enemigo en cada movimiento.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Agente doble",
+      "text": "Pieza del conjunto Agente doble.",
+      "backendValue": "TwoActor"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "3",
+      "text": "Introducido en Capítulo 2, Temporada 3.",
+      "backendValue": 13
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_786_athena_commando_f_cavalrybandit_ghost/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/cid_786_athena_commando_f_cavalrybandit_ghost/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/cid_786_athena_commando_f_cavalrybandit_ghost/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/cid_786_athena_commando_f_cavalrybandit_ghost/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/cid_786_athena_commando_f_cavalrybandit_ghost/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_786_athena_commando_f_cavalrybandit_ghost/wide.png"
+      },
+      "bean": {
+       "small": "https://fortnite-api.com/images/cosmetics/beans/bean_cavalrybanditghost/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/beans/bean_cavalrybanditghost/large.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Material",
+       "type": "ESTILO",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "PREDETERMINADO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_786_athena_commando_f_cavalrybandit_ghost/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "SILENCIO DE SOMBRA",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_786_athena_commando_f_cavalrybandit_ghost/variants/material/mat2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "I4Oh1VhQU20",
+     "added": "2020-06-17T08:48:17Z"
+    },
+    {
+     "id": "CID_787_Athena_Commando_M_Heist_Ghost",
+     "name": "Comodín agente doble",
+     "description": "Todo salió de acuerdo al plan.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Agente doble",
+      "text": "Pieza del conjunto Agente doble.",
+      "backendValue": "TwoActor"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "3",
+      "text": "Introducido en Capítulo 2, Temporada 3.",
+      "backendValue": 13
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_787_athena_commando_m_heist_ghost/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/cid_787_athena_commando_m_heist_ghost/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/cid_787_athena_commando_m_heist_ghost/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/cid_787_athena_commando_m_heist_ghost/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/cid_787_athena_commando_m_heist_ghost/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_787_athena_commando_m_heist_ghost/wide.png"
+      },
+      "bean": {
+       "small": "https://fortnite-api.com/images/cosmetics/beans/bean_heistghost/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/beans/bean_heistghost/large.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Material",
+       "type": "estilo",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "PREDETERMINADO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_787_athena_commando_m_heist_ghost/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "COMODÍN DE SOMBRA",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_787_athena_commando_m_heist_ghost/variants/material/mat2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "4zDVJZVrOUs",
+     "added": "2020-06-17T08:48:17Z"
+    },
+    {
+     "id": "CID_788_Athena_Commando_M_Mastermind_Ghost",
+     "name": "Caos agente doble",
+     "description": "Caos sin control.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Agente doble",
+      "text": "Pieza del conjunto Agente doble.",
+      "backendValue": "TwoActor"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "3",
+      "text": "Introducido en Capítulo 2, Temporada 3.",
+      "backendValue": 13
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_788_athena_commando_m_mastermind_ghost/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/cid_788_athena_commando_m_mastermind_ghost/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/cid_788_athena_commando_m_mastermind_ghost/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/cid_788_athena_commando_m_mastermind_ghost/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/cid_788_athena_commando_m_mastermind_ghost/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_788_athena_commando_m_mastermind_ghost/wide.png"
+      },
+      "bean": {
+       "small": "https://fortnite-api.com/images/cosmetics/beans/bean_mastermindghost/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/beans/bean_mastermindghost/large.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "ESTILO",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "PREDETERMINADO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_788_athena_commando_m_mastermind_ghost/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "PEGAJOSO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_788_athena_commando_m_mastermind_ghost/variants/parts/stage2.png"
+        }
+       ]
+      },
+      {
+       "channel": "Material",
+       "type": "ESTILO",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "PREDETERMINADO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_788_athena_commando_m_mastermind_ghost/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "AGENTE DEL CAOS DE SOMBRA",
+         "image": "https://fortnite-api.com/images/cosmetics/br/cid_788_athena_commando_m_mastermind_ghost/variants/material/mat2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "txq59OHoiso",
+     "added": "2020-06-17T08:48:17Z"
+    },
+    {
+     "id": "BID_546_CavalryBanditGhost",
+     "name": "Franja agente doble",
+     "description": "Angulosidad inspirada en la Agencia.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Agente doble",
+      "text": "Pieza del conjunto Agente doble.",
+      "backendValue": "TwoActor"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "3",
+      "text": "Introducido en Capítulo 2, Temporada 3.",
+      "backendValue": 13
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_546_cavalrybanditghost/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/bid_546_cavalrybanditghost/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/bid_546_cavalrybanditghost/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Material",
+       "type": "ESTILO",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "PREDETERMINADO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_546_cavalrybanditghost/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "FRANJA DE SOMBRA",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_546_cavalrybanditghost/variants/material/mat2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2020-06-17T08:48:17Z"
+    },
+    {
+     "id": "BID_547_HeistGhost",
+     "name": "Maletín agente doble",
+     "description": "Listo para trabajar.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Agente doble",
+      "text": "Pieza del conjunto Agente doble.",
+      "backendValue": "TwoActor"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "3",
+      "text": "Introducido en Capítulo 2, Temporada 3.",
+      "backendValue": 13
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_547_heistghost/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/bid_547_heistghost/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/bid_547_heistghost/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Material",
+       "type": "ESTILO",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "PREDETERMINADO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_547_heistghost/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "MALETÍN DE SOMBRA",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_547_heistghost/variants/material/mat2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2020-06-17T08:48:17Z"
+    },
+    {
+     "id": "BID_548_MastermindGhost",
+     "name": "Unidad biológica agente doble",
+     "description": "Cámara de contención de goteo de la nueva generación.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Agente doble",
+      "text": "Pieza del conjunto Agente doble.",
+      "backendValue": "TwoActor"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "3",
+      "text": "Introducido en Capítulo 2, Temporada 3.",
+      "backendValue": 13
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_548_mastermindghost/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/bid_548_mastermindghost/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/bid_548_mastermindghost/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Material",
+       "type": "ESTILO",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "PREDETERMINADO",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_548_mastermindghost/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "UNIDAD BIOLÓGICA DE SOMBRA",
+         "image": "https://fortnite-api.com/images/cosmetics/br/bid_548_mastermindghost/variants/material/mat2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2020-06-17T08:48:17Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 2400,
+   "finalPrice": 1200,
+   "devName": "[VIRTUAL]1 x Shadow Blades, 1 x Gold Crow, 1 x Mayhem Scythe for -1 MtxCurrency",
+   "offerId": "v2:/9e1e66a5472374bfee8401a6016faa160d0f2df2107aa1e972cf22fc140abbde",
+   "inDate": "2026-12-03T00:00:00Z",
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "bundle": {
+    "name": "Paquete Pico de Sombra",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/197db26724e1b7b4/renderimage_0.png"
+   },
+   "banner": {
+    "value": "1200 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -5,
+   "layoutId": "BR120326.98",
+   "layout": {
+    "id": "BR120326",
+    "name": "Energía de protagonista ",
+    "index": 31,
+    "rank": 181,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "290f07ff",
+    "color3": "824100ff",
+    "textBackgroundColor": "824100ff"
+   },
+   "tileSize": "Size_2_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_ShadowPickaxeBundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/DAv2_Featured_ShadowPickaxe_Bundle",
+   "newDisplayAsset": {
+    "id": "DAv2_Featured_ShadowPickaxe_Bundle",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__197db26724e1b7b4_07ff36a222690d2d.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/197db26724e1b7b4/renderimage_0.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Pickaxe_ID_403_CavalryBanditShadow1H",
+     "name": "Espadas de Sombra",
+     "description": "Hojas silenciosas de Sombra.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Agente doble",
+      "text": "Pieza del conjunto Agente doble.",
+      "backendValue": "TwoActor"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "3",
+      "text": "Introducido en Capítulo 2, Temporada 3.",
+      "backendValue": 13
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_403_cavalrybanditshadow1h/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_403_cavalrybanditshadow1h/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_403_cavalrybanditshadow1h/featured.png"
+     },
+     "added": "2020-06-30T06:09:08Z"
+    },
+    {
+     "id": "Pickaxe_ID_407_HeistShadow",
+     "name": "Cuervo dorado",
+     "description": "Echa un vistazo.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Agente doble",
+      "text": "Pieza del conjunto Agente doble.",
+      "backendValue": "TwoActor"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "3",
+      "text": "Introducido en Capítulo 2, Temporada 3.",
+      "backendValue": 13
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_407_heistshadow/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_407_heistshadow/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_407_heistshadow/featured.png"
+     },
+     "showcaseVideo": "eaS9fHiuJjc",
+     "added": "2020-06-30T06:09:08Z"
+    },
+    {
+     "id": "Pickaxe_ID_408_MastermindShadow",
+     "name": "Guadaña caótica",
+     "description": "El caos es dorado...",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Agente doble",
+      "text": "Pieza del conjunto Agente doble.",
+      "backendValue": "TwoActor"
+     },
+     "introduction": {
+      "chapter": "2",
+      "season": "3",
+      "text": "Introducido en Capítulo 2, Temporada 3.",
+      "backendValue": 13
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_408_mastermindshadow/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_408_mastermindshadow/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_408_mastermindshadow/featured.png"
+     },
+     "showcaseVideo": "KPi8zsIdq3c",
+     "added": "2020-06-30T06:09:08Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 1700,
+   "finalPrice": 1200,
+   "devName": "[VIRTUAL]1 x Ágata, 1 x Grappling Claws, 1 x Gata Bag for -1 MtxCurrency",
+   "offerId": "v2:/688ae0b8b1625ded5329fe79c49e44bfafa3754f477d26d6e0861edaa1aa3615",
+   "inDate": "2026-12-03T00:00:00Z",
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Boxeadora gatuna",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/76efe6a51abd588f/renderimage_0.png"
+   },
+   "banner": {
+    "value": "500 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "BR120326.97",
+   "layout": {
+    "id": "BR120326",
+    "name": "Energía de protagonista ",
+    "index": 31,
+    "rank": 181,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "290f07ff",
+    "color3": "824100ff",
+    "textBackgroundColor": "824100ff"
+   },
+   "tileSize": "Size_1_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_DodgyOven_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S35/DAv2_Bundle_Featured_DodgyOven",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_DodgyOven",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__76efe6a51abd588f_26c1639642b12c3b.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/76efe6a51abd588f/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__76efe6a51abd588f_9f25a10def0ea0fc.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/76efe6a51abd588f/renderimage_1.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_DodgyOven",
+     "name": "Ágata",
+     "description": "Lista para tres rondas miauravillosas.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "set": {
+      "value": "Boxeadora gatuna",
+      "text": "Pieza del conjunto Boxeadora gatuna.",
+      "backendValue": "FloorTime"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "3",
+      "text": "Introducido en Capítulo 6, Temporada 3.",
+      "backendValue": 35
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_dodgyoven/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_dodgyoven/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_dodgyoven/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_dodgyoven/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_dodgyoven/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_dodgyoven/wide.png"
+      },
+      "bean": {
+       "small": "https://fortnite-api.com/images/cosmetics/beans/bean_dodgyoven/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/beans/bean_dodgyoven/large.png"
+      }
+     },
+     "showcaseVideo": "ihD7jmgAiQY",
+     "added": "2025-05-02T13:15:59Z"
+    },
+    {
+     "id": "Pickaxe_DodgyOven",
+     "name": "Patitas de pelea",
+     "description": "¡Nada de garras en el ring!",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Boxeadora gatuna",
+      "text": "Pieza del conjunto Boxeadora gatuna.",
+      "backendValue": "FloorTime"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "3",
+      "text": "Introducido en Capítulo 6, Temporada 3.",
+      "backendValue": 35
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_dodgyoven/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_dodgyoven/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_dodgyoven/featured.png"
+     },
+     "showcaseVideo": "TcvOVWd5wq8",
+     "added": "2025-05-02T13:15:59Z"
+    },
+    {
+     "id": "Backpack_DodgyOven",
+     "name": "Felino feliz",
+     "description": "Tu equipamiento a una patita de distancia.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Boxeadora gatuna",
+      "text": "Pieza del conjunto Boxeadora gatuna.",
+      "backendValue": "FloorTime"
+     },
+     "introduction": {
+      "chapter": "6",
+      "season": "3",
+      "text": "Introducido en Capítulo 6, Temporada 3.",
+      "backendValue": 35
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_dodgyoven/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_dodgyoven/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_dodgyoven/featured.png"
+     },
+     "showcaseVideo": "Xkr80uk3IEQ",
+     "added": "2025-05-02T13:15:59Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 1200,
+   "finalPrice": 1200,
+   "devName": "[VIRTUAL]1 x Recon Specialist for 1200 MtxCurrency",
+   "offerId": "v2:/fffe0b5f34150db7e15555f1c7a1344a6da3e3ea95e4171f7ed244ace026c337",
+   "inDate": "2026-12-03T00:00:00Z",
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -3,
+   "layoutId": "WinterTH120326.99",
+   "layout": {
+    "id": "WinterTH120326",
+    "name": "Leyendas invernales",
+    "index": 4,
+    "rank": 192,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "5bd6e6ff",
+    "color2": "ffffffff",
+    "color3": "2987a7ff",
+    "textBackgroundColor": "2591b2ff"
+   },
+   "tileBackgroundMaterial": "ShopTile_GlowLine",
+   "tileSize": "Size_1_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_SFemaleHID024",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/DAv2_CID_024_Athena_Commando_F",
+   "newDisplayAsset": {
+    "id": "DAv2_CID_024_Athena_Commando_F",
+    "cosmeticId": "CID_024_Athena_Commando_F",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__5ac1c55f66ad5942_1bb785872576091f.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5ac1c55f66ad5942/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__5ac1c55f66ad5942_c8a3ef6e71ec3770.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5ac1c55f66ad5942/renderimage_0.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "CID_024_Athena_Commando_F",
+     "name": "Especialista en reconocimiento",
+     "description": "Atuendo de especialista en reconocimiento raro. ",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "introduction": {
+      "chapter": "1",
+      "season": "1",
+      "text": "Introducido en Capítulo 1, Temporada 1.",
+      "backendValue": 1
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_024_athena_commando_f/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/cid_024_athena_commando_f/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/cid_024_athena_commando_f/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/cid_024_athena_commando_f/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/cid_024_athena_commando_f/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_024_athena_commando_f/wide.png"
+      }
+     },
+     "showcaseVideo": "W7kbuT6gWM0",
+     "added": "2019-11-20T12:50:30Z"
+    }
+   ]
+  }
+ ]
+}

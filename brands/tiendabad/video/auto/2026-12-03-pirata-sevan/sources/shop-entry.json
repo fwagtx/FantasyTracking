@@ -1,0 +1,516 @@
+{
+ "date": "2026-12-03T00:00:00Z",
+ "entries": [
+  {
+   "regularPrice": 5900,
+   "finalPrice": 3800,
+   "devName": "[VIRTUAL]1 x Asta, 1 x Asta's Demon-Slayer Sword, 1 x Asta's Devil Wings, 1 x Asta's Grimoire, 1 x Noelle, 1 x Noelle's Wand, 1 x Noelle's Grimoire, 1 x Yuno, 1 x Spirit of Boreas, 1 x Yuno's Grimoire, 1 x Anti-Magic for -1 MtxCurrency",
+   "offerId": "v2:/68a87323e0090d29d5c6c29377be38fd0f0faae2b71e03aa784416295ba0acd7",
+   "inDate": "2026-11-30T00:00:00Z",
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote Black Clover",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bacea8cb0f9ea8f4/renderimage_0.png"
+   },
+   "banner": {
+    "value": "2100 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "BlackClover.99",
+   "layout": {
+    "id": "BlackClover",
+    "name": "Black Clover ",
+    "index": 21,
+    "rank": 185,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "6f0b83ff",
+    "color2": "49145eff",
+    "color3": "7c1d8fff",
+    "textBackgroundColor": "4e0052ff"
+   },
+   "tileBackgroundMaterial": "ShopTile_Pirates_Brush",
+   "tileSize": "Size_3_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Mimicglean_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S42/DAv2_Bundle_Featured_Mimicglean",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_MimicGlean",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__bacea8cb0f9ea8f4_29c0c4191e61fb71.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bacea8cb0f9ea8f4/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__bacea8cb0f9ea8f4_d2e71b6320aa32c2.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bacea8cb0f9ea8f4/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__bacea8cb0f9ea8f4_71e578208f570b02.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bacea8cb0f9ea8f4/renderimage_2.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_MimicGlean",
+     "name": "Asta",
+     "description": "Su magia es no rendirse.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Black Clover",
+      "text": "Pieza del conjunto Black Clover.",
+      "backendValue": "JollyGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_mimicglean/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_mimicglean/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_mimicglean/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_mimicglean/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_mimicglean/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_mimicglean/wide.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Asta",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_mimicglean/variants/parts/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Asta unión diabólica",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_mimicglean/variants/parts/stage2.png"
+        }
+       ]
+      }
+     ],
+     "builtInEmoteIds": [
+      "EID_MimicGlean"
+     ],
+     "showcaseVideo": "Kmm4RGUiFJc",
+     "added": "2026-10-03T13:00:46Z"
+    },
+    {
+     "id": "Pickaxe_MimicGlean",
+     "name": "Espada de Danma de Asta",
+     "description": "Una espada salida de un libro.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Black Clover",
+      "text": "Pieza del conjunto Black Clover.",
+      "backendValue": "JollyGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mimicglean/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mimicglean/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mimicglean/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Particle",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Espada de Danma de Asta",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mimicglean/variants/particle/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Espada de Danma transformada",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mimicglean/variants/particle/stage2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2026-10-03T13:00:46Z"
+    },
+    {
+     "id": "Backpack_MimicGleanIdeal",
+     "name": "Alas de diablo de Asta",
+     "description": "Meteorito negro",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Black Clover",
+      "text": "Pieza del conjunto Black Clover.",
+      "backendValue": "JollyGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mimicgleanideal/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mimicgleanideal/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mimicgleanideal/featured.png"
+     },
+     "added": "2026-10-03T13:00:46Z"
+    },
+    {
+     "id": "Backpack_MimicGlean",
+     "name": "Grimorio de Asta",
+     "description": "Aquí habita el demonio.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Black Clover",
+      "text": "Pieza del conjunto Black Clover.",
+      "backendValue": "JollyGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mimicglean/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mimicglean/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mimicglean/featured.png"
+     },
+     "added": "2026-10-03T13:00:46Z"
+    },
+    {
+     "id": "Character_SlumpAfter",
+     "name": "Noelle",
+     "description": "¡Pero ella es de la realeza!",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Black Clover",
+      "text": "Pieza del conjunto Black Clover.",
+      "backendValue": "JollyGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_slumpafter/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_slumpafter/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_slumpafter/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_slumpafter/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_slumpafter/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_slumpafter/wide.png"
+      }
+     },
+     "variants": [
+      {
+       "channel": "Mesh",
+       "type": "estilo",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Noelle",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_slumpafter/variants/mesh/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Vestido de Valquiria de Noelle",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_slumpafter/variants/mesh/stage2.png"
+        }
+       ]
+      }
+     ],
+     "showcaseVideo": "QrvpYQi2lGE",
+     "added": "2026-10-03T13:00:46Z"
+    },
+    {
+     "id": "Pickaxe_SlumpAfter",
+     "name": "Varita de Noelle",
+     "description": "¡Desata el poder mágico del agua!",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Black Clover",
+      "text": "Pieza del conjunto Black Clover.",
+      "backendValue": "JollyGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_slumpafter/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_slumpafter/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_slumpafter/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Mesh",
+       "options": [
+        {
+         "tag": "Stage1",
+         "name": "Varita de Noelle",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_slumpafter/variants/mesh/stage1.png"
+        },
+        {
+         "tag": "Stage2",
+         "name": "Lanza de agua de Noelle",
+         "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_slumpafter/variants/mesh/stage2.png"
+        }
+       ]
+      }
+     ],
+     "added": "2026-10-03T13:00:46Z"
+    },
+    {
+     "id": "Backpack_SlumpAfter",
+     "name": "Grimorio de Noelle",
+     "description": "Le pertenece a la joven que alcanzó el estado sagrado.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Black Clover",
+      "text": "Pieza del conjunto Black Clover.",
+      "backendValue": "JollyGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_slumpafter/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_slumpafter/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_slumpafter/featured.png"
+     },
+     "added": "2026-10-03T13:00:46Z"
+    },
+    {
+     "id": "Character_SwornSnout",
+     "name": "Yuno",
+     "description": "De lengua filosa y carácter competitivo.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "epic",
+      "displayValue": "Épico",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "set": {
+      "value": "Black Clover",
+      "text": "Pieza del conjunto Black Clover.",
+      "backendValue": "JollyGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_swornsnout/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_swornsnout/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_swornsnout/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_swornsnout/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_swornsnout/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_swornsnout/wide.png"
+      }
+     },
+     "showcaseVideo": "XrFpZbIXZ1o",
+     "added": "2026-10-03T13:00:46Z"
+    },
+    {
+     "id": "Pickaxe_SwornSnout",
+     "name": "Espíritu de Bóreas",
+     "description": "Un impetuoso golpe del viento.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Black Clover",
+      "text": "Pieza del conjunto Black Clover.",
+      "backendValue": "JollyGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_swornsnout/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_swornsnout/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_swornsnout/featured.png"
+     },
+     "added": "2026-10-03T13:00:46Z"
+    },
+    {
+     "id": "Backpack_SwornSnout",
+     "name": "Grimorio de Yuno",
+     "description": "Le pertenece al joven amado por el maná.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Black Clover",
+      "text": "Pieza del conjunto Black Clover.",
+      "backendValue": "JollyGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_swornsnout/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_swornsnout/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_swornsnout/featured.png"
+     },
+     "metaTags": [
+      "Cosmetics.MetaTags.SwornSnout"
+     ],
+     "added": "2026-10-03T13:00:46Z"
+    },
+    {
+     "id": "Wrap_MimicGlean",
+     "name": "Antimagia",
+     "description": "Muestra tu estilo.",
+     "type": {
+      "value": "wrap",
+      "displayValue": "Papel",
+      "backendValue": "AthenaItemWrap"
+     },
+     "rarity": {
+      "value": "rare",
+      "displayValue": "Raro",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "set": {
+      "value": "Black Clover",
+      "text": "Pieza del conjunto Black Clover.",
+      "backendValue": "JollyGeyser"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "4",
+      "text": "Introducido en Capítulo 7, Temporada 4.",
+      "backendValue": 42
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_mimicglean/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_mimicglean/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_mimicglean/featured.png"
+     },
+     "added": "2026-10-03T13:00:46Z"
+    }
+   ]
+  }
+ ]
+}

@@ -50,7 +50,8 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        "Lady Gaga": "Léidi Gaga",
        "Ninja": "Nínlla",                     # 2026-12-01: read with a jota ("NÍN-ja"); said "nín-ya" ("Ninya" comes out "niña")
        "Ironmouse": "Áiron Máus",              # 2026-12-01: was "i-ron-MÓU-se"
-       "ALI-A": "Áli Éi", "Ali-A": "Áli Éi", "Ali-a": "Áli Éi"}   # 2026-12-01: was "Ali-á"; all-caps and capitalized forms
+       "ALI-A": "Áli Éi", "Ali-A": "Áli Éi", "Ali-a": "Áli Éi",   # 2026-12-01: was "Ali-á"; all-caps and capitalized forms
+       "Hoshimachi Suisei": "Joshimachi Suiséi"}   # 2026-12-03: was "osimáchi SÚI-sei"; the Japanese h said as a jota, as Latin American fans do
 
 
 def say_names(s):

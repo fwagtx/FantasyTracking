@@ -952,6 +952,27 @@
    "format": "Noticia del juego",
    "topic": "Final Treasure Hours This Saturday (en inglés en el feed es-419, traducida): las últimas Horas del Tesoro el sábado 5 dic de 10:20 AM a 12:20 PM MX (11:20am-1:20pm ET), hasta que arranca el final del capítulo; Tienda Pirata ×10, atuendos dorados ×20, vehículos dorados ×10; a la 1 PM el evento final Sin tiempo",
    "folder": "video/auto/2026-12-03-noticia-ultimas-horas-tesoro"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "15:45",
+   "format": "Tienda Pirata diaria (sevan)",
+   "topic": "Se va hoy (2026-12-03): Lote Black Clover, 3800 pavos (normalmente 5900)",
+   "folder": "video/auto/2026-12-03-pirata-sevan"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "17:15",
+   "format": "Tienda Pirata diaria (caros)",
+   "topic": "Lo nuevo más caro de hoy (2026-12-03): Lote Hoshimachi Suisei 3000, Lote Casillero de Bak 2700, Paquete Agente doble 2500, Paquete Pico de Sombra 1200, Lote Boxeadora gatuna 1200",
+   "folder": "video/auto/2026-12-03-pirata-caros"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "19:30",
+   "format": "Tienda Pirata diaria (cuenta)",
+   "topic": "Quedan 2 días · dato: tres niveles",
+   "folder": "video/auto/2026-12-03-pirata-cuenta"
   }
  ]
 }
