@@ -1,0 +1,85 @@
+{
+ "duration": 25.9,
+ "caption": "Adivina la temporada 👀 Solo los verdaderos OG aciertan las 3\n¿Cuántas acertaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #fortniteog #adivinalatemporada #EpicPartner",
+ "claims": [
+  {
+   "text": "Elvis Pelvis: Capítulo 3, Temporada 4",
+   "source": "Character_HumanBeing.json",
+   "match": [
+    "Elvis Pelvis",
+    "\"chapter\": \"3\"",
+    "\"season\": \"4\""
+   ]
+  },
+  {
+   "text": "Patrullero espinoso: Capítulo 1, Temporada 8",
+   "source": "CID_383_Athena_Commando_F_Cacti.json",
+   "match": [
+    "Patrullero espinoso",
+    "\"chapter\": \"1\"",
+    "\"season\": \"8\""
+   ]
+  },
+  {
+   "text": "Tracer: Capítulo 7, Temporada 2",
+   "source": "Character_LooseCreep.json",
+   "match": [
+    "Tracer",
+    "\"chapter\": \"7\"",
+    "\"season\": \"2\""
+   ]
+  }
+ ],
+ "text": [
+  "ELVIS PELVIS",
+  "PATRULLERO ESPINOSO",
+  "TRACER",
+  "?",
+  "ADIVINA LA TEMPORADA / 3 SKINS · SIN TRAMPA",
+  "1 / 3",
+  "CUENTA",
+  "CAPÍTULO 3 · TEMPORADA 4",
+  "¿QUÉ TEMPORADA?",
+  "2 / 3",
+  "CAPÍTULO 1 · TEMPORADA 8",
+  "3 / 3",
+  "CAPÍTULO 7 · TEMPORADA 2",
+  "¿CUÁNTAS / ACERTASTE?",
+  "¡ADIVINA LA",
+  "TEMPORADA!",
+  "SOLO LOS",
+  "VERDADEROS OG",
+  "ACIERTAN LAS",
+  "TRES.",
+  "ELVIS PELVIS.",
+  "¡CAPÍTULO 3,",
+  "TEMPORADA 4!",
+  "PATRULLERO",
+  "ESPINOSO.",
+  "¡CAPÍTULO 1,",
+  "TEMPORADA 8!",
+  "TRACER.",
+  "¡CAPÍTULO 7,",
+  "TEMPORADA 2!",
+  "¿CUÁNTAS",
+  "ACERTASTE?",
+  "DÍMELO EN LOS",
+  "COMENTARIOS.",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO"
+ ]
+}

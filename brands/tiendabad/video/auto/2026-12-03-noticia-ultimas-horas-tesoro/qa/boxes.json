@@ -1,0 +1,5757 @@
+{
+ "duration": 33.1,
+ "samples": [
+  {
+   "t": 0,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 72.40078735351562,
+     "y": 346.639892578125,
+     "w": 815.198486328125,
+     "h": 661.87646484375
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 112.79998779296875,
+     "y": 829.545654296875,
+     "w": 774.4000244140625,
+     "h": 140.00250244140625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.86124801635742,
+     "y": 326.0575256347656,
+     "w": 866.2774658203125,
+     "h": 703.041259765625
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60.24444580078125,
+     "y": 820.044189453125,
+     "w": 879.5111083984375,
+     "h": 159.00537109375
+    },
+    {
+     "text": "¡NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.08420181274414,
+     "y": 326.38623046875,
+     "w": 865.83154296875,
+     "h": 702.3837890625
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "¡NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.399940490722656,
+     "y": 326.7781677246094,
+     "w": 865.2000732421875,
+     "h": 701.599853515625
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "¡NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.675411224365234,
+     "y": 327.1200256347656,
+     "w": 864.649169921875,
+     "h": 700.916259765625
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "EN FORTNITE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.89950180053711,
+     "y": 327.39801025390625,
+     "w": 864.2010498046875,
+     "h": 700.3601684570312
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "EN FORTNITE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 48.063133239746094,
+     "y": 327.6009521484375,
+     "w": 863.873779296875,
+     "h": 699.954345703125
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "SALIÓ EN INGLÉS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 48.1596794128418,
+     "y": 327.7206726074219,
+     "w": 863.6806640625,
+     "h": 699.71484375
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "SALIÓ EN INGLÉS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 48.18521499633789,
+     "y": 327.7523498535156,
+     "w": 863.6295166015625,
+     "h": 699.651611328125
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "SALIÓ EN INGLÉS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 48.13870620727539,
+     "y": 327.6946716308594,
+     "w": 863.7225341796875,
+     "h": 699.766845703125
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "ASÍ QUE TE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 48.022037506103516,
+     "y": 327.54998779296875,
+     "w": 863.9559326171875,
+     "h": 700.0562133789062
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "ASÍ QUE TE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.83994674682617,
+     "y": 327.3241271972656,
+     "w": 864.320068359375,
+     "h": 700.508056640625
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "LA TRADUZCO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.599815368652344,
+     "y": 327.0262145996094,
+     "w": 864.8004150390625,
+     "h": 701.103759765625
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "LA TRADUZCO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.31135559082031,
+     "y": 326.668212890625,
+     "w": 865.3773193359375,
+     "h": 701.81982421875
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "LA TRADUZCO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.98619842529297,
+     "y": 326.2645263671875,
+     "w": 866.027587890625,
+     "h": 702.627197265625
+    },
+    {
+     "text": "¡ÚLTIMAS HORAS / DEL TESORO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "LA TRADUZCO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.63741683959961,
+     "y": 325.831298828125,
+     "w": 866.7252197265625,
+     "h": 703.49365234375
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.11893463134766,
+     "y": 581.3648071289062,
+     "w": 781.3499755859375,
+     "h": 150.08489990234375
+    },
+    {
+     "text": "ESTE SÁBADO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.27898025512695,
+     "y": 325.3858947753906,
+     "w": 867.4420166015625,
+     "h": 704.384521484375
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.02658081054688,
+     "y": 580.9584350585938,
+     "w": 781.490478515625,
+     "h": 150.8980712890625
+    },
+    {
+     "text": "ESTE SÁBADO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.92518997192383,
+     "y": 324.9460754394531,
+     "w": 868.149658203125,
+     "h": 705.26416015625
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.93572235107422,
+     "y": 580.556884765625,
+     "w": 781.6284790039062,
+     "h": 151.70166015625
+    },
+    {
+     "text": "DE 10:20 A",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.59010696411133,
+     "y": 324.529296875,
+     "w": 868.81982421875,
+     "h": 706.09765625
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.84994506835938,
+     "y": 580.1762084960938,
+     "w": 781.758544921875,
+     "h": 152.4635009765625
+    },
+    {
+     "text": "DE 10:20 A",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.2869987487793,
+     "y": 324.15216064453125,
+     "w": 869.426025390625,
+     "h": 706.8519897460938
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.77257537841797,
+     "y": 579.83154296875,
+     "w": 781.8757934570312,
+     "h": 153.15338134765625
+    },
+    {
+     "text": "DE 10:20 A",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.02782440185547,
+     "y": 323.8295593261719,
+     "w": 869.9443359375,
+     "h": 707.4970703125
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.70660400390625,
+     "y": 579.5365600585938,
+     "w": 781.9755859375,
+     "h": 153.7437744140625
+    },
+    {
+     "text": "12:20,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.822776794433594,
+     "y": 323.5742492675781,
+     "w": 870.3544921875,
+     "h": 708.0078125
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.65452575683594,
+     "y": 579.3030395507812,
+     "w": 782.0543212890625,
+     "h": 154.211181640625
+    },
+    {
+     "text": "12:20,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.679901123046875,
+     "y": 323.39630126953125,
+     "w": 870.6402587890625,
+     "h": 708.3635864257812
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.61829376220703,
+     "y": 579.1402587890625,
+     "w": 782.1090698242188,
+     "h": 154.53704833984375
+    },
+    {
+     "text": "12:20,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.60478591918945,
+     "y": 323.3027648925781,
+     "w": 870.7904052734375,
+     "h": 708.55078125
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.5992660522461,
+     "y": 579.0546264648438,
+     "w": 782.1377563476562,
+     "h": 154.70843505859375
+    },
+    {
+     "text": "12:20,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.600372314453125,
+     "y": 323.2972717285156,
+     "w": 870.79931640625,
+     "h": 708.561767578125
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.59814453125,
+     "y": 579.0496215820312,
+     "w": 782.1394653320312,
+     "h": 154.718505859375
+    },
+    {
+     "text": "HORA DE MÉXICO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.666831970214844,
+     "y": 323.3800354003906,
+     "w": 870.6663818359375,
+     "h": 708.396240234375
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.61498260498047,
+     "y": 579.1253662109375,
+     "w": 782.114013671875,
+     "h": 154.56683349609375
+    },
+    {
+     "text": "HORA DE MÉXICO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.80156326293945,
+     "y": 323.5478210449219,
+     "w": 870.3968505859375,
+     "h": 708.060546875
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.64913940429688,
+     "y": 579.2788696289062,
+     "w": 782.0625,
+     "h": 154.25958251953125
+    },
+    {
+     "text": "HORA DE MÉXICO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.999298095703125,
+     "y": 323.7940368652344,
+     "w": 870.0013427734375,
+     "h": 707.568115234375
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.69935607910156,
+     "y": 579.5040893554688,
+     "w": 781.986572265625,
+     "h": 153.80877685546875
+    },
+    {
+     "text": "HASTA QUE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.252281188964844,
+     "y": 324.10894775390625,
+     "w": 869.4954833984375,
+     "h": 706.9384155273438
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.76373291015625,
+     "y": 579.7920532226562,
+     "w": 781.88916015625,
+     "h": 153.232421875
+    },
+    {
+     "text": "ARRANCA EL FINAL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.550559997558594,
+     "y": 324.4801025390625,
+     "w": 868.89892578125,
+     "h": 706.196044921875
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.83983612060547,
+     "y": 580.1312866210938,
+     "w": 781.77392578125,
+     "h": 152.553466796875
+    },
+    {
+     "text": "ARRANCA EL FINAL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.882381439208984,
+     "y": 324.892822265625,
+     "w": 868.2352294921875,
+     "h": 705.37060546875
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.92475128173828,
+     "y": 580.50830078125,
+     "w": 781.6451416015625,
+     "h": 151.79888916015625
+    },
+    {
+     "text": "ARRANCA EL FINAL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.2346076965332,
+     "y": 325.33074951171875,
+     "w": 867.53076171875,
+     "h": 704.4948120117188
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.01516723632812,
+     "y": 580.9080810546875,
+     "w": 781.5078125,
+     "h": 150.99884033203125
+    },
+    {
+     "text": "DEL CAPÍTULO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.59324645996094,
+     "y": 325.77642822265625,
+     "w": 866.8134765625,
+     "h": 703.6033325195312
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.10753631591797,
+     "y": 581.3147583007812,
+     "w": 781.3673706054688,
+     "h": 150.18505859375
+    },
+    {
+     "text": "DEL CAPÍTULO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.943992614746094,
+     "y": 326.21209716796875,
+     "w": 866.112060546875,
+     "h": 702.7319946289062
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.19817352294922,
+     "y": 581.7120361328125,
+     "w": 781.2293090820312,
+     "h": 149.39007568359375
+    },
+    {
+     "text": "DEL CAPÍTULO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.27280807495117,
+     "y": 326.620361328125,
+     "w": 865.454345703125,
+     "h": 701.91552734375
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.28340148925781,
+     "y": 582.0841064453125,
+     "w": 781.099365234375,
+     "h": 148.6456298828125
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.48582458496094,
+     "y": 734.579345703125,
+     "w": 780.7247924804688,
+     "h": 101.14715576171875
+    },
+    {
+     "text": "SON LAS ÚLTIMAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.56648254394531,
+     "y": 326.98486328125,
+     "w": 864.8670654296875,
+     "h": 701.1865234375
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.35973358154297,
+     "y": 582.4160766601562,
+     "w": 780.9827880859375,
+     "h": 147.98138427734375
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.4321060180664,
+     "y": 734.9122924804688,
+     "w": 780.6487426757812,
+     "h": 100.48260498046875
+    },
+    {
+     "text": "SON LAS ÚLTIMAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.81317138671875,
+     "y": 327.2909240722656,
+     "w": 864.3736572265625,
+     "h": 700.574462890625
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.42401885986328,
+     "y": 582.6947631835938,
+     "w": 780.884521484375,
+     "h": 147.423828125
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.38725280761719,
+     "y": 735.1917114257812,
+     "w": 780.58447265625,
+     "h": 99.9248046875
+    },
+    {
+     "text": "SON LAS ÚLTIMAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 48.00290298461914,
+     "y": 327.5262756347656,
+     "w": 863.994140625,
+     "h": 700.103759765625
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.47354888916016,
+     "y": 582.908935546875,
+     "w": 780.8087158203125,
+     "h": 146.995361328125
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.35291290283203,
+     "y": 735.4063720703125,
+     "w": 780.5348510742188,
+     "h": 99.49615478515625
+    },
+    {
+     "text": "HORAS DEL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 48.12799072265625,
+     "y": 327.681396484375,
+     "w": 863.7440185546875,
+     "h": 699.79345703125
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.50625610351562,
+     "y": 583.050048828125,
+     "w": 780.7586669921875,
+     "h": 146.7130126953125
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.33035278320312,
+     "y": 735.5478515625,
+     "w": 780.501953125,
+     "h": 99.21368408203125
+    },
+    {
+     "text": "HORAS DEL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 48.183353424072266,
+     "y": 327.7500305175781,
+     "w": 863.63330078125,
+     "h": 699.65625
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.52073669433594,
+     "y": 583.112548828125,
+     "w": 780.7364501953125,
+     "h": 146.5880126953125
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.32038879394531,
+     "y": 735.6104125976562,
+     "w": 780.4874267578125,
+     "h": 99.08868408203125
+    },
+    {
+     "text": "TESORO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 48.166748046875,
+     "y": 327.72943115234375,
+     "w": 863.66650390625,
+     "h": 699.6973266601562
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.51639556884766,
+     "y": 583.0938110351562,
+     "w": 780.7431030273438,
+     "h": 146.62548828125
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.32337188720703,
+     "y": 735.5916748046875,
+     "w": 780.4918212890625,
+     "h": 99.12615966796875
+    },
+    {
+     "text": "CON ESTAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 48.07884216308594,
+     "y": 327.6204528808594,
+     "w": 863.84228515625,
+     "h": 699.915283203125
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.49340057373047,
+     "y": 582.99462890625,
+     "w": 780.7783203125,
+     "h": 146.82391357421875
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.3392105102539,
+     "y": 735.4922485351562,
+     "w": 780.514892578125,
+     "h": 99.32464599609375
+    },
+    {
+     "text": "CON ESTAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.923213958740234,
+     "y": 327.42742919921875,
+     "w": 864.153564453125,
+     "h": 700.3014526367188
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.4527359008789,
+     "y": 582.8189697265625,
+     "w": 780.840576171875,
+     "h": 147.17529296875
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.36731719970703,
+     "y": 735.3162231445312,
+     "w": 780.5557250976562,
+     "h": 99.6761474609375
+    },
+    {
+     "text": "PROBABILIDADES:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.70616912841797,
+     "y": 327.1581726074219,
+     "w": 864.587646484375,
+     "h": 700.83984375
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.3961181640625,
+     "y": 582.5739135742188,
+     "w": 780.9271850585938,
+     "h": 147.6656494140625
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.40667724609375,
+     "y": 735.070556640625,
+     "w": 780.6124267578125,
+     "h": 100.16668701171875
+    },
+    {
+     "text": "PROBABILIDADES:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.43649673461914,
+     "y": 326.82354736328125,
+     "w": 865.126953125,
+     "h": 701.5092163085938
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.325927734375,
+     "y": 582.2691650390625,
+     "w": 781.034423828125,
+     "h": 148.27532958984375
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.45584106445312,
+     "y": 734.7649536132812,
+     "w": 780.6824951171875,
+     "h": 100.77667236328125
+    },
+    {
+     "text": "PROBABILIDADES:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.12508773803711,
+     "y": 326.4369812011719,
+     "w": 865.7498779296875,
+     "h": 702.2822265625
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.24507904052734,
+     "y": 581.9169921875,
+     "w": 781.1578369140625,
+     "h": 148.97998046875
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.51296997070312,
+     "y": 734.4116821289062,
+     "w": 780.7628173828125,
+     "h": 101.481689453125
+    },
+    {
+     "text": "PROBABILIDADES:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.78447341918945,
+     "y": 326.01397705078125,
+     "w": 866.4310302734375,
+     "h": 703.1282348632812
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.15691375732422,
+     "y": 581.5313720703125,
+     "w": 781.2921752929688,
+     "h": 149.7515869140625
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.57589721679688,
+     "y": 734.0247802734375,
+     "w": 780.8502197265625,
+     "h": 102.25360107421875
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 91.55290222167969,
+     "y": 839.020263671875,
+     "w": 781.2921752929688,
+     "h": 149.75152587890625
+    },
+    {
+     "text": "LA TIENDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.428321838378906,
+     "y": 325.5715026855469,
+     "w": 867.143310546875,
+     "h": 704.01318359375
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.06502532958984,
+     "y": 581.1278076171875,
+     "w": 781.4320678710938,
+     "h": 150.55914306640625
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.6421890258789,
+     "y": 733.61962890625,
+     "w": 780.9407348632812,
+     "h": 103.06170654296875
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 91.72810363769531,
+     "y": 838.614013671875,
+     "w": 781.4320678710938,
+     "h": 150.5592041015625
+    },
+    {
+     "text": "LA TIENDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.07086181640625,
+     "y": 325.127197265625,
+     "w": 867.8582763671875,
+     "h": 704.90185546875
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.97309875488281,
+     "y": 580.7222900390625,
+     "w": 781.57177734375,
+     "h": 151.37066650390625
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.70923614501953,
+     "y": 733.21240234375,
+     "w": 781.031005859375,
+     "h": 103.873779296875
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 91.90460968017578,
+     "y": 838.20556640625,
+     "w": 781.57177734375,
+     "h": 151.3707275390625
+    },
+    {
+     "text": "PIRATA,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.7263298034668,
+     "y": 324.6987609863281,
+     "w": 868.54736328125,
+     "h": 705.7587890625
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.88478088378906,
+     "y": 580.3310546875,
+     "w": 781.705810546875,
+     "h": 152.1536865234375
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.77433776855469,
+     "y": 732.8193359375,
+     "w": 781.1171875,
+     "h": 104.6573486328125
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.07534790039062,
+     "y": 837.811279296875,
+     "w": 781.705810546875,
+     "h": 152.1536865234375
+    },
+    {
+     "text": "POR DIEZ; LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.408382415771484,
+     "y": 324.3031921386719,
+     "w": 869.1832275390625,
+     "h": 706.5498046875
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.80353546142578,
+     "y": 579.9696044921875,
+     "w": 781.8289184570312,
+     "h": 152.87701416015625
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.83484649658203,
+     "y": 732.4561157226562,
+     "w": 781.1962280273438,
+     "h": 105.3812255859375
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.23345184326172,
+     "y": 837.44677734375,
+     "w": 781.8289184570312,
+     "h": 152.87701416015625
+    },
+    {
+     "text": "POR DIEZ; LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.12958526611328,
+     "y": 323.95623779296875,
+     "w": 869.7408447265625,
+     "h": 707.2438354492188
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.73249053955078,
+     "y": 579.6524047851562,
+     "w": 781.9364624023438,
+     "h": 153.51190185546875
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.88823699951172,
+     "y": 732.13720703125,
+     "w": 781.2649536132812,
+     "h": 106.0166015625
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.37252044677734,
+     "y": 837.126708984375,
+     "w": 781.9364624023438,
+     "h": 153.5118408203125
+    },
+    {
+     "text": "POR DIEZ; LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.900917053222656,
+     "y": 323.6715393066406,
+     "w": 870.1981201171875,
+     "h": 707.813232421875
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.67435455322266,
+     "y": 579.39208984375,
+     "w": 782.0243530273438,
+     "h": 154.032958984375
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.93225860595703,
+     "y": 731.8753662109375,
+     "w": 781.321044921875,
+     "h": 106.5382080078125
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.48688507080078,
+     "y": 836.8638305664062,
+     "w": 782.0243530273438,
+     "h": 154.03302001953125
+    },
+    {
+     "text": "ATUENDOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.73135757446289,
+     "y": 323.46038818359375,
+     "w": 870.5372314453125,
+     "h": 708.2354125976562
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.63133239746094,
+     "y": 579.1989135742188,
+     "w": 782.08935546875,
+     "h": 154.419677734375
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.96504211425781,
+     "y": 731.6810302734375,
+     "w": 781.3624877929688,
+     "h": 106.92523193359375
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.57186126708984,
+     "y": 836.6687622070312,
+     "w": 782.08935546875,
+     "h": 154.419677734375
+    },
+    {
+     "text": "DORADOS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.62754440307617,
+     "y": 323.33111572265625,
+     "w": 870.744873046875,
+     "h": 708.4940795898438
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.60502624511719,
+     "y": 579.08056640625,
+     "w": 782.1290283203125,
+     "h": 154.656494140625
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.98517608642578,
+     "y": 731.56201171875,
+     "w": 781.3876953125,
+     "h": 107.16229248046875
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.62396240234375,
+     "y": 836.5491943359375,
+     "w": 782.1290893554688,
+     "h": 154.656494140625
+    },
+    {
+     "text": "DORADOS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.593544006347656,
+     "y": 323.28875732421875,
+     "w": 870.8128662109375,
+     "h": 708.5787963867188
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.59642028808594,
+     "y": 579.0418090820312,
+     "w": 782.1420288085938,
+     "h": 154.73406982421875
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.99177551269531,
+     "y": 731.5230102539062,
+     "w": 781.39599609375,
+     "h": 107.23992919921875
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.64103698730469,
+     "y": 836.5100708007812,
+     "w": 782.1420288085938,
+     "h": 154.73406982421875
+    },
+    {
+     "text": "POR VEINTE; Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.63068389892578,
+     "y": 323.33502197265625,
+     "w": 870.7386474609375,
+     "h": 708.4862670898438
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.60581970214844,
+     "y": 579.0841674804688,
+     "w": 782.1278686523438,
+     "h": 154.64935302734375
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.98456573486328,
+     "y": 731.5656127929688,
+     "w": 781.386962890625,
+     "h": 107.15509033203125
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.62238311767578,
+     "y": 836.5528564453125,
+     "w": 782.1278686523438,
+     "h": 154.6492919921875
+    },
+    {
+     "text": "POR VEINTE; Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.737510681152344,
+     "y": 323.46807861328125,
+     "w": 870.5250244140625,
+     "h": 708.2201538085938
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.63289642333984,
+     "y": 579.2059326171875,
+     "w": 782.0870361328125,
+     "h": 154.40557861328125
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.96385192871094,
+     "y": 731.6881103515625,
+     "w": 781.3609619140625,
+     "h": 106.9111328125
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.56877899169922,
+     "y": 836.6758422851562,
+     "w": 782.0869750976562,
+     "h": 154.4056396484375
+    },
+    {
+     "text": "LOS VEHÍCULOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 44.909847259521484,
+     "y": 323.68267822265625,
+     "w": 870.1802978515625,
+     "h": 707.7909545898438
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.67662811279297,
+     "y": 579.4022216796875,
+     "w": 782.0209350585938,
+     "h": 154.01263427734375
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.9305419921875,
+     "y": 731.8855590820312,
+     "w": 781.31884765625,
+     "h": 106.51788330078125
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.48241424560547,
+     "y": 836.8740844726562,
+     "w": 782.0209350585938,
+     "h": 154.0126953125
+    },
+    {
+     "text": "LOS VEHÍCULOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.14093780517578,
+     "y": 323.9703674316406,
+     "w": 869.7181396484375,
+     "h": 707.215576171875
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.73538208007812,
+     "y": 579.6653442382812,
+     "w": 781.93212890625,
+     "h": 153.48602294921875
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.88605499267578,
+     "y": 732.1502075195312,
+     "w": 781.26220703125,
+     "h": 105.99072265625
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.36685180664062,
+     "y": 837.1397705078125,
+     "w": 781.93212890625,
+     "h": 153.4859619140625
+    },
+    {
+     "text": "LOS VEHÍCULOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.421714782714844,
+     "y": 324.3197937011719,
+     "w": 869.1566162109375,
+     "h": 706.5166015625
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.80693817138672,
+     "y": 579.9848022460938,
+     "w": 781.82373046875,
+     "h": 152.8466796875
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.8322982788086,
+     "y": 732.4713134765625,
+     "w": 781.1929321289062,
+     "h": 105.35089111328125
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.22681427001953,
+     "y": 837.4620971679688,
+     "w": 781.8237915039062,
+     "h": 152.84661865234375
+    },
+    {
+     "text": "DORADOS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 45.741111755371094,
+     "y": 324.7171325683594,
+     "w": 868.517822265625,
+     "h": 705.721923828125
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.88856506347656,
+     "y": 580.3478393554688,
+     "w": 781.7000732421875,
+     "h": 152.12005615234375
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.77153778076172,
+     "y": 732.836181640625,
+     "w": 781.113525390625,
+     "h": 104.62371826171875
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 92.06800842285156,
+     "y": 837.8281860351562,
+     "w": 781.7000732421875,
+     "h": 152.12005615234375
+    },
+    {
+     "text": "POR DIEZ.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.08651351928711,
+     "y": 325.1466369628906,
+     "w": 867.8270263671875,
+     "h": 704.863037109375
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 88.97711181640625,
+     "y": 580.7400512695312,
+     "w": 781.565673828125,
+     "h": 151.33514404296875
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.70629119873047,
+     "y": 733.230224609375,
+     "w": 781.0270385742188,
+     "h": 103.83819580078125
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 91.89686584472656,
+     "y": 838.2235107421875,
+     "w": 781.565673828125,
+     "h": 151.3350830078125
+    },
+    {
+     "text": "POR DIEZ.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.444217681884766,
+     "y": 325.59124755859375,
+     "w": 867.111572265625,
+     "h": 703.9736938476562
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.06912231445312,
+     "y": 581.1458129882812,
+     "w": 781.42578125,
+     "h": 150.52313232421875
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.63922119140625,
+     "y": 733.6376953125,
+     "w": 780.936767578125,
+     "h": 103.02569580078125
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 91.72027587890625,
+     "y": 838.6321411132812,
+     "w": 781.42578125,
+     "h": 150.52313232421875
+    },
+    {
+     "text": "POR DIEZ.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 46.79998016357422,
+     "y": 326.0332336425781,
+     "w": 866.4000244140625,
+     "h": 703.08984375
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.16092681884766,
+     "y": 581.5489501953125,
+     "w": 781.2860107421875,
+     "h": 149.7164306640625
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.5730209350586,
+     "y": 734.0424194335938,
+     "w": 780.8462524414062,
+     "h": 102.21844482421875
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 91.5452880859375,
+     "y": 839.0379028320312,
+     "w": 781.2860717773438,
+     "h": 149.7164306640625
+    },
+    {
+     "text": "POR DIEZ.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.139583587646484,
+     "y": 326.4549865722656,
+     "w": 865.7208251953125,
+     "h": 702.246337890625
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.24884033203125,
+     "y": 581.933349609375,
+     "w": 781.1520385742188,
+     "h": 148.94720458984375
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.51029968261719,
+     "y": 734.4281616210938,
+     "w": 780.7591552734375,
+     "h": 101.44879150390625
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 91.37885284423828,
+     "y": 839.424560546875,
+     "w": 781.1520385742188,
+     "h": 148.94720458984375
+    },
+    {
+     "text": "O SEA: EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+     "x": 47.44940185546875,
+     "y": 326.8395690917969,
+     "w": 865.1011962890625,
+     "h": 701.47705078125
+    },
+    {
+     "text": "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+     "x": 89.32927703857422,
+     "y": 582.2837524414062,
+     "w": 781.029296875,
+     "h": 148.24615478515625
+    },
+    {
+     "text": "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+     "x": 90.45348358154297,
+     "y": 734.7796020507812,
+     "w": 780.6791381835938,
+     "h": 100.7474365234375
+    },
+    {
+     "text": "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+     "x": 91.22752380371094,
+     "y": 839.7767333984375,
+     "w": 781.029296875,
+     "h": 148.24615478515625
+    },
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "O SEA: EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SÁBADO 5 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SÁBADO 5 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SÁBADO 5 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DICIEMBRE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DICIEMBRE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENES DOS HORAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENES DOS HORAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENES DOS HORAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CON LA TIENDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CON LA TIENDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PIRATA DIEZ",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PIRATA DIEZ",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VECES MÁS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VECES MÁS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PROBABLE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PROBABLE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PROBABLE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 101.13861083984375,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "Y A LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1 DE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1 DE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TARDE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "EL EVENTO FINAL:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "EL EVENTO FINAL:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "EL EVENTO FINAL:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SIN TIEMPO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SIN TIEMPO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "SIN TIEMPO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¿VAS A JUGAR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¿VAS A JUGAR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "EL SÁBADO?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "EL SÁBADO?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26,
+   "boxes": [
+    {
+     "text": "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 164.84671020507812,
+     "y": 355.70086669921875,
+     "w": 750.306640625,
+     "h": 625.9420166015625
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "LE AYUDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 166.54898071289062,
+     "y": 1009.445068359375,
+     "w": 746.902099609375,
+     "h": 120.10986328125
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "VER!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 33,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / FINAL TREASURE HOURS THIS SATURDAY",
+  "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
+  "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
+  "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+  "¡ÚLTIMAS HORAS / DEL TESORO!",
+  "SÁBADO 5 DE DICIEMBRE / HORAS DEL TESORO: 10:20 AM A 12:20 PM (MX)",
+  "TIENDA PIRATA ×10 / ATUENDOS DORADOS ×20, VEHÍCULOS DORADOS ×10",
+  "1:00 PM (MX) / EVENTO FINAL DEL CAPÍTULO: SIN TIEMPO",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¡NOTICIA NUEVA",
+  "EN FORTNITE!",
+  "SALIÓ EN INGLÉS,",
+  "ASÍ QUE TE",
+  "LA TRADUZCO:",
+  "ESTE SÁBADO,",
+  "DE 10:20 A",
+  "12:20,",
+  "HORA DE MÉXICO,",
+  "HASTA QUE",
+  "ARRANCA EL FINAL",
+  "DEL CAPÍTULO,",
+  "SON LAS ÚLTIMAS",
+  "HORAS DEL",
+  "TESORO,",
+  "CON ESTAS",
+  "PROBABILIDADES:",
+  "LA TIENDA",
+  "PIRATA,",
+  "POR DIEZ; LOS",
+  "ATUENDOS",
+  "DORADOS,",
+  "POR VEINTE; Y",
+  "LOS VEHÍCULOS",
+  "POR DIEZ.",
+  "O SEA: EL",
+  "SÁBADO 5 DE",
+  "DICIEMBRE,",
+  "TIENES DOS HORAS",
+  "CON LA TIENDA",
+  "PIRATA DIEZ",
+  "VECES MÁS",
+  "PROBABLE,",
+  "Y A LA",
+  "1 DE LA",
+  "TARDE,",
+  "EL EVENTO FINAL:",
+  "SIN TIEMPO.",
+  "¿VAS A JUGAR",
+  "EL SÁBADO?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

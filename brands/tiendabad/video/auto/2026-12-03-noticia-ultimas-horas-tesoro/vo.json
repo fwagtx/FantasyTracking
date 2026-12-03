@@ -1,0 +1,53 @@
+{
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow",
+ "phrases": [
+  {
+   "text": "¡Noticia nueva en Fortnite! Salió en inglés, así que te la traduzco:",
+   "pause": 0.25
+  },
+  {
+   "text": "Este sábado, de 10:20 a 12:20, hora de México, hasta que arranca el final del capítulo,",
+   "say": "Este sábado, de diez veinte a doce veinte, hora de México, hasta que arranca el final del capítulo,",
+   "pause": 0.1
+  },
+  {
+   "text": "son las últimas Horas del Tesoro, con estas probabilidades:",
+   "pause": 0.15
+  },
+  {
+   "text": "la Tienda Pirata, por diez; los atuendos dorados, por veinte; y los vehículos dorados, por diez.",
+   "pause": 0.3
+  },
+  {
+   "text": "O sea: el sábado 5 de diciembre,",
+   "say": "O sea: el sábado cinco de diciembre,",
+   "pause": 0.05
+  },
+  {
+   "text": "tienes dos horas con la Tienda Pirata diez veces más probable,",
+   "pause": 0.1
+  },
+  {
+   "text": "y a la 1 de la tarde, el evento final: Sin tiempo.",
+   "say": "y a la una de la tarde, el evento final: Sin tiempo.",
+   "pause": 0.25
+  },
+  {
+   "text": "¿Vas a jugar el sábado? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.25
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.2
+  }
+ ]
+}

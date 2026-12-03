@@ -1,0 +1,11 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's in-game news, es-419), fetched by fetch_sources.py on 2026-12-03 (the tile 'Final Treasure Hours This Saturday' is new in today's feed and is in English even in the es-419 feed; 'Sábado 5/12: Evento de final de capítulo' is still in it).",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-12-03T17:12:02Z"
+  }
+ ]
+}

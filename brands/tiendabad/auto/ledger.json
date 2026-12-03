@@ -919,6 +919,39 @@
    "format": "LONG",
    "topic": "El mapa de Fortnite en inglés: los 16 lugares con su nombre oficial en inglés (Epic's map data in es-419 and English), dónde está cada uno, qué significa y cómo se pronuncia; los 5 que se llaman igual; Lantern Landing (Frontera Farol) en la guía de VGC de la Tienda Pirata; el aviso en inglés 'Final Treasure Hours This Saturday' (sáb 5 dic, 10:20 AM-12:20 PM CDMX, Tienda Pirata ×10) y el final Sin tiempo; quiz de los 11 nombres",
    "folder": "video/long/2026-12-02-mapa-en-ingles"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Elvis Pelvis (C3 T4), Patrullero espinoso (C1 T8), Tracer (C7 T2)",
+   "folder": "video/auto/2026-12-09-adivina-temporada",
+   "ids": [
+    "Character_HumanBeing",
+    "CID_383_Athena_Commando_F_Cacti",
+    "Character_LooseCreep"
+   ],
+   "note": "Every map place has had its '¿Dónde está?', so this 8:30 PM slot got the other evergreen format again; whether to repeat places instead is still a question for the owner."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Ali-A (C3 T2), Transmisión (C1 T9), Olivia Rodrigo enamorada (C7 T3)",
+   "folder": "video/auto/2026-12-10-adivina-temporada",
+   "ids": [
+    "CID_A_415_Athena_Commando_M_Alfredo",
+    "CID_436_Athena_Commando_M_ReconSpecialist",
+    "Character_PearlTaffyVista"
+   ],
+   "note": "Every map place has had its '¿Dónde está?', so this 8:30 PM slot got the other evergreen format again; whether to repeat places instead is still a question for the owner."
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "13:00",
+   "format": "Noticia del juego",
+   "topic": "Final Treasure Hours This Saturday (en inglés en el feed es-419, traducida): las últimas Horas del Tesoro el sábado 5 dic de 10:20 AM a 12:20 PM MX (11:20am-1:20pm ET), hasta que arranca el final del capítulo; Tienda Pirata ×10, atuendos dorados ×20, vehículos dorados ×10; a la 1 PM el evento final Sin tiempo",
+   "folder": "video/auto/2026-12-03-noticia-ultimas-horas-tesoro"
   }
  ]
 }
