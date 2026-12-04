@@ -252,7 +252,9 @@ def sevan(folder, src_dir):
     body = f"Se va HOY de la tienda ⏰ {name}: {f} pavos" + (f" (normalmente {r})" if r > f else "") + "… y con la Tienda Pirata, 0 pavos 🏴‍☠️" + (" (ojo: solo puedes reclamar 1 compañero)" if sidekick else "") + "\n¿Te lo llevarías? 👇\nUsa el código BAD en la tienda de objetos 💛"
     cfg = {"title": ["¡Se va HOY! ⏰", "¿y la Tienda Pirata? 🏴‍☠️"], "cards": cards, "name": name,
            # 2026-12-01: a count stays with its noun on screen (the Daft Punk line wrapped as "2 picos, 2" / "gestos")
-           "contents": re.sub(r"\b(\d+|una?) ", "\\1\u00a0", contents[0].upper() + contents[1:], flags=re.I),
+           # 2026-12-04: the multi-word kinds stay whole too ("…y una pantalla de" / "carga" left "carga" alone on a line)
+           "contents": re.sub(r"\b(?:pantallas? de carga|pistas? de improvisación)\b", lambda m: m.group(0).replace(" ", "\u00a0"),
+                              re.sub(r"\b(\d+|una?) ", "\\1\u00a0", contents[0].upper() + contents[1:], flags=re.I)),
            "price": {"final": f, "regular": r}, "when": "se va hoy · 6 PM (CDMX)", "tone": "last", "ask": ["¿Te lo", "llevarías?"],
            "caption": f"{body}\n#fortnite #tiendapirata #tiendafortnite #EpicPartner",
            "claims": [{"text": f"{name}: {f} pavos (normalmente {r}) en la tienda de hoy ({day})", "source": "shop-entry.json",

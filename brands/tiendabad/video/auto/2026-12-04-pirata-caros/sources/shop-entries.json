@@ -1,0 +1,1573 @@
+{
+ "date": "2026-12-04T00:00:00Z",
+ "entries": [
+  {
+   "regularPrice": 2800,
+   "finalPrice": 2800,
+   "devName": "[VIRTUAL]1 x Ford Mustang GTD, 1 x GTD, 1 x Pony Sprinter, 1 x T-Pain, 1 x Ford Mustang GTD, 1 x Ford Mustang GTD (2-Tone) for -1 MtxCurrency",
+   "offerId": "v2:/c5e4983f6cf7ea630a6226b6d6d6acd449803ef7a7ffd95334e2961a38918b57",
+   "inDate": "2026-12-04T00:00:00Z",
+   "outDate": "2026-12-10T23:59:59.999Z",
+   "bundle": {
+    "name": "Ford Mustang GTD",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5fe2050b594ed6ea/renderimage_0.png"
+   },
+   "offerTag": {
+    "id": "alokin",
+    "text": "Las calcomanías de este lote solo están disponibles para la carrocería del Ford Mustang GTD."
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "FordMustangGTD.99",
+   "layout": {
+    "id": "FordMustangGTD",
+    "name": "Ford Mustang GTD",
+    "category": "Calienta los motores",
+    "index": 30,
+    "rank": 169,
+    "showIneligibleOffers": "always",
+    "useWidePreview": true,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "b20d0dff",
+    "color2": "000000ff",
+    "color3": "5f0000ff",
+    "textBackgroundColor": "230000ff"
+   },
+   "tileBackgroundMaterial": "ShopTile_GlowLine",
+   "tileSize": "Size_3_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Alokin_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S36/DAv2_Bundle_Featured_Alokin",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_Alokin",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.DelMar",
+      "fileName": "cosmo__5fe2050b594ed6ea_8e8edf0abe8a3c56.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5fe2050b594ed6ea/renderimage_0.png"
+     }
+    ]
+   },
+   "cars": [
+    {
+     "id": "CarBody_Alokin",
+     "vehicleId": "VCID_Body_Alokin",
+     "name": "Ford Mustang GTD",
+     "description": "Potencia pura.",
+     "type": {
+      "value": "body",
+      "displayValue": "Carrocería",
+      "backendValue": "VehicleCosmetics_Body"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_alokin/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_alokin/large.png"
+     },
+     "series": {
+      "value": "SERIE FORD",
+      "colors": [
+       "ffffffff",
+       "00095bff",
+       "00095bff",
+       "00095bff",
+       "00095bff"
+      ],
+      "backendValue": "Series_Ford"
+     },
+     "added": "2025-07-01T15:37:27Z"
+    },
+    {
+     "id": "CarSkin_AlokinLivery01",
+     "vehicleId": "VCID_Skin_AlokinLivery01",
+     "name": "GTD",
+     "description": "Edición especial de alto rendimiento. Calcomanía personalizada de Ford Mustang GTD.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_alokinlivery01/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_alokinlivery01/large.png"
+     },
+     "series": {
+      "value": "SERIE FORD",
+      "colors": [
+       "ffffffff",
+       "00095bff",
+       "00095bff",
+       "00095bff",
+       "00095bff"
+      ],
+      "backendValue": "Series_Ford"
+     },
+     "added": "2025-07-01T15:37:27Z"
+    },
+    {
+     "id": "CarSkin_AlokinLivery02",
+     "vehicleId": "VCID_Skin_AlokinLivery02",
+     "name": "Caballo veloz",
+     "description": "Corre libre. Calcomanía personalizada de Ford Mustang GTD.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_alokinlivery02/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_alokinlivery02/large.png"
+     },
+     "series": {
+      "value": "SERIE FORD",
+      "colors": [
+       "ffffffff",
+       "00095bff",
+       "00095bff",
+       "00095bff",
+       "00095bff"
+      ],
+      "backendValue": "Series_Ford"
+     },
+     "added": "2025-07-01T15:37:27Z"
+    },
+    {
+     "id": "CarSkin_AlokinLivery03",
+     "vehicleId": "VCID_Skin_AlokinLivery03",
+     "name": "T-Pain",
+     "description": "Afinado a la perfección. Calcomanía personalizada de Ford Mustang GTD.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_alokinlivery03/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_alokinlivery03/large.png"
+     },
+     "series": {
+      "value": "SERIE FORD",
+      "colors": [
+       "ffffffff",
+       "00095bff",
+       "00095bff",
+       "00095bff",
+       "00095bff"
+      ],
+      "backendValue": "Series_Ford"
+     },
+     "added": "2025-07-01T15:37:27Z"
+    },
+    {
+     "id": "Wheel_RL119",
+     "vehicleId": "VCID_Wheel_RL119",
+     "name": "Ford Mustang GTD",
+     "description": "Irrompibles.",
+     "type": {
+      "value": "wheel",
+      "displayValue": "Rueda",
+      "backendValue": "VehicleCosmetics_Wheel"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl119/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl119/large.png"
+     },
+     "series": {
+      "value": "SERIE FORD",
+      "colors": [
+       "ffffffff",
+       "00095bff",
+       "00095bff",
+       "00095bff",
+       "00095bff"
+      ],
+      "backendValue": "Series_Ford"
+     },
+     "added": "2025-07-01T15:37:27Z"
+    },
+    {
+     "id": "Wheel_RL119B",
+     "vehicleId": "VCID_Wheel_RL119B",
+     "name": "Ford Mustang GTD (2 tonos)",
+     "description": "Ideales para correr.",
+     "type": {
+      "value": "wheel",
+      "displayValue": "Rueda",
+      "backendValue": "VehicleCosmetics_Wheel"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl119b/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl119b/large.png"
+     },
+     "series": {
+      "value": "SERIE FORD",
+      "colors": [
+       "ffffffff",
+       "00095bff",
+       "00095bff",
+       "00095bff",
+       "00095bff"
+      ],
+      "backendValue": "Series_Ford"
+     },
+     "added": "2025-07-01T15:37:27Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 2800,
+   "finalPrice": 2800,
+   "devName": "[VIRTUAL]1 x Porsche 911 GT3 RS, 1 x Darth Vader, 1 x Darth Maul, 1 x Captain Phasma, 1 x Flames, 1 x Lightning, 1 x RL Grid, 1 x Speedsketch, 1 x Team Switcher, 1 x GT3 RS Signature, 1 x Stripes, 1 x Wings, 1 x Porsche 911 GT3 RS, 1 x Porsche 911 GT3 RS (Pyro Red) for -1 MtxCurrency",
+   "offerId": "v2:/61c09c5845d20718a96f5f64b17c1edd878e73bb732aafa1e6392b6ef38e3b94",
+   "inDate": "2026-12-04T00:00:00Z",
+   "outDate": "2026-12-07T23:59:59.999Z",
+   "bundle": {
+    "name": "Porsche 911 GT3 RS + Star Wars",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d46f7bb96b1d4b00/renderimage_0.png"
+   },
+   "offerTag": {
+    "id": "jam",
+    "text": "Las calcomanías de este lote solo están disponibles para la carrocería Porsche 911 GT3 RS."
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -3,
+   "layoutId": "MandoCloneWars.95",
+   "layout": {
+    "id": "MandoCloneWars",
+    "name": "Star Wars",
+    "index": 37,
+    "rank": 195,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "0d0071ff",
+    "color3": "000000ff",
+    "textBackgroundColor": "000000ff"
+   },
+   "tileSize": "Size_2_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Jam_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S32/DAv2_Bundle_Featured_Jam",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_Jam",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.DelMar",
+      "fileName": "cosmo__d46f7bb96b1d4b00_5776e673f87e6d7b.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d46f7bb96b1d4b00/renderimage_0.png"
+     }
+    ]
+   },
+   "cars": [
+    {
+     "id": "CarBody_Jam",
+     "vehicleId": "VCID_Body_Jam",
+     "name": "Porsche 911 GT3 RS",
+     "description": "Mantente imbatible.",
+     "type": {
+      "value": "body",
+      "displayValue": "Carrocería",
+      "backendValue": "VehicleCosmetics_Body"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_jam/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_jam/large.png"
+     },
+     "series": {
+      "value": "PORSCHE SERIES",
+      "colors": [
+       "c2cdd6ff",
+       "a2acb4ff",
+       "ebd698ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_Porsche"
+     },
+     "added": "2024-11-17T14:01:21Z"
+    },
+    {
+     "id": "CarSkin_JamEvilOrnament01",
+     "vehicleId": "VCID_Skin_JamEvilOrnament01",
+     "name": "Darth Vader",
+     "description": "Únete al lado oscuro. Calcomanía personalizada de Porsche 911 GT3 RS.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "starwars",
+      "displayValue": "Saga Star Wars",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamevilornament01/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamevilornament01/large.png"
+     },
+     "series": {
+      "value": "Saga Star Wars",
+      "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+      "colors": [
+       "ffd800ff",
+       "2555b2ff",
+       "0a1833ff",
+       "040a14ff",
+       "050500ff"
+      ],
+      "backendValue": "ColumbusSeries"
+     },
+     "added": "2025-05-02T13:15:04Z"
+    },
+    {
+     "id": "CarSkin_JamEvilOrnament02",
+     "vehicleId": "VCID_Skin_JamEvilOrnament02",
+     "name": "Darth Maul",
+     "description": "Venganza. Calcomanía personalizada de Porsche 911 GT3 RS.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "starwars",
+      "displayValue": "Saga Star Wars",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamevilornament02/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamevilornament02/large.png"
+     },
+     "series": {
+      "value": "Saga Star Wars",
+      "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+      "colors": [
+       "ffd800ff",
+       "2555b2ff",
+       "0a1833ff",
+       "040a14ff",
+       "050500ff"
+      ],
+      "backendValue": "ColumbusSeries"
+     },
+     "added": "2025-05-02T13:15:04Z"
+    },
+    {
+     "id": "CarSkin_JamEvilOrnament03",
+     "vehicleId": "VCID_Skin_JamEvilOrnament03",
+     "name": "Capitán Phasma",
+     "description": "A mi orden. Calcomanía personalizada de Porsche 911 GT3 RS.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "starwars",
+      "displayValue": "Saga Star Wars",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamevilornament03/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamevilornament03/large.png"
+     },
+     "series": {
+      "value": "Saga Star Wars",
+      "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+      "colors": [
+       "ffd800ff",
+       "2555b2ff",
+       "0a1833ff",
+       "040a14ff",
+       "050500ff"
+      ],
+      "backendValue": "ColumbusSeries"
+     },
+     "added": "2025-05-02T13:15:04Z"
+    },
+    {
+     "id": "CarSkin_JamFlames",
+     "vehicleId": "VCID_Skin_JamFlames",
+     "name": "Llamas",
+     "description": "Calcomanía personalizada de Porsche 911 GT3 RS.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamflames/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamflames/large.png"
+     },
+     "series": {
+      "value": "PORSCHE SERIES",
+      "colors": [
+       "c2cdd6ff",
+       "a2acb4ff",
+       "ebd698ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_Porsche"
+     },
+     "added": "2024-11-17T14:01:21Z"
+    },
+    {
+     "id": "CarSkin_JamLightning",
+     "vehicleId": "VCID_Skin_JamLightning",
+     "name": "Relámpago",
+     "description": "Calcomanía personalizada de Porsche 911 GT3 RS.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamlightning/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamlightning/large.png"
+     },
+     "series": {
+      "value": "PORSCHE SERIES",
+      "colors": [
+       "c2cdd6ff",
+       "a2acb4ff",
+       "ebd698ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_Porsche"
+     },
+     "added": "2024-11-17T14:01:21Z"
+    },
+    {
+     "id": "CarSkin_JamLivery1",
+     "vehicleId": "VCID_Skin_JamLivery1",
+     "name": "Cuadrícula RL",
+     "description": "Decorado ligero. Calcomanía personalizada de Porsche 911 GT3 RS.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamlivery1/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamlivery1/large.png"
+     },
+     "series": {
+      "value": "PORSCHE SERIES",
+      "colors": [
+       "c2cdd6ff",
+       "a2acb4ff",
+       "ebd698ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_Porsche"
+     },
+     "added": "2024-11-17T14:01:21Z"
+    },
+    {
+     "id": "CarSkin_JamLivery2",
+     "vehicleId": "VCID_Skin_JamLivery2",
+     "name": "Boceto",
+     "description": "A mano alzada. Calcomanía personalizada de Porsche 911 GT3 RS.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamlivery2/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamlivery2/large.png"
+     },
+     "series": {
+      "value": "PORSCHE SERIES",
+      "colors": [
+       "c2cdd6ff",
+       "a2acb4ff",
+       "ebd698ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_Porsche"
+     },
+     "added": "2024-11-17T14:01:21Z"
+    },
+    {
+     "id": "CarSkin_JamLivery3",
+     "vehicleId": "VCID_Skin_JamLivery3",
+     "name": "Versátil",
+     "description": "A innovar. Calcomanía personalizada de Porsche 911 GT3 RS.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamlivery3/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamlivery3/large.png"
+     },
+     "series": {
+      "value": "PORSCHE SERIES",
+      "colors": [
+       "c2cdd6ff",
+       "a2acb4ff",
+       "ebd698ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_Porsche"
+     },
+     "added": "2024-11-17T14:01:21Z"
+    },
+    {
+     "id": "CarSkin_JamLivery4",
+     "vehicleId": "VCID_Skin_JamLivery4",
+     "name": "GT3 RS oficial",
+     "description": "Inigualable. Calcomanía personalizada de Porsche 911 GT3 RS.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamlivery4/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamlivery4/large.png"
+     },
+     "series": {
+      "value": "PORSCHE SERIES",
+      "colors": [
+       "c2cdd6ff",
+       "a2acb4ff",
+       "ebd698ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_Porsche"
+     },
+     "added": "2024-11-17T14:01:21Z"
+    },
+    {
+     "id": "CarSkin_JamStripes",
+     "vehicleId": "VCID_Skin_JamStripes",
+     "name": "Rayas",
+     "description": "Calcomanía personalizada de Porsche 911 GT3 RS.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamstripes/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamstripes/large.png"
+     },
+     "series": {
+      "value": "PORSCHE SERIES",
+      "colors": [
+       "c2cdd6ff",
+       "a2acb4ff",
+       "ebd698ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_Porsche"
+     },
+     "added": "2024-11-17T14:01:21Z"
+    },
+    {
+     "id": "CarSkin_JamWings",
+     "vehicleId": "VCID_Skin_JamWings",
+     "name": "Alas",
+     "description": "Calcomanía personalizada de Porsche 911 GT3 RS.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamwings/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_jamwings/large.png"
+     },
+     "series": {
+      "value": "PORSCHE SERIES",
+      "colors": [
+       "c2cdd6ff",
+       "a2acb4ff",
+       "ebd698ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_Porsche"
+     },
+     "added": "2024-11-17T14:01:21Z"
+    },
+    {
+     "id": "Wheel_RL160",
+     "vehicleId": "VCID_Wheel_RL160",
+     "name": "Porsche 911 GT3 RS",
+     "description": "El rendimiento es lo que importa.",
+     "type": {
+      "value": "wheel",
+      "displayValue": "Rueda",
+      "backendValue": "VehicleCosmetics_Wheel"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl160/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl160/large.png"
+     },
+     "series": {
+      "value": "PORSCHE SERIES",
+      "colors": [
+       "c2cdd6ff",
+       "a2acb4ff",
+       "ebd698ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_Porsche"
+     },
+     "added": "2024-11-17T14:01:21Z"
+    },
+    {
+     "id": "Wheel_RL160Red",
+     "vehicleId": "VCID_Wheel_RL160Red",
+     "name": "Porsche 911 GT3 RS (Pyro Red)",
+     "description": "El rendimiento es lo que importa.",
+     "type": {
+      "value": "wheel",
+      "displayValue": "Rueda",
+      "backendValue": "VehicleCosmetics_Wheel"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl160red/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl160red/large.png"
+     },
+     "series": {
+      "value": "PORSCHE SERIES",
+      "colors": [
+       "c2cdd6ff",
+       "a2acb4ff",
+       "ebd698ff",
+       "222626ff"
+      ],
+      "backendValue": "Series_Porsche"
+     },
+     "added": "2024-11-17T14:01:21Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 4300,
+   "finalPrice": 2700,
+   "devName": "[VIRTUAL]1 x Anakin Skywalker (Clone Wars), 1 x Model Delta-7B Aethersprite, 1 x Ahsoka Tano (Clone Wars), 1 x Rotta the Huttlet, 1 x Mortis Dagger, 1 x Improvised Battle Staff for -1 MtxCurrency",
+   "offerId": "v2:/9ed1184efdb437578a19221780115be26aee419e0e0fe30ec074e1e7908d07b2",
+   "inDate": "2026-12-04T00:00:00Z",
+   "outDate": "2026-12-07T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote La guerra de los clones",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/87884b33c8cc93a2/renderimage_0.png"
+   },
+   "banner": {
+    "value": "1600 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "MandoCloneWars.97",
+   "layout": {
+    "id": "MandoCloneWars",
+    "name": "Star Wars",
+    "index": 37,
+    "rank": 195,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "000000ff",
+    "color2": "1263d3ff",
+    "color3": "000000ff",
+    "textBackgroundColor": "0b218eff"
+   },
+   "tileBackgroundMaterial": "ShopTile_Snowfall",
+   "tileSize": "Size_2_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_MasalaRail_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S40/DAv2_Bundle_Featured_MasalaRail",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_MasalaRail",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__87884b33c8cc93a2_6acdc901663d89bd.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/87884b33c8cc93a2/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.Juno",
+      "fileName": "cosmo__87884b33c8cc93a2_7b60c2a0edfcb1a2.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/87884b33c8cc93a2/renderimage_1.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_MaltBurger",
+     "name": "Anakin Skywalker (guerra de los clones)",
+     "description": "General Jedi del Gran Ejército de la República.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "starwars",
+      "displayValue": "Saga Star Wars",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Saga Star Wars",
+      "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+      "colors": [
+       "ffd800ff",
+       "2555b2ff",
+       "0a1833ff",
+       "040a14ff",
+       "050500ff"
+      ],
+      "backendValue": "ColumbusSeries"
+     },
+     "set": {
+      "value": "La guerra de los clones",
+      "text": "Pieza del conjunto La guerra de los clones.",
+      "backendValue": "AluminumFlea"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_maltburger/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_maltburger/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_maltburger/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_maltburger/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_maltburger/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_maltburger/wide.png"
+      }
+     },
+     "showcaseVideo": "NbDRwT4RbPs",
+     "added": "2026-04-30T13:00:51Z"
+    },
+    {
+     "id": "Backpack_MaltBurger",
+     "name": "Maqueta de Delta-7B clase Aethersprite",
+     "description": "Una réplica perfecta de la nave del general Anakin Skywalker.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "starwars",
+      "displayValue": "Saga Star Wars",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Saga Star Wars",
+      "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+      "colors": [
+       "ffd800ff",
+       "2555b2ff",
+       "0a1833ff",
+       "040a14ff",
+       "050500ff"
+      ],
+      "backendValue": "ColumbusSeries"
+     },
+     "set": {
+      "value": "La guerra de los clones",
+      "text": "Pieza del conjunto La guerra de los clones.",
+      "backendValue": "AluminumFlea"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_maltburger/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_maltburger/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_maltburger/featured.png"
+     },
+     "added": "2026-04-30T13:00:51Z"
+    },
+    {
+     "id": "Character_MasalaRail",
+     "name": "Ahsoka Tano (guerra de los clones)",
+     "description": "Una padawan tenaz que lucha por la República.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "starwars",
+      "displayValue": "Saga Star Wars",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Saga Star Wars",
+      "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+      "colors": [
+       "ffd800ff",
+       "2555b2ff",
+       "0a1833ff",
+       "040a14ff",
+       "050500ff"
+      ],
+      "backendValue": "ColumbusSeries"
+     },
+     "set": {
+      "value": "La guerra de los clones",
+      "text": "Pieza del conjunto La guerra de los clones.",
+      "backendValue": "AluminumFlea"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_masalarail/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_masalarail/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_masalarail/featured.png",
+      "lego": {
+       "small": "https://fortnite-api.com/images/cosmetics/lego/character_masalarail/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/lego/character_masalarail/large.png",
+       "wide": "https://fortnite-api.com/images/cosmetics/lego/character_masalarail/wide.png"
+      }
+     },
+     "showcaseVideo": "pEnGm8F9UFs",
+     "added": "2026-04-30T13:00:51Z"
+    },
+    {
+     "id": "Backpack_MasalaRail",
+     "name": "Rotta el Hutt",
+     "description": "Apesta.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "starwars",
+      "displayValue": "Saga Star Wars",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Saga Star Wars",
+      "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+      "colors": [
+       "ffd800ff",
+       "2555b2ff",
+       "0a1833ff",
+       "040a14ff",
+       "050500ff"
+      ],
+      "backendValue": "ColumbusSeries"
+     },
+     "set": {
+      "value": "La guerra de los clones",
+      "text": "Pieza del conjunto La guerra de los clones.",
+      "backendValue": "AluminumFlea"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_masalarail/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_masalarail/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_masalarail/featured.png"
+     },
+     "added": "2026-04-30T13:00:51Z"
+    },
+    {
+     "id": "Pickaxe_MaltBurger",
+     "name": "Daga de Mortis",
+     "description": "Toma el control total.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "starwars",
+      "displayValue": "Saga Star Wars",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Saga Star Wars",
+      "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+      "colors": [
+       "ffd800ff",
+       "2555b2ff",
+       "0a1833ff",
+       "040a14ff",
+       "050500ff"
+      ],
+      "backendValue": "ColumbusSeries"
+     },
+     "set": {
+      "value": "La guerra de los clones",
+      "text": "Pieza del conjunto La guerra de los clones.",
+      "backendValue": "AluminumFlea"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_maltburger/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_maltburger/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_maltburger/featured.png"
+     },
+     "added": "2026-04-30T13:00:51Z"
+    },
+    {
+     "id": "Pickaxe_MasalaRail",
+     "name": "Bastón de batalla improvisado",
+     "description": "Utilizado por Ahsoka en la batalla de Carlac.",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "starwars",
+      "displayValue": "Saga Star Wars",
+      "backendValue": "EFortRarity::Rare"
+     },
+     "series": {
+      "value": "Saga Star Wars",
+      "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+      "colors": [
+       "ffd800ff",
+       "2555b2ff",
+       "0a1833ff",
+       "040a14ff",
+       "050500ff"
+      ],
+      "backendValue": "ColumbusSeries"
+     },
+     "set": {
+      "value": "La guerra de los clones",
+      "text": "Pieza del conjunto La guerra de los clones.",
+      "backendValue": "AluminumFlea"
+     },
+     "introduction": {
+      "chapter": "7",
+      "season": "2",
+      "text": "Introducido en Capítulo 7, Temporada 2.",
+      "backendValue": 40
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_masalarail/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_masalarail/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_masalarail/featured.png"
+     },
+     "added": "2026-04-30T13:00:51Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 4200,
+   "finalPrice": 2500,
+   "devName": "[VIRTUAL]1 x Rap Boy, 1 x Slim Shady, 1 x Shady Boombox, 1 x Shady Double Saw for -1 MtxCurrency",
+   "offerId": "v2:/67367a30c562639e5133fc4021deff168ed2836ff45695f0221408cb454aa409",
+   "inDate": "2026-12-04T00:00:00Z",
+   "outDate": "2026-12-07T23:59:59.999Z",
+   "bundle": {
+    "name": "Lote de Slim Shady",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cb63bca6edbaf51f/renderimage_0.png"
+   },
+   "banner": {
+    "value": "1700 monedas V de descuento",
+    "intensity": "Low",
+    "backendValue": "AmountOff"
+   },
+   "offerTag": {
+    "id": "heavyroarbundle",
+    "text": "¡Cambia de estilo con el gesto incorporado <highlight>ENMASCARADO</> de transformación! ¡El <highlight>ESTÉREO DE SHADY</> reacciona a la música! ¡La <highlight>SIERRA DOBLE DE SHADY</> reacciona al golpear puntos débiles!"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -3,
+   "layoutId": "Eminem1Icon.99",
+   "layout": {
+    "id": "Eminem1Icon",
+    "name": "Eminem",
+    "index": 25,
+    "rank": 197,
+    "showIneligibleOffers": "always",
+    "useWidePreview": false,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "44464aff",
+    "color2": "0c0c0dff",
+    "color3": "2f3033ff",
+    "textBackgroundColor": "0c0c0dff"
+   },
+   "tileSize": "Size_2_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_HeavyRoar_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S27/DAv2_Bundle_Featured_HeavyRoar",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_HeavyRoar",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__cb63bca6edbaf51f_93470a61b745b47d.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cb63bca6edbaf51f/renderimage_0.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__cb63bca6edbaf51f_2db91aa8b78a71a7.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cb63bca6edbaf51f/renderimage_1.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__cb63bca6edbaf51f_847be4c15d26669a.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cb63bca6edbaf51f/renderimage_2.png"
+     },
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__cb63bca6edbaf51f_a0876f0ec06e5e55.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cb63bca6edbaf51f/renderimage_3.png"
+     }
+    ]
+   },
+   "brItems": [
+    {
+     "id": "Character_BraveBuildSuper",
+     "name": "Rapero",
+     "description": "Admira el talento que ostento.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Eminem",
+      "text": "Pieza del conjunto Eminem.",
+      "backendValue": "ThickBottle"
+     },
+     "introduction": {
+      "chapter": "4",
+      "season": "OG",
+      "text": "Introducido en Capítulo 4, Temporada OG.",
+      "backendValue": 27
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_bravebuildsuper/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_bravebuildsuper/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_bravebuildsuper/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Parts",
+       "type": "estilo",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "Rapero",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_bravebuildsuper/variants/parts/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "Sin máscara",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_bravebuildsuper/variants/parts/mat2.png"
+        }
+       ]
+      }
+     ],
+     "metaTags": [
+      "Cosmetics.MetaTags.HeavyRoar"
+     ],
+     "showcaseVideo": "-usSxZ9n6P8",
+     "added": "2023-11-28T15:26:41Z"
+    },
+    {
+     "id": "Character_HeavyRoar",
+     "name": "Slim Shady",
+     "description": "El gemelo malvado de Eminem.",
+     "type": {
+      "value": "outfit",
+      "displayValue": "Atuendo",
+      "backendValue": "AthenaCharacter"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Eminem",
+      "text": "Pieza del conjunto Eminem.",
+      "backendValue": "ThickBottle"
+     },
+     "introduction": {
+      "chapter": "4",
+      "season": "OG",
+      "text": "Introducido en Capítulo 4, Temporada OG.",
+      "backendValue": 27
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_heavyroar/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/character_heavyroar/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/character_heavyroar/featured.png"
+     },
+     "variants": [
+      {
+       "channel": "Material",
+       "type": "Estilo",
+       "options": [
+        {
+         "tag": "Mat1",
+         "name": "Slim Shady",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_heavyroar/variants/material/mat1.png"
+        },
+        {
+         "tag": "Mat2",
+         "name": "Audífonos",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_heavyroar/variants/material/mat2.png"
+        },
+        {
+         "tag": "Mat3",
+         "name": "Shady demoníaco",
+         "image": "https://fortnite-api.com/images/cosmetics/br/character_heavyroar/variants/material/mat3.png"
+        }
+       ]
+      }
+     ],
+     "builtInEmoteIds": [
+      "EID_HeavyRoar"
+     ],
+     "metaTags": [
+      "Cosmetics.MetaTags.HeavyRoar"
+     ],
+     "showcaseVideo": "AF9sbvuLU3w",
+     "added": "2023-11-28T15:26:41Z"
+    },
+    {
+     "id": "Backpack_HeavyRoar",
+     "name": "Estéreo de Shady",
+     "description": "Hasta el suelo temblará.",
+     "type": {
+      "value": "backpack",
+      "displayValue": "Mochila retro",
+      "backendValue": "AthenaBackpack"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Eminem",
+      "text": "Pieza del conjunto Eminem.",
+      "backendValue": "ThickBottle"
+     },
+     "introduction": {
+      "chapter": "4",
+      "season": "OG",
+      "text": "Introducido en Capítulo 4, Temporada OG.",
+      "backendValue": 27
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_heavyroar/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_heavyroar/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_heavyroar/featured.png"
+     },
+     "added": "2023-11-28T15:26:41Z"
+    },
+    {
+     "id": "Pickaxe_HeavyRoar",
+     "name": "Sierra doble de Shady",
+     "description": "¡Bruuum, bruuum, bruuum!",
+     "type": {
+      "value": "pickaxe",
+      "displayValue": "Pico",
+      "backendValue": "AthenaPickaxe"
+     },
+     "rarity": {
+      "value": "icon",
+      "displayValue": "Serie de ídolos",
+      "backendValue": "EFortRarity::Epic"
+     },
+     "series": {
+      "value": "Serie de ídolos",
+      "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+      "colors": [
+       "5cf2f3ff",
+       "2bc9caff",
+       "004c71ff",
+       "025253ff",
+       "000f2bff"
+      ],
+      "backendValue": "CreatorCollabSeries"
+     },
+     "set": {
+      "value": "Eminem",
+      "text": "Pieza del conjunto Eminem.",
+      "backendValue": "ThickBottle"
+     },
+     "introduction": {
+      "chapter": "4",
+      "season": "OG",
+      "text": "Introducido en Capítulo 4, Temporada OG.",
+      "backendValue": 27
+     },
+     "images": {
+      "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heavyroar/smallicon.png",
+      "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heavyroar/icon.png",
+      "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heavyroar/featured.png"
+     },
+     "showcaseVideo": "ycnqODTrS0I",
+     "added": "2023-11-28T15:26:41Z"
+    }
+   ]
+  },
+  {
+   "regularPrice": 2400,
+   "finalPrice": 2400,
+   "devName": "[VIRTUAL]1 x Mercedes-Benz 190 E Evo II FN, 1 x Matte Black, 1 x Time Trial, 1 x Buffy-Sugo Track, 1 x Llama Lap, 1 x Mercedes-Benz 190 E Evo II FN, 1 x Mercedes-Benz 190 E Evo II FN Redux for -1 MtxCurrency",
+   "offerId": "v2:/04fa8ddac4ba5fc7930aa0c90a453f75baa3d4f875afdb0b5d30be2fa294b338",
+   "inDate": "2026-12-04T00:00:00Z",
+   "outDate": "2026-12-10T23:59:59.999Z",
+   "bundle": {
+    "name": "Mercedes-Benz 190E Evo II",
+    "info": "Bundle",
+    "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c6adb39d690cc634/renderimage_0.png"
+   },
+   "giftable": true,
+   "refundable": false,
+   "sortPriority": -1,
+   "layoutId": "Mercedes190E-2.99",
+   "layout": {
+    "id": "Mercedes190E-2",
+    "name": "Mercedes-Benz 190E Evo II",
+    "category": "Calienta los motores",
+    "index": 19,
+    "rank": 172,
+    "showIneligibleOffers": "always",
+    "useWidePreview": true,
+    "displayType": "tileGrid"
+   },
+   "colors": {
+    "color1": "656567ff",
+    "color3": "656567ff",
+    "textBackgroundColor": "000000ff"
+   },
+   "tileSize": "Size_3_x_1",
+   "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_TrackSpice_Bundle",
+   "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S42/DAv2_Bundle_Featured_TrackSpice",
+   "newDisplayAsset": {
+    "id": "DAv2_Bundle_Featured_TrackSpice",
+    "materialInstances": [],
+    "renderImages": [
+     {
+      "productTag": "Product.BR",
+      "fileName": "cosmo__c6adb39d690cc634_9e2ce163b697bc50.png",
+      "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c6adb39d690cc634/renderimage_0.png"
+     }
+    ]
+   },
+   "cars": [
+    {
+     "id": "CarBody_TrackSpice",
+     "vehicleId": "VCID_Body_TrackSpice",
+     "name": "Mercedes-Benz 190 E Evo II FN",
+     "description": "Lo mejor de los 90.",
+     "type": {
+      "value": "body",
+      "displayValue": "Carrocería",
+      "backendValue": "VehicleCosmetics_Body"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_trackspice/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_trackspice/large.png"
+     },
+     "added": "2026-08-24T13:00:27Z"
+    },
+    {
+     "id": "CarSkin_TrackSpice01",
+     "vehicleId": "VCID_Skin_TrackSpice01",
+     "name": "Negro mate",
+     "description": "Calcomanía personalizada de Mercedes-Benz 190 E Evo II FN.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_trackspice01/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_trackspice01/large.png"
+     },
+     "added": "2026-08-24T13:00:27Z"
+    },
+    {
+     "id": "CarSkin_TrackSpice02",
+     "vehicleId": "VCID_Skin_TrackSpice02",
+     "name": "Contrarreloj",
+     "description": "Calcomanía personalizada de Mercedes-Benz 190 E Evo II FN.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_trackspice02/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_trackspice02/large.png"
+     },
+     "added": "2026-08-24T13:00:27Z"
+    },
+    {
+     "id": "CarSkin_TrackSpice03",
+     "vehicleId": "VCID_Skin_TrackSpice03",
+     "name": "Buffy-Sugo Track",
+     "description": "Calcomanía personalizada de Mercedes-Benz 190 E Evo II FN.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_trackspice03/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_trackspice03/large.png"
+     },
+     "added": "2026-08-24T13:00:27Z"
+    },
+    {
+     "id": "CarSkin_TrackSpice04",
+     "vehicleId": "VCID_Skin_TrackSpice04",
+     "name": "Llama en marcha",
+     "description": "Calcomanía personalizada de Mercedes-Benz 190 E Evo II FN.",
+     "type": {
+      "value": "skin",
+      "displayValue": "Aspecto",
+      "backendValue": "VehicleCosmetics_Skin"
+     },
+     "rarity": {
+      "value": "common",
+      "displayValue": "Común",
+      "backendValue": "EFortRarity::Common"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_trackspice04/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_trackspice04/large.png"
+     },
+     "added": "2026-08-24T13:00:27Z"
+    },
+    {
+     "id": "Wheel_TrackSpice01",
+     "vehicleId": "VCID_Wheel_TrackSpice01",
+     "name": "Mercedes-Benz 190 E Evo II FN",
+     "description": "Los 90 renacidos.",
+     "type": {
+      "value": "wheel",
+      "displayValue": "Rueda",
+      "backendValue": "VehicleCosmetics_Wheel"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_trackspice01/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_trackspice01/large.png"
+     },
+     "added": "2026-08-24T13:00:27Z"
+    },
+    {
+     "id": "Wheel_TrackSpice02",
+     "vehicleId": "VCID_Wheel_TrackSpice02",
+     "name": "Mercedes-Benz 190 E Evo II FN Redux",
+     "description": "Los 90 renovados.",
+     "type": {
+      "value": "wheel",
+      "displayValue": "Rueda",
+      "backendValue": "VehicleCosmetics_Wheel"
+     },
+     "rarity": {
+      "value": "uncommon",
+      "displayValue": "Poco común",
+      "backendValue": "EFortRarity::Uncommon"
+     },
+     "images": {
+      "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_trackspice02/small.png",
+      "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_trackspice02/large.png"
+     },
+     "added": "2026-08-24T13:00:27Z"
+    }
+   ]
+  }
+ ]
+}

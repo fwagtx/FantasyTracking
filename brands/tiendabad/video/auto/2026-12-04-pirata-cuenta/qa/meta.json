@@ -1,0 +1,84 @@
+{
+ "duration": 26.7,
+ "caption": "¡Mañana es el último día para encontrar la Tienda Pirata! 🏴‍☠️ La búsqueda termina el 5 de diciembre\nMañana: últimas Horas del Tesoro, de 10:20 AM a 12:20 PM (CDMX), con la Tienda Pirata ×10 ⏰\n¿Ya te salió? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #tiendapirata #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "La búsqueda termina el 5 de diciembre (hoy 2026-12-04: quedan 1 días)",
+   "source": "vgc-odds-confirmed.json",
+   "match": [
+    "is set to end on December 5"
+   ],
+   "visual": "2026-12-04 to 2026-12-05 is 1 days"
+  },
+  {
+   "text": "1 en 137 500 por cofre",
+   "source": "vgc-odds-confirmed.json",
+   "match": [
+    "Pirate Shop Access – 1 in 137,500"
+   ]
+  },
+  {
+   "text": "Mañana (sábado 5 de diciembre): últimas Horas del Tesoro, 10:20 AM a 12:20 PM (CDMX), Tienda Pirata ×10",
+   "source": "news.json",
+   "match": [
+    "Final Treasure Hours This Saturday",
+    "From 11:20am ET - 1:20pm ET",
+    "the final Treasure Hours",
+    "10x Pirate Shop Access"
+   ],
+   "visual": "Epic's in-game news (es-419 feed, this tile in English); ET in December is UTC-5 and Mexico City UTC-6, so 11:20 AM - 1:20 PM ET is 10:20 AM - 12:20 PM CDMX"
+  }
+ ],
+ "text": [
+  "TIENDA PIRATA",
+  "¡QUEDA 1 DÍA! / PARA ENCONTRARLA 🏴‍☠️",
+  "TERMINA / 5 DE DICIEMBRE",
+  "PROBABILIDAD / 1 EN 137 500 POR COFRE",
+  "DATO DEL DÍA / MAÑANA: ÚLTIMAS HORAS DEL TESORO",
+  "HORA CDMX · ×10 / 10:20 AM A 12:20 PM",
+  "QUEDA / 1 DÍA",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¡MAÑANA ES EL",
+  "ÚLTIMO DÍA PARA",
+  "ENCONTRAR LA",
+  "TIENDA PIRATA!",
+  "LA BÚSQUEDA DEL",
+  "TESORO TERMINA",
+  "EL 5 DE",
+  "DICIEMBRE.",
+  "Y RECUERDA: SALE",
+  "EN 1 DE",
+  "CADA 137 500",
+  "COFRES.",
+  "DATO DEL DÍA:",
+  "MAÑANA SON LAS",
+  "ÚLTIMAS HORAS",
+  "DEL TESORO.",
+  "DE 10:20 DE",
+  "LA MAÑANA A",
+  "12:20 DEL",
+  "MEDIODÍA,",
+  "HORA DE LA",
+  "CIUDAD DE",
+  "MÉXICO,",
+  "LA PROBABILIDAD",
+  "DE LA TIENDA",
+  "PIRATA SUBE 10",
+  "VECES.",
+  "¿YA TE SALIÓ?",
+  "DÍMELO EN LOS",
+  "COMENTARIOS.",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

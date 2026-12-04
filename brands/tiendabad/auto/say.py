@@ -51,7 +51,12 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        "Ninja": "Nínlla",                     # 2026-12-01: read with a jota ("NÍN-ja"); said "nín-ya" ("Ninya" comes out "niña")
        "Ironmouse": "Áiron Máus",              # 2026-12-01: was "i-ron-MÓU-se"
        "ALI-A": "Áli Éi", "Ali-A": "Áli Éi", "Ali-a": "Áli Éi",   # 2026-12-01: was "Ali-á"; all-caps and capitalized forms
-       "Hoshimachi Suisei": "Joshimachi Suiséi"}   # 2026-12-03: was "osimáchi SÚI-sei"; the Japanese h said as a jota, as Latin American fans do
+       "Hoshimachi Suisei": "Joshimachi Suiséi",   # 2026-12-03: was "osimáchi SÚI-sei"; the Japanese h said as a jota, as Latin American fans do
+       # 2026-12-04 (car bodies in the top 5): the all-caps model codes were turned into words ("GTD" -> "Gtd", "190E" -> "190e");
+       # say them as fans do, letter by letter, and the 911 as "nueve once"
+       "Ford Mustang GTD": "Ford Mústang Je Te De", "Porsche 911 GT3 RS": "Pórsche nueve once Je Te tres Erre Ese",
+       "Mercedes-Benz 190E Evo II": "Mercedes Benz ciento noventa E, Evo dos",
+       "Star Wars": "Estar Guars", "Slim Shady": "Eslim Shéidi"}
 
 
 def say_names(s):

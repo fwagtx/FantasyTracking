@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "3:45 PM Tienda Pirata diaria (sevan), 25.7 s: Lote Overwatch (D.Va, Genji, Mercy) leaves today's shop at 6 PM CDMX, 4200 pavos (normalmente 8800); contents from Epic's shop data: 4 skins, 4 mochilas, 4 picos, un planeador, 3 gestos, un envoltorio y una pantalla de carga. Press sources re-fetched live today at 19:23 UTC (58/58 passages verbatim). First build left 'carga' alone on the contents' last line: new_pirata.py now keeps 'pantalla de carga' / 'pista de improvisación' whole with no-break spaces; regenerated and rebuilt. Checked 7 frames of the rebuild (0.65-22 s): the three Overwatch outfits on real art, the name, the contents on four clean lines, the price card with 8800 struck, the red 'SE VA HOY · 6 PM (CDMX)' bar, the closing question and the code card; captions one line, nothing overlapping; #EpicPartner on every frame. Voice says 'Óverguach'. Free wording, so no TikTok (rule 10)."
+}

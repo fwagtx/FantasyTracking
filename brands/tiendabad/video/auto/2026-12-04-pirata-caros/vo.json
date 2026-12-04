@@ -1,0 +1,98 @@
+{
+ "phrases": [
+  {
+   "text": "Lo nuevo más caro de la tienda de hoy… ¡y con la Tienda Pirata te lo llevarías sin gastar ni un pavo!",
+   "pause": 0.15
+  },
+  {
+   "text": "Número cinco: Mercedes-Benz 190E Evo II.",
+   "pause": 0.15,
+   "say": "Número cinco: Mercedes Benz ciento noventa E, Evo dos."
+  },
+  {
+   "text": "Cuesta…",
+   "pause": 0.5
+  },
+  {
+   "text": "¡2400 pavos!",
+   "pause": 0.2
+  },
+  {
+   "text": "Número cuatro: Lote de Slim Shady.",
+   "pause": 0.15,
+   "say": "Número cuatro: Lote de Eslim Shéidi."
+  },
+  {
+   "text": "Cuesta…",
+   "pause": 0.5
+  },
+  {
+   "text": "¡2500 pavos!",
+   "pause": 0.2
+  },
+  {
+   "text": "Número tres: Lote La guerra de los clones.",
+   "pause": 0.15
+  },
+  {
+   "text": "Cuesta…",
+   "pause": 0.5
+  },
+  {
+   "text": "¡2700 pavos!",
+   "pause": 0.2
+  },
+  {
+   "text": "Número dos: Porsche 911 GT3 RS + Star Wars.",
+   "pause": 0.15,
+   "say": "Número dos: Pórsche nueve once Je Te tres Erre Ese + Estar Guars."
+  },
+  {
+   "text": "Cuesta…",
+   "pause": 0.5
+  },
+  {
+   "text": "¡2800 pavos!",
+   "pause": 0.2
+  },
+  {
+   "text": "¿Y el número uno?",
+   "pause": 0.6
+  },
+  {
+   "text": "¡Ford Mustang GTD!",
+   "pause": 0.15,
+   "say": "¡Ford Mústang Je Te De!"
+  },
+  {
+   "text": "Cuesta…",
+   "pause": 0.5
+  },
+  {
+   "text": "¡También 2800 pavos!",
+   "pause": 0.2
+  },
+  {
+   "text": "¡Con la Tienda Pirata: cero pavos!",
+   "pause": 0.65
+  },
+  {
+   "text": "Con la Tienda Pirata, todo lo que cuesta pavos es gratis por 14 días. ¿Cuál te llevarías?",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos.",
+   "pause": 0.25,
+   "say": "Usa el código bad, en la tienda de objetos."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.3
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}
