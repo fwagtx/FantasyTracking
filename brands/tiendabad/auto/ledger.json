@@ -973,6 +973,19 @@
    "format": "Tienda Pirata diaria (cuenta)",
    "topic": "Quedan 2 días · dato: tres niveles",
    "folder": "video/auto/2026-12-03-pirata-cuenta"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Lionel Messi (C6 T1), Patrullero nevado (C2 T1), Ironmouse (C7 T4)",
+   "folder": "video/auto/2026-12-11-adivina-temporada",
+   "ids": [
+    "Character_FeatherMudLounge",
+    "CID_659_Athena_Commando_M_MrIceGuy",
+    "Character_FeelUnionSki"
+   ],
+   "note": "Every map place has had its '¿Dónde está?', so this 8:30 PM slot got the other evergreen format again; whether to repeat places instead is still a question for the owner."
   }
  ]
 }
