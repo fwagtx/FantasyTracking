@@ -1,0 +1,108 @@
+{
+ "duration": 27.7,
+ "caption": "Tienda de objetos de Fortnite, 5 de diciembre: el Lote Ironmouse cuesta 3400 V-Bucks en vez de 7600 (ahorras 4200), Juego de luces está en la tienda (Capítulo 1, Temporada 4, 261 días sin salir) y 20 skins se van el 5 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Ironmouse: 3400 V-Bucks, regular 7600",
+   "source": "shop.json",
+   "match": [
+    "Lote Ironmouse",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 7600"
+   ]
+  },
+  {
+   "text": "Juego de luces: Capítulo 1, Temporada 4",
+   "source": "history.json",
+   "match": [
+    "Juego de luces",
+    "\"chapter\": 1",
+    "\"season\": 4"
+   ]
+  },
+  {
+   "text": "261 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 261"
+   ]
+  },
+  {
+   "text": "20 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 20"
+   ]
+  }
+ ],
+ "text": [
+  "IRONMOUSE DECORA",
+  "JUEGO DE LUCES",
+  "MONKEY D. LUFFY",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 5 DIC",
+  "1 · OFERTA",
+  "IRONMOUSE",
+  "3400",
+  "7600",
+  "LOTE IRONMOUSE · SE VA EL 5 DIC",
+  "-55% / AHORRAS 4200",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 4",
+  "¡261 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "RORONOA ZORO",
+  "BUGGY",
+  "NAMI",
+  "SANJI",
+  "USOPP",
+  "+14 MÁS",
+  "SE VAN EL 5 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "5 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE",
+  "IRONMOUSE:",
+  "3400 PAVOS,",
+  "EN VEZ DE",
+  "7600.",
+  "¡TE AHORRAS",
+  "4200!",
+  "ESTÁ EN LA",
+  "TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 4,",
+  "Y NO SALÍA",
+  "DESDE HACE 261",
+  "DÍAS.",
+  "Y 20 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "DIEZ DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
