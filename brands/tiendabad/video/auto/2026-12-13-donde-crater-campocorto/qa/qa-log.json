@@ -1,0 +1,67 @@
+{
+  "video": "latienditabad-2026-12-13-donde-crater-campocorto.mp4",
+  "checked_utc": "2026-12-06T17:32:03Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "2/2 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Cráter Campocorto es un lugar del mapa oficial",
+          "result": "PASS",
+          "why": "matched in map.json"
+        },
+        {
+          "claim": "Está en el sureste de la isla, cerca de Burdies",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (1115, 1302); nearest named place by coordinates: Burdies"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "28 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.1 LUFS, true peak -2.3 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 15.0s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the last word of the caption and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "8:30 PM ¿Dónde está?, 15.4 s, from the new map fetched today (17:09 UTC). Cráter Campocorto: 'en el sureste de la isla', nearest named place by coordinates Burdies (278 px; Rifted Relics 366, Apartamentos Apetitosos 438), on screen in every close shot. Name over 15 letters, so the pin says 'AQUÍ'. Checked the review sheet: frame 1 shows the title '¿DÓNDE ESTÁ CRÁTER CAMPOCORTO?' over the close map with the place's label and its ring and Burdies to the right; wide shot circles it on the whole island; close shot shows the pin, 'AQUÍ' and Burdies; code card and thanks at the end; #EpicPartner on every frame; nothing overlapping or cut off (Epic's own map label 'RIFTED RELICS' sits dimmed behind the title shade in the close shots). Not for TikTok (8:30 PM evergreen). Map places can change with an update: the DAY run re-checks queued ¿Dónde está? posts against fetch_sources (Facts change).",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "¿No encuentras Cráter Campocorto en Fortnite? 📍 Está en el sureste de la isla, cerca de Burdies\n¿Ya lo visitaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #mapafortnite #crátercampocorto #EpicPartner"
+}

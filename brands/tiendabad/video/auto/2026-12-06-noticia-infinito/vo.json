@@ -1,0 +1,50 @@
+{
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow",
+ "phrases": [
+  {
+   "text": "¡Noticia nueva en Fortnite! ¿Qué es ser un infinito? Esto dice el juego:",
+   "pause": 0.25
+  },
+  {
+   "text": "Consigue una victoria para convertirte en un infinito,",
+   "pause": 0.05
+  },
+  {
+   "text": "y luego invade una partida en curso con el mismo equipamiento y escudos ligeramente aumentados.",
+   "pause": 0.15
+  },
+  {
+   "text": "Cada victoria aumenta tu nivel de infinito.",
+   "pause": 0.3
+  },
+  {
+   "text": "O sea: si ganas una partida, te conviertes en infinito,",
+   "pause": 0.05
+  },
+  {
+   "text": "y luego invades otra partida que ya va empezada, con tu mismo equipamiento y un poco más de escudo.",
+   "pause": 0.15
+  },
+  {
+   "text": "Y aunque descanses entre partidas, tu racha sigue justo donde la dejaste.",
+   "pause": 0.3
+  },
+  {
+   "text": "¿Ya te convertiste en infinito? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.25
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.2
+  }
+ ]
+}

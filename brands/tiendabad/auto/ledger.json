@@ -819,7 +819,7 @@
    "folder": "video/auto/2026-11-29-noticia-final-capitulo"
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-12",
    "slot": "20:30",
    "format": "Adivina la temporada",
    "topic": "Cody Rhodes (C6 T2), Oro (C2 T2), Sung Jinwoo (C7 T1)",
@@ -829,7 +829,8 @@
     "CID_675_Athena_Commando_M_TheGoldenSkeleton",
     "Character_RampCanal"
    ],
-   "note": "Every map place has had its '¿Dónde está?', so this 8:30 PM slot got the other evergreen format again; whether to repeat places instead is still a question for the owner."
+   "note": "Every map place has had its '¿Dónde está?', so this 8:30 PM slot got the other evergreen format again; whether to repeat places instead is still a question for the owner.",
+   "moved": "2026-12-06: moved from Dec 6 to Dec 12, 8:30 PM (same video and captions): the new map's Base de Bananín took the Dec 6 slot"
   },
   {
    "date": "2026-11-29",
@@ -1007,6 +1008,27 @@
    "format": "Tienda Pirata diaria (cuenta)",
    "topic": "Queda 1 día · dato: últimas Horas del Tesoro 2026-12-05 (Epic, noticias del juego)",
    "folder": "video/auto/2026-12-04-pirata-cuenta"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "13:00",
+   "format": "Noticia del juego",
+   "topic": "Gana para convertirte en un infinito (nueva era, feed es-419 del 6 dic): una victoria te convierte en infinito, luego invades una partida en curso con el mismo equipamiento y escudos ligeramente aumentados; cada victoria sube tu nivel de infinito; la racha sigue aunque descanses",
+   "folder": "video/auto/2026-12-06-noticia-infinito"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "20:30",
+   "format": "¿Dónde está?",
+   "topic": "Base de Bananín (mapa nuevo del 6 dic): noroeste de la isla, cerca de Aguas Afligidas",
+   "folder": "video/auto/2026-12-06-donde-base-de-bananin"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "20:30",
+   "format": "¿Dónde está?",
+   "topic": "Cráter Campocorto (mapa nuevo del 6 dic): sureste de la isla, cerca de Burdies",
+   "folder": "video/auto/2026-12-13-donde-crater-campocorto"
   }
  ]
 }
