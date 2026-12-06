@@ -157,6 +157,9 @@ BAD ROYALE branch's `brand/badroyale/video/auto/pirate-shop-sources/` (read only
 
 ## PIRATA run (daily 1:22 PM, until December 5)
 
+**Ended.** The series ran Nov 11 to Dec 5, 2026; the Dec 6 run posted nothing and turned off both scheduled tasks
+("LA TIENDITA BAD · PIRATA" and "LA TIENDITA BAD · PIRATA safety"). The section below stays as the record.
+
 The owner (2026-11-11): *"make about 3 extra videos for today and everyday until it gets removed"* about the Pirate Shop
 token. The hunt ends December 5 (VGC citing Epic); the series ends then, or earlier if Epic removes the Pirate Shop.
 
