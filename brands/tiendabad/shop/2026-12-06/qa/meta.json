@@ -1,0 +1,109 @@
+{
+ "duration": 27.2,
+ "caption": "Tienda de objetos de Fortnite, 6 de diciembre: el Lote de Lil' Uzi Vert cuesta 3200 V-Bucks en vez de 7100 (ahorras 3900), Visión de acero está en la tienda (Capítulo 1, Temporada 3, 32 días sin salir) y 11 skins se van el 6 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote de Lil' Uzi Vert: 3200 V-Bucks, regular 7100",
+   "source": "shop.json",
+   "match": [
+    "Lote de Lil' Uzi Vert",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 7100"
+   ]
+  },
+  {
+   "text": "Visión de acero: Capítulo 1, Temporada 3",
+   "source": "history.json",
+   "match": [
+    "Visión de acero",
+    "\"chapter\": 1",
+    "\"season\": 3"
+   ]
+  },
+  {
+   "text": "32 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 32"
+   ]
+  },
+  {
+   "text": "11 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 11"
+   ]
+  }
+ ],
+ "text": [
+  "LIL UZI VERT",
+  "VISIÓN DE ACERO",
+  "FLACKO HELICOPTER",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 6 DIC",
+  "1 · OFERTA",
+  "LIL UZI VERT DE GIRA",
+  "3200",
+  "7100",
+  "LOTE DE LIL' UZI VERT · SE VA EL 12 DIC",
+  "-55% / AHORRAS 3900",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 3",
+  "¡32 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "HOSHIMACHI SUISEI",
+  "OLIVIA RODRIGO SOUR",
+  "OLIVIA RODRIGO ENAMORADA",
+  "ROCKY RUGAHAND",
+  "LÍDER DEL EQUIPO CARIÑOSO",
+  "+5 MÁS",
+  "SE VAN EL 6 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "6 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE DE",
+  "LIL' UZI VERT:",
+  "3200 PAVOS,",
+  "EN VEZ DE",
+  "7100.",
+  "¡TE AHORRAS",
+  "3900!",
+  "ESTÁ EN LA",
+  "TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 3,",
+  "Y NO SALÍA",
+  "DESDE HACE 32",
+  "DÍAS.",
+  "Y ONCE SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "CINCO DE ELLAS",
+  "DE SERIE DE",
+  "ÍDOLOS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

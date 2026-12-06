@@ -3,7 +3,7 @@ Lays effects and an original music bed under a silent render, then normalizes to
 Usage: python3 mix.py silent.mp4 out.mp4 <duration> '<cues json [[t, name], ...]>' [voice.wav]
 With a voice track: the voice sits on top, music ducks under it (sidechain), effects sit between.
 """
-import json, os, re, subprocess, sys, tempfile
+import atexit, json, os, re, shutil, subprocess, sys, tempfile
 
 FF = os.environ.get("FFMPEG", "ffmpeg")
 SR = 48000
@@ -54,6 +54,9 @@ def main():
     silent, out, dur, cues = sys.argv[1], sys.argv[2], float(sys.argv[3]), json.loads(sys.argv[4])
     voice = sys.argv[5] if len(sys.argv) > 5 else None
     tmp = tempfile.mkdtemp()
+    # 2026-12-06: the temp WAVs (bed, effects, mixed: 70-90 MB a video) were never removed; 253 runs left 3 GB in /tmp and
+    # filled the disk. Removed when the mixer exits, after a failure too; the finished video is written outside tmp.
+    atexit.register(shutil.rmtree, tmp, True)
     used = sorted({c[1] for c in cues})
     for n in used:
         expr, d = SFX[n]
