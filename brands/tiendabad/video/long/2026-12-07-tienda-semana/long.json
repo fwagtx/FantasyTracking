@@ -359,7 +359,7 @@
    "type": "stat",
    "p": 5,
    "big": "Ahorras 4800",
-   "label": "Lote Usada Pekora y Shirakami Fubuki: 3400 en vez de 8200 · hasta el 20 dic"
+   "label": "Su lote: 3400 en vez de 8200 · hasta el 20 dic"
   },
   {
    "type": "items",
@@ -422,7 +422,7 @@
    "type": "stat",
    "p": 9,
    "big": "9 y 10 dic",
-   "label": "Ártica y Patrullero polar se van el 9 · los demás, el 10"
+   "label": "Ártica y Patrullero polar se van el 9 · los demás, el 10"
   },
   {
    "type": "items",
@@ -454,12 +454,12 @@
    "type": "stat",
    "p": 12,
    "big": "Hasta el 26 dic",
-   "label": "Lote The Boy y Drizzy: 2800 (en vez de 5300) · Lote Drake: 2400 (en vez de 3600)"
+   "label": "Lote The Boy y Drizzy: 2800 (en vez de 5300) · Lote Drake: 2400 (en vez de 3600)"
   },
   {
    "type": "items",
    "p": 13,
-   "title": "6 dic: regresó el Clan de las nieves · Capítulo 1, Temporada 7",
+   "title": "6 dic: Clan de las nieves · Capítulo 1, Temporada 7",
    "items": [
     {
      "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_299_Athena_Commando_M_SnowNinja.png",
@@ -479,7 +479,7 @@
    "type": "stat",
    "p": 14,
    "big": "2300 pavos",
-   "label": "Lote Clan de las nieves, en vez de 4300 · se va el 8 dic"
+   "label": "Lote Clan de las nieves, en vez de 4300 · se va el 8 dic"
   },
   {
    "type": "items",
@@ -549,7 +549,7 @@
   {
    "type": "items",
    "p": 19,
-   "title": "#4 y #3 · Lote Factor filo y Lote Lexa alpina y Hielín",
+   "title": "#4 y #3 · Factor filo y Lexa alpina y Hielín",
    "items": [
     {
      "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_730_Athena_Commando_M_Stars.png",
@@ -605,7 +605,7 @@
   {
    "type": "items",
    "p": 23,
-   "title": "#1 · Lote Usada Pekora y Shirakami Fubuki: 3400 (en vez de 8200)",
+   "title": "#1 · Lote Usada Pekora y Shirakami Fubuki",
    "items": [
     {
      "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_DryerPawn.png",
@@ -623,7 +623,7 @@
    "type": "stat",
    "p": 24,
    "big": "Ahorras 4800",
-   "label": "#1 · Lote Usada Pekora y Shirakami Fubuki · hasta el 20 dic"
+   "label": "3400 en vez de 8200 · hasta el 20 dic"
   },
   {
    "type": "code",
