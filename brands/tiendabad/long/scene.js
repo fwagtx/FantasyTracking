@@ -108,7 +108,10 @@
     mk(stage, `left:0;right:0;top:880px;height:200px;background:linear-gradient(transparent,rgba(5,8,22,.78) 45%)`);
     const sub = mk(stage, `left:160px;width:1600px;top:950px;text-align:center`);
     const chunks = []; let cur = [];
-    VO.words.forEach((w, i) => { cur.push(w); const nx = VO.words[i + 1]; if (!nx || nx.p !== w.p || /[.,?!:]$/.test(w.w) || cur.length >= 6) { chunks.push(cur); cur = []; } });
+    // 2026-12-07: a chunk also ends before it passes 36 letters: 'Interceptación invernal y Francotiradora criogénica,' (51) wrapped
+    // to two lines and its second line fell below the title-safe area; about 40 capitals fit on one line
+    VO.words.forEach((w, i) => { cur.push(w); const nx = VO.words[i + 1]; if (!nx || nx.p !== w.p || /[.,?!:]$/.test(w.w) || cur.length >= 6
+      || cur.map((x) => x.w).join(" ").length + 1 + nx.w.length > 36) { chunks.push(cur); cur = []; } });
     const subs = chunks.map((c, i) => { const el = mk(sub, `left:0;right:0;top:0;text-align:center;font-family:Montserrat;font-weight:900;font-size:50px;color:#fff;-webkit-text-stroke:9px ${INK};paint-order:stroke fill;text-transform:uppercase`, c.map((w) => w.w).join(" "), c.map((w) => w.w).join(" ").toUpperCase());
       return { el, t0: c[0].t0 - 0.03, t1: chunks[i + 1] ? chunks[i + 1][0].t0 - 0.03 : c[c.length - 1].t1 + 0.4 }; });
     mk(stage, `left:1600px;top:40px;width:240px`, `<img src="${BR}/watermark.svg" style="display:block;width:240px;height:auto">`, "LA TIENDITA BAD");
