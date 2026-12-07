@@ -56,7 +56,11 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        # say them as fans do, letter by letter, and the 911 as "nueve once"
        "Ford Mustang GTD": "Ford Mústang Je Te De", "Porsche 911 GT3 RS": "Pórsche nueve once Je Te tres Erre Ese",
        "Mercedes-Benz 190E Evo II": "Mercedes Benz ciento noventa E, Evo dos",
-       "Star Wars": "Estar Guars", "Slim Shady": "Eslim Shéidi"}
+       "Star Wars": "Estar Guars", "Slim Shady": "Eslim Shéidi",
+       # 2026-12-07 (the week's shop, checked with the phonemizer): left alone they came out as "Dra-ke", "Dri-tsi", "Te Boi" (the Drake
+       # outfits), "Ead-lok", "E-dron", "Anakin Ski-wal-kér", "Stri-kér", "Shai"
+       "Drake": "Dréik", "Drizzy": "Drísi", "The Boy": "De Bói", "Headlock": "Jédlok", "Hedron": "Jédron",
+       "Anakin Skywalker": "Ánakin Skáiuoker", "Stryker": "Stráiker", "Shay": "Shéi"}
 
 
 def say_names(s):

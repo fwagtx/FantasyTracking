@@ -1,0 +1,972 @@
+{
+ "title": "La tienda de la semana: 7 de diciembre",
+ "caption": "La tienda de Fortnite de la semana (7 de diciembre) 🛒 Lo que llegó, las 5 mejores ofertas nuevas, los regresos más esperados y lo que se va pronto.\n¿Qué te llevarías? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #TiendaFortnite #FortniteEspañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Usada Pekora y Shirakami Fubuki llegaron a la tienda por primera vez el 7 dic; son del Capítulo 8, Temporada 1",
+   "source": "cosmetics.json",
+   "match": [
+    "[\"2026-12-07T00:00:00Z\"]",
+    "[\"2026-12-07T00:00:00Z\"]",
+    "\"name\": \"Usada Pekora\", \"description\": \"¡Konpeko, konpeko, konpeko!\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"icon\", \"displayValue\": \"Serie de ídolos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Serie de ídolos\", \"image\": \"https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png\", \"colors\": [\"5cf2f3ff\", \"2bc9caff\", \"004c71ff\", \"025253ff\", \"000f2bff\"], \"backendValue\": \"CreatorCollabSeries\"}, \"set\": {\"value\": \"Usada Pekora\", \"text\": \"Pieza del conjunto Usada Pekora.\", \"backendValue\": \"ClassicNeptune\"}, \"introduction\": {\"chapter\": \"8\", \"season\": \"1\", \"text\": \"Introducido en Capítulo 8, Temporada 1.",
+    "\"name\": \"Shirakami Fubuki\", \"description\": \"¡No tengo rasgos felinos! ¡Son vulpinos!\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"icon\", \"displayValue\": \"Serie de ídolos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Serie de ídolos\", \"image\": \"https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png\", \"colors\": [\"5cf2f3ff\", \"2bc9caff\", \"004c71ff\", \"025253ff\", \"000f2bff\"], \"backendValue\": \"CreatorCollabSeries\"}, \"set\": {\"value\": \"Shirakami Fubuki\", \"text\": \"Pieza del conjunto Shirakami Fubuki.\", \"backendValue\": \"AntiqueFalcon\"}, \"introduction\": {\"chapter\": \"8\", \"season\": \"1\", \"text\": \"Introducido en Capítulo 8, Temporada 1."
+   ]
+  },
+  {
+   "text": "Usada Pekora y Shirakami Fubuki 1500 cada una; su lote 3400 en vez de 8200 (ahorras 4800), hasta el 20 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Usada Pekora, 1 x Nousagi Bunny for -1 MtxCurrency\", \"offerId\": \"v2:/b30ce444aa16a776a01995b8361abca667a68167b12e38663c80fa26d24f1d01\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-20T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Shirakami Fubuki, 1 x Sukonbu Plushie for -1 MtxCurrency\", \"offerId\": \"v2:/8833880165daaa49e7dd712186506cfc2a209381fbebdba6ef0085476f14cce9\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-20T23:59:59.999Z\"",
+    "\"regularPrice\": 8200, \"finalPrice\": 3400, \"devName\": \"[VIRTUAL]1 x Usada Pekora, 1 x Nousagi Bunny, 1 x Carrot Cutters, 1 x Pekora Cuties, 1 x Pekora's Mic, 1 x Pekora's Mic, 1 x Pekora's Mic, 1 x Peko Rap, 1 x Shirakami Fubuki, 1 x Sukonbu Plushie, 1 x Great White Sword, 1 x Fubuki's Mic, 1 x Kon Kon Kitsune!, 1 x Fubuki's Mic, 1 x Fubuki's Mic for -1 MtxCurrency\", \"offerId\": \"v2:/67f1047d658c049e900a4b43bf2aad94ffffbe98a5d881904498d54a5c93fd2a\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-20T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Usada Pekora y Shirakami Fubuki\""
+   ]
+  },
+  {
+   "text": "La mejor oferta de toda la tienda del 7 dic: el Lote Usada Pekora y Shirakami Fubuki (ahorras 4800)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 8200, \"finalPrice\": 3400, \"devName\": \"[VIRTUAL]1 x Usada Pekora, 1 x Nousagi Bunny, 1 x Carrot Cutters, 1 x Pekora Cuties, 1 x Pekora's Mic, 1 x Pekora's Mic, 1 x Pekora's Mic, 1 x Peko Rap, 1 x Shirakami Fubuki, 1 x Sukonbu Plushie, 1 x Great White Sword, 1 x Fubuki's Mic, 1 x Kon Kon Kitsune!, 1 x Fubuki's Mic, 1 x Fubuki's Mic for -1 MtxCurrency\", \"offerId\": \"v2:/67f1047d658c049e900a4b43bf2aad94ffffbe98a5d881904498d54a5c93fd2a\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-20T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Usada Pekora y Shirakami Fubuki\""
+   ],
+   "visual": "the biggest saving of every entry in the full 2026-12-07 shop (next: Lote de Lil' Uzi Vert, 3900)"
+  },
+  {
+   "text": "Regresaron el 7 dic: Paz la Magnífica (281 días), Teniente Textil (256), Tentácula (252; Capítulo 7, Temporada 1), Peleador marcado, Ártica y Patrullero polar",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-03-01T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"2026-03-26T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"2026-03-30T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"2026-05-12T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"2026-05-23T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"2026-06-22T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"name\": \"Tentácula\", \"description\": \"Hermana de las costas turbulentas.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Tinta psíquica\", \"text\": \"Pieza del conjunto Tinta psíquica.\", \"backendValue\": \"SheetColor\"}, \"introduction\": {\"chapter\": \"7\", \"season\": \"1\", \"text\": \"Introducido en Capítulo 7, Temporada 1."
+   ]
+  },
+  {
+   "text": "Paz la Magnífica 800, Teniente Textil 1500, Tentácula 1200, Peleador marcado 800, Ártica 1200, Patrullero polar 1500; Ártica y Patrullero polar hasta el 9 dic, los demás hasta el 10",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Paz the Wicked for 800 MtxCurrency\", \"offerId\": \"v2:/5b64f9ccab4cc502cdbbdc4a85f30c560d1e0d8c20911a2aa0093695342d1442\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Lt. Look, 1 x Pixellator for -1 MtxCurrency\", \"offerId\": \"v2:/e6b3f79ccc0caab6f876c5b6f2308297d68c69d41d3d21edfec36f0a15893297\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\", \"bundle\": {\"name\": \"Teniente Textil\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Tenta, 1 x Steely Tendrils for -1 MtxCurrency\", \"offerId\": \"v2:/e5e65be863f9cb2aa83fdab2ee3a4a1a90a8b76787d96340d61026dc4da8c738\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\", \"bundle\": {\"name\": \"Tentácula\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Branded Brawler for 800 MtxCurrency\", \"offerId\": \"v2:/d305c470e95ef3cb08a020a812945b27825f930974739ab926ad806467711389\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Arctica, 1 x Modern Summit for -1 MtxCurrency\", \"offerId\": \"v2:/812bf46e15c0a7cedd87f398d0ed55046dec93b9a1c3307b0cbab820834af1a5\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-09T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Polar Patroller, 1 x Ice Fisher for -1 MtxCurrency\", \"offerId\": \"v2:/583a2559a1ad96b0b33773cbad08a21c84df2943cee395e490e0b5478d2eb154\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-09T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Drake, Drizzy y The Boy (set Drake) llegaron a la tienda por primera vez el 5 dic",
+   "source": "cosmetics.json",
+   "match": [
+    "[\"2026-12-05T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "[\"2026-12-05T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "[\"2026-12-05T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"value\": \"Drake\", \"text\": \"Pieza del conjunto Drake.\""
+   ]
+  },
+  {
+   "text": "Drake 1800, Drizzy y The Boy 1500 cada uno; Lote The Boy y Drizzy 2800 en vez de 5300; Lote Drake 2400 en vez de 3600; los tres hasta el 26 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Drake, 1 x Hotline Backbling for -1 MtxCurrency\", \"offerId\": \"v2:/cd0464a57396b4bb6fb55acd89d625ed76b42006deaaafe37448f2b45e927182\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Drizzy, 1 x Daddy GOAT for -1 MtxCurrency\", \"offerId\": \"v2:/a2f0e90fa8f888ddf16e181127b2ff4d93f7849056721d30794571ca5e9768c3\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x The Boy, 1 x SINODA for -1 MtxCurrency\", \"offerId\": \"v2:/05eb0fd70c8230d1ceb31b738a98083c5433734cb246653a56b9c92581c001a7\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 5300, \"finalPrice\": 2800, \"devName\": \"[VIRTUAL]1 x The Boy, 1 x SINODA, 1 x Drizzy, 1 x Daddy GOAT, 1 x Burning Bridges, 1 x Owl Chain, 1 x The 6, 1 x The 6, 1 x The 6, 1 x TBD (SID_Placeholder_979) for -1 MtxCurrency\", \"offerId\": \"v2:/07b1e649c96903c44f999c8c39e5881a8db62ae41b5fc896ed21a9d2e8999b86\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote The Boy y Drizzy\"",
+    "\"regularPrice\": 3600, \"finalPrice\": 2400, \"devName\": \"[VIRTUAL]1 x Drake, 1 x Hotline Backbling, 1 x Hotline Swing, 1 x Hotline Bling, 1 x TBD (SID_Placeholder_978) for -1 MtxCurrency\", \"offerId\": \"v2:/6d608465588ccc87adf1506fc6a0ad45cce7ed6bfcf9c20163706ba16fbd69b9\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Drake\""
+   ]
+  },
+  {
+   "text": "El Clan de las nieves regresó el 6 dic: Pie nevado y Ataque nevado, del Capítulo 1, Temporada 7",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2024-12-12T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"2026-11-02T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"name\": \"Pie nevado\", \"description\": \"Camina sigilosamente y no dejes ninguna huella.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Clan de las nieves\", \"text\": \"Pieza del conjunto Clan de las nieves.\", \"backendValue\": \"SnowNinja\"}, \"introduction\": {\"chapter\": \"1\", \"season\": \"7\", \"text\": \"Introducido en Capítulo 1, Temporada 7.",
+    "\"name\": \"Ataque nevado\", \"description\": \"Ataca rápido y deja siempre su marca.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Clan de las nieves\", \"text\": \"Pieza del conjunto Clan de las nieves.\", \"backendValue\": \"SnowNinja\"}, \"introduction\": {\"chapter\": \"1\", \"season\": \"7\", \"text\": \"Introducido en Capítulo 1, Temporada 7.",
+    "\"value\": \"Clan de las nieves\", \"text\": \"Pieza del conjunto Clan de las nieves.\""
+   ]
+  },
+  {
+   "text": "Pie nevado y Ataque nevado 1500 cada uno; Lote Clan de las nieves 2300 en vez de 4300; se van el 8 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Snowfoot, 1 x Snow Star for -1 MtxCurrency\", \"offerId\": \"v2:/334f3dd8051e275b2747c05f2904415c4da136c7e282ae2f5f36bb8520c750c7\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Snowstrike, 1 x Snowbrand for -1 MtxCurrency\", \"offerId\": \"v2:/6be6715f73312505aac0b7990ac2026e3980335bb207238ec4862c91f8a6be5f\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\"",
+    "\"regularPrice\": 4300, \"finalPrice\": 2300, \"devName\": \"[VIRTUAL]1 x Snowfoot, 1 x Snow Star, 1 x Snowstrike, 1 x Snowbrand, 1 x Inverted Blade, 1 x Snowblades for -1 MtxCurrency\", \"offerId\": \"v2:/7cb082c625eccf34a65aac500b793ee3b4adfba871372fd6926606166078142b\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Clan de las nieves\""
+   ]
+  },
+  {
+   "text": "Ventura y Venturión (Capítulo 1, Temporada 4) volvieron el 6 dic",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-05-07T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"2026-05-30T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"name\": \"Ventura\", \"description\": \"Destinada para la grandeza.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Aventura\", \"text\": \"Pieza del conjunto Aventura.\", \"backendValue\": \"Deco\"}, \"introduction\": {\"chapter\": \"1\", \"season\": \"4\", \"text\": \"Introducido en Capítulo 1, Temporada 4.",
+    "\"name\": \"Venturión\", \"description\": \"¡La aventura espera!\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Aventura\", \"text\": \"Pieza del conjunto Aventura.\", \"backendValue\": \"Deco\"}, \"introduction\": {\"chapter\": \"1\", \"season\": \"4\", \"text\": \"Introducido en Capítulo 1, Temporada 4."
+   ]
+  },
+  {
+   "text": "Ventura y Venturión 1500 cada uno; Lote Aventura 2100 en vez de 4300, hasta el 10 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Ventura, 1 x Ventura Cape for -1 MtxCurrency\", \"offerId\": \"v2:/c44ff3e1fe43cf02179e2428bf78c8881053e74f3cf52076cbc0e636bea87782\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Venturion, 1 x Venturion Cape for -1 MtxCurrency\", \"offerId\": \"v2:/12f71d0310a13a91f410202a1ad964f5a2adec5e88e4e04d346eedb8be4ffe4e\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\"",
+    "\"regularPrice\": 4300, \"finalPrice\": 2100, \"devName\": \"[VIRTUAL]1 x Venturion, 1 x Venturion Cape, 1 x Ventura, 1 x Ventura Cape, 1 x Airfoil, 1 x Triumph for -1 MtxCurrency\", \"offerId\": \"v2:/c32b13f3799f59e6b00b0a51e34fb9475411dac864799e4f4a4cf26289f1df10\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\", \"bundle\": {\"name\": \"LOTE AVENTURA\""
+   ]
+  },
+  {
+   "text": "Agente Stryker y Agente Shay de R.X.O. (Capítulo 6, Temporada 5) regresaron el 6 dic después de 274 días (última vez el 7 mar)",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-03-07T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"2026-03-07T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"name\": \"Agente Stryker de R.X.O.\", \"description\": \"El estratega de campo maestro de la agencia. \", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Élite de R.X.O.\", \"text\": \"Pieza del conjunto Élite de R.X.O..\", \"backendValue\": \"BigShield\"}, \"introduction\": {\"chapter\": \"6\", \"season\": \"5\", \"text\": \"Introducido en Capítulo 6, Temporada 5.",
+    "\"name\": \"Agente Shay de R.X.O.\", \"description\": \"La especialista en ofensiva de la agencia.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Élite de R.X.O.\", \"text\": \"Pieza del conjunto Élite de R.X.O..\", \"backendValue\": \"BigShield\"}, \"introduction\": {\"chapter\": \"6\", \"season\": \"5\", \"text\": \"Introducido en Capítulo 6, Temporada 5."
+   ]
+  },
+  {
+   "text": "Agente Stryker y Agente Shay de R.X.O. 800 cada uno, hasta el 10 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x O.X.R. Agent Stryker for 800 MtxCurrency\", \"offerId\": \"v2:/4c73dfeea5eae1ef92ff736a6d817bcad109a247fe8a6a229db2df223962673f\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x O.X.R. Agent Shay for 800 MtxCurrency\", \"offerId\": \"v2:/aa992e669d2959e74307576c29ab443e5a0509b5c73a325d8eba83ad55e9e7b8\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Top 5 de ahorro en lo que llegó del 1 al 7 dic y sigue en la tienda: Usada Pekora y Shirakami Fubuki 4800, The Boy y Drizzy 2500, Lexa alpina y Hielín 2300, Factor filo 2300, Aventura 2200",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 8200, \"finalPrice\": 3400, \"devName\": \"[VIRTUAL]1 x Usada Pekora, 1 x Nousagi Bunny, 1 x Carrot Cutters, 1 x Pekora Cuties, 1 x Pekora's Mic, 1 x Pekora's Mic, 1 x Pekora's Mic, 1 x Peko Rap, 1 x Shirakami Fubuki, 1 x Sukonbu Plushie, 1 x Great White Sword, 1 x Fubuki's Mic, 1 x Kon Kon Kitsune!, 1 x Fubuki's Mic, 1 x Fubuki's Mic for -1 MtxCurrency\", \"offerId\": \"v2:/67f1047d658c049e900a4b43bf2aad94ffffbe98a5d881904498d54a5c93fd2a\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-20T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Usada Pekora y Shirakami Fubuki\"",
+    "\"regularPrice\": 5300, \"finalPrice\": 2800, \"devName\": \"[VIRTUAL]1 x The Boy, 1 x SINODA, 1 x Drizzy, 1 x Daddy GOAT, 1 x Burning Bridges, 1 x Owl Chain, 1 x The 6, 1 x The 6, 1 x The 6, 1 x TBD (SID_Placeholder_979) for -1 MtxCurrency\", \"offerId\": \"v2:/07b1e649c96903c44f999c8c39e5881a8db62ae41b5fc896ed21a9d2e8999b86\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote The Boy y Drizzy\"",
+    "\"regularPrice\": 4500, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x Alpine Lexa, 1 x Icepick Snow Pack, 1 x Frozen Oath Picks, 1 x Icy Oath, 1 x Chilly, 1 x Emergency Carrot, 1 x Holiday Mace for -1 MtxCurrency\", \"offerId\": \"v2:/fe4280f88c12a6652228fb332ba3ccf2b80b799c1553ea22baa557d4046cbcf7\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Lexa alpina y Hielín\"",
+    "\"regularPrice\": 4600, \"finalPrice\": 2300, \"devName\": \"[VIRTUAL]1 x Hedron, 1 x Edge Case, 1 x Iso, 1 x Exploding Axis, 1 x Pick Axis, 1 x Multipoint Edge for -1 MtxCurrency\", \"offerId\": \"v2:/4380aaf4d8bcf32df76086e91b4b971084be3a7ac7fa1fcdeb242f3c25a2c5bf\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Factor filo\"",
+    "\"regularPrice\": 4300, \"finalPrice\": 2100, \"devName\": \"[VIRTUAL]1 x Venturion, 1 x Venturion Cape, 1 x Ventura, 1 x Ventura Cape, 1 x Airfoil, 1 x Triumph for -1 MtxCurrency\", \"offerId\": \"v2:/c32b13f3799f59e6b00b0a51e34fb9475411dac864799e4f4a4cf26289f1df10\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\", \"bundle\": {\"name\": \"LOTE AVENTURA\""
+   ],
+   "visual": "ranking computed from every offer that arrived Dec 1-7 in the full 2026-12-07 shop (the next one saves 2000)"
+  },
+  {
+   "text": "Lote Factor filo (Hedron e Iso) 2300 en vez de 4600 y Lote Lexa alpina y Hielín (Lexa alpina y Nievaldo) 2200 en vez de 4500: se van el 7 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 4600, \"finalPrice\": 2300, \"devName\": \"[VIRTUAL]1 x Hedron, 1 x Edge Case, 1 x Iso, 1 x Exploding Axis, 1 x Pick Axis, 1 x Multipoint Edge for -1 MtxCurrency\", \"offerId\": \"v2:/4380aaf4d8bcf32df76086e91b4b971084be3a7ac7fa1fcdeb242f3c25a2c5bf\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Factor filo\"",
+    "\"regularPrice\": 4500, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x Alpine Lexa, 1 x Icepick Snow Pack, 1 x Frozen Oath Picks, 1 x Icy Oath, 1 x Chilly, 1 x Emergency Carrot, 1 x Holiday Mace for -1 MtxCurrency\", \"offerId\": \"v2:/fe4280f88c12a6652228fb332ba3ccf2b80b799c1553ea22baa557d4046cbcf7\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Lexa alpina y Hielín\"",
+    "\"name\": \"Hedron\"",
+    "\"name\": \"Iso\"",
+    "\"name\": \"Lexa alpina\"",
+    "\"name\": \"Nievaldo\""
+   ]
+  },
+  {
+   "text": "Top 5 regresos más esperados del 1 al 7 dic: Pie nevado 724 días, Patrullero nevado 498, Espía de Scorpius 436, Headlock 405, Interceptación invernal y Francotiradora criogénica 353",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2024-12-12T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"2025-07-22T00:00:00Z\", \"2026-12-02T00:00:00Z\", \"2026-12-03T00:00:00Z\", \"2026-12-04T00:00:00Z\"]",
+    "\"2025-09-24T00:00:00Z\", \"2026-12-04T00:00:00Z\", \"2026-12-05T00:00:00Z\", \"2026-12-06T00:00:00Z\"]",
+    "\"2025-10-22T00:00:00Z\", \"2026-12-01T00:00:00Z\", \"2026-12-02T00:00:00Z\", \"2026-12-03T00:00:00Z\", \"2026-12-04T00:00:00Z\", \"2026-12-05T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"2025-12-17T00:00:00Z\", \"2026-12-05T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]",
+    "\"2025-12-17T00:00:00Z\", \"2026-12-05T00:00:00Z\", \"2026-12-06T00:00:00Z\", \"2026-12-07T00:00:00Z\"]"
+   ],
+   "visual": "ranking computed from the full shop history of all 166 outfits in the shops of Dec 1-7 (fetched 2026-12-07 11:14 UTC); the next return waited 339 days"
+  },
+  {
+   "text": "Pie nevado: Capítulo 1, Temporada 7; Patrullero nevado: Capítulo 2, Temporada 1; Espía de Scorpius: Capítulo 6, Temporada 4; Headlock: Capítulo 2, Temporada 4; Interceptación invernal y Francotiradora criogénica: Capítulo 2, Temporada 1",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Pie nevado\", \"description\": \"Camina sigilosamente y no dejes ninguna huella.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Clan de las nieves\", \"text\": \"Pieza del conjunto Clan de las nieves.\", \"backendValue\": \"SnowNinja\"}, \"introduction\": {\"chapter\": \"1\", \"season\": \"7\", \"text\": \"Introducido en Capítulo 1, Temporada 7.",
+    "\"name\": \"Patrullero nevado\", \"description\": \"Las guerras de bolas de nieve van en serio.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"rare\", \"displayValue\": \"Raro\", \"backendValue\": \"EFortRarity::Rare\"}, \"set\": {\"value\": \"As del Polo\", \"text\": \"Pieza del conjunto As del Polo.\", \"backendValue\": \"TopPole\"}, \"introduction\": {\"chapter\": \"2\", \"season\": \"1\", \"text\": \"Introducido en Capítulo 2, Temporada 1.",
+    "\"name\": \"Espía de Scorpius\", \"description\": \"Perfecta y venenosa.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Corporación Scorpius\", \"text\": \"Pieza del conjunto Corporación Scorpius.\", \"backendValue\": \"PoisonMan\"}, \"introduction\": {\"chapter\": \"6\", \"season\": \"4\", \"text\": \"Introducido en Capítulo 6, Temporada 4.",
+    "\"name\": \"Headlock\", \"description\": \"Desata tu hambre.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"rare\", \"displayValue\": \"Raro\", \"backendValue\": \"EFortRarity::Rare\"}, \"set\": {\"value\": \"Bóveda viciosa\", \"text\": \"Pieza del conjunto Bóveda viciosa.\", \"backendValue\": \"CruelSafe\"}, \"introduction\": {\"chapter\": \"2\", \"season\": \"4\", \"text\": \"Introducido en Capítulo 2, Temporada 4.",
+    "\"name\": \"Interceptación invernal\", \"description\": \"Deslízate a la acción. \", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"uncommon\", \"displayValue\": \"Poco común\", \"backendValue\": \"EFortRarity::Uncommon\"}, \"set\": {\"value\": \"Hielo eterno\", \"text\": \"Pieza del conjunto Hielo eterno.\", \"backendValue\": \"AlwaysFrozen\"}, \"introduction\": {\"chapter\": \"2\", \"season\": \"1\", \"text\": \"Introducido en Capítulo 2, Temporada 1.",
+    "\"name\": \"Francotiradora criogénica\", \"description\": \"Fría y calculadora. \", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"uncommon\", \"displayValue\": \"Poco común\", \"backendValue\": \"EFortRarity::Uncommon\"}, \"set\": {\"value\": \"Hielo eterno\", \"text\": \"Pieza del conjunto Hielo eterno.\", \"backendValue\": \"AlwaysFrozen\"}, \"introduction\": {\"chapter\": \"2\", \"season\": \"1\", \"text\": \"Introducido en Capítulo 2, Temporada 1."
+   ]
+  },
+  {
+   "text": "Headlock, Interceptación invernal y Francotiradora criogénica se van el 7 dic; Pie nevado, el 8",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Headlock, 1 x Trappy for -1 MtxCurrency\", \"offerId\": \"v2:/364cb0c708e3b865edb86d1bee601cfb03562d83a95e6aeb983972ece401276f\", \"inDate\": \"2026-12-01T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Ice Intercept for 800 MtxCurrency\", \"offerId\": \"v2:/43b7d5d445ad0f71132deb0e98bebec3319c7562a7a1c19e8feb461f27495ecc\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Snow Sniper for 800 MtxCurrency\", \"offerId\": \"v2:/340fed9b6159bb6886e07b28d3d7ade95c4db20a2b5bcda527d6176966845ee0\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Snowfoot, 1 x Snow Star for -1 MtxCurrency\", \"offerId\": \"v2:/334f3dd8051e275b2747c05f2904415c4da136c7e282ae2f5f36bb8520c750c7\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "37 skins se van el 7 dic a las 6 PM CDMX (00:00 UTC)",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 37"
+   ]
+  },
+  {
+   "text": "Se van el 7 dic: Slim Shady, Rapero y Se llamaba Marshall; Anakin Skywalker y Ahsoka Tano (La guerra de los clones); El Mandaloriano (a pluma y tinta)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1900, \"finalPrice\": 1900, \"devName\": \"[VIRTUAL]1 x Slim Shady, 1 x Shady Boombox for -1 MtxCurrency\", \"offerId\": \"v2:/cebbbf7263e4b3917136dca3bbaaf251f9417fa3882654d9bd3354e409224e14\", \"inDate\": \"2026-12-04T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Rap Boy for 1500 MtxCurrency\", \"offerId\": \"v2:/d9684a1d869fbd4c904f48570b4bdde19719d07eaf7b7a9878851dd9ea27c9b5\", \"inDate\": \"2026-12-04T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Marshall Never More, 1 x Raven's Stare for -1 MtxCurrency\", \"offerId\": \"v2:/80e2df47d6f110a06c39814acdc5ce7f3a1e9e722f72888fe94ecc580158fa3f\", \"inDate\": \"2026-12-04T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Anakin Skywalker (Clone Wars), 1 x Model Delta-7B Aethersprite for -1 MtxCurrency\", \"offerId\": \"v2:/93a5653780eb9717aeec1049bc7ffc3ab5b3f1522a416a9cd855e31b630123c6\", \"inDate\": \"2026-12-04T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\", \"bundle\": {\"name\": \"Anakin Skywalker (guerra de los clones)\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Ahsoka Tano (Clone Wars), 1 x Rotta the Huttlet for -1 MtxCurrency\", \"offerId\": \"v2:/b519609155ca0981399815fa177d8bd48caf4bbc62b6d2a5a9069933741680b6\", \"inDate\": \"2026-12-04T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\", \"bundle\": {\"name\": \"Ahsoka Tano (guerra de los clones)\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x The Mandalorian (Pen & Ink), 1 x Beskar Mythosaur for -1 MtxCurrency\", \"offerId\": \"v2:/e9177a1d9b6ce234034bf6b5ec2a837087f496826f4350b14f3df0f9096ecad1\", \"inDate\": \"2026-12-04T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\", \"bundle\": {\"name\": \"El Mandaloriano (a pluma y tinta)\"",
+    "\"regularPrice\": 4200, \"finalPrice\": 2500, \"devName\": \"[VIRTUAL]1 x Rap Boy, 1 x Slim Shady, 1 x Shady Boombox, 1 x Shady Double Saw for -1 MtxCurrency\", \"offerId\": \"v2:/67367a30c562639e5133fc4021deff168ed2836ff45695f0221408cb454aa409\", \"inDate\": \"2026-12-04T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote de Slim Shady\"",
+    "\"regularPrice\": 4300, \"finalPrice\": 2700, \"devName\": \"[VIRTUAL]1 x Anakin Skywalker (Clone Wars), 1 x Model Delta-7B Aethersprite, 1 x Ahsoka Tano (Clone Wars), 1 x Rotta the Huttlet, 1 x Mortis Dagger, 1 x Improvised Battle Staff for -1 MtxCurrency\", \"offerId\": \"v2:/9ed1184efdb437578a19221780115be26aee419e0e0fe30ec074e1e7908d07b2\", \"inDate\": \"2026-12-04T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote La guerra de los clones\"",
+    "\"regularPrice\": 3600, \"finalPrice\": 2000, \"devName\": \"[VIRTUAL]1 x The Mandalorian (Pen & Ink), 1 x Beskar Spear, 1 x Beskar Mythosaur, 1 x Modified Beskar Hallikset, 1 x Modified Beskar Hallikset, 1 x Modified Beskar Hallikset, 1 x TIE Fighter Tow for -1 MtxCurrency\", \"offerId\": \"v2:/0e777e36e16ac4d890765153634b31997358c8754f44528aeae56998cf47e84d\", \"inDate\": \"2026-12-04T00:00:00Z\", \"outDate\": \"2026-12-07T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote El Mandaloriano (a pluma y tinta)\""
+   ]
+  },
+  {
+   "text": "Slim Shady, Rapero y Se llamaba Marshall son del set Eminem; Anakin y Ahsoka, del set La guerra de los clones",
+   "source": "cosmetics.json",
+   "match": [
+    "\"value\": \"Eminem\", \"text\": \"Pieza del conjunto Eminem.\"",
+    "\"value\": \"Eminem\", \"text\": \"Pieza del conjunto Eminem.\"",
+    "\"value\": \"Eminem\", \"text\": \"Pieza del conjunto Eminem.\"",
+    "\"value\": \"La guerra de los clones\", \"text\": \"Pieza del conjunto La guerra de los clones.\""
+   ]
+  },
+  {
+   "text": "Se van el 8 dic: Pie nevado, Ataque nevado, Scott Pilgrim y Ramona Flowers",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Snowfoot, 1 x Snow Star for -1 MtxCurrency\", \"offerId\": \"v2:/334f3dd8051e275b2747c05f2904415c4da136c7e282ae2f5f36bb8520c750c7\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Snowstrike, 1 x Snowbrand for -1 MtxCurrency\", \"offerId\": \"v2:/6be6715f73312505aac0b7990ac2026e3980335bb207238ec4862c91f8a6be5f\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Scott Pilgrim, 1 x Scott's 1-UP! for -1 MtxCurrency\", \"offerId\": \"v2:/0c8b54b387c0a6cfe64037aeb913dface767f4549555985b46d9fbd3c10960a0\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Ramona Flowers, 1 x Titanium Baseball Bat for -1 MtxCurrency\", \"offerId\": \"v2:/a5d945f6efbdbb8a4a992162041e041358d78197c257134a3ee3c9cbf079bc24\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\"",
+    "\"regularPrice\": 7000, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Scott Pilgrim, 1 x Scott's 1-UP!, 1 x Ramona Flowers, 1 x Titanium Baseball Bat, 1 x The Power of Love, 1 x Power of Love Portal, 1 x Large Hammer, 1 x Subspace Suitcase, 1 x Love's Level Up, 1 x Scott's Bass, 1 x Scott's Bass, 1 x Scott's Bass, 1 x Ramona's Drums, 1 x Ramona's Drumsticks, 1 x Ramona's Drumsticks, 1 x TBD (SID_Placeholder_927) for -1 MtxCurrency\", \"offerId\": \"v2:/7765371ffd83da2ca7e2051df6e818a7b526299c292d1bf7ad4ea6644dcc6090\", \"inDate\": \"2026-11-29T00:00:00Z\", \"outDate\": \"2026-12-08T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote de Scott Pilgrim\""
+   ]
+  },
+  {
+   "text": "Se van el 9 dic: Yuri, Sayori, Natsuki y Monika (Doki Doki Literature Club), LISA, Ártica y Patrullero polar",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Yuri for 1200 MtxCurrency\", \"offerId\": \"v2:/88807f9f8b0f08f456423d69bbbbefad47011c42be4009df36ab335fc09a633a\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-09T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Sayori for 1200 MtxCurrency\", \"offerId\": \"v2:/527e4805ed59d2cb2a61d8c6161a7f7f5eebba0b7de3d2265e76d31eef7c899e\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-09T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Natsuki for 1200 MtxCurrency\", \"offerId\": \"v2:/c7c9addb9024faf715e76addf87ecbf68a80d0aaf63bf828204074ee84757109\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-09T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Monika for 1200 MtxCurrency\", \"offerId\": \"v2:/a748febd6fe2b529360c26945fa2605b953b89aac80319fe40c4ca8ab5a8c138\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-09T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x LISA, 1 x Louis Plushie for -1 MtxCurrency\", \"offerId\": \"v2:/faf89272cf3b09529385c1184aef9301af80fa9255ff8a51c20257044f2124e3\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-09T23:59:59.999Z\", \"bundle\": {\"name\": \"LISA\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Arctica, 1 x Modern Summit for -1 MtxCurrency\", \"offerId\": \"v2:/812bf46e15c0a7cedd87f398d0ed55046dec93b9a1c3307b0cbab820834af1a5\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-09T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Polar Patroller, 1 x Ice Fisher for -1 MtxCurrency\", \"offerId\": \"v2:/583a2559a1ad96b0b33773cbad08a21c84df2943cee395e490e0b5478d2eb154\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-09T23:59:59.999Z\"",
+    "\"regularPrice\": 3600, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Yuri, 1 x Sayori, 1 x Natsuki for -1 MtxCurrency\", \"offerId\": \"v2:/4b13cbfd54663bec0c95ee5498f34fcaf848a288cb686fb7c775647a71b93780\", \"inDate\": \"2026-11-28T00:00:00Z\", \"outDate\": \"2026-12-09T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Doki Doki Literature Club!\"",
+    "\"regularPrice\": 3500, \"finalPrice\": 2500, \"devName\": \"[VIRTUAL]1 x LISA, 1 x Louis Plushie, 1 x FUTW, 1 x Rockstar, 1 x LISA's Classic Mic, 1 x TBD (SID_Placeholder_696), 1 x LISA's Classic Mic, 1 x LISA's Classic Mic for -1 MtxCurrency\", \"offerId\": \"v2:/b349fa0e30a454cbe0082b9a541cc92151d8e1b7d1c36924c66394f021bba67b\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-09T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote LISA\""
+   ]
+  },
+  {
+   "text": "Yuri, Sayori, Natsuki y Monika son de Doki Doki Literature Club",
+   "source": "cosmetics.json",
+   "match": [
+    "\"value\": \"Doki Doki Literature Club!\", \"text\": \"Pieza del conjunto Doki Doki Literature Club!.\"",
+    "\"value\": \"Doki Doki Literature Club!\", \"text\": \"Pieza del conjunto Doki Doki Literature Club!.\"",
+    "\"value\": \"Doki Doki Literature Club!\", \"text\": \"Pieza del conjunto Doki Doki Literature Club!.\"",
+    "\"value\": \"Doki Doki Literature Club!\", \"text\": \"Pieza del conjunto Doki Doki Literature Club!.\""
+   ]
+  },
+  {
+   "text": "Se van el 10 dic: Ventura, Venturión, Infinidad, Visión de acero, los agentes de R.X.O., Paz la Magnífica, Teniente Textil, Tentácula y Peleador marcado",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Ventura, 1 x Ventura Cape for -1 MtxCurrency\", \"offerId\": \"v2:/c44ff3e1fe43cf02179e2428bf78c8881053e74f3cf52076cbc0e636bea87782\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Venturion, 1 x Venturion Cape for -1 MtxCurrency\", \"offerId\": \"v2:/12f71d0310a13a91f410202a1ad964f5a2adec5e88e4e04d346eedb8be4ffe4e\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Infinity, 1 x Starfield for -1 MtxCurrency\", \"offerId\": \"v2:/922bc17d597b57bf95d038c13e480da1cb15f97e108e44f0a040a96ed4866888\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Steelsight, 1 x Steelcast for -1 MtxCurrency\", \"offerId\": \"v2:/c73259b8fe617ce8ace2d9e1158d1df4552d64c73ca03335a90a2e941e34cf5d\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x O.X.R. Agent Stryker for 800 MtxCurrency\", \"offerId\": \"v2:/4c73dfeea5eae1ef92ff736a6d817bcad109a247fe8a6a229db2df223962673f\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x O.X.R. Agent Shay for 800 MtxCurrency\", \"offerId\": \"v2:/aa992e669d2959e74307576c29ab443e5a0509b5c73a325d8eba83ad55e9e7b8\", \"inDate\": \"2026-12-06T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Paz the Wicked for 800 MtxCurrency\", \"offerId\": \"v2:/5b64f9ccab4cc502cdbbdc4a85f30c560d1e0d8c20911a2aa0093695342d1442\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Lt. Look, 1 x Pixellator for -1 MtxCurrency\", \"offerId\": \"v2:/e6b3f79ccc0caab6f876c5b6f2308297d68c69d41d3d21edfec36f0a15893297\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\", \"bundle\": {\"name\": \"Teniente Textil\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Tenta, 1 x Steely Tendrils for -1 MtxCurrency\", \"offerId\": \"v2:/e5e65be863f9cb2aa83fdab2ee3a4a1a90a8b76787d96340d61026dc4da8c738\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\", \"bundle\": {\"name\": \"Tentácula\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Branded Brawler for 800 MtxCurrency\", \"offerId\": \"v2:/d305c470e95ef3cb08a020a812945b27825f930974739ab926ad806467711389\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-10T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Lil Uzi Vert (y su lote) hasta el 12 dic; Capitana Hatsune Miku hasta el 14; Usada Pekora y Shirakami Fubuki hasta el 20; Drake, Drizzy y The Boy hasta el 26",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 7100, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Lil Uzi Vert, 1 x Uzi's Wings, 1 x Pink Star Lil Uzi Vert, 1 x Lil Uzi Star, 1 x Picco-Axe, 1 x XO Tour Llif3, 1 x What You Saying, 1 x Uzi's Tour Guitar, 1 x Uzi's Tour Guitar, 1 x Uzi's Tour Guitar, 1 x Vans x Lil Uzi Vert LX Old Skool 36, 1 x Uzi On Tour, 1 x Cap'n Lil Uzi Vert for -1 MtxCurrency\", \"offerId\": \"v2:/68cd6682741636a3ab0b9fae18d0823e04b5975570fc8a58c519e11af496c0f5\", \"inDate\": \"2026-11-13T00:00:00Z\", \"outDate\": \"2026-12-12T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote de Lil' Uzi Vert\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Lil Uzi Vert, 1 x Uzi's Wings for -1 MtxCurrency\", \"offerId\": \"v2:/c1c469b1cd292d375109466b840d0801b409897a9c59766ece261cb586a60a2d\", \"inDate\": \"2026-11-13T00:00:00Z\", \"outDate\": \"2026-12-12T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Pink Star Lil Uzi Vert, 1 x Lil Uzi Star for -1 MtxCurrency\", \"offerId\": \"v2:/26f08b744f58ef13c0939c11f467de60498f568986a42b59eb7fcc02b8f17e34\", \"inDate\": \"2026-11-13T00:00:00Z\", \"outDate\": \"2026-12-12T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Cap'n Hatsune Miku, 1 x Miku's Treasure for -1 MtxCurrency\", \"offerId\": \"v2:/5ea51a4ed7e22ba02c8c0417c9bfde7a0feeff7a96711171f8dc1e4660641288\", \"inDate\": \"2026-11-15T00:00:00Z\", \"outDate\": \"2026-12-14T23:59:59.999Z\"",
+    "\"regularPrice\": 4100, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x Cap'n Hatsune Miku, 1 x Miku's Treasure, 1 x Miku's Anchor Floatie, 1 x Miku Miku ni Shite Ageru♪, 1 x Miku's Mic, 1 x Miku's Mic, 1 x Miku's Mic, 1 x TBD (SID_Placeholder_991) for -1 MtxCurrency\", \"offerId\": \"v2:/8f114946b8d166af6a3f7ae3ed7b1ae75c6a1e9c1d9508c258080c01d88a2365\", \"inDate\": \"2026-11-15T00:00:00Z\", \"outDate\": \"2026-12-14T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Capitana Hatsune Miku\"",
+    "\"regularPrice\": 8200, \"finalPrice\": 3400, \"devName\": \"[VIRTUAL]1 x Usada Pekora, 1 x Nousagi Bunny, 1 x Carrot Cutters, 1 x Pekora Cuties, 1 x Pekora's Mic, 1 x Pekora's Mic, 1 x Pekora's Mic, 1 x Peko Rap, 1 x Shirakami Fubuki, 1 x Sukonbu Plushie, 1 x Great White Sword, 1 x Fubuki's Mic, 1 x Kon Kon Kitsune!, 1 x Fubuki's Mic, 1 x Fubuki's Mic for -1 MtxCurrency\", \"offerId\": \"v2:/67f1047d658c049e900a4b43bf2aad94ffffbe98a5d881904498d54a5c93fd2a\", \"inDate\": \"2026-12-07T00:00:00Z\", \"outDate\": \"2026-12-20T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Usada Pekora y Shirakami Fubuki\"",
+    "\"regularPrice\": 3600, \"finalPrice\": 2400, \"devName\": \"[VIRTUAL]1 x Drake, 1 x Hotline Backbling, 1 x Hotline Swing, 1 x Hotline Bling, 1 x TBD (SID_Placeholder_978) for -1 MtxCurrency\", \"offerId\": \"v2:/6d608465588ccc87adf1506fc6a0ad45cce7ed6bfcf9c20163706ba16fbd69b9\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote Drake\"",
+    "\"regularPrice\": 5300, \"finalPrice\": 2800, \"devName\": \"[VIRTUAL]1 x The Boy, 1 x SINODA, 1 x Drizzy, 1 x Daddy GOAT, 1 x Burning Bridges, 1 x Owl Chain, 1 x The 6, 1 x The 6, 1 x The 6, 1 x TBD (SID_Placeholder_979) for -1 MtxCurrency\", \"offerId\": \"v2:/07b1e649c96903c44f999c8c39e5881a8db62ae41b5fc896ed21a9d2e8999b86\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\", \"bundle\": {\"name\": \"Lote The Boy y Drizzy\""
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "chapter": "Intro",
+   "kicker": "TIENDA DE FORTNITE",
+   "lines": [
+    "La tienda",
+    "de la semana"
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 1,
+   "big": "En este video",
+   "label": "lo que llegó · las ofertas · los regresos · lo que se va"
+  },
+  {
+   "type": "items",
+   "p": 2,
+   "title": "Y al final: lo que se queda hasta el 26 de diciembre",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MowerSeemRide.png",
+     "name": "Drake",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_DryerPawn.png",
+     "name": "Usada Pekora",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_PeonyPizza.png",
+     "name": "Capitana Hatsune Miku",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 3,
+   "chapter": "Llegó el 7 de diciembre",
+   "title": "Llegó el 7 dic: por primera vez en la tienda",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_DryerPawn.png",
+     "name": "Usada Pekora",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_SwanSmog.png",
+     "name": "Shirakami Fubuki",
+     "rarity": "icon",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 4,
+   "big": "Capítulo 8",
+   "label": "Temporada 1 · 1500 pavos cada una"
+  },
+  {
+   "type": "stat",
+   "p": 5,
+   "big": "Ahorras 4800",
+   "label": "Lote Usada Pekora y Shirakami Fubuki: 3400 en vez de 8200 · hasta el 20 dic"
+  },
+  {
+   "type": "items",
+   "p": 6,
+   "title": "Regresaron: 281 y 256 días después",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_PeonyBellow.png",
+     "name": "Paz la Magnífica",
+     "rarity": "epic",
+     "price": 800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_A_145_Athena_Commando_M_Pliant_D.png",
+     "name": "Teniente Textil",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 7,
+   "title": "Tentácula · 252 días · Capítulo 7, Temporada 1",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_VioletInk.png",
+     "name": "Tentácula",
+     "rarity": "epic",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 8,
+   "title": "También volvieron hoy",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_448_Athena_Commando_M_BannerC.png",
+     "name": "Peleador marcado",
+     "rarity": "uncommon",
+     "price": 800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_648_Athena_Commando_F_MsAlpine.png",
+     "name": "Ártica",
+     "rarity": "rare",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_640_Athena_Commando_M_TacticalBear.png",
+     "name": "Patrullero polar",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 9,
+   "big": "9 y 10 dic",
+   "label": "Ártica y Patrullero polar se van el 9 · los demás, el 10"
+  },
+  {
+   "type": "items",
+   "p": 11,
+   "chapter": "Llegó esta semana",
+   "title": "5 dic: por primera vez en la tienda",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MowerSeemRide.png",
+     "name": "Drake",
+     "rarity": "icon",
+     "price": 1800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MowerSeemTile.png",
+     "name": "Drizzy",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MowerSeemSoot.png",
+     "name": "The Boy",
+     "rarity": "icon",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 12,
+   "big": "Hasta el 26 dic",
+   "label": "Lote The Boy y Drizzy: 2800 (en vez de 5300) · Lote Drake: 2400 (en vez de 3600)"
+  },
+  {
+   "type": "items",
+   "p": 13,
+   "title": "6 dic: regresó el Clan de las nieves · Capítulo 1, Temporada 7",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_299_Athena_Commando_M_SnowNinja.png",
+     "name": "Pie nevado",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_329_Athena_Commando_F_SnowNinja.png",
+     "name": "Ataque nevado",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 14,
+   "big": "2300 pavos",
+   "label": "Lote Clan de las nieves, en vez de 4300 · se va el 8 dic"
+  },
+  {
+   "type": "items",
+   "p": 15,
+   "title": "6 dic: Lote Aventura · 2100 (en vez de 4300)",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_133_Athena_Commando_F_Deco.png",
+     "name": "Ventura",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_129_Athena_Commando_M_Deco.png",
+     "name": "Venturión",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 16,
+   "title": "6 dic: agentes de R.X.O. · 274 días después",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MrMite.png",
+     "name": "Agente Stryker de R.X.O.",
+     "rarity": "epic",
+     "price": 800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_TaskForce.png",
+     "name": "Agente Shay de R.X.O.",
+     "rarity": "epic",
+     "price": 800
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 17,
+   "chapter": "Las 5 mejores ofertas nuevas",
+   "kicker": "TOP 5",
+   "lines": [
+    "Las mejores",
+    "ofertas nuevas"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 18,
+   "title": "#5 · Lote Aventura: 2100 (en vez de 4300)",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_133_Athena_Commando_F_Deco.png",
+     "name": "Ventura",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_129_Athena_Commando_M_Deco.png",
+     "name": "Venturión",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "#4 y #3 · Lote Factor filo y Lote Lexa alpina y Hielín",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_730_Athena_Commando_M_Stars.png",
+     "name": "Hedron",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_732_Athena_Commando_F_Stars.png",
+     "name": "Iso",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_FrigidPoppet.png",
+     "name": "Lexa alpina",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_SnowyPeas.png",
+     "name": "Nievaldo",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 20,
+   "big": "Ahorras 2300",
+   "label": "En cada uno · se van hoy a las 6 PM (CDMX)"
+  },
+  {
+   "type": "items",
+   "p": 21,
+   "title": "#2 · Lote The Boy y Drizzy: 2800 (en vez de 5300)",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MowerSeemSoot.png",
+     "name": "The Boy",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MowerSeemTile.png",
+     "name": "Drizzy",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 22,
+   "big": "#1",
+   "label": "La mejor oferta nueva"
+  },
+  {
+   "type": "items",
+   "p": 23,
+   "title": "#1 · Lote Usada Pekora y Shirakami Fubuki: 3400 (en vez de 8200)",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_DryerPawn.png",
+     "name": "Usada Pekora",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_SwanSmog.png",
+     "name": "Shirakami Fubuki",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 24,
+   "big": "Ahorras 4800",
+   "label": "#1 · Lote Usada Pekora y Shirakami Fubuki · hasta el 20 dic"
+  },
+  {
+   "type": "code",
+   "p": 25,
+   "chapter": "Código BAD",
+   "wide": true
+  },
+  {
+   "type": "title",
+   "p": 26,
+   "chapter": "Los regresos más esperados",
+   "kicker": "REGRESOS",
+   "lines": [
+    "Los regresos",
+    "más esperados"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 27,
+   "title": "#5 · 353 días · Capítulo 2, Temporada 1",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_671_Athena_Commando_F_ArcticCamo_Dark.png",
+     "name": "Interceptación invernal",
+     "rarity": "uncommon",
+     "price": 800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_670_Athena_Commando_F_ArcticCamo.png",
+     "name": "Francotiradora criogénica",
+     "rarity": "uncommon",
+     "price": 800
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 28,
+   "title": "#4 · 405 días · Capítulo 2, Temporada 4",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_900_Athena_Commando_M_Famine.png",
+     "name": "Headlock",
+     "rarity": "rare",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 29,
+   "title": "#3 · 436 días · Capítulo 6, Temporada 4",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_AgedChasm.png",
+     "name": "Espía de Scorpius",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 30,
+   "title": "#2 · 498 días · Capítulo 2, Temporada 1",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_659_Athena_Commando_M_MrIceGuy.png",
+     "name": "Patrullero nevado",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 31,
+   "big": "#1",
+   "label": "El regreso más esperado"
+  },
+  {
+   "type": "items",
+   "p": 32,
+   "title": "#1 · 724 días · Capítulo 1, Temporada 7",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_299_Athena_Commando_M_SnowNinja.png",
+     "name": "Pie nevado",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 33,
+   "big": "Se va el 8 dic",
+   "label": "Pie nevado regresó el 6 dic"
+  },
+  {
+   "type": "stat",
+   "p": 34,
+   "chapter": "Se van pronto",
+   "big": "37 skins",
+   "label": "Se van el 7 dic a las 6 PM (CDMX)"
+  },
+  {
+   "type": "items",
+   "p": 35,
+   "title": "Se van hoy, 7 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_HeavyRoar.png",
+     "name": "Slim Shady",
+     "rarity": "icon",
+     "price": 1900
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_BraveBuildSuper.png",
+     "name": "Rapero",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_BraveBuild.png",
+     "name": "Se llamaba Marshall",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MaltBurger.png",
+     "name": "Anakin Skywalker (guerra de los clones)",
+     "rarity": "starwars",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MasalaRail.png",
+     "name": "Ahsoka Tano (guerra de los clones)",
+     "rarity": "starwars",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_ChiliAbide.png",
+     "name": "El Mandaloriano (a pluma y tinta)",
+     "rarity": "starwars",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 36,
+   "title": "Se van el 8 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_299_Athena_Commando_M_SnowNinja.png",
+     "name": "Pie nevado",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_329_Athena_Commando_F_SnowNinja.png",
+     "name": "Ataque nevado",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_CedarHaze.png",
+     "name": "Scott Pilgrim",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_HeaterVilla.png",
+     "name": "Ramona Flowers",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 37,
+   "title": "Se van el 9 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MileAhoy.png",
+     "name": "Sayori",
+     "rarity": "gaminglegends",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_PlayfulAero.png",
+     "name": "Monika",
+     "rarity": "gaminglegends",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_ChimeCurlCorn.png",
+     "name": "LISA",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_648_Athena_Commando_F_MsAlpine.png",
+     "name": "Ártica",
+     "rarity": "rare",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_640_Athena_Commando_M_TacticalBear.png",
+     "name": "Patrullero polar",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 38,
+   "title": "Se van el 10 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_133_Athena_Commando_F_Deco.png",
+     "name": "Ventura",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_129_Athena_Commando_M_Deco.png",
+     "name": "Venturión",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_507_Athena_Commando_M_StarWalker.png",
+     "name": "Infinidad",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/CID_111_Athena_Commando_F_Robo.png",
+     "name": "Visión de acero",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MrMite.png",
+     "name": "Agente Stryker de R.X.O.",
+     "rarity": "epic",
+     "price": 800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_PeonyBellow.png",
+     "name": "Paz la Magnífica",
+     "rarity": "epic",
+     "price": 800
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 39,
+   "chapter": "Lo que se queda",
+   "kicker": "SE QUEDAN",
+   "lines": [
+    "Lo que",
+    "se queda"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 40,
+   "title": "Hasta el 12 y el 14 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_RookGeckoRod.png",
+     "name": "Lil Uzi Vert",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_RookGeckoRye.png",
+     "name": "Lil Uzi Vert de gira",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_PeonyPizza.png",
+     "name": "Capitana Hatsune Miku",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 41,
+   "title": "Hasta el 20 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_DryerPawn.png",
+     "name": "Usada Pekora",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_SwanSmog.png",
+     "name": "Shirakami Fubuki",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 42,
+   "title": "Hasta el 26 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MowerSeemRide.png",
+     "name": "Drake",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MowerSeemTile.png",
+     "name": "Drizzy",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-07-tienda-semana/img/Character_MowerSeemSoot.png",
+     "name": "The Boy",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 43,
+   "chapter": "Final",
+   "kicker": "TU TURNO",
+   "lines": [
+    "¿Qué te",
+    "llevarías?"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 44
+  }
+ ]
+}

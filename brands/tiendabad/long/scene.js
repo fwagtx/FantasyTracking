@@ -21,7 +21,7 @@
   const DUR = Math.round((P[P.length - 1].t1 + 1.2) * 10) / 10;
   const SEG = L.segments.map((s, i, a) => ({ ...s, t0: Math.max(0, P[s.p].t0 - 0.15), t1: i < a.length - 1 ? Math.max(0, P[a[i + 1].p].t0 - 0.15) : DUR + 1 }));
   const RAR = { common: ["#C2C2C2", "#5E5E5E"], uncommon: ["#8BE33B", "#1C6B10"], rare: ["#5BD0FF", "#1A5BB5"], epic: ["#D27BFF", "#5B1F9C"], legendary: ["#F7AE52", "#8A3B12"],
-    gaminglegends: ["#7B6BFF", "#1E1557"], icon: ["#5CF2F3", "#0F6B7A"], marvel: ["#F0473C", "#5A0F0B"], dc: ["#5A84FF", "#14205E"], dark: ["#FF4FD8", "#3A0A4F"] };
+    gaminglegends: ["#7B6BFF", "#1E1557"], icon: ["#5CF2F3", "#0F6B7A"], marvel: ["#F0473C", "#5A0F0B"], dc: ["#5A84FF", "#14205E"], starwars: ["#3D3D3D", "#0A0A0A"], dark: ["#FF4FD8", "#3A0A4F"] };   // starwars as in the shop video (2026-12-07)
   const WIDE = { x: 1010, y: 1010, z: 0.5 };
 
   // camera keyframes: every map segment flies to its spot; everything else holds the last spot, wider
