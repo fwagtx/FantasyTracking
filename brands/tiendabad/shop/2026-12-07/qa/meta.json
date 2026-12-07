@@ -1,0 +1,117 @@
+{
+ "duration": 28,
+ "caption": "Tienda de objetos de Fortnite, 7 de diciembre: el Lote Usada Pekora y Shirakami Fubuki cuesta 3400 V-Bucks en vez de 8200 (ahorras 4800), Ventura y Venturión están en la tienda (Capítulo 1, Temporada 4) y 37 skins se van el 7 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Usada Pekora y Shirakami Fubuki: 3400 V-Bucks, regular 8200",
+   "source": "shop.json",
+   "match": [
+    "Lote Usada Pekora y Shirakami Fubuki",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 8200"
+   ]
+  },
+  {
+   "text": "Ventura: Capítulo 1, Temporada 4",
+   "source": "history.json",
+   "match": [
+    "Ventura",
+    "\"chapter\": 1",
+    "\"season\": 4"
+   ]
+  },
+  {
+   "text": "Venturión: Capítulo 1, Temporada 4",
+   "source": "history.json",
+   "match": [
+    "Venturión",
+    "\"chapter\": 1",
+    "\"season\": 4"
+   ]
+  },
+  {
+   "text": "1 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 1"
+   ]
+  },
+  {
+   "text": "37 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 37"
+   ]
+  }
+ ],
+ "text": [
+  "USADA PEKORA",
+  "VENTURIÓN",
+  "CAZADOR",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 7 DIC",
+  "1 · MEJOR OFERTA",
+  "SHIRAKAMI FUBUKI",
+  "3400",
+  "8200",
+  "LOTE USADA PEKORA Y SHIRAKAMI FUBUKI · SE VA EL 20 DIC",
+  "-59% / AHORRAS 4800",
+  "2 · SKINS OG",
+  "VENTURA",
+  "CAPÍTULO 1 · TEMPORADA 4",
+  "3 · ÚLTIMO DÍA",
+  "CONTRAGOLPE",
+  "DESPEGUE",
+  "EL PODEROSO VOLTIO",
+  "ESPÍRITU VIAJERO",
+  "HIPERSÓNICO",
+  "+31 MÁS",
+  "SE VAN EL 7 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "7 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE USADA",
+  "PEKORA Y",
+  "SHIRAKAMI",
+  "FUBUKI:",
+  "3400 PAVOS,",
+  "EN VEZ DE",
+  "8200.",
+  "¡TE AHORRAS",
+  "4800!",
+  "VENTURA Y",
+  "VENTURIÓN ESTÁN",
+  "EN LA TIENDA.",
+  "LAS DOS SON",
+  "DEL CAPÍTULO 1,",
+  "TEMPORADA 4.",
+  "Y 37 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "NUEVE DE ELLAS",
+  "LEGENDARIAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

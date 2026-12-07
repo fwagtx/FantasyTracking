@@ -134,7 +134,9 @@
       const pin = E.out5(k(t, tIn, tIn + 0.28)), pout = E.in(k(t, tOut - 0.22, tOut));
       const x = (1 - pin) * 1100 - pout * 1100, blur = (1 - pin) * 14 + pout * 14;
       el.style.transform = `translateX(${x}px)`;
-      el.style.opacity = Math.max(0, 1 - Math.abs(x) / 15);
+      // 2026-12-07: gone (under 0.05) within 8 px of sliding, not 15: the deal tile, the price and the era stamp sit 8-13 px inside the
+      // 40 px safe line, and a safe-zone sample 1 frame into an exit caught the Usada Pekora tile 1 px past it at 13% opacity
+      el.style.opacity = Math.max(0, 1 - Math.abs(x) / 8);
       el.style.filter = blur > 0.3 ? `blur(${blur.toFixed(1)}px)` : "none";
       el.style.visibility = t >= tIn - 0.01 && t < tOut ? "visible" : "hidden";
     };
