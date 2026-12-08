@@ -101,7 +101,9 @@
       strike.style.left = `${x - 10}px`;
       strike.style.width = `${priceOld.offsetWidth + 20}px`;
     };
-    const dealName = mk(g1, `left:70px;top:1004px;width:860px;font:800 34px Montserrat;color:#fff;text-transform:uppercase`, `${D.deal.name} · se va el ${D.dealOutLabel}`, `${D.deal.name} · SE VA EL ${D.dealOutLabel}`.toUpperCase());
+    // 2026-12-08: a long bundle name wrapped the leave date in half ("SE VA EL 12" / "DIC"); the date phrase now breaks as one piece
+    const dealName = mk(g1, `left:70px;top:1004px;width:860px;font:800 34px Montserrat;color:#fff;text-transform:uppercase`,
+      `${D.deal.name} · <span style="white-space:nowrap">se va el ${D.dealOutLabel}</span>`, `${D.deal.name} · SE VA EL ${D.dealOutLabel}`.toUpperCase());
     const sv = burst(g1);
 
     // beat 2: regreso OG

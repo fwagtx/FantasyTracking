@@ -1,0 +1,117 @@
+{
+ "duration": 28.1,
+ "caption": "Tienda de objetos de Fortnite, 8 de diciembre: el Lote Voy a pasármelo bomba cuesta 4000 V-Bucks en vez de 10 800 (ahorras 6800), Renegada y Caballero rojo están en la tienda (Capítulo 1, Temporada 1, 92 días sin salir) y 4 skins se van el 8 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Voy a pasármelo bomba: 4000 V-Bucks, regular 10800",
+   "source": "shop.json",
+   "match": [
+    "Lote Voy a pasármelo bomba",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 10800"
+   ]
+  },
+  {
+   "text": "Renegada: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Renegada",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "Caballero rojo: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Caballero rojo",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "92 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 92"
+   ]
+  },
+  {
+   "text": "4 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 4"
+   ]
+  }
+ ],
+ "text": [
+  "ERIC CARTMAN",
+  "CABALLERO ROJO",
+  "ATAQUE NEVADO",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 8 DIC",
+  "1 · MEJOR OFERTA",
+  "BUTTERS STOTCH",
+  "KENNY MCCORMICK",
+  "KYLE BROFLOVSKI",
+  "4000",
+  "10 800",
+  "LOTE VOY A PASÁRMELO BOMBA · SE VA EL 12 DIC",
+  "-63% / AHORRAS 6800",
+  "2 · REGRESO OG",
+  "RENEGADA",
+  "CAPÍTULO 1 · TEMPORADA 1",
+  "¡RENEGADA: 92 DÍAS!",
+  "3 · ÚLTIMO DÍA",
+  "PIE NEVADO",
+  "RAMONA FLOWERS",
+  "SCOTT PILGRIM",
+  "SE VAN EL 8 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "8 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE VOY",
+  "A PASÁRMELO",
+  "BOMBA:",
+  "4000 PAVOS,",
+  "EN VEZ DE",
+  "10 800.",
+  "¡TE AHORRAS",
+  "6800!",
+  "RENEGADA Y",
+  "ESTÁN EN LA",
+  "TIENDA.",
+  "LAS DOS SON",
+  "DEL CAPÍTULO 1,",
+  "TEMPORADA 1,",
+  "Y RENEGADA NO",
+  "SALÍA DESDE HACE",
+  "92 DÍAS.",
+  "Y CUATRO SKINS",
+  "ÉPICAS ESTÁN EN",
+  "SU ÚLTIMO DÍA.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
