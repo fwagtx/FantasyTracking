@@ -1,0 +1,109 @@
+{
+ "duration": 32.4,
+ "caption": "Noticia de Fortnite: Batalla campal en primera persona 👀 Según el juego, es un modo de cero construcción por tiempo limitado que se juega totalmente desde atrás de la mira. Deslízate hacia cobertura, trepa cornisas y conviértete en infinito de una forma nueva\n¿Ya lo probaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «Mira la victoria de cerca» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Mira la victoria de cerca\"",
+    "Batalla campal en primera persona es un modo de cero construcción por tiempo limitado que se juega totalmente desde atrás de la mira. Deslízate hacia cobertura, trepa cornisas y conviértete en infinito de una forma nueva."
+   ]
+  },
+  {
+   "text": "El modo está en el juego ahora: la noticia de la nueva era invita a probarlo",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Una nueva era comienza ahora\"",
+    "prueba el modo por tiempo limitado de Batalla campal en primera persona"
+   ]
+  },
+  {
+   "text": "Juegas toda la partida en primera persona, desde atrás de la mira",
+   "source": "news.json",
+   "match": [
+    "Batalla campal en primera persona",
+    "se juega totalmente desde atrás de la mira"
+   ],
+   "visual": "'se juega totalmente desde atrás de la mira' = the whole match is played from behind the sights (first person)"
+  },
+  {
+   "text": "Aquí no se construye: es de cero construcción",
+   "source": "news.json",
+   "match": [
+    "es un modo de cero construcción"
+   ]
+  },
+  {
+   "text": "Es por tiempo limitado (sin fecha de fin: el juego no la da)",
+   "source": "news.json",
+   "match": [
+    "un modo de cero construcción por tiempo limitado"
+   ]
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+  "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+  "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+  "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+  "¿FORTNITE EN / PRIMERA PERSONA?",
+  "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+  "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+  "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¿FORTNITE EN",
+  "PRIMERA PERSONA?",
+  "ESTO DICE EL",
+  "JUEGO:",
+  "BATALLA CAMPAL",
+  "EN PRIMERA",
+  "PERSONA ES UN",
+  "MODO DE CERO",
+  "CONSTRUCCIÓN POR",
+  "TIEMPO LIMITADO",
+  "QUE SE JUEGA",
+  "TOTALMENTE DESDE",
+  "ATRÁS DE LA",
+  "MIRA.",
+  "DESLÍZATE HACIA",
+  "COBERTURA,",
+  "TREPA CORNISAS Y",
+  "CONVIÉRTETE EN",
+  "INFINITO DE UNA",
+  "FORMA NUEVA.",
+  "O SEA: JUEGAS",
+  "TODA LA PARTIDA",
+  "PERSONA,",
+  "DESDE ATRÁS DE",
+  "LA MIRA,",
+  "AQUÍ NO SE",
+  "CONSTRUYE,",
+  "PORQUE ES DE",
+  "CERO",
+  "CONSTRUCCIÓN,",
+  "Y ES POR",
+  "TIEMPO LIMITADO,",
+  "ASÍ QUE PRUÉBALO",
+  "MIENTRAS ESTÉ",
+  "DISPONIBLE.",
+  "¿YA LO PROBASTE?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

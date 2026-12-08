@@ -1,0 +1,5556 @@
+{
+ "duration": 32.4,
+ "samples": [
+  {
+   "t": 0,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 72.32050323486328,
+     "y": 347.12969970703125,
+     "w": 815.3590087890625,
+     "h": 677.2092895507812
+    },
+    {
+     "text": "¿FORTNITE EN / PRIMERA PERSONA?",
+     "x": 112.79998779296875,
+     "y": 828.56689453125,
+     "w": 774.4000244140625,
+     "h": 125.64752197265625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 46.78434371948242,
+     "y": 326.0601501464844,
+     "w": 866.4312744140625,
+     "h": 719.348388671875
+    },
+    {
+     "text": "¿FORTNITE EN / PRIMERA PERSONA?",
+     "x": 60.24444580078125,
+     "y": 820.0396728515625,
+     "w": 879.5111083984375,
+     "h": 142.701904296875
+    },
+    {
+     "text": "¿FORTNITE EN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.01542282104492,
+     "y": 326.3865051269531,
+     "w": 865.9691162109375,
+     "h": 718.69580078125
+    },
+    {
+     "text": "¿FORTNITE EN / PRIMERA PERSONA?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "¿FORTNITE EN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.33864212036133,
+     "y": 326.7784118652344,
+     "w": 865.32275390625,
+     "h": 717.911865234375
+    },
+    {
+     "text": "¿FORTNITE EN / PRIMERA PERSONA?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "PRIMERA PERSONA?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.620635986328125,
+     "y": 327.1202087402344,
+     "w": 864.7587890625,
+     "h": 717.228271484375
+    },
+    {
+     "text": "¿FORTNITE EN / PRIMERA PERSONA?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "PRIMERA PERSONA?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.85002517700195,
+     "y": 327.3981628417969,
+     "w": 864.2999267578125,
+     "h": 716.67236328125
+    },
+    {
+     "text": "¿FORTNITE EN / PRIMERA PERSONA?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "PRIMERA PERSONA?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 48.01752853393555,
+     "y": 327.60107421875,
+     "w": 863.9649658203125,
+     "h": 716.2666015625
+    },
+    {
+     "text": "¿FORTNITE EN / PRIMERA PERSONA?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "ESTO DICE EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 48.11635208129883,
+     "y": 327.7207946777344,
+     "w": 863.767333984375,
+     "h": 716.027099609375
+    },
+    {
+     "text": "¿FORTNITE EN / PRIMERA PERSONA?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "ESTO DICE EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 48.142494201660156,
+     "y": 327.75244140625,
+     "w": 863.7149658203125,
+     "h": 715.9638671875
+    },
+    {
+     "text": "¿FORTNITE EN / PRIMERA PERSONA?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "ESTO DICE EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 48.09488296508789,
+     "y": 327.6947937011719,
+     "w": 863.8101806640625,
+     "h": 716.0791015625
+    },
+    {
+     "text": "¿FORTNITE EN / PRIMERA PERSONA?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "JUEGO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.97545623779297,
+     "y": 327.55010986328125,
+     "w": 864.049072265625,
+     "h": 716.3684692382812
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.52513122558594,
+     "y": 599.2428588867188,
+     "w": 780.8010864257812,
+     "h": 146.95220947265625
+    },
+    {
+     "text": "BATALLA CAMPAL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.7890625,
+     "y": 327.3243103027344,
+     "w": 864.421875,
+     "h": 716.820068359375
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.48188781738281,
+     "y": 599.0372924804688,
+     "w": 780.8738403320312,
+     "h": 147.3634033203125
+    },
+    {
+     "text": "BATALLA CAMPAL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.543251037597656,
+     "y": 327.02642822265625,
+     "w": 864.9134521484375,
+     "h": 717.4159545898438
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.42498016357422,
+     "y": 598.7660522460938,
+     "w": 780.969482421875,
+     "h": 147.906005859375
+    },
+    {
+     "text": "BATALLA CAMPAL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.24795913696289,
+     "y": 326.66845703125,
+     "w": 865.5040283203125,
+     "h": 718.1318359375
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.35680389404297,
+     "y": 598.43994140625,
+     "w": 781.0840454101562,
+     "h": 148.55841064453125
+    },
+    {
+     "text": "EN PRIMERA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 46.91509246826172,
+     "y": 326.26483154296875,
+     "w": 866.1697998046875,
+     "h": 718.9390258789062
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.28020477294922,
+     "y": 598.0719604492188,
+     "w": 781.212646484375,
+     "h": 149.2945556640625
+    },
+    {
+     "text": "EN PRIMERA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 46.55803298950195,
+     "y": 325.8316955566406,
+     "w": 866.8839111328125,
+     "h": 719.805419921875
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.19831848144531,
+     "y": 597.6768798828125,
+     "w": 781.3500366210938,
+     "h": 150.0849609375
+    },
+    {
+     "text": "PERSONA ES UN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 46.191078186035156,
+     "y": 325.3863830566406,
+     "w": 867.6177978515625,
+     "h": 720.696044921875
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.11448669433594,
+     "y": 597.2704467773438,
+     "w": 781.490478515625,
+     "h": 150.89813232421875
+    },
+    {
+     "text": "PERSONA ES UN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 45.82886505126953,
+     "y": 324.9466247558594,
+     "w": 868.34228515625,
+     "h": 721.575439453125
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.03204345703125,
+     "y": 596.8688354492188,
+     "w": 781.6284790039062,
+     "h": 151.70166015625
+    },
+    {
+     "text": "PERSONA ES UN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 45.48579788208008,
+     "y": 324.52996826171875,
+     "w": 869.0284423828125,
+     "h": 722.4088745117188
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.9542465209961,
+     "y": 596.488037109375,
+     "w": 781.7586059570312,
+     "h": 152.4635009765625
+    },
+    {
+     "text": "MODO DE CERO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 45.17546081542969,
+     "y": 324.1529235839844,
+     "w": 869.6490478515625,
+     "h": 723.162841796875
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.88411712646484,
+     "y": 596.143310546875,
+     "w": 781.8757934570312,
+     "h": 153.1533203125
+    },
+    {
+     "text": "MODO DE CERO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.91009521484375,
+     "y": 323.8304138183594,
+     "w": 870.1798095703125,
+     "h": 723.807861328125
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.82433319091797,
+     "y": 595.8482666015625,
+     "w": 781.9755859375,
+     "h": 153.74371337890625
+    },
+    {
+     "text": "CONSTRUCCIÓN POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.70014953613281,
+     "y": 323.5751647949219,
+     "w": 870.5997314453125,
+     "h": 724.318359375
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.77715301513672,
+     "y": 595.6146240234375,
+     "w": 782.0543212890625,
+     "h": 154.211181640625
+    },
+    {
+     "text": "CONSTRUCCIÓN POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.55385208129883,
+     "y": 323.39727783203125,
+     "w": 870.892333984375,
+     "h": 724.6741333007812
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.74433898925781,
+     "y": 595.4517822265625,
+     "w": 782.1090698242188,
+     "h": 154.53704833984375
+    },
+    {
+     "text": "CONSTRUCCIÓN POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.47694396972656,
+     "y": 323.30377197265625,
+     "w": 871.046142578125,
+     "h": 724.8612670898438
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.72710418701172,
+     "y": 595.3661499023438,
+     "w": 782.1377563476562,
+     "h": 154.70843505859375
+    },
+    {
+     "text": "TIEMPO LIMITADO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.4724235534668,
+     "y": 323.2982482910156,
+     "w": 871.05517578125,
+     "h": 724.872314453125
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.7260971069336,
+     "y": 595.361083984375,
+     "w": 782.1394653320312,
+     "h": 154.718505859375
+    },
+    {
+     "text": "TIEMPO LIMITADO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.540470123291016,
+     "y": 323.3810119628906,
+     "w": 870.9190673828125,
+     "h": 724.706787109375
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.74134063720703,
+     "y": 595.4368896484375,
+     "w": 782.1140747070312,
+     "h": 154.56683349609375
+    },
+    {
+     "text": "TIEMPO LIMITADO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.678428649902344,
+     "y": 323.54876708984375,
+     "w": 870.6431884765625,
+     "h": 724.3712768554688
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.77227783203125,
+     "y": 595.5904541015625,
+     "w": 782.0624389648438,
+     "h": 154.259521484375
+    },
+    {
+     "text": "TIEMPO LIMITADO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.880889892578125,
+     "y": 323.7948913574219,
+     "w": 870.23828125,
+     "h": 723.87890625
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.81776428222656,
+     "y": 595.8157348632812,
+     "w": 781.986572265625,
+     "h": 153.80877685546875
+    },
+    {
+     "text": "TIEMPO LIMITADO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 45.13991165161133,
+     "y": 324.1097106933594,
+     "w": 869.72021484375,
+     "h": 723.249267578125
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.8760986328125,
+     "y": 596.103759765625,
+     "w": 781.88916015625,
+     "h": 153.232421875
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.97706604003906,
+     "y": 748.5892944335938,
+     "w": 781.2348022460938,
+     "h": 105.7369384765625
+    },
+    {
+     "text": "QUE SE JUEGA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 45.4453125,
+     "y": 324.48077392578125,
+     "w": 869.109375,
+     "h": 722.5071411132812
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.94508361816406,
+     "y": 596.443115234375,
+     "w": 781.77392578125,
+     "h": 152.553466796875
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.9129867553711,
+     "y": 748.930419921875,
+     "w": 781.1610107421875,
+     "h": 105.057373046875
+    },
+    {
+     "text": "QUE SE JUEGA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 45.785037994384766,
+     "y": 324.8934020996094,
+     "w": 868.429931640625,
+     "h": 721.681884765625
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.02208709716797,
+     "y": 596.8201904296875,
+     "w": 781.6451416015625,
+     "h": 151.7989501953125
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.84213256835938,
+     "y": 749.309326171875,
+     "w": 781.0782470703125,
+     "h": 104.30230712890625
+    },
+    {
+     "text": "TOTALMENTE DESDE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 46.14564895629883,
+     "y": 325.33123779296875,
+     "w": 867.708740234375,
+     "h": 720.8063354492188
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.1041259765625,
+     "y": 597.2200927734375,
+     "w": 781.5078125,
+     "h": 150.99884033203125
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.76741790771484,
+     "y": 749.7110595703125,
+     "w": 780.98974609375,
+     "h": 103.50164794921875
+    },
+    {
+     "text": "TOTALMENTE DESDE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 46.51280975341797,
+     "y": 325.7768249511719,
+     "w": 866.974365234375,
+     "h": 719.9150390625
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.18797302246094,
+     "y": 597.6268310546875,
+     "w": 781.3673095703125,
+     "h": 150.18511962890625
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.69186401367188,
+     "y": 750.1194458007812,
+     "w": 780.89892578125,
+     "h": 102.6873779296875
+    },
+    {
+     "text": "TOTALMENTE DESDE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 46.87188720703125,
+     "y": 326.2124328613281,
+     "w": 866.2562255859375,
+     "h": 719.0439453125
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.27027893066406,
+     "y": 598.024169921875,
+     "w": 781.2293090820312,
+     "h": 149.39013671875
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.61847686767578,
+     "y": 750.5182495117188,
+     "w": 780.8093872070312,
+     "h": 101.8919677734375
+    },
+    {
+     "text": "ATRÁS DE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.208499908447266,
+     "y": 326.6206359863281,
+     "w": 865.5830078125,
+     "h": 718.2275390625
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.34770965576172,
+     "y": 598.3963012695312,
+     "w": 781.0993041992188,
+     "h": 148.64569091796875
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.55013275146484,
+     "y": 750.8916015625,
+     "w": 780.724853515625,
+     "h": 101.1470947265625
+    },
+    {
+     "text": "ATRÁS DE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.50912857055664,
+     "y": 326.98504638671875,
+     "w": 864.981689453125,
+     "h": 717.4985961914062
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.4170913696289,
+     "y": 598.7283935546875,
+     "w": 780.9827270507812,
+     "h": 147.98138427734375
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.48946380615234,
+     "y": 751.224609375,
+     "w": 780.6487426757812,
+     "h": 100.4825439453125
+    },
+    {
+     "text": "MIRA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.761653900146484,
+     "y": 327.29107666015625,
+     "w": 864.4766845703125,
+     "h": 716.8865356445312
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.47553253173828,
+     "y": 599.007080078125,
+     "w": 780.884521484375,
+     "h": 147.42388916015625
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.43876647949219,
+     "y": 751.5040283203125,
+     "w": 780.58447265625,
+     "h": 99.9248046875
+    },
+    {
+     "text": "MIRA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.95587158203125,
+     "y": 327.5263977050781,
+     "w": 864.0882568359375,
+     "h": 716.416015625
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.52058410644531,
+     "y": 599.2213134765625,
+     "w": 780.8087158203125,
+     "h": 146.995361328125
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.39994812011719,
+     "y": 751.71875,
+     "w": 780.5347900390625,
+     "h": 99.49615478515625
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 91.00540924072266,
+     "y": 856.7169799804688,
+     "w": 780.8087158203125,
+     "h": 146.995361328125
+    },
+    {
+     "text": "DESLÍZATE HACIA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 48.08391189575195,
+     "y": 327.6814880371094,
+     "w": 863.8321533203125,
+     "h": 716.105712890625
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.55033111572266,
+     "y": 599.3624267578125,
+     "w": 780.7586669921875,
+     "h": 146.7130126953125
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.37442779541016,
+     "y": 751.8602294921875,
+     "w": 780.501953125,
+     "h": 99.21368408203125
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 90.94184112548828,
+     "y": 856.8587036132812,
+     "w": 780.7586669921875,
+     "h": 146.71295166015625
+    },
+    {
+     "text": "DESLÍZATE HACIA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 48.140586853027344,
+     "y": 327.7501525878906,
+     "w": 863.7188720703125,
+     "h": 715.968505859375
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.56350708007812,
+     "y": 599.4249267578125,
+     "w": 780.7364501953125,
+     "h": 146.5880126953125
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.36315155029297,
+     "y": 751.9227905273438,
+     "w": 780.4874267578125,
+     "h": 99.0887451171875
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 90.91373443603516,
+     "y": 856.92138671875,
+     "w": 780.7364501953125,
+     "h": 146.5880126953125
+    },
+    {
+     "text": "DESLÍZATE HACIA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 48.12358856201172,
+     "y": 327.72955322265625,
+     "w": 863.7528076171875,
+     "h": 716.0095825195312
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.55955505371094,
+     "y": 599.4061889648438,
+     "w": 780.7431030273438,
+     "h": 146.62548828125
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.36653137207031,
+     "y": 751.904052734375,
+     "w": 780.4918212890625,
+     "h": 99.12615966796875
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 90.92216491699219,
+     "y": 856.902587890625,
+     "w": 780.7431030273438,
+     "h": 146.62548828125
+    },
+    {
+     "text": "COBERTURA,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 48.033607482910156,
+     "y": 327.6205749511719,
+     "w": 863.9327392578125,
+     "h": 716.2275390625
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.53863525390625,
+     "y": 599.3070068359375,
+     "w": 780.7783813476562,
+     "h": 146.82391357421875
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.38444519042969,
+     "y": 751.8046264648438,
+     "w": 780.514892578125,
+     "h": 99.32464599609375
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 90.96680450439453,
+     "y": 856.8030395507812,
+     "w": 780.7783813476562,
+     "h": 146.82391357421875
+    },
+    {
+     "text": "COBERTURA,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.874298095703125,
+     "y": 327.4275817871094,
+     "w": 864.25146484375,
+     "h": 716.613525390625
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.50164794921875,
+     "y": 599.13134765625,
+     "w": 780.840576171875,
+     "h": 147.17529296875
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.4162368774414,
+     "y": 751.6286010742188,
+     "w": 780.5556640625,
+     "h": 99.6761474609375
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 91.04594421386719,
+     "y": 856.626708984375,
+     "w": 780.840576171875,
+     "h": 147.17529296875
+    },
+    {
+     "text": "TREPA CORNISAS Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.65211868286133,
+     "y": 327.1583557128906,
+     "w": 864.69580078125,
+     "h": 717.152099609375
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.45016479492188,
+     "y": 598.88623046875,
+     "w": 780.9271240234375,
+     "h": 147.6656494140625
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.46072387695312,
+     "y": 751.3828735351562,
+     "w": 780.6124267578125,
+     "h": 100.16668701171875
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 91.15652465820312,
+     "y": 856.3805541992188,
+     "w": 780.9271240234375,
+     "h": 147.6656494140625
+    },
+    {
+     "text": "TREPA CORNISAS Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.37606430053711,
+     "y": 326.8237609863281,
+     "w": 865.2479248046875,
+     "h": 717.8212890625
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.38636016845703,
+     "y": 598.5814208984375,
+     "w": 781.034423828125,
+     "h": 148.27532958984375
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.51627349853516,
+     "y": 751.0772705078125,
+     "w": 780.6824340820312,
+     "h": 100.776611328125
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 91.29425048828125,
+     "y": 856.0744018554688,
+     "w": 781.034423828125,
+     "h": 148.27532958984375
+    },
+    {
+     "text": "TREPA CORNISAS Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 47.057273864746094,
+     "y": 326.437255859375,
+     "w": 865.885498046875,
+     "h": 718.59423828125
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.3128890991211,
+     "y": 598.2291870117188,
+     "w": 781.1578369140625,
+     "h": 148.98004150390625
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.58078002929688,
+     "y": 750.7239379882812,
+     "w": 780.7628173828125,
+     "h": 101.48162841796875
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 91.4537582397461,
+     "y": 855.7202758789062,
+     "w": 781.1578369140625,
+     "h": 148.98004150390625
+    },
+    {
+     "text": "CONVIÉRTETE EN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 46.708580017089844,
+     "y": 326.01434326171875,
+     "w": 866.5828857421875,
+     "h": 719.4401245117188
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.2328109741211,
+     "y": 597.843505859375,
+     "w": 781.2921752929688,
+     "h": 149.7515869140625
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.65178680419922,
+     "y": 750.3369140625,
+     "w": 780.8501586914062,
+     "h": 102.253662109375
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 91.62879180908203,
+     "y": 855.3323974609375,
+     "w": 781.2921752929688,
+     "h": 149.75152587890625
+    },
+    {
+     "text": "CONVIÉRTETE EN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 46.34396743774414,
+     "y": 325.5719299316406,
+     "w": 867.31201171875,
+     "h": 720.324951171875
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.14937591552734,
+     "y": 597.4398803710938,
+     "w": 781.4320678710938,
+     "h": 150.55914306640625
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.7265396118164,
+     "y": 749.9317016601562,
+     "w": 780.9407348632812,
+     "h": 103.06170654296875
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 91.81246185302734,
+     "y": 854.9260864257812,
+     "w": 781.4320678710938,
+     "h": 150.5592041015625
+    },
+    {
+     "text": "CONVIÉRTETE EN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 45.97800827026367,
+     "y": 325.1277160644531,
+     "w": 868.0439453125,
+     "h": 721.21337890625
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 89.06594848632812,
+     "y": 597.0342407226562,
+     "w": 781.57177734375,
+     "h": 151.37066650390625
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.80208587646484,
+     "y": 749.5243530273438,
+     "w": 781.031005859375,
+     "h": 103.873779296875
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 91.9974594116211,
+     "y": 854.517578125,
+     "w": 781.57177734375,
+     "h": 151.37066650390625
+    },
+    {
+     "text": "INFINITO DE UNA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 45.625267028808594,
+     "y": 324.6993713378906,
+     "w": 868.74951171875,
+     "h": 722.070068359375
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.98583984375,
+     "y": 596.6428833007812,
+     "w": 781.7057495117188,
+     "h": 152.1536865234375
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.87539672851562,
+     "y": 749.1312255859375,
+     "w": 781.1171875,
+     "h": 104.65728759765625
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 92.17640686035156,
+     "y": 854.1231689453125,
+     "w": 781.705810546875,
+     "h": 152.15362548828125
+    },
+    {
+     "text": "INFINITO DE UNA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 45.299739837646484,
+     "y": 324.3039245605469,
+     "w": 869.4005126953125,
+     "h": 722.86083984375
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.91217803955078,
+     "y": 596.2813720703125,
+     "w": 781.8289184570312,
+     "h": 152.87701416015625
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 90.94348907470703,
+     "y": 748.7678833007812,
+     "w": 781.1962280273438,
+     "h": 105.3812255859375
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 92.34209442138672,
+     "y": 853.758544921875,
+     "w": 781.8289184570312,
+     "h": 152.87701416015625
+    },
+    {
+     "text": "INFINITO DE UNA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 45.01428985595703,
+     "y": 323.9570617675781,
+     "w": 869.971435546875,
+     "h": 723.5546875
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.84778594970703,
+     "y": 595.964111328125,
+     "w": 781.9364624023438,
+     "h": 153.51190185546875
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 91.00353240966797,
+     "y": 748.4488525390625,
+     "w": 781.2649536132812,
+     "h": 106.01666259765625
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 92.4878158569336,
+     "y": 853.4384155273438,
+     "w": 781.9364624023438,
+     "h": 153.5118408203125
+    },
+    {
+     "text": "FORMA NUEVA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.78015899658203,
+     "y": 323.6724548339844,
+     "w": 870.439697265625,
+     "h": 724.123779296875
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.79512023925781,
+     "y": 595.7036743164062,
+     "w": 782.0243530273438,
+     "h": 154.03302001953125
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 91.05302429199219,
+     "y": 748.1869506835938,
+     "w": 781.321044921875,
+     "h": 106.5382080078125
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 92.6076431274414,
+     "y": 853.1754760742188,
+     "w": 782.0243530273438,
+     "h": 154.032958984375
+    },
+    {
+     "text": "FORMA NUEVA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.60654067993164,
+     "y": 323.46136474609375,
+     "w": 870.786865234375,
+     "h": 724.5460815429688
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.75614929199219,
+     "y": 595.5104370117188,
+     "w": 782.08935546875,
+     "h": 154.419677734375
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 91.08985900878906,
+     "y": 747.9925537109375,
+     "w": 781.3624877929688,
+     "h": 106.92523193359375
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 92.6966781616211,
+     "y": 852.9802856445312,
+     "w": 782.08935546875,
+     "h": 154.419677734375
+    },
+    {
+     "text": "FORMA NUEVA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.500247955322266,
+     "y": 323.33209228515625,
+     "w": 870.99951171875,
+     "h": 724.8045043945312
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.73233032226562,
+     "y": 595.39208984375,
+     "w": 782.1290283203125,
+     "h": 154.656494140625
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 91.11247253417969,
+     "y": 747.87353515625,
+     "w": 781.3876953125,
+     "h": 107.1622314453125
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 92.75125885009766,
+     "y": 852.8607177734375,
+     "w": 782.1290283203125,
+     "h": 154.656494140625
+    },
+    {
+     "text": "FORMA NUEVA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.46543502807617,
+     "y": 323.2897644042969,
+     "w": 871.069091796875,
+     "h": 724.88916015625
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.72453308105469,
+     "y": 595.3533325195312,
+     "w": 782.1420288085938,
+     "h": 154.73406982421875
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 91.11988830566406,
+     "y": 747.83447265625,
+     "w": 781.39599609375,
+     "h": 107.239990234375
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 92.76914978027344,
+     "y": 852.821533203125,
+     "w": 782.1420288085938,
+     "h": 154.73406982421875
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+     "x": 44.50345993041992,
+     "y": 323.33599853515625,
+     "w": 870.9930419921875,
+     "h": 724.7966918945312
+    },
+    {
+     "text": "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+     "x": 88.73304748535156,
+     "y": 595.3956909179688,
+     "w": 782.1278686523438,
+     "h": 154.6492919921875
+    },
+    {
+     "text": "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+     "x": 91.11178588867188,
+     "y": 747.8771362304688,
+     "w": 781.386962890625,
+     "h": 107.15509033203125
+    },
+    {
+     "text": "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+     "x": 92.7496109008789,
+     "y": 852.8643188476562,
+     "w": 782.1278686523438,
+     "h": 154.64935302734375
+    },
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 130.23333740234375,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "O SEA: JUEGAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "O SEA: JUEGAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.5,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TODA LA PARTIDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.75,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TODA LA PARTIDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TODA LA PARTIDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "EN PRIMERA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.5,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PERSONA,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.75,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PERSONA,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DESDE ATRÁS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DESDE ATRÁS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.5,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "LA MIRA,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.75,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "LA MIRA,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "LA MIRA,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "AQUÍ NO SE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.5,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "AQUÍ NO SE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.75,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CONSTRUYE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PORQUE ES DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PORQUE ES DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.5,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CERO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.75,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CONSTRUCCIÓN,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CONSTRUCCIÓN,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CONSTRUCCIÓN,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.5,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CONSTRUCCIÓN,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.75,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 132.3182373046875,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "Y ES POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIEMPO LIMITADO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIEMPO LIMITADO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.5,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "TIEMPO LIMITADO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.75,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "ASÍ QUE PRUÉBALO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "ASÍ QUE PRUÉBALO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "ASÍ QUE PRUÉBALO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.5,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "MIENTRAS ESTÉ",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.75,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "MIENTRAS ESTÉ",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DISPONIBLE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DISPONIBLE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.5,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DISPONIBLE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.75,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DISPONIBLE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¿YA LO PROBASTE?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¿YA LO PROBASTE?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.5,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¿YA LO PROBASTE?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.75,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.5,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.75,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.25,
+   "boxes": [
+    {
+     "text": "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 164.82254028320312,
+     "y": 355.68072509765625,
+     "w": 750.35498046875,
+     "h": 625.9822998046875
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "LE AYUDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 166.31320190429688,
+     "y": 1009.4071044921875,
+     "w": 747.37353515625,
+     "h": 120.185791015625
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "VER!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / MIRA LA VICTORIA DE CERCA",
+  "BATALLA CAMPAL EN PRIMERA PERSONA ES UN MODO DE CERO CONSTRUCCIÓN POR TIEMPO LIMITADO",
+  "QUE SE JUEGA TOTALMENTE DESDE ATRÁS DE LA MIRA.",
+  "DESLÍZATE HACIA COBERTURA, TREPA CORNISAS Y CONVIÉRTETE EN INFINITO DE UNA FORMA NUEVA.",
+  "¿FORTNITE EN / PRIMERA PERSONA?",
+  "TODA LA PARTIDA / EN PRIMERA PERSONA, DESDE LA MIRA",
+  "CERO CONSTRUCCIÓN / AQUÍ NO SE CONSTRUYE",
+  "POR TIEMPO LIMITADO / PRUÉBALO MIENTRAS ESTÉ DISPONIBLE",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¿FORTNITE EN",
+  "PRIMERA PERSONA?",
+  "ESTO DICE EL",
+  "JUEGO:",
+  "BATALLA CAMPAL",
+  "EN PRIMERA",
+  "PERSONA ES UN",
+  "MODO DE CERO",
+  "CONSTRUCCIÓN POR",
+  "TIEMPO LIMITADO",
+  "QUE SE JUEGA",
+  "TOTALMENTE DESDE",
+  "ATRÁS DE LA",
+  "MIRA.",
+  "DESLÍZATE HACIA",
+  "COBERTURA,",
+  "TREPA CORNISAS Y",
+  "CONVIÉRTETE EN",
+  "INFINITO DE UNA",
+  "FORMA NUEVA.",
+  "O SEA: JUEGAS",
+  "TODA LA PARTIDA",
+  "PERSONA,",
+  "DESDE ATRÁS DE",
+  "LA MIRA,",
+  "AQUÍ NO SE",
+  "CONSTRUYE,",
+  "PORQUE ES DE",
+  "CERO",
+  "CONSTRUCCIÓN,",
+  "Y ES POR",
+  "TIEMPO LIMITADO,",
+  "ASÍ QUE PRUÉBALO",
+  "MIENTRAS ESTÉ",
+  "DISPONIBLE.",
+  "¿YA LO PROBASTE?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

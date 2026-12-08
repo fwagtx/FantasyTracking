@@ -1,0 +1,11 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's in-game news, es-419), fetched by fetch_sources.py on 2026-12-08 (the tile 'Mira la victoria de cerca' is back in today's feed: it was there on Dec 6, left on Dec 7 and was never covered; 'Una nueva era comienza ahora' names the same mode).",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-12-08T17:08:31Z"
+  }
+ ]
+}

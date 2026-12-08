@@ -1,0 +1,50 @@
+{
+ "phrases": [
+  {
+   "text": "¿Fortnite en primera persona? Esto dice el juego:",
+   "pause": 0.25
+  },
+  {
+   "text": "Batalla campal en primera persona es un modo de cero construcción por tiempo limitado",
+   "pause": 0.05
+  },
+  {
+   "text": "que se juega totalmente desde atrás de la mira.",
+   "pause": 0.15
+  },
+  {
+   "text": "Deslízate hacia cobertura, trepa cornisas y conviértete en infinito de una forma nueva.",
+   "pause": 0.3
+  },
+  {
+   "text": "O sea: juegas toda la partida en primera persona, desde atrás de la mira,",
+   "pause": 0.1
+  },
+  {
+   "text": "aquí no se construye, porque es de cero construcción,",
+   "pause": 0.1
+  },
+  {
+   "text": "y es por tiempo limitado, así que pruébalo mientras esté disponible.",
+   "pause": 0.3
+  },
+  {
+   "text": "¿Ya lo probaste? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}
