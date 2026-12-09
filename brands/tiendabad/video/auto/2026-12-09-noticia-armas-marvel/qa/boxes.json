@@ -1,0 +1,4386 @@
+{
+ "duration": 26,
+ "samples": [
+  {
+   "t": 0,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 72.71424102783203,
+     "y": 344.7276306152344,
+     "w": 814.571533203125,
+     "h": 602.013427734375
+    },
+    {
+     "text": "¿ARMAS DE MARVEL / EN FORTNITE?",
+     "x": 112.79998779296875,
+     "y": 828.56689453125,
+     "w": 774.4000244140625,
+     "h": 125.64752197265625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 47.161502838134766,
+     "y": 326.0472717285156,
+     "w": 865.677001953125,
+     "h": 639.3741455078125
+    },
+    {
+     "text": "¿ARMAS DE MARVEL / EN FORTNITE?",
+     "x": 60.24444580078125,
+     "y": 820.0396728515625,
+     "w": 879.5111083984375,
+     "h": 142.701904296875
+    },
+    {
+     "text": "¿ARMAS DE MARVEL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 47.35273742675781,
+     "y": 326.38507080078125,
+     "w": 865.2945556640625,
+     "h": 638.6986083984375
+    },
+    {
+     "text": "¿ARMAS DE MARVEL / EN FORTNITE?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "¿ARMAS DE MARVEL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 47.639259338378906,
+     "y": 326.77728271484375,
+     "w": 864.721435546875,
+     "h": 637.9141845703125
+    },
+    {
+     "text": "¿ARMAS DE MARVEL / EN FORTNITE?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "¿ARMAS DE MARVEL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 47.8892707824707,
+     "y": 327.1192932128906,
+     "w": 864.221435546875,
+     "h": 637.2301025390625
+    },
+    {
+     "text": "¿ARMAS DE MARVEL / EN FORTNITE?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "EN FORTNITE?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.0926628112793,
+     "y": 327.3974304199219,
+     "w": 863.814697265625,
+     "h": 636.6739501953125
+    },
+    {
+     "text": "¿ARMAS DE MARVEL / EN FORTNITE?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "EN FORTNITE?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.2411994934082,
+     "y": 327.6004638671875,
+     "w": 863.517578125,
+     "h": 636.267822265625
+    },
+    {
+     "text": "¿ARMAS DE MARVEL / EN FORTNITE?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "ESTO DICE EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.32883834838867,
+     "y": 327.7202453613281,
+     "w": 863.34228515625,
+     "h": 636.0283203125
+    },
+    {
+     "text": "¿ARMAS DE MARVEL / EN FORTNITE?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "ESTO DICE EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.352020263671875,
+     "y": 327.75189208984375,
+     "w": 863.2958984375,
+     "h": 635.9649658203125
+    },
+    {
+     "text": "¿ARMAS DE MARVEL / EN FORTNITE?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "ESTO DICE EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.30979919433594,
+     "y": 327.6942138671875,
+     "w": 863.38037109375,
+     "h": 636.080322265625
+    },
+    {
+     "text": "¿ARMAS DE MARVEL / EN FORTNITE?",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "JUEGO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.20389175415039,
+     "y": 327.5494689941406,
+     "w": 863.5921630859375,
+     "h": 636.3697509765625
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.7535629272461,
+     "y": 599.2422485351562,
+     "w": 780.5584106445312,
+     "h": 104.45281982421875
+    },
+    {
+     "text": "¡LAS ARMAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.03860855102539,
+     "y": 327.3235168457031,
+     "w": 863.9227294921875,
+     "h": 636.8216552734375
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.73143005371094,
+     "y": 599.0365600585938,
+     "w": 780.608642578125,
+     "h": 104.86419677734375
+    },
+    {
+     "text": "¡LAS ARMAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 47.82065963745117,
+     "y": 327.02545166015625,
+     "w": 864.358642578125,
+     "h": 637.4178466796875
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.70238494873047,
+     "y": 598.7650756835938,
+     "w": 780.6747436523438,
+     "h": 105.40704345703125
+    },
+    {
+     "text": "¡LAS ARMAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 47.558868408203125,
+     "y": 326.6672668457031,
+     "w": 864.8822021484375,
+     "h": 638.13427734375
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.66771697998047,
+     "y": 598.438720703125,
+     "w": 780.7537231445312,
+     "h": 106.0596923828125
+    },
+    {
+     "text": "MARVEL LLEGARON",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 47.26380920410156,
+     "y": 326.2633056640625,
+     "w": 865.472412109375,
+     "h": 638.942138671875
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.62892150878906,
+     "y": 598.0704345703125,
+     "w": 780.8421630859375,
+     "h": 106.796142578125
+    },
+    {
+     "text": "MARVEL LLEGARON",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 46.947349548339844,
+     "y": 325.8298034667969,
+     "w": 866.1053466796875,
+     "h": 639.8092041015625
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.58763885498047,
+     "y": 597.6749877929688,
+     "w": 780.9363403320312,
+     "h": 107.58697509765625
+    },
+    {
+     "text": "MARVEL LLEGARON",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 46.62217330932617,
+     "y": 325.3840637207031,
+     "w": 866.755615234375,
+     "h": 640.70068359375
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.54557800292969,
+     "y": 597.2681274414062,
+     "w": 781.0324096679688,
+     "h": 108.40057373046875
+    },
+    {
+     "text": "AL CONTINENTE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 46.30125427246094,
+     "y": 324.94384765625,
+     "w": 867.3974609375,
+     "h": 641.5810546875
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.50443267822266,
+     "y": 596.8660278320312,
+     "w": 781.1265258789062,
+     "h": 109.20465087890625
+    },
+    {
+     "text": "AL CONTINENTE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 45.997344970703125,
+     "y": 324.5267028808594,
+     "w": 868.0052490234375,
+     "h": 642.4154052734375
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.4657974243164,
+     "y": 596.4848022460938,
+     "w": 781.2150268554688,
+     "h": 109.96697998046875
+    },
+    {
+     "text": "AL CONTINENTE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 45.722469329833984,
+     "y": 324.149169921875,
+     "w": 868.5550537109375,
+     "h": 643.17041015625
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.4311294555664,
+     "y": 596.1395263671875,
+     "w": 781.2945556640625,
+     "h": 110.6573486328125
+    },
+    {
+     "text": "AL CONTINENTE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 45.48746109008789,
+     "y": 323.82623291015625,
+     "w": 869.0250244140625,
+     "h": 643.8162841796875
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.40169525146484,
+     "y": 595.8440551757812,
+     "w": 781.3621826171875,
+     "h": 111.2481689453125
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.98944091796875,
+     "y": 705.8325805664062,
+     "w": 782.0838623046875,
+     "h": 161.24298095703125
+    },
+    {
+     "text": "BUSCA EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 45.30154800415039,
+     "y": 323.5706481933594,
+     "w": 869.3968505859375,
+     "h": 644.327392578125
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.37854766845703,
+     "y": 595.610107421875,
+     "w": 781.4153442382812,
+     "h": 111.71600341796875
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 91.03239440917969,
+     "y": 705.59765625,
+     "w": 782.1670532226562,
+     "h": 161.7103271484375
+    },
+    {
+     "text": "ROMPETORMENTAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 45.17201232910156,
+     "y": 323.39251708984375,
+     "w": 869.656005859375,
+     "h": 644.6837158203125
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.36249542236328,
+     "y": 595.447021484375,
+     "w": 781.4522705078125,
+     "h": 112.0421142578125
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 91.06243133544922,
+     "y": 705.433837890625,
+     "w": 782.2249145507812,
+     "h": 162.03619384765625
+    },
+    {
+     "text": "ROMPETORMENTAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 45.103912353515625,
+     "y": 323.2988586425781,
+     "w": 869.7921142578125,
+     "h": 644.87109375
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.35408020019531,
+     "y": 595.3612060546875,
+     "w": 781.4716186523438,
+     "h": 112.21368408203125
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 91.0782470703125,
+     "y": 705.3477172851562,
+     "w": 782.2553100585938,
+     "h": 162.20751953125
+    },
+    {
+     "text": "ROMPETORMENTAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 45.099910736083984,
+     "y": 323.2933349609375,
+     "w": 869.8001708984375,
+     "h": 644.882080078125
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.35358428955078,
+     "y": 595.356201171875,
+     "w": 781.4727783203125,
+     "h": 112.22369384765625
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 91.07917785644531,
+     "y": 705.3426513671875,
+     "w": 782.2571411132812,
+     "h": 162.21759033203125
+    },
+    {
+     "text": "DE THOR,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 45.16016387939453,
+     "y": 323.376220703125,
+     "w": 869.6796875,
+     "h": 644.71630859375
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.36103057861328,
+     "y": 595.4320678710938,
+     "w": 781.4556274414062,
+     "h": 112.07196044921875
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 91.06517791748047,
+     "y": 705.4188842773438,
+     "w": 782.230224609375,
+     "h": 162.06597900390625
+    },
+    {
+     "text": "LAS CARTAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 45.28231430053711,
+     "y": 323.5442199707031,
+     "w": 869.4354248046875,
+     "h": 644.38037109375
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.37615966796875,
+     "y": 595.5858764648438,
+     "w": 781.4208374023438,
+     "h": 111.764404296875
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 91.03684997558594,
+     "y": 705.5733642578125,
+     "w": 782.1756591796875,
+     "h": 161.7586669921875
+    },
+    {
+     "text": "LAS CARTAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 45.46159362792969,
+     "y": 323.7906799316406,
+     "w": 869.0767822265625,
+     "h": 643.8873291015625
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.39846801757812,
+     "y": 595.8115234375,
+     "w": 781.3695068359375,
+     "h": 111.313232421875
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.99540710449219,
+     "y": 705.7999267578125,
+     "w": 782.095458984375,
+     "h": 161.3079833984375
+    },
+    {
+     "text": "GAMBITO Y EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 45.69098663330078,
+     "y": 324.1059265136719,
+     "w": 868.6180419921875,
+     "h": 643.2569580078125
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.42716979980469,
+     "y": 596.0999755859375,
+     "w": 781.3036499023438,
+     "h": 110.7364501953125
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.942626953125,
+     "y": 706.0895385742188,
+     "w": 781.9924926757812,
+     "h": 160.731689453125
+    },
+    {
+     "text": "GAMBITO Y EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 45.961483001708984,
+     "y": 324.4774475097656,
+     "w": 868.0770263671875,
+     "h": 642.5137939453125
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.46125793457031,
+     "y": 596.4397583007812,
+     "w": 781.2255249023438,
+     "h": 110.0570068359375
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.88072967529297,
+     "y": 706.4306030273438,
+     "w": 781.8706665039062,
+     "h": 160.0528564453125
+    },
+    {
+     "text": "VISOR DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 46.262428283691406,
+     "y": 324.89056396484375,
+     "w": 867.47509765625,
+     "h": 641.6876220703125
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.49948120117188,
+     "y": 596.8173828125,
+     "w": 781.137939453125,
+     "h": 109.30194091796875
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.81229400634766,
+     "y": 706.8095092773438,
+     "w": 781.734619140625,
+     "h": 159.29840087890625
+    },
+    {
+     "text": "VISOR DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 46.5819206237793,
+     "y": 325.328857421875,
+     "w": 866.836181640625,
+     "h": 640.81103515625
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.54039764404297,
+     "y": 597.2177124023438,
+     "w": 781.0443115234375,
+     "h": 108.50140380859375
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.74015045166016,
+     "y": 707.211181640625,
+     "w": 781.589599609375,
+     "h": 158.4984130859375
+    },
+    {
+     "text": "CÍCLOPE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 46.90727233886719,
+     "y": 325.7748718261719,
+     "w": 866.1854248046875,
+     "h": 639.9189453125
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.58243560791016,
+     "y": 597.6248779296875,
+     "w": 780.9481811523438,
+     "h": 107.68719482421875
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.66720581054688,
+     "y": 707.6195678710938,
+     "w": 781.4412841796875,
+     "h": 157.6846923828125
+    },
+    {
+     "text": "CÍCLOPE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 47.22551345825195,
+     "y": 326.21087646484375,
+     "w": 865.5489501953125,
+     "h": 639.0469970703125
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.6239013671875,
+     "y": 598.0226440429688,
+     "w": 780.8535766601562,
+     "h": 106.89178466796875
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.59637451171875,
+     "y": 708.018310546875,
+     "w": 781.2955932617188,
+     "h": 156.88983154296875
+    },
+    {
+     "text": "CÍCLOPE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 47.523887634277344,
+     "y": 326.619384765625,
+     "w": 864.9522705078125,
+     "h": 638.22998046875
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.66310119628906,
+     "y": 598.3950805664062,
+     "w": 780.7642211914062,
+     "h": 106.14697265625
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.5304183959961,
+     "y": 708.3916625976562,
+     "w": 781.1585083007812,
+     "h": 156.14544677734375
+    },
+    {
+     "text": "ÚSALOS PARA LUCHAR POR LA VICTORIA.",
+     "x": 91.79197692871094,
+     "y": 868.38671875,
+     "w": 780.3699951171875,
+     "h": 56.14849853515625
+    },
+    {
+     "text": "ÚSALOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 47.7904052734375,
+     "y": 326.98406982421875,
+     "w": 864.419189453125,
+     "h": 637.5006103515625
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.69837188720703,
+     "y": 598.7273559570312,
+     "w": 780.6838989257812,
+     "h": 105.48248291015625
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.47188568115234,
+     "y": 708.7246704101562,
+     "w": 781.0355224609375,
+     "h": 155.481201171875
+    },
+    {
+     "text": "ÚSALOS PARA LUCHAR POR LA VICTORIA.",
+     "x": 91.59699249267578,
+     "y": 868.720703125,
+     "w": 780.3323364257812,
+     "h": 55.48370361328125
+    },
+    {
+     "text": "ÚSALOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.014305114746094,
+     "y": 327.290283203125,
+     "w": 863.971435546875,
+     "h": 636.88818359375
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.72818756103516,
+     "y": 599.0062866210938,
+     "w": 780.6160278320312,
+     "h": 104.9246826171875
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.42298126220703,
+     "y": 709.0040893554688,
+     "w": 780.931884765625,
+     "h": 154.9237060546875
+    },
+    {
+     "text": "ÚSALOS PARA LUCHAR POR LA VICTORIA.",
+     "x": 91.43358612060547,
+     "y": 869.0009155273438,
+     "w": 780.3002319335938,
+     "h": 54.92572021484375
+    },
+    {
+     "text": "LUCHAR POR LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.1865234375,
+     "y": 327.5257263183594,
+     "w": 863.626953125,
+     "h": 636.417236328125
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.75123596191406,
+     "y": 599.2206420898438,
+     "w": 780.5636596679688,
+     "h": 104.49603271484375
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.38552856445312,
+     "y": 709.2188110351562,
+     "w": 780.8519287109375,
+     "h": 154.4952392578125
+    },
+    {
+     "text": "ÚSALOS PARA LUCHAR POR LA VICTORIA.",
+     "x": 91.30814361572266,
+     "y": 869.2161254882812,
+     "w": 780.2753295898438,
+     "h": 54.49688720703125
+    },
+    {
+     "text": "LUCHAR POR LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.300071716308594,
+     "y": 327.680908203125,
+     "w": 863.39990234375,
+     "h": 636.10693359375
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.76648712158203,
+     "y": 599.3618774414062,
+     "w": 780.5289916992188,
+     "h": 104.213623046875
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.36091613769531,
+     "y": 709.3602294921875,
+     "w": 780.7991943359375,
+     "h": 154.212890625
+    },
+    {
+     "text": "ÚSALOS PARA LUCHAR POR LA VICTORIA.",
+     "x": 91.22554779052734,
+     "y": 869.35791015625,
+     "w": 780.2588500976562,
+     "h": 54.21435546875
+    },
+    {
+     "text": "VICTORIA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.3503303527832,
+     "y": 327.7496032714844,
+     "w": 863.29931640625,
+     "h": 635.9696044921875
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.77325439453125,
+     "y": 599.4243774414062,
+     "w": 780.5136108398438,
+     "h": 104.088623046875
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.35004425048828,
+     "y": 709.4228515625,
+     "w": 780.7758178710938,
+     "h": 154.08795166015625
+    },
+    {
+     "text": "ÚSALOS PARA LUCHAR POR LA VICTORIA.",
+     "x": 91.18901824951172,
+     "y": 869.420654296875,
+     "w": 780.25146484375,
+     "h": 54.08929443359375
+    },
+    {
+     "text": "VICTORIA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.33525466918945,
+     "y": 327.72900390625,
+     "w": 863.3294677734375,
+     "h": 636.0107421875
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.7712173461914,
+     "y": 599.4056396484375,
+     "w": 780.5182495117188,
+     "h": 104.1260986328125
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.35330963134766,
+     "y": 709.404052734375,
+     "w": 780.7827758789062,
+     "h": 154.12542724609375
+    },
+    {
+     "text": "ÚSALOS PARA LUCHAR POR LA VICTORIA.",
+     "x": 91.1999740600586,
+     "y": 869.40185546875,
+     "w": 780.253662109375,
+     "h": 54.12677001953125
+    },
+    {
+     "text": "VICTORIA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.25545883178711,
+     "y": 327.6199645996094,
+     "w": 863.4891357421875,
+     "h": 636.2288818359375
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.76049041748047,
+     "y": 599.306396484375,
+     "w": 780.5426025390625,
+     "h": 104.32452392578125
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.3705825805664,
+     "y": 709.3046875,
+     "w": 780.8199462890625,
+     "h": 154.32379150390625
+    },
+    {
+     "text": "ÚSALOS PARA LUCHAR POR LA VICTORIA.",
+     "x": 91.25798797607422,
+     "y": 869.30224609375,
+     "w": 780.2653198242188,
+     "h": 54.3253173828125
+    },
+    {
+     "text": "O SEA: EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+     "x": 48.11418914794922,
+     "y": 327.4268493652344,
+     "w": 863.7716064453125,
+     "h": 636.614990234375
+    },
+    {
+     "text": "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+     "x": 89.74153900146484,
+     "y": 599.130615234375,
+     "w": 780.5857543945312,
+     "h": 104.67608642578125
+    },
+    {
+     "text": "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+     "x": 90.40123748779297,
+     "y": 709.128662109375,
+     "w": 780.8855590820312,
+     "h": 154.6751708984375
+    },
+    {
+     "text": "ÚSALOS PARA LUCHAR POR LA VICTORIA.",
+     "x": 91.36080169677734,
+     "y": 869.125732421875,
+     "w": 780.285888671875,
+     "h": 54.677001953125
+    },
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "O SEA: EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.75,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "JUEGO NOMBRA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "JUEGO NOMBRA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.25,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "TRES ARMAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.5,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "TRES ARMAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.75,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "TRES ARMAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "MARVEL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.25,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.5,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ROMPETORMENTAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.75,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ROMPETORMENTAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DE THOR,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.25,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DE THOR,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.5,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DE THOR,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.75,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LAS CARTAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LAS CARTAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.25,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LAS CARTAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.5,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.75,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 85.91207885742188,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "Y EL VISOR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.25,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "Y EL VISOR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.5,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DE CÍCLOPE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.75,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DE CÍCLOPE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DE CÍCLOPE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.25,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DE CÍCLOPE.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.5,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¿CUÁL VAS A",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.75,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¿CUÁL VAS A",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "BUSCAR PRIMERO?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.25,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "BUSCAR PRIMERO?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.5,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.75,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.25,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.5,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.75,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19,
+   "boxes": [
+    {
+     "text": "THOR / EL ROMPETORMENTAS",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "GAMBITO / SUS CARTAS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CÍCLOPE / SU VISOR",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 165.2041015625,
+     "y": 355.9990234375,
+     "w": 749.591796875,
+     "h": 625.345703125
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "LE AYUDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 167.06362915039062,
+     "y": 1009.52783203125,
+     "w": 745.872802734375,
+     "h": 119.9443359375
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "VER!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+  "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+  "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+  "ÚSALOS PARA LUCHAR POR LA VICTORIA.",
+  "¿ARMAS DE MARVEL / EN FORTNITE?",
+  "THOR / EL ROMPETORMENTAS",
+  "GAMBITO / SUS CARTAS",
+  "CÍCLOPE / SU VISOR",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¿ARMAS DE MARVEL",
+  "EN FORTNITE?",
+  "ESTO DICE EL",
+  "JUEGO:",
+  "¡LAS ARMAS DE",
+  "MARVEL LLEGARON",
+  "AL CONTINENTE!",
+  "BUSCA EL",
+  "ROMPETORMENTAS",
+  "DE THOR,",
+  "LAS CARTAS DE",
+  "GAMBITO Y EL",
+  "VISOR DE",
+  "CÍCLOPE.",
+  "ÚSALOS PARA",
+  "LUCHAR POR LA",
+  "VICTORIA.",
+  "O SEA: EL",
+  "JUEGO NOMBRA",
+  "TRES ARMAS DE",
+  "MARVEL.",
+  "EL",
+  "GAMBITO,",
+  "Y EL VISOR",
+  "DE CÍCLOPE.",
+  "¿CUÁL VAS A",
+  "BUSCAR PRIMERO?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

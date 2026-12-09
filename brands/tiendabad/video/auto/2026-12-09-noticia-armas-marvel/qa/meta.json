@@ -1,0 +1,91 @@
+{
+ "duration": 26,
+ "caption": "Noticia de Fortnite: ¡las armas de Marvel llegaron al continente! ⚡ Según el juego, busca el Rompetormentas de Thor, las cartas de Gambito y el visor de Cíclope, y úsalos para luchar por la victoria\n¿Cuál vas a buscar primero? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «Botín digno de un héroe» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Botín digno de un héroe\"",
+    "¡Las armas de Marvel llegaron al continente! Busca el Rompetormentas de Thor, las cartas de Gambito y el visor de Cíclope. Úsalos para luchar por la victoria."
+   ]
+  },
+  {
+   "text": "Las armas de Marvel ya están en el continente (la noticia está en el feed de hoy)",
+   "source": "news.json",
+   "match": [
+    "¡Las armas de Marvel llegaron al continente!"
+   ]
+  },
+  {
+   "text": "El juego nombra tres armas de Marvel: el Rompetormentas de Thor, las cartas de Gambito y el visor de Cíclope",
+   "source": "news.json",
+   "match": [
+    "Busca el Rompetormentas de Thor, las cartas de Gambito y el visor de Cíclope."
+   ],
+   "visual": "'nombra tres' = the tile lists three; no claim that there are only three"
+  },
+  {
+   "text": "Úsalos para luchar por la victoria",
+   "source": "news.json",
+   "match": [
+    "Úsalos para luchar por la victoria."
+   ]
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+  "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE!",
+  "BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+  "ÚSALOS PARA LUCHAR POR LA VICTORIA.",
+  "¿ARMAS DE MARVEL / EN FORTNITE?",
+  "THOR / EL ROMPETORMENTAS",
+  "GAMBITO / SUS CARTAS",
+  "CÍCLOPE / SU VISOR",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¿ARMAS DE MARVEL",
+  "EN FORTNITE?",
+  "ESTO DICE EL",
+  "JUEGO:",
+  "¡LAS ARMAS DE",
+  "MARVEL LLEGARON",
+  "AL CONTINENTE!",
+  "BUSCA EL",
+  "ROMPETORMENTAS",
+  "DE THOR,",
+  "LAS CARTAS DE",
+  "GAMBITO Y EL",
+  "VISOR DE",
+  "CÍCLOPE.",
+  "ÚSALOS PARA",
+  "LUCHAR POR LA",
+  "VICTORIA.",
+  "O SEA: EL",
+  "JUEGO NOMBRA",
+  "TRES ARMAS DE",
+  "MARVEL.",
+  "EL",
+  "GAMBITO,",
+  "Y EL VISOR",
+  "DE CÍCLOPE.",
+  "¿CUÁL VAS A",
+  "BUSCAR PRIMERO?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

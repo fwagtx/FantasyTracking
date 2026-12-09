@@ -1,0 +1,53 @@
+{
+ "phrases": [
+  {
+   "text": "¿Armas de Marvel en Fortnite? Esto dice el juego:",
+   "say": "¿Armas de Márvel en Fortnite? Esto dice el juego:",
+   "pause": 0.25
+  },
+  {
+   "text": "¡Las armas de Marvel llegaron al continente!",
+   "say": "¡Las armas de Márvel llegaron al continente!",
+   "pause": 0.15
+  },
+  {
+   "text": "Busca el Rompetormentas de Thor, las cartas de Gambito y el visor de Cíclope.",
+   "pause": 0.15
+  },
+  {
+   "text": "Úsalos para luchar por la victoria.",
+   "pause": 0.3
+  },
+  {
+   "text": "O sea: el juego nombra tres armas de Marvel. El Rompetormentas de Thor,",
+   "say": "O sea: el juego nombra tres armas de Márvel. El Rompetormentas de Thor,",
+   "pause": 0.1
+  },
+  {
+   "text": "las cartas de Gambito,",
+   "pause": 0.1
+  },
+  {
+   "text": "y el visor de Cíclope.",
+   "pause": 0.3
+  },
+  {
+   "text": "¿Cuál vas a buscar primero? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}

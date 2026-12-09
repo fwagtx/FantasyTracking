@@ -1,0 +1,11 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's in-game news, es-419), fetched by fetch_sources.py on 2026-12-09 (the tile 'Botín digno de un héroe' is new in today's feed; 'Mira la victoria de cerca' left it).",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-12-09T17:08:31Z"
+  }
+ ]
+}
