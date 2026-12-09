@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-09",
+ "dateLabel": "9 DIC",
+ "dateLong": "9 de diciembre",
+ "resetLabel": "6 PM",
+ "resetZone": "CDMX",
+ "dealOutLabel": "12 DIC",
+ "dealOutTime": "6 PM",
+ "deal": {
+  "name": "Lote Kai Cenat",
+  "final": 3500,
+  "regular": 8200,
+  "out": "2026-12-12T23:59:59.999Z",
+  "outfits": [
+   {
+    "id": "Character_EssayViewMyth",
+    "name": "Kai Cenat",
+    "rarity": "Serie de ídolos",
+    "rarityKey": "icon",
+    "series": "Serie de ídolos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_essayviewmyth/featured.png",
+    "price": null,
+    "out": null
+   },
+   {
+    "id": "Character_EssayViewPier",
+    "name": "KAI DE AMP",
+    "rarity": "Serie de ídolos",
+    "rarityKey": "icon",
+    "series": "Serie de ídolos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_essayviewpier/featured.png",
+    "price": 1800,
+    "out": "2026-12-12"
+   }
+  ],
+  "saving": 4700,
+  "pct": 57
+ },
+ "dealBest": false,
+ "og": {
+  "chapter": 1,
+  "season": 5,
+  "gapDays": 1,
+  "gapName": null,
+  "outfits": [
+   {
+    "id": "CID_216_Athena_Commando_F_Medic",
+    "name": "Cirujana de campo",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_216_athena_commando_f_medic/featured.png",
+    "price": 1500,
+    "out": "2026-12-10",
+    "gapDays": 1
+   },
+   {
+    "id": "CID_217_Athena_Commando_M_Medic",
+    "name": "Soldado salvavidas",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_217_athena_commando_m_medic/featured.png",
+    "price": 1500,
+    "out": "2026-12-10",
+    "gapDays": 1
+   }
+  ]
+ },
+ "last": {
+  "count": 11,
+  "outfits": [
+   {
+    "id": "Character_PlayfulAero",
+    "name": "Monika",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_playfulaero/featured.png",
+    "price": 1200,
+    "out": "2026-12-09"
+   },
+   {
+    "id": "Character_SolveBade",
+    "name": "Natsuki",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_solvebade/featured.png",
+    "price": 1200,
+    "out": "2026-12-09"
+   },
+   {
+    "id": "Character_MileAhoy",
+    "name": "Sayori",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_mileahoy/featured.png",
+    "price": 1200,
+    "out": "2026-12-09"
+   },
+   {
+    "id": "Character_BeepPrime",
+    "name": "Yuri",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_beepprime/featured.png",
+    "price": 1200,
+    "out": "2026-12-09"
+   },
+   {
+    "id": "CID_250_Athena_Commando_M_EvilCowboy",
+    "name": "Muerte certera",
+    "rarity": "Legendario",
+    "rarityKey": "legendary",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_250_athena_commando_m_evilcowboy/featured.png",
+    "price": 2000,
+    "out": "2026-12-09"
+   },
+   {
+    "id": "Character_ChimeCurlCorn",
+    "name": "LISA",
+    "rarity": "Serie de ídolos",
+    "rarityKey": "icon",
+    "series": "Serie de ídolos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_chimecurlcorn/featured.png",
+    "price": 1500,
+    "out": null
+   }
+  ]
+ },
+ "roles": [
+  "intro",
+  "hook",
+  "deal_name",
+  "deal_price",
+  "saving",
+  "og_name",
+  "og_era",
+  "last",
+  "ask",
+  "code",
+  "thanks"
+ ],
+ "phrases": [
+  "Esta es la tienda de objetos de hoy, 9 de diciembre.",
+  "¡Tres cosas antes de gastar un solo pavo!",
+  "El Lote Kai Cenat:",
+  "3500 pavos, en vez de 8200.",
+  "¡Te ahorras 4700!",
+  "Cirujana de campo y Soldado salvavidas están en la tienda.",
+  "Las dos son del Capítulo 1, Temporada 5.",
+  "Y once skins están en su último día, cuatro de ellas de Leyendas de videojuegos.",
+  "¿Vas a comprar algo hoy?",
+  "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+  "¡Gracias por ver! Síguenos para más contenido diario."
+ ]
+}

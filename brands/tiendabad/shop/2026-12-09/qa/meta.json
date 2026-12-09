@@ -1,0 +1,117 @@
+{
+ "duration": 27.9,
+ "caption": "Tienda de objetos de Fortnite, 9 de diciembre: el Lote Kai Cenat cuesta 3500 V-Bucks en vez de 8200 (ahorras 4700), Cirujana de campo y Soldado salvavidas están en la tienda (Capítulo 1, Temporada 5) y 11 skins se van el 9 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Kai Cenat: 3500 V-Bucks, regular 8200",
+   "source": "shop.json",
+   "match": [
+    "Lote Kai Cenat",
+    "\"finalPrice\": 3500",
+    "\"regularPrice\": 8200"
+   ]
+  },
+  {
+   "text": "Cirujana de campo: Capítulo 1, Temporada 5",
+   "source": "history.json",
+   "match": [
+    "Cirujana de campo",
+    "\"chapter\": 1",
+    "\"season\": 5"
+   ]
+  },
+  {
+   "text": "Soldado salvavidas: Capítulo 1, Temporada 5",
+   "source": "history.json",
+   "match": [
+    "Soldado salvavidas",
+    "\"chapter\": 1",
+    "\"season\": 5"
+   ]
+  },
+  {
+   "text": "1 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 1"
+   ]
+  },
+  {
+   "text": "11 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 11"
+   ]
+  }
+ ],
+ "text": [
+  "KAI CENAT",
+  "SOLDADO SALVAVIDAS",
+  "MONIKA",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 9 DIC",
+  "1 · OFERTA",
+  "KAI DE AMP",
+  "3500",
+  "8200",
+  "LOTE KAI CENAT · SE VA EL 12 DIC",
+  "-57% / AHORRAS 4700",
+  "2 · SKINS OG",
+  "CIRUJANA DE CAMPO",
+  "CAPÍTULO 1 · TEMPORADA 5",
+  "3 · ÚLTIMO DÍA",
+  "NATSUKI",
+  "SAYORI",
+  "YURI",
+  "MUERTE CERTERA",
+  "LISA",
+  "+5 MÁS",
+  "SE VAN EL 9 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "9 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE KAI",
+  "CENAT:",
+  "3500 PAVOS,",
+  "EN VEZ DE",
+  "8200.",
+  "¡TE AHORRAS",
+  "4700!",
+  "CIRUJANA DE",
+  "CAMPO Y SOLDADO",
+  "SALVAVIDAS ESTÁN",
+  "EN LA TIENDA.",
+  "LAS DOS SON",
+  "DEL CAPÍTULO 1,",
+  "TEMPORADA 5.",
+  "Y ONCE SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "CUATRO DE ELLAS",
+  "DE LEYENDAS DE",
+  "VIDEOJUEGOS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
