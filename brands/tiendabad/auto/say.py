@@ -61,7 +61,8 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        # outfits), "Ead-lok", "E-dron", "Anakin Ski-wal-kér", "Stri-kér", "Shai"
        "Drake": "Dréik", "Drizzy": "Drísi", "The Boy": "De Bói", "Headlock": "Jédlok", "Hedron": "Jédron",
        "Anakin Skywalker": "Ánakin Skáiuoker", "Stryker": "Stráiker", "Shay": "Shéi",
-       "Marvel": "Márvel"}                     # 2026-12-09: the voice stressed the last syllable ("mar-VÉL"); fans say "MÁR-vel"
+       "Marvel": "Márvel",                     # 2026-12-09: the voice stressed the last syllable ("mar-VÉL"); fans say "MÁR-vel"
+       "Post Malone": "Post Malón"}            # 2026-12-10: the voice read "ma-LÓ-ne" (three syllables)
 
 
 def say_names(s):

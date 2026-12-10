@@ -1,0 +1,50 @@
+{
+ "phrases": [
+  {
+   "text": "¿Post Malone en Fortnite? Esto dice el juego:",
+   "pause": 0.25,
+   "say": "¿Post Malón en Fortnite? Esto dice el juego:"
+  },
+  {
+   "text": "Las muchas eras de Post Malone",
+   "pause": 0.02,
+   "say": "Las muchas eras de Post Malón"
+  },
+  {
+   "text": "llegan a la isla el 10 de diciembre.",
+   "pause": 0.3
+  },
+  {
+   "text": "O sea: Post Malone llega a la isla hoy, 10 de diciembre,",
+   "pause": 0.1,
+   "say": "O sea: Post Malón llega a la isla hoy, 10 de diciembre,"
+  },
+  {
+   "text": "y el juego habla de sus muchas eras, no de una sola.",
+   "pause": 0.15
+  },
+  {
+   "text": "Todavía no dice qué trae ni cuánto cuesta. ¡Te lo contamos en cuanto llegue!",
+   "pause": 0.3
+  },
+  {
+   "text": "¿Qué era de Post Malone es tu favorita? ¡Cuéntame en los comentarios!",
+   "pause": 0.2,
+   "say": "¿Qué era de Post Malón es tu favorita? ¡Cuéntame en los comentarios!"
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}

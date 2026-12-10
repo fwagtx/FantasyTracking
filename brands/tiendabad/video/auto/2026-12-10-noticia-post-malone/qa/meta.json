@@ -1,0 +1,95 @@
+{
+ "duration": 25.2,
+ "caption": "Noticia de Fortnite: ¡Post Malone está llegando! 🎤 Según el juego, las muchas eras de Post Malone llegan a la isla el 10 de diciembre, o sea, hoy. Todavía no dice qué trae ni cuánto cuesta\n¿Qué era de Post Malone es tu favorita? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «Post Malone está llegando» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Post Malone está llegando\"",
+    "Las muchas eras de Post Malone llegan a la isla el 10 de diciembre."
+   ]
+  },
+  {
+   "text": "Post Malone llega a la isla el 10 de diciembre: hoy, el día de esta publicación (1:00 PM CDMX del 10 dic)",
+   "source": "news.json",
+   "match": [
+    "llegan a la isla el 10 de diciembre"
+   ],
+   "visual": "posted 2026-12-10 13:00 CDMX; no hour claimed"
+  },
+  {
+   "text": "El juego habla de sus muchas eras",
+   "source": "news.json",
+   "match": [
+    "Las muchas eras de Post Malone"
+   ]
+  },
+  {
+   "text": "Todavía no dice qué trae ni cuánto cuesta (ningún precio en la noticia)",
+   "source": "news.json",
+   "match": [
+    "Las muchas eras de Post Malone llegan a la isla el 10 de diciembre."
+   ],
+   "absent": [
+    "pavos",
+    "precio"
+   ],
+   "visual": "the tile is one sentence: no items, no price"
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / POST MALONE ESTÁ LLEGANDO",
+  "LAS MUCHAS ERAS DE POST MALONE",
+  "LLEGAN A LA ISLA EL 10 DE DICIEMBRE.",
+  "¿POST MALONE / EN FORTNITE?",
+  "CUÁNDO / HOY, 10 DE DICIEMBRE",
+  "QUÉ LLEGA / SUS MUCHAS ERAS",
+  "LO QUE AÚN NO DICE / QUÉ TRAE Y CUÁNTO CUESTA",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¿POST MALONE EN",
+  "FORTNITE?",
+  "ESTO DICE EL",
+  "JUEGO:",
+  "LAS MUCHAS ERAS",
+  "DE POST MALONE",
+  "LLEGAN A LA",
+  "ISLA EL 10",
+  "DE DICIEMBRE.",
+  "O SEA: POST",
+  "MALONE LLEGA A",
+  "LA ISLA HOY,",
+  "10 DE DICIEMBRE,",
+  "Y EL JUEGO",
+  "HABLA DE SUS",
+  "MUCHAS ERAS,",
+  "NO DE UNA",
+  "SOLA.",
+  "TODAVÍA NO DICE",
+  "QUÉ TRAE NI",
+  "CUÁNTO CUESTA.",
+  "¡TE LO CONTAMOS",
+  "EN CUANTO",
+  "LLEGUE!",
+  "¿QUÉ ERA DE",
+  "POST MALONE ES",
+  "TU FAVORITA?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's in-game news, es-419), fetched on 2026-12-10 (the tile 'Post Malone está llegando' is new since the Dec 9 feed; 'Atuendos de Drake' left it). The live shop (00:00 UTC Dec 10 rotation) had no Post Malone item when this was made, so the short claims nothing about items or prices.",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-12-10T17:11:04Z"
+  }
+ ]
+}

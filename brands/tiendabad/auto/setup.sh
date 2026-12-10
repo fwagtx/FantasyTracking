@@ -17,7 +17,13 @@ if [ ! -f _shared/qa/dict/es/index.dic ]; then
 fi
 node -e "try{require('playwright')}catch(e){require(require('child_process').execSync('npm root -g').toString().trim()+'/playwright')}"
 python3 -c "import imageio_ffmpeg; imageio_ffmpeg.get_ffmpeg_exe()" >/dev/null
-[ -f tiendabad/sources/map-labels.png ] || python3 tiendabad/auto/fetch_sources.py >/dev/null
+# the map images are not committed, so a fresh container fetches them; the committed news/map JSONs go back right
+# after, so the DAY run's fetch_sources still reports what changed since the last run (2026-12-10: a new container
+# fetched here first and the DAY run saw no change, though 'Post Malone está llegando' was new)
+if [ ! -f tiendabad/sources/map-labels.png ]; then
+  python3 tiendabad/auto/fetch_sources.py >/dev/null
+  git checkout -q -- tiendabad/sources/map.json tiendabad/sources/news.json tiendabad/sources/manifest.json 2>/dev/null || true
+fi
 # hosting settings: TB_R2_BUCKET / TB_R2_ACCOUNT_ID, or the owner's BrandPros checkout (one file is enough)
 # (a read-only sparse copy goes in ~/.cache, never over an existing checkout)
 CACHE="$HOME/.cache/latienditabad-bp"
