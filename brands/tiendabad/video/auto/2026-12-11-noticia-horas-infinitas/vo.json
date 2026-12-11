@@ -1,0 +1,53 @@
+{
+ "phrases": [
+  {
+   "text": "¡Noticia nueva en Fortnite! Salió en inglés, así que te la traduzco:",
+   "pause": 0.25
+  },
+  {
+   "text": "Este sábado hay Horas Infinitas: de 1 a 3 de la tarde y de 8 a 10 de la noche, hora de México.",
+   "say": "Este sábado hay Horas Infinitas: de una a tres de la tarde y de ocho a diez de la noche, hora de México.",
+   "pause": 0.15
+  },
+  {
+   "text": "Caza infinitos y busca variantes de espíritus que vuelven de la bóveda, en Batalla campal y en Batalla campal en primera persona.",
+   "pause": 0.15
+  },
+  {
+   "text": "Entra con el subfusil Infinite Stampede y gana progreso doble en tu progresión de infinito.",
+   "say": "Entra con el subfusil Ínfinit Stampíd y gana progreso doble en tu progresión de infinito.",
+   "pause": 0.3
+  },
+  {
+   "text": "O sea: el sábado 12 de diciembre hay Horas Infinitas en dos horarios,",
+   "say": "O sea: el sábado doce de diciembre hay Horas Infinitas en dos horarios,",
+   "pause": 0.1
+  },
+  {
+   "text": "con progreso doble de infinito,",
+   "pause": 0.1
+  },
+  {
+   "text": "y vuelven variantes de espíritus, también en primera persona.",
+   "pause": 0.3
+  },
+  {
+   "text": "¿Vas a jugar el sábado? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}

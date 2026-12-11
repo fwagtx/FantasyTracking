@@ -1,0 +1,11 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's in-game news, es-419), fetched on 2026-12-11: the tile 'Infinite Hours This Saturday' is new and came in English in the Spanish feed (like 'Final Treasure Hours This Saturday' on Dec 3); 'Post Malone está llegando' left it.",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-12-11T17:10:33Z"
+  }
+ ]
+}
