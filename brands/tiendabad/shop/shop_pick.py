@@ -66,7 +66,8 @@ def main():
         if not items:
             continue
         if e.get("bundle"):
-            bundles.append({"name": e["bundle"]["name"].strip(), "final": e["finalPrice"], "regular": e["regularPrice"], "out": e["outDate"], "outfits": [i["id"] for i in items]})
+            bundles.append({"name": e["bundle"]["name"].strip(), "final": e["finalPrice"], "regular": e["regularPrice"], "out": e["outDate"],
+                            "in": (e.get("inDate") or "")[:10], "outfits": [i["id"] for i in items]})
         for i in items:
             rec = outfits.setdefault(i["id"], {"id": i["id"], "name": i["name"].strip(), "rarity": i["rarity"]["displayValue"], "rarityKey": i["rarity"]["value"],
                                                "series": (i.get("series") or {}).get("value"), "img": i["images"].get("featured") or i["images"]["icon"], "price": None, "out": None})
@@ -96,7 +97,19 @@ def main():
     rank = lambda b: (b["regular"] - b["final"], b["regular"])
     best = max(bundles, key=rank)
     fresh = [b for b in bundles if b["name"] not in seen_deals and b["regular"] - b["final"] >= 500]
-    deal = max(fresh, key=rank) if fresh else best
+    # 2026-12-11: a bundle that came into today's shop leads; the Lote Post Malone arrived the day after the news tile
+    # announced it and lost to a bigger saving the channel had already led with 4 days before (Usada Pekora y Shirakami Fubuki)
+    arrived = [b for b in fresh if b["in"] == day]
+    # and of those, one the in-game news is promoting comes first (sources/news.json, fetched by the DAY run): the same day
+    # the Lote Mongraal also arrived with a bigger saving, but the news tile and the channel's 1 PM post were about Post Malone
+    try:
+        motds = json.load(open(os.path.join(HERE, "..", "sources", "news.json"), encoding="utf-8"))["data"].get("motds") or []
+        promo = " ".join(f"{m.get('title') or ''} {m.get('body') or ''}" for m in motds).lower()
+    except Exception:
+        promo = ""
+    core = lambda n: n.lower().removeprefix("lote ").removeprefix("de ").strip()
+    promoted = [b for b in arrived if core(b["name"]) and core(b["name"]) in promo]
+    deal = max(promoted or arrived or fresh, key=rank) if fresh else best
     deal_best = deal is best                         # the screen says "Mejor oferta" only for the biggest saving in the shop
     saving = deal["regular"] - deal["final"]
     pct = round(100 * saving / deal["regular"]) if deal["regular"] else 0

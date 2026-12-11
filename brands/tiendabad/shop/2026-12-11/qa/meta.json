@@ -1,0 +1,108 @@
+{
+ "duration": 26.8,
+ "caption": "Tienda de objetos de Fortnite, 11 de diciembre: el Lote Post Malone cuesta 3200 V-Bucks en vez de 6200 (ahorras 3000), Disidente está en la tienda (Capítulo 1, Temporada 5, 154 días sin salir) y 9 skins se van el 11 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Post Malone: 3200 V-Bucks, regular 6200",
+   "source": "shop.json",
+   "match": [
+    "Lote Post Malone",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 6200"
+   ]
+  },
+  {
+   "text": "Disidente: Capítulo 1, Temporada 5",
+   "source": "history.json",
+   "match": [
+    "Disidente",
+    "\"chapter\": 1",
+    "\"season\": 5"
+   ]
+  },
+  {
+   "text": "154 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 154"
+   ]
+  },
+  {
+   "text": "9 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 9"
+   ]
+  }
+ ],
+ "text": [
+  "POST MALONE",
+  "DISIDENTE",
+  "FROZONO",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 11 DIC",
+  "1 · OFERTA",
+  "YOUNG STONEY",
+  "3200",
+  "6200",
+  "LOTE POST MALONE · SE VA EL 27 DIC",
+  "-48% / AHORRAS 3000",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 5",
+  "¡154 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "MR. INCREÍBLE",
+  "MRS. INCREÍBLE",
+  "AJO SURFISTA",
+  "BOMBARDERA VENDAVAL",
+  "PINGÜI",
+  "+3 MÁS",
+  "SE VAN EL 11 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "11 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE POST",
+  "MALONE:",
+  "3200 PAVOS,",
+  "EN VEZ DE",
+  "6200.",
+  "¡TE AHORRAS",
+  "3000!",
+  "DISIDENTE ESTÁ",
+  "EN LA TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 5,",
+  "Y NO SALÍA",
+  "DESDE HACE 154",
+  "DÍAS.",
+  "Y NUEVE SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "SEIS DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

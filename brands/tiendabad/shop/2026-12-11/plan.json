@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-11",
+ "dateLabel": "11 DIC",
+ "dateLong": "11 de diciembre",
+ "resetLabel": "6 PM",
+ "resetZone": "CDMX",
+ "dealOutLabel": "27 DIC",
+ "dealOutTime": "6 PM",
+ "deal": {
+  "name": "Lote Post Malone",
+  "final": 3200,
+  "regular": 6200,
+  "out": "2026-12-27T23:59:59.999Z",
+  "in": "2026-12-11",
+  "outfits": [
+   {
+    "id": "Character_HotRanchPit",
+    "name": "Post Malone",
+    "rarity": "Serie de ídolos",
+    "rarityKey": "icon",
+    "series": "Serie de ídolos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/featured.png",
+    "price": 1800,
+    "out": "2026-12-27"
+   },
+   {
+    "id": "Character_HotRanchTilt",
+    "name": "Young Stoney",
+    "rarity": "Serie de ídolos",
+    "rarityKey": "icon",
+    "series": "Serie de ídolos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/featured.png",
+    "price": null,
+    "out": null
+   }
+  ],
+  "saving": 3000,
+  "pct": 48
+ },
+ "dealBest": false,
+ "og": {
+  "chapter": 1,
+  "season": 5,
+  "gapDays": 154,
+  "gapName": null,
+  "outfits": [
+   {
+    "id": "CID_177_Athena_Commando_M_StreetRacerCobra",
+    "name": "Disidente",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_177_athena_commando_m_streetracercobra/featured.png",
+    "price": 1500,
+    "out": "2026-12-13",
+    "gapDays": 154
+   }
+  ]
+ },
+ "last": {
+  "count": 9,
+  "outfits": [
+   {
+    "id": "Character_SatinCheddar",
+    "name": "Frozono",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_satincheddar/featured.png",
+    "price": 1800,
+    "out": null
+   },
+   {
+    "id": "Character_CitrusSpoon",
+    "name": "Mr. Increíble",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_citrusspoon/featured.png",
+    "price": 1500,
+    "out": "2026-12-11"
+   },
+   {
+    "id": "Character_NutmegMayo",
+    "name": "Mrs. Increíble",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_nutmegmayo/featured.png",
+    "price": 1500,
+    "out": "2026-12-11"
+   },
+   {
+    "id": "Character_CaneAxl",
+    "name": "Ajo surfista",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_caneaxl/featured.png",
+    "price": 800,
+    "out": "2026-12-11"
+   },
+   {
+    "id": "Character_LunarGum",
+    "name": "Bombardera vendaval",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_lunargum/featured.png",
+    "price": 800,
+    "out": "2026-12-11"
+   },
+   {
+    "id": "Character_FlakeSlide",
+    "name": "Pingüi",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_flakeslide/featured.png",
+    "price": 800,
+    "out": "2026-12-11"
+   }
+  ]
+ },
+ "roles": [
+  "intro",
+  "hook",
+  "deal_name",
+  "deal_price",
+  "saving",
+  "og_name",
+  "og_era",
+  "last",
+  "ask",
+  "code",
+  "thanks"
+ ],
+ "phrases": [
+  "Esta es la tienda de objetos de hoy, 11 de diciembre.",
+  "¡Tres cosas antes de gastar un solo pavo!",
+  "El Lote Post Malone:",
+  "3200 pavos, en vez de 6200.",
+  "¡Te ahorras 3000!",
+  "Disidente está en la tienda.",
+  "Es del Capítulo 1, Temporada 5, y no salía desde hace 154 días.",
+  "Y nueve skins están en su último día, seis de ellas épicas.",
+  "¿Vas a comprar algo hoy?",
+  "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+  "¡Gracias por ver! Síguenos para más contenido diario."
+ ]
+}
