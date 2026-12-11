@@ -1,0 +1,118 @@
+{
+ "duration": 37.7,
+ "caption": "Noticia nueva en Fortnite (salió en inglés): este sábado 12 de diciembre hay Horas Infinitas, de 1 a 3 PM y de 8 a 10 PM hora de México ⏰ Caza infinitos, busca variantes de espíritus que vuelven de la bóveda (también en Batalla campal en primera persona), entra con el subfusil Infinite Stampede y gana progreso doble de infinito\n¿Vas a jugar el sábado? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «Infinite Hours This Saturday» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Infinite Hours This Saturday\"",
+    "\"body\": \"Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET! Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale. Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track.\""
+   ]
+  },
+  {
+   "text": "Salió en inglés en el juego en español (la noticia está así en el feed es-419)",
+   "source": "manifest.json",
+   "match": [
+    "https://fortnite-api.com/v2/news/br?language=es-419"
+   ]
+  },
+  {
+   "text": "Este sábado 12 de diciembre, de 1 a 3 PM y de 8 a 10 PM hora de México",
+   "source": "news.json",
+   "match": [
+    "Infinite Hours This Saturday",
+    "2-4 PM ET and 9-11 PM ET"
+   ],
+   "visual": "the Saturday after Fri Dec 11, 2026 is Dec 12; in December ET is UTC-5 and Mexico City UTC-6, so 2-4 PM ET = 1-3 PM MX and 9-11 PM ET = 8-10 PM MX"
+  },
+  {
+   "text": "Caza infinitos y variantes de espíritus (Sprites) que vuelven de la bóveda, en Batalla campal y en Batalla campal en primera persona (por tiempo limitado)",
+   "source": "news.json",
+   "match": [
+    "Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale."
+   ],
+   "visual": "es-419 calls Sprites 'espíritus' (Nov 16 tile: 'cofres de espíritus' = Sprite Chests)"
+  },
+  {
+   "text": "Subfusil Infinite Stampede y progreso doble en la progresión de infinito",
+   "source": "news.json",
+   "match": [
+    "Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track."
+   ]
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+  "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+  "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+  "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+  "¡HORAS INFINITAS / ESTE SÁBADO!",
+  "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+  "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+  "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¡NOTICIA NUEVA",
+  "EN FORTNITE!",
+  "SALIÓ EN INGLÉS,",
+  "ASÍ QUE TE",
+  "LA TRADUZCO:",
+  "ESTE SÁBADO HAY",
+  "HORAS INFINITAS:",
+  "DE 1 A",
+  "3 DE LA",
+  "TARDE Y DE",
+  "8 A 10",
+  "DE LA NOCHE,",
+  "HORA DE MÉXICO.",
+  "CAZA INFINITOS Y",
+  "BUSCA VARIANTES",
+  "DE ESPÍRITUS QUE",
+  "VUELVEN DE LA",
+  "BÓVEDA,",
+  "EN BATALLA",
+  "CAMPAL Y EN",
+  "BATALLA CAMPAL",
+  "EN PRIMERA",
+  "PERSONA.",
+  "ENTRA CON EL",
+  "SUBFUSIL",
+  "INFINITE",
+  "STAMPEDE Y GANA",
+  "PROGRESO DOBLE",
+  "EN TU PROGRESIÓN",
+  "DE INFINITO.",
+  "O SEA: EL",
+  "SÁBADO 12 DE",
+  "DICIEMBRE HAY",
+  "HORAS INFINITAS",
+  "EN DOS HORARIOS,",
+  "CON PROGRESO",
+  "DOBLE DE",
+  "INFINITO,",
+  "Y VUELVEN",
+  "VARIANTES DE",
+  "ESPÍRITUS,",
+  "TAMBIÉN EN",
+  "PRIMERA PERSONA.",
+  "¿VAS A JUGAR",
+  "EL SÁBADO?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

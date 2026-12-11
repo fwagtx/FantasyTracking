@@ -1,0 +1,6552 @@
+{
+ "duration": 37.7,
+ "samples": [
+  {
+   "t": 0,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 72.16700744628906,
+     "y": 348.0661315917969,
+     "w": 815.666015625,
+     "h": 706.52392578125
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 112.79998779296875,
+     "y": 829.545654296875,
+     "w": 774.4000244140625,
+     "h": 140.00250244140625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.63731002807617,
+     "y": 326.065185546875,
+     "w": 866.725341796875,
+     "h": 750.52587890625
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60.24444580078125,
+     "y": 820.044189453125,
+     "w": 879.5111083984375,
+     "h": 159.00537109375
+    },
+    {
+     "text": "¡NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.8839225769043,
+     "y": 326.3870544433594,
+     "w": 866.232177734375,
+     "h": 749.882080078125
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "¡NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.2214469909668,
+     "y": 326.7788391113281,
+     "w": 865.55712890625,
+     "h": 749.0986328125
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "¡NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.51591110229492,
+     "y": 327.12054443359375,
+     "w": 864.9681396484375,
+     "h": 748.4151000976562
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "EN FORTNITE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.75543212890625,
+     "y": 327.3984375,
+     "w": 864.4891357421875,
+     "h": 747.859375
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "EN FORTNITE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.930328369140625,
+     "y": 327.601318359375,
+     "w": 864.1392822265625,
+     "h": 747.45361328125
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "SALIÓ EN INGLÉS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 48.03351593017578,
+     "y": 327.72100830078125,
+     "w": 863.9329833984375,
+     "h": 747.2141723632812
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "SALIÓ EN INGLÉS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 48.06081008911133,
+     "y": 327.7526550292969,
+     "w": 863.87841796875,
+     "h": 747.15087890625
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "SALIÓ EN INGLÉS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 48.01110076904297,
+     "y": 327.69500732421875,
+     "w": 863.977783203125,
+     "h": 747.2661743164062
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "ASÍ QUE TE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.88640213012695,
+     "y": 327.5503845214844,
+     "w": 864.2271728515625,
+     "h": 747.555419921875
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "ASÍ QUE TE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.69178009033203,
+     "y": 327.3246154785156,
+     "w": 864.616455078125,
+     "h": 748.007080078125
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "LA TRADUZCO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.43510437011719,
+     "y": 327.02679443359375,
+     "w": 865.1297607421875,
+     "h": 748.6027221679688
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "LA TRADUZCO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.12675476074219,
+     "y": 326.6689453125,
+     "w": 865.7464599609375,
+     "h": 749.318359375
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "LA TRADUZCO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.77914810180664,
+     "y": 326.2654113769531,
+     "w": 866.441650390625,
+     "h": 750.12548828125
+    },
+    {
+     "text": "¡HORAS INFINITAS / ESTE SÁBADO!",
+     "x": 60,
+     "y": 820,
+     "w": 880,
+     "h": 159.09375
+    },
+    {
+     "text": "LA TRADUZCO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.4062614440918,
+     "y": 325.8324279785156,
+     "w": 867.1875,
+     "h": 750.991455078125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.88777923583984,
+     "y": 581.3659057617188,
+     "w": 780.8876953125,
+     "h": 102.587158203125
+    },
+    {
+     "text": "ESTE SÁBADO HAY",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.02301788330078,
+     "y": 325.38726806640625,
+     "w": 867.9539794921875,
+     "h": 751.8816528320312
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.77061462402344,
+     "y": 580.9597778320312,
+     "w": 780.978515625,
+     "h": 103.40087890625
+    },
+    {
+     "text": "ESTE SÁBADO HAY",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.644710540771484,
+     "y": 324.9477233886719,
+     "w": 868.7105712890625,
+     "h": 752.7607421875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.65524291992188,
+     "y": 580.55859375,
+     "w": 781.0675048828125,
+     "h": 104.20489501953125
+    },
+    {
+     "text": "ESTE SÁBADO HAY",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.286376953125,
+     "y": 324.53125,
+     "w": 869.42724609375,
+     "h": 753.59375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.54621124267578,
+     "y": 580.1781616210938,
+     "w": 781.151123046875,
+     "h": 104.9674072265625
+    },
+    {
+     "text": "HORAS INFINITAS:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.96221160888672,
+     "y": 324.1543884277344,
+     "w": 870.0755615234375,
+     "h": 754.347412109375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.44779205322266,
+     "y": 579.8338012695312,
+     "w": 781.2261962890625,
+     "h": 105.65777587890625
+    },
+    {
+     "text": "HORAS INFINITAS:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.68501663208008,
+     "y": 323.83203125,
+     "w": 870.6300048828125,
+     "h": 754.9921875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.3637924194336,
+     "y": 579.5390625,
+     "w": 781.2899780273438,
+     "h": 106.2486572265625
+    },
+    {
+     "text": "HORAS INFINITAS:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.4656982421875,
+     "y": 323.5769348144531,
+     "w": 871.068603515625,
+     "h": 755.50244140625
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.29743957519531,
+     "y": 579.3057250976562,
+     "w": 781.3401489257812,
+     "h": 106.716552734375
+    },
+    {
+     "text": "DE 1 A",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.312870025634766,
+     "y": 323.3991394042969,
+     "w": 871.374267578125,
+     "h": 755.85791015625
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.25125885009766,
+     "y": 579.14306640625,
+     "w": 781.3749389648438,
+     "h": 107.042724609375
+    },
+    {
+     "text": "DE 1 A",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.232521057128906,
+     "y": 323.3056640625,
+     "w": 871.534912109375,
+     "h": 756.044921875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.22699737548828,
+     "y": 579.0575561523438,
+     "w": 781.3932495117188,
+     "h": 107.21429443359375
+    },
+    {
+     "text": "3 DE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.22779846191406,
+     "y": 323.3001708984375,
+     "w": 871.54443359375,
+     "h": 756.055908203125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.22557830810547,
+     "y": 579.0525512695312,
+     "w": 781.394287109375,
+     "h": 107.22430419921875
+    },
+    {
+     "text": "3 DE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.29888916015625,
+     "y": 323.38287353515625,
+     "w": 871.4022216796875,
+     "h": 755.8904418945312
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.24703979492188,
+     "y": 579.1282348632812,
+     "w": 781.378173828125,
+     "h": 107.07257080078125
+    },
+    {
+     "text": "TARDE Y DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.4430046081543,
+     "y": 323.550537109375,
+     "w": 871.114013671875,
+     "h": 755.55517578125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.29058074951172,
+     "y": 579.2816162109375,
+     "w": 781.3453369140625,
+     "h": 106.76495361328125
+    },
+    {
+     "text": "TARDE Y DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.654502868652344,
+     "y": 323.7965393066406,
+     "w": 870.6910400390625,
+     "h": 755.063232421875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.35456085205078,
+     "y": 579.506591796875,
+     "w": 781.2969970703125,
+     "h": 106.31378173828125
+    },
+    {
+     "text": "8 A 10",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.925079345703125,
+     "y": 324.1112060546875,
+     "w": 870.1497802734375,
+     "h": 754.433837890625
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.43653106689453,
+     "y": 579.7943115234375,
+     "w": 781.2348022460938,
+     "h": 105.7369384765625
+    },
+    {
+     "text": "8 A 10",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.24408721923828,
+     "y": 324.4820861816406,
+     "w": 869.5118408203125,
+     "h": 753.692138671875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.53336334228516,
+     "y": 580.1332397460938,
+     "w": 781.1609497070312,
+     "h": 105.05743408203125
+    },
+    {
+     "text": "DE LA NOCHE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.59893035888672,
+     "y": 324.89453125,
+     "w": 868.8021240234375,
+     "h": 752.8671875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.64129638671875,
+     "y": 580.510009765625,
+     "w": 781.0782470703125,
+     "h": 104.30230712890625
+    },
+    {
+     "text": "DE LA NOCHE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.97557067871094,
+     "y": 325.3321533203125,
+     "w": 868.048828125,
+     "h": 751.991943359375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.75613403320312,
+     "y": 580.9094848632812,
+     "w": 780.98974609375,
+     "h": 103.501708984375
+    },
+    {
+     "text": "DE LA NOCHE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.359031677246094,
+     "y": 325.777587890625,
+     "w": 867.281982421875,
+     "h": 751.10107421875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.87332916259766,
+     "y": 581.31591796875,
+     "w": 780.89892578125,
+     "h": 102.6873779296875
+    },
+    {
+     "text": "HORA DE MÉXICO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.73402786254883,
+     "y": 326.2130432128906,
+     "w": 866.531982421875,
+     "h": 750.230224609375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.98820495605469,
+     "y": 581.7129516601562,
+     "w": 780.8093872070312,
+     "h": 101.8919677734375
+    },
+    {
+     "text": "HORA DE MÉXICO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.085548400878906,
+     "y": 326.6211242675781,
+     "w": 865.828857421875,
+     "h": 749.4140625
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.09613800048828,
+     "y": 582.0848388671875,
+     "w": 780.7247924804688,
+     "h": 101.1470947265625
+    },
+    {
+     "text": "HORA DE MÉXICO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.399471282958984,
+     "y": 326.9854431152344,
+     "w": 865.2010498046875,
+     "h": 748.685302734375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.1927261352539,
+     "y": 582.4166870117188,
+     "w": 780.6487426757812,
+     "h": 100.4825439453125
+    },
+    {
+     "text": "HORA DE MÉXICO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.66315841674805,
+     "y": 327.2914123535156,
+     "w": 864.6737060546875,
+     "h": 748.073486328125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.27400207519531,
+     "y": 582.6951904296875,
+     "w": 780.5845336914062,
+     "h": 99.92486572265625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.86595153808594,
+     "y": 327.5266418457031,
+     "w": 864.26806640625,
+     "h": 747.60302734375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.33660125732422,
+     "y": 582.9093017578125,
+     "w": 780.5348510742188,
+     "h": 99.49615478515625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.94206237792969,
+     "y": 687.9075927734375,
+     "w": 781.0826416015625,
+     "h": 194.49456787109375
+    },
+    {
+     "text": "CAZA INFINITOS Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.9996452331543,
+     "y": 327.6817321777344,
+     "w": 864.000732421875,
+     "h": 747.292724609375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.3779067993164,
+     "y": 583.0504150390625,
+     "w": 780.501953125,
+     "h": 99.21368408203125
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.94532012939453,
+     "y": 688.0488891601562,
+     "w": 781.015380859375,
+     "h": 194.2122802734375
+    },
+    {
+     "text": "CAZA INFINITOS Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 48.05881881713867,
+     "y": 327.7503662109375,
+     "w": 863.88232421875,
+     "h": 747.155517578125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.39620208740234,
+     "y": 583.1128540039062,
+     "w": 780.4874267578125,
+     "h": 99.08868408203125
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.94677734375,
+     "y": 688.1113891601562,
+     "w": 780.9855346679688,
+     "h": 194.08740234375
+    },
+    {
+     "text": "CAZA INFINITOS Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 48.04106903076172,
+     "y": 327.7297668457031,
+     "w": 863.9178466796875,
+     "h": 747.19677734375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.39071655273438,
+     "y": 583.0941162109375,
+     "w": 780.4918212890625,
+     "h": 99.12615966796875
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.94634246826172,
+     "y": 688.0926513671875,
+     "w": 780.9945068359375,
+     "h": 194.1248779296875
+    },
+    {
+     "text": "BUSCA VARIANTES",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.947120666503906,
+     "y": 327.6208190917969,
+     "w": 864.105712890625,
+     "h": 747.41455078125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.3616714477539,
+     "y": 582.9949951171875,
+     "w": 780.514892578125,
+     "h": 99.32464599609375
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.94403839111328,
+     "y": 687.9933471679688,
+     "w": 781.0418090820312,
+     "h": 194.32318115234375
+    },
+    {
+     "text": "BUSCA VARIANTES",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.78077697753906,
+     "y": 327.4278564453125,
+     "w": 864.4384765625,
+     "h": 747.800537109375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.310302734375,
+     "y": 582.8193969726562,
+     "w": 780.5557250976562,
+     "h": 99.6761474609375
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.94001007080078,
+     "y": 687.8175048828125,
+     "w": 781.12548828125,
+     "h": 194.6744384765625
+    },
+    {
+     "text": "BUSCA VARIANTES",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.54878616333008,
+     "y": 327.15869140625,
+     "w": 864.9024658203125,
+     "h": 748.3388671875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.23873138427734,
+     "y": 582.5744018554688,
+     "w": 780.6124267578125,
+     "h": 100.16668701171875
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.93453216552734,
+     "y": 687.5720825195312,
+     "w": 781.241943359375,
+     "h": 195.16461181640625
+    },
+    {
+     "text": "DE ESPÍRITUS QUE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.26052474975586,
+     "y": 326.8241882324219,
+     "w": 865.47900390625,
+     "h": 749.0078125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.14995574951172,
+     "y": 582.2698364257812,
+     "w": 780.6824340820312,
+     "h": 100.776611328125
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.92793273925781,
+     "y": 687.2669067382812,
+     "w": 781.3863525390625,
+     "h": 195.7740478515625
+    },
+    {
+     "text": "DE ESPÍRITUS QUE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.92762756347656,
+     "y": 326.43780517578125,
+     "w": 866.144775390625,
+     "h": 749.7807006835938
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.04762268066406,
+     "y": 581.9177856445312,
+     "w": 780.7628784179688,
+     "h": 101.481689453125
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.92059326171875,
+     "y": 686.9141845703125,
+     "w": 781.552734375,
+     "h": 196.47833251953125
+    },
+    {
+     "text": "DE ESPÍRITUS QUE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.56348419189453,
+     "y": 326.0150146484375,
+     "w": 866.873046875,
+     "h": 750.626220703125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.93592834472656,
+     "y": 581.5324096679688,
+     "w": 780.8502197265625,
+     "h": 102.25360107421875
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.91293334960938,
+     "y": 686.5278930664062,
+     "w": 781.734130859375,
+     "h": 197.24951171875
+    },
+    {
+     "text": "VUELVEN DE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.18269729614258,
+     "y": 325.5727844238281,
+     "w": 867.6346435546875,
+     "h": 751.5107421875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.81939697265625,
+     "y": 581.1290283203125,
+     "w": 780.9407958984375,
+     "h": 103.061767578125
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.90531921386719,
+     "y": 686.1234130859375,
+     "w": 781.9232788085938,
+     "h": 198.05670166015625
+    },
+    {
+     "text": "VUELVEN DE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.800479888916016,
+     "y": 325.12872314453125,
+     "w": 868.3990478515625,
+     "h": 752.3987426757812
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.70271301269531,
+     "y": 580.7238159179688,
+     "w": 781.031005859375,
+     "h": 103.873779296875
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.89808654785156,
+     "y": 685.717041015625,
+     "w": 782.112548828125,
+     "h": 198.8675537109375
+    },
+    {
+     "text": "BÓVEDA,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.43205261230469,
+     "y": 324.7005615234375,
+     "w": 869.1358642578125,
+     "h": 753.255126953125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.59050750732422,
+     "y": 580.3328857421875,
+     "w": 781.1171875,
+     "h": 104.65728759765625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.89151000976562,
+     "y": 685.3247680664062,
+     "w": 782.2943115234375,
+     "h": 199.65008544921875
+    },
+    {
+     "text": "EN BATALLA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.09203338623047,
+     "y": 324.3052978515625,
+     "w": 869.81591796875,
+     "h": 754.045654296875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.4871826171875,
+     "y": 579.9717407226562,
+     "w": 781.1962280273438,
+     "h": 105.3812255859375
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.88578796386719,
+     "y": 684.96240234375,
+     "w": 782.4616088867188,
+     "h": 200.372802734375
+    },
+    {
+     "text": "EN BATALLA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.79385757446289,
+     "y": 323.9586181640625,
+     "w": 870.4122314453125,
+     "h": 754.739013671875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.39675903320312,
+     "y": 579.65478515625,
+     "w": 781.2650146484375,
+     "h": 106.01666259765625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.88104248046875,
+     "y": 684.644287109375,
+     "w": 782.60791015625,
+     "h": 201.00714111328125
+    },
+    {
+     "text": "CAMPAL Y EN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.549278259277344,
+     "y": 323.6741638183594,
+     "w": 870.9014892578125,
+     "h": 755.307861328125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.32271575927734,
+     "y": 579.3946533203125,
+     "w": 781.3211059570312,
+     "h": 106.5382080078125
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.8773422241211,
+     "y": 684.3831787109375,
+     "w": 782.7276611328125,
+     "h": 201.52777099609375
+    },
+    {
+     "text": "CAMPAL Y EN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.36791229248047,
+     "y": 323.46319580078125,
+     "w": 871.26416015625,
+     "h": 755.7299194335938
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.26789093017578,
+     "y": 579.20166015625,
+     "w": 781.3624267578125,
+     "h": 106.92523193359375
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.87470245361328,
+     "y": 684.1893920898438,
+     "w": 782.8162231445312,
+     "h": 201.91412353515625
+    },
+    {
+     "text": "CAMPAL Y EN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.256866455078125,
+     "y": 323.333984375,
+     "w": 871.4862060546875,
+     "h": 755.98828125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.2343521118164,
+     "y": 579.08349609375,
+     "w": 781.3876953125,
+     "h": 107.16229248046875
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.87313842773438,
+     "y": 684.0706787109375,
+     "w": 782.870361328125,
+     "h": 202.15069580078125
+    },
+    {
+     "text": "BATALLA CAMPAL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.220497131347656,
+     "y": 323.29168701171875,
+     "w": 871.5589599609375,
+     "h": 756.0729370117188
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.22337341308594,
+     "y": 579.0447387695312,
+     "w": 781.3959350585938,
+     "h": 107.23992919921875
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.87263488769531,
+     "y": 684.0317993164062,
+     "w": 782.88818359375,
+     "h": 202.22821044921875
+    },
+    {
+     "text": "BATALLA CAMPAL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.260223388671875,
+     "y": 323.337890625,
+     "w": 871.4794921875,
+     "h": 755.98046875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.23536682128906,
+     "y": 579.0870361328125,
+     "w": 781.386962890625,
+     "h": 107.1551513671875
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.87318420410156,
+     "y": 684.0742797851562,
+     "w": 782.8687744140625,
+     "h": 202.1435546875
+    },
+    {
+     "text": "EN PRIMERA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.37449264526367,
+     "y": 323.4708557128906,
+     "w": 871.2509765625,
+     "h": 755.714599609375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.2698745727539,
+     "y": 579.2086791992188,
+     "w": 781.3609008789062,
+     "h": 106.91119384765625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.87480163574219,
+     "y": 684.1964111328125,
+     "w": 782.81298828125,
+     "h": 201.90008544921875
+    },
+    {
+     "text": "EN PRIMERA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.5588264465332,
+     "y": 323.6852722167969,
+     "w": 870.88232421875,
+     "h": 755.28564453125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.32560729980469,
+     "y": 579.4048461914062,
+     "w": 781.31884765625,
+     "h": 106.517822265625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.87747955322266,
+     "y": 684.3933715820312,
+     "w": 782.7229614257812,
+     "h": 201.5074462890625
+    },
+    {
+     "text": "PERSONA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.805999755859375,
+     "y": 323.97271728515625,
+     "w": 870.3880615234375,
+     "h": 754.7107543945312
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.40043640136719,
+     "y": 579.667724609375,
+     "w": 781.26220703125,
+     "h": 105.99072265625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.88123321533203,
+     "y": 684.6572875976562,
+     "w": 782.6019897460938,
+     "h": 200.98126220703125
+    },
+    {
+     "text": "PERSONA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.10628890991211,
+     "y": 324.3218994140625,
+     "w": 869.7874755859375,
+     "h": 754.012451171875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.49150848388672,
+     "y": 579.9868774414062,
+     "w": 781.1929321289062,
+     "h": 105.350830078125
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.88602447509766,
+     "y": 684.9776000976562,
+     "w": 782.45458984375,
+     "h": 200.34246826171875
+    },
+    {
+     "text": "PERSONA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.4478645324707,
+     "y": 324.71893310546875,
+     "w": 869.104248046875,
+     "h": 753.2183227539062
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.5953140258789,
+     "y": 580.3496704101562,
+     "w": 781.113525390625,
+     "h": 104.6236572265625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.89178466796875,
+     "y": 685.3416137695312,
+     "w": 782.2865600585938,
+     "h": 199.616455078125
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.81721496582031,
+     "y": 325.1481628417969,
+     "w": 868.3656005859375,
+     "h": 752.35986328125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.70781707763672,
+     "y": 580.7415771484375,
+     "w": 781.0270385742188,
+     "h": 103.83819580078125
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.89839935302734,
+     "y": 685.7348022460938,
+     "w": 782.104248046875,
+     "h": 198.83209228515625
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 92.1661605834961,
+     "y": 885.7219848632812,
+     "w": 781.565673828125,
+     "h": 151.33514404296875
+    },
+    {
+     "text": "ENTRA CON EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.19969177246094,
+     "y": 325.5924987792969,
+     "w": 867.6005859375,
+     "h": 751.47119140625
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.82459259033203,
+     "y": 581.1470947265625,
+     "w": 780.936767578125,
+     "h": 103.025634765625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.90564727783203,
+     "y": 686.1414794921875,
+     "w": 781.9148559570312,
+     "h": 198.0206298828125
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.96479797363281,
+     "y": 886.1309204101562,
+     "w": 781.4258422851562,
+     "h": 150.52313232421875
+    },
+    {
+     "text": "ENTRA CON EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.58006286621094,
+     "y": 326.0342712402344,
+     "w": 866.83984375,
+     "h": 750.587646484375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.94100952148438,
+     "y": 581.5499877929688,
+     "w": 780.84619140625,
+     "h": 102.21844482421875
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.91326904296875,
+     "y": 686.5454711914062,
+     "w": 781.7258911132812,
+     "h": 197.21435546875
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.76520538330078,
+     "y": 886.536865234375,
+     "w": 781.2860717773438,
+     "h": 149.7164306640625
+    },
+    {
+     "text": "SUBFUSIL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.9431266784668,
+     "y": 326.4557800292969,
+     "w": 866.11376953125,
+     "h": 749.74462890625
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.05238342285156,
+     "y": 581.9342041015625,
+     "w": 780.7591552734375,
+     "h": 101.44879150390625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.92092895507812,
+     "y": 686.9306030273438,
+     "w": 781.544921875,
+     "h": 196.445556640625
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.57530975341797,
+     "y": 886.9237670898438,
+     "w": 781.1520385742188,
+     "h": 148.94720458984375
+    },
+    {
+     "text": "SUBFUSIL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.27431869506836,
+     "y": 326.8402099609375,
+     "w": 865.451416015625,
+     "h": 748.975830078125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.1541976928711,
+     "y": 582.284423828125,
+     "w": 780.6791381835938,
+     "h": 100.7474365234375
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.92823791503906,
+     "y": 687.2815551757812,
+     "w": 781.3794555664062,
+     "h": 195.744873046875
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.40260314941406,
+     "y": 887.276123046875,
+     "w": 781.029296875,
+     "h": 148.24609375
+    },
+    {
+     "text": "INFINITE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.56032180786133,
+     "y": 327.1720886230469,
+     "w": 864.87939453125,
+     "h": 748.31201171875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.24229431152344,
+     "y": 582.5866088867188,
+     "w": 780.6095581054688,
+     "h": 100.14227294921875
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.93479919433594,
+     "y": 687.5842895507812,
+     "w": 781.2361450195312,
+     "h": 195.1402587890625
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.25386810302734,
+     "y": 887.5799560546875,
+     "w": 780.9229125976562,
+     "h": 147.6412353515625
+    },
+    {
+     "text": "INFINITE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.789588928222656,
+     "y": 327.4380798339844,
+     "w": 864.4207763671875,
+     "h": 747.780029296875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.31301879882812,
+     "y": 582.8286743164062,
+     "w": 780.5535888671875,
+     "h": 99.6575927734375
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.94022369384766,
+     "y": 687.8268432617188,
+     "w": 781.1210327148438,
+     "h": 194.65582275390625
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.13490295410156,
+     "y": 887.8232421875,
+     "w": 780.8372802734375,
+     "h": 147.15673828125
+    },
+    {
+     "text": "STAMPEDE Y GANA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.95284652709961,
+     "y": 327.62744140625,
+     "w": 864.0943603515625,
+     "h": 747.4013671875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.36344146728516,
+     "y": 583.0010375976562,
+     "w": 780.5134887695312,
+     "h": 99.31256103515625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.94417572021484,
+     "y": 687.9994506835938,
+     "w": 781.0389404296875,
+     "h": 194.31103515625
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.05033111572266,
+     "y": 887.996337890625,
+     "w": 780.7761840820312,
+     "h": 146.8118896484375
+    },
+    {
+     "text": "STAMPEDE Y GANA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 48.04348373413086,
+     "y": 327.7325744628906,
+     "w": 863.9130859375,
+     "h": 747.191162109375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.39146423339844,
+     "y": 583.0966796875,
+     "w": 780.4911499023438,
+     "h": 99.12109375
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.94640350341797,
+     "y": 688.09521484375,
+     "w": 780.9932861328125,
+     "h": 194.1197509765625
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.00343322753906,
+     "y": 888.0924072265625,
+     "w": 780.7422485351562,
+     "h": 146.620361328125
+    },
+    {
+     "text": "STAMPEDE Y GANA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 48.05781936645508,
+     "y": 327.74920654296875,
+     "w": 863.8843994140625,
+     "h": 747.1578979492188
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.3958969116211,
+     "y": 583.11181640625,
+     "w": 780.4876708984375,
+     "h": 99.09075927734375
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.9467544555664,
+     "y": 688.1103515625,
+     "w": 780.9860229492188,
+     "h": 194.0894775390625
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 90.99601745605469,
+     "y": 888.1076049804688,
+     "w": 780.73681640625,
+     "h": 146.59014892578125
+    },
+    {
+     "text": "PROGRESO DOBLE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.995277404785156,
+     "y": 327.6766662597656,
+     "w": 864.0093994140625,
+     "h": 747.302978515625
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.37655639648438,
+     "y": 583.0457763671875,
+     "w": 780.5030517578125,
+     "h": 99.22296142578125
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.9452133178711,
+     "y": 688.0442504882812,
+     "w": 781.017578125,
+     "h": 194.2215576171875
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.02837371826172,
+     "y": 888.0413208007812,
+     "w": 780.7603149414062,
+     "h": 146.72222900390625
+    },
+    {
+     "text": "PROGRESO DOBLE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.8583869934082,
+     "y": 327.51788330078125,
+     "w": 864.283203125,
+     "h": 747.6205444335938
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.33426666259766,
+     "y": 582.9013061523438,
+     "w": 780.5366821289062,
+     "h": 99.51214599609375
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.94187927246094,
+     "y": 687.8995971679688,
+     "w": 781.08642578125,
+     "h": 194.510498046875
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.0992431640625,
+     "y": 887.896240234375,
+     "w": 780.8115844726562,
+     "h": 147.0113525390625
+    },
+    {
+     "text": "PROGRESO DOBLE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.652706146240234,
+     "y": 327.2792663574219,
+     "w": 864.694580078125,
+     "h": 748.09765625
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.27078247070312,
+     "y": 582.6841430664062,
+     "w": 780.5870361328125,
+     "h": 99.94696044921875
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.93696594238281,
+     "y": 687.6820678710938,
+     "w": 781.1898193359375,
+     "h": 194.94500732421875
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.20590209960938,
+     "y": 887.6780395507812,
+     "w": 780.888427734375,
+     "h": 147.44598388671875
+    },
+    {
+     "text": "EN TU PROGRESIÓN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.38655471801758,
+     "y": 326.970458984375,
+     "w": 865.2269287109375,
+     "h": 748.71533203125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.18875122070312,
+     "y": 582.4030151367188,
+     "w": 780.65185546875,
+     "h": 100.5098876953125
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.9307861328125,
+     "y": 687.400390625,
+     "w": 781.3232421875,
+     "h": 195.50750732421875
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.34419250488281,
+     "y": 887.3953857421875,
+     "w": 780.9876098632812,
+     "h": 148.0086669921875
+    },
+    {
+     "text": "EN TU PROGRESIÓN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 47.07068634033203,
+     "y": 326.6038513183594,
+     "w": 865.858642578125,
+     "h": 749.448486328125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 89.0915756225586,
+     "y": 582.069091796875,
+     "w": 780.7283935546875,
+     "h": 101.1785888671875
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.9237060546875,
+     "y": 687.0657958984375,
+     "w": 781.4812622070312,
+     "h": 196.1756591796875
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.50873565673828,
+     "y": 887.0595092773438,
+     "w": 781.1048583984375,
+     "h": 148.67718505859375
+    },
+    {
+     "text": "EN TU PROGRESIÓN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.71781921386719,
+     "y": 326.1942138671875,
+     "w": 866.5643310546875,
+     "h": 750.267822265625
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.98323822021484,
+     "y": 581.69580078125,
+     "w": 780.8132934570312,
+     "h": 101.92633056640625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.9161376953125,
+     "y": 686.691650390625,
+     "w": 781.6572875976562,
+     "h": 196.922607421875
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.69308471679688,
+     "y": 886.6837768554688,
+     "w": 781.2352294921875,
+     "h": 149.42449951171875
+    },
+    {
+     "text": "DE INFINITO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 46.34212875366211,
+     "y": 325.7579650878906,
+     "w": 867.3157958984375,
+     "h": 751.140380859375
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.86815643310547,
+     "y": 581.2979736328125,
+     "w": 780.9029541015625,
+     "h": 102.7232666015625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.90845489501953,
+     "y": 686.2928466796875,
+     "w": 781.8441772460938,
+     "h": 197.71856689453125
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 91.88997650146484,
+     "y": 886.2830200195312,
+     "w": 781.3735961914062,
+     "h": 150.22088623046875
+    },
+    {
+     "text": "DE INFINITO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.95864486694336,
+     "y": 325.3125,
+     "w": 868.082763671875,
+     "h": 752.03125
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.75096893310547,
+     "y": 580.8915405273438,
+     "w": 780.9937133789062,
+     "h": 103.53765869140625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.90103149414062,
+     "y": 685.88525390625,
+     "w": 782.0343017578125,
+     "h": 198.53192138671875
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 92.09162139892578,
+     "y": 885.873291015625,
+     "w": 781.5140380859375,
+     "h": 151.0347900390625
+    },
+    {
+     "text": "DE INFINITO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.58266067504883,
+     "y": 324.8756103515625,
+     "w": 868.834716796875,
+     "h": 752.905029296875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.63634490966797,
+     "y": 580.4927368164062,
+     "w": 781.08203125,
+     "h": 104.3369140625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.89415740966797,
+     "y": 685.4851684570312,
+     "w": 782.2200317382812,
+     "h": 199.33013916015625
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 92.28998565673828,
+     "y": 885.4708251953125,
+     "w": 781.6510620117188,
+     "h": 151.83349609375
+    },
+    {
+     "text": "DE INFINITO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 45.22911071777344,
+     "y": 324.46466064453125,
+     "w": 869.541748046875,
+     "h": 753.7268676757812
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.52880859375,
+     "y": 580.1173706054688,
+     "w": 781.1644287109375,
+     "h": 105.08929443359375
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.88805389404297,
+     "y": 685.1085815429688,
+     "w": 782.3942260742188,
+     "h": 200.081298828125
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 92.47709655761719,
+     "y": 885.091796875,
+     "w": 781.779296875,
+     "h": 152.5853271484375
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.91199493408203,
+     "y": 324.0959777832031,
+     "w": 870.176025390625,
+     "h": 754.46435546875
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.43256378173828,
+     "y": 579.7803955078125,
+     "w": 781.23779296875,
+     "h": 105.76483154296875
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.88288879394531,
+     "y": 684.7703857421875,
+     "w": 782.5499877929688,
+     "h": 200.7557373046875
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 92.64542388916016,
+     "y": 884.7512817382812,
+     "w": 781.8938598632812,
+     "h": 153.26031494140625
+    },
+    {
+     "text": "O SEA: EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+     "x": 44.64382553100586,
+     "y": 323.78411865234375,
+     "w": 870.71240234375,
+     "h": 755.0879516601562
+    },
+    {
+     "text": "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+     "x": 88.35132598876953,
+     "y": 579.4952392578125,
+     "w": 781.2994384765625,
+     "h": 106.3365478515625
+    },
+    {
+     "text": "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+     "x": 89.87875366210938,
+     "y": 684.484130859375,
+     "w": 782.681396484375,
+     "h": 201.32647705078125
+    },
+    {
+     "text": "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+     "x": 92.78813171386719,
+     "y": 884.4629516601562,
+     "w": 781.9903564453125,
+     "h": 153.83148193359375
+    },
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "O SEA: EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "SÁBADO 12 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "SÁBADO 12 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DICIEMBRE HAY",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DICIEMBRE HAY",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "HORAS INFINITAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "HORAS INFINITAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EN DOS HORARIOS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EN DOS HORARIOS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EN DOS HORARIOS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EN DOS HORARIOS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 136.75924682617188,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CON PROGRESO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CON PROGRESO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DOBLE DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "INFINITO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "INFINITO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "INFINITO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 134.08309936523438,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "Y VUELVEN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "VARIANTES DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "VARIANTES DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "VARIANTES DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ESPÍRITUS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "TAMBIÉN EN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "TAMBIÉN EN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PRIMERA PERSONA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PRIMERA PERSONA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PRIMERA PERSONA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PRIMERA PERSONA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PRIMERA PERSONA.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¿VAS A JUGAR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¿VAS A JUGAR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL SÁBADO?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL SÁBADO?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.75,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.25,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.5,
+   "boxes": [
+    {
+     "text": "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 169.62054443359375,
+     "y": 359.6834411621094,
+     "w": 740.7589111328125,
+     "h": 617.976806640625
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "LE AYUDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 33,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "LE AYUDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 33.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 33.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 33.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 34,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 34.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 34.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 168.74462890625,
+     "y": 1009.798095703125,
+     "w": 742.5107421875,
+     "h": 119.40380859375
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 34.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 35,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "VER!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 35.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 35.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 35.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 36,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 36.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 36.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 36.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 37,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 37.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 37.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / INFINITE HOURS THIS SATURDAY",
+  "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+  "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+  "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+  "¡HORAS INFINITAS / ESTE SÁBADO!",
+  "SÁBADO 12 DE DICIEMBRE (MX) / 1 A 3 PM Y 8 A 10 PM",
+  "PROGRESO DOBLE / EN TU PROGRESIÓN DE INFINITO",
+  "VUELVEN DE LA BÓVEDA / VARIANTES DE ESPÍRITUS",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¡NOTICIA NUEVA",
+  "EN FORTNITE!",
+  "SALIÓ EN INGLÉS,",
+  "ASÍ QUE TE",
+  "LA TRADUZCO:",
+  "ESTE SÁBADO HAY",
+  "HORAS INFINITAS:",
+  "DE 1 A",
+  "3 DE LA",
+  "TARDE Y DE",
+  "8 A 10",
+  "DE LA NOCHE,",
+  "HORA DE MÉXICO.",
+  "CAZA INFINITOS Y",
+  "BUSCA VARIANTES",
+  "DE ESPÍRITUS QUE",
+  "VUELVEN DE LA",
+  "BÓVEDA,",
+  "EN BATALLA",
+  "CAMPAL Y EN",
+  "BATALLA CAMPAL",
+  "EN PRIMERA",
+  "PERSONA.",
+  "ENTRA CON EL",
+  "SUBFUSIL",
+  "INFINITE",
+  "STAMPEDE Y GANA",
+  "PROGRESO DOBLE",
+  "EN TU PROGRESIÓN",
+  "DE INFINITO.",
+  "O SEA: EL",
+  "SÁBADO 12 DE",
+  "DICIEMBRE HAY",
+  "HORAS INFINITAS",
+  "EN DOS HORARIOS,",
+  "CON PROGRESO",
+  "DOBLE DE",
+  "INFINITO,",
+  "Y VUELVEN",
+  "VARIANTES DE",
+  "ESPÍRITUS,",
+  "TAMBIÉN EN",
+  "PRIMERA PERSONA.",
+  "¿VAS A JUGAR",
+  "EL SÁBADO?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

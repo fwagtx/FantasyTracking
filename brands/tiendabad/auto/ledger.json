@@ -1078,6 +1078,32 @@
    "format": "¿Dónde está?",
    "topic": "Cumbre Comunicada (mapa nuevo del 6 dic): norte de la isla, cerca de Aguas Afligidas",
    "folder": "video/auto/2026-12-15-donde-cumbre-comunicada"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "13:00",
+   "format": "Noticia del juego",
+   "topic": "Infinite Hours This Saturday (en inglés en el feed es-419, traducida): Horas Infinitas el sábado 12 dic de 1 a 3 PM y de 8 a 10 PM MX (2-4 PM y 9-11 PM ET); caza infinitos, variantes de espíritus (Sprites) de vuelta de la bóveda en Batalla campal y en primera persona, subfusil Infinite Stampede, progreso doble de infinito",
+   "folder": "video/auto/2026-12-11-noticia-horas-infinitas"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Hana (Cap. 4 T1), Encaje (Cap. 1 T7), Lil Uzi Vert de gira (Cap. 7 T5)",
+   "ids": [
+    "CID_A_452_Athena_Commando_F_Barium",
+    "CID_310_Athena_Commando_F_StreetGoth",
+    "Character_RookGeckoRye"
+   ],
+   "folder": "video/auto/2026-12-16-adivina-temporada"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "20:30",
+   "format": "¿Dónde está?",
+   "topic": "Estación de sorbo (mapa nuevo del 6 dic): noreste de la isla, cerca de Aguas Afligidas",
+   "folder": "video/auto/2026-12-17-donde-estacion-de-sorbo"
   }
  ]
 }
