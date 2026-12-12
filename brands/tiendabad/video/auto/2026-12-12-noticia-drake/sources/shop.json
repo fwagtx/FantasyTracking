@@ -1,0 +1,2341 @@
+{
+ "data": {
+  "date": "2026-12-12T00:00:00Z",
+  "entries": [
+   {
+    "regularPrice": 500,
+    "finalPrice": 500,
+    "devName": "[VIRTUAL]1 x Hotline Bling for 500 MtxCurrency",
+    "offerId": "v2:/94ca77a4f7826582733eb8eb576a6137e91699b76f51997eaa83473518705484",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "44Redacted1noViolators.98",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_1_x_1",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_eid_mowerseemride",
+    "newDisplayAsset": {
+     "id": "DAv2_EID_MowerSeemRide",
+     "cosmeticId": "EID_MowerSeemRide",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__f60380b5f5707753_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f60380b5f5707753/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "EID_MowerSeemRide",
+      "name": "Hotline Bling",
+      "description": "Jimmy Thomas",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_mowerseemride/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_mowerseemride/icon.png"
+      },
+      "showcaseVideo": "YRpdrzZAnPk",
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 5300,
+    "finalPrice": 2800,
+    "devName": "[VIRTUAL]1 x The Boy, 1 x SINODA, 1 x Drizzy, 1 x Daddy GOAT, 1 x Burning Bridges, 1 x Owl Chain, 1 x The 6, 1 x The 6, 1 x The 6, 1 x TBD (SID_Placeholder_979) for -1 MtxCurrency",
+    "offerId": "v2:/07b1e649c96903c44f999c8c39e5881a8db62ae41b5fc896ed21a9d2e8999b86",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "bundle": {
+     "name": "Lote The Boy y Drizzy",
+     "info": "Bundle",
+     "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ff09e334656bbb29/renderimage_0.png"
+    },
+    "banner": {
+     "value": "2500 monedas V de descuento",
+     "intensity": "Low",
+     "backendValue": "AmountOff"
+    },
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -2,
+    "layoutId": "44Redacted1noViolators.96",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_4_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_MowerSeemSoot_Bundle",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_Bundle_Featured_MowerSeemSoot",
+    "newDisplayAsset": {
+     "id": "DAv2_Bundle_Featured_MowerSeemSoot",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__ff09e334656bbb29_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ff09e334656bbb29/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_MowerSeemSoot",
+      "name": "The Boy",
+      "description": "Whisper my name.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "0",
+        "type": "Máscara",
+        "options": [
+         {
+          "tag": "Stage0",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/variants/0/stage0.png"
+         },
+         {
+          "tag": "Stage1",
+          "name": "Con brillo",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/variants/0/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "Sin brillo",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/variants/0/stage2.png"
+         }
+        ]
+       },
+       {
+        "channel": "Parts",
+        "type": "Abrigo",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/variants/parts/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/variants/parts/stage2.png"
+         }
+        ]
+       }
+      ],
+      "showcaseVideo": "ebH6GAEiOLw",
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "Backpack_MowerSeemSoot",
+      "name": "SINODA",
+      "description": "NRTH-LNGZ",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemsoot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemsoot/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemsoot/featured.png"
+      },
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "Character_MowerSeemTile",
+      "name": "Drizzy",
+      "description": "8 a.m. en Rascacielos Recostados.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemtile/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemtile/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemtile/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Material",
+        "type": "Estilo",
+        "options": [
+         {
+          "tag": "Mat1",
+          "name": "Negro",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemtile/variants/material/mat1.png"
+         },
+         {
+          "tag": "Mat2",
+          "name": "Blanco",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemtile/variants/material/mat2.png"
+         }
+        ]
+       }
+      ],
+      "showcaseVideo": "NO1zyvMPo3E",
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "Backpack_MowerSeemTile",
+      "name": "Daddy GOAT",
+      "description": "No dejes a nadie atrás.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Particle",
+        "type": "Estilo",
+        "options": [
+         {
+          "tag": "Particle1",
+          "name": "Blanco",
+          "image": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/variants/particle/particle1.png"
+         },
+         {
+          "tag": "Particle2",
+          "name": "Negro",
+          "image": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/variants/particle/particle2.png"
+         }
+        ]
+       }
+      ],
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "EID_MowerSeemSoot",
+      "name": "Burning Bridges",
+      "description": "¿Dónde está?",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_mowerseemsoot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_mowerseemsoot/icon.png"
+      },
+      "showcaseVideo": "joUWYKEF-TQ",
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "Pickaxe_MowerSeemSoot",
+      "name": "Cadena de búho",
+      "description": "Exclusiva.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemsoot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemsoot/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemsoot/featured.png"
+      },
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "Backpack_MowerSeemTile_Mic",
+      "name": "The 6",
+      "description": "Ahora es un nueve.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile_mic/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile_mic/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile_mic/featured.png"
+      },
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "Pickaxe_MowerSeemTile_Mic",
+      "name": "The 6",
+      "description": "Ahora es un nueve.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemtile_mic/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemtile_mic/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemtile_mic/featured.png"
+      },
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ],
+    "tracks": [
+     {
+      "id": "sid_placeholder_979",
+      "devName": "rapidyak",
+      "title": "Princess",
+      "artist": "Drake",
+      "releaseYear": 2026,
+      "bpm": 167,
+      "duration": 193,
+      "difficulty": {
+       "vocals": 2,
+       "guitar": 1,
+       "bass": 0,
+       "plasticBass": 0,
+       "drums": 0,
+       "plasticDrums": 0
+      },
+      "albumArt": "https://cdn.fortnite-api.com/tracks/eeb30ba3cfb8c124.jpg",
+      "added": "2026-12-05T20:30:54Z"
+     }
+    ],
+    "instruments": [
+     {
+      "id": "Sparks_MowerSeemTile_Mic",
+      "name": "The 6",
+      "description": "Ahora es un nueve.",
+      "type": {
+       "value": "mic",
+       "displayValue": "Micrófono",
+       "backendValue": "SparksMic"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Common"
+      },
+      "images": {
+       "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_mowerseemtile_mic/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_mowerseemtile_mic/large.png"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 800,
+    "finalPrice": 800,
+    "devName": "[VIRTUAL]1 x The 6, 1 x The 6, 1 x The 6 for 800 MtxCurrency",
+    "offerId": "v2:/1cc06671ad25bb397a3195badd63d271e80e910d55b59aa6aebc5df78e2ba044",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -4,
+    "layoutId": "44Redacted1noViolators.95",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_Sparks_mowerseemtile_Mic",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_Sparks_mowerseemtile_Mic",
+    "newDisplayAsset": {
+     "id": "DAv2_Sparks_MowerSeemTile_Mic",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__4198842046226b68_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4198842046226b68/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Backpack_MowerSeemTile_Mic",
+      "name": "The 6",
+      "description": "Ahora es un nueve.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile_mic/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile_mic/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile_mic/featured.png"
+      },
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "Pickaxe_MowerSeemTile_Mic",
+      "name": "The 6",
+      "description": "Ahora es un nueve.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemtile_mic/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemtile_mic/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemtile_mic/featured.png"
+      },
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ],
+    "instruments": [
+     {
+      "id": "Sparks_MowerSeemTile_Mic",
+      "name": "The 6",
+      "description": "Ahora es un nueve.",
+      "type": {
+       "value": "mic",
+       "displayValue": "Micrófono",
+       "backendValue": "SparksMic"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Common"
+      },
+      "images": {
+       "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_mowerseemtile_mic/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_mowerseemtile_mic/large.png"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 500,
+    "finalPrice": 500,
+    "devName": "[VIRTUAL]1 x Burning Bridges for 500 MtxCurrency",
+    "offerId": "v2:/967f592d0e3e80ca266b45f282accce3394bc9d4f36f19e415da0a970936b6ed",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "44Redacted1noViolators.94",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_1_x_1",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_eid_mowerseemsoot",
+    "newDisplayAsset": {
+     "id": "DAv2_EID_MowerSeemSoot",
+     "cosmeticId": "EID_MowerSeemSoot",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__e25083ec0595b6a5_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e25083ec0595b6a5/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "EID_MowerSeemSoot",
+      "name": "Burning Bridges",
+      "description": "¿Dónde está?",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_mowerseemsoot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_mowerseemsoot/icon.png"
+      },
+      "showcaseVideo": "joUWYKEF-TQ",
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 500,
+    "finalPrice": 500,
+    "devName": "[VIRTUAL]1 x Hotline Backbling for 500 MtxCurrency",
+    "offerId": "v2:/ac63253c29077d05d0e39cbe4b0b239143c48733382b10263840153fa4e270b2",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -3,
+    "layoutId": "44Redacted1noViolators.98",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_backpack_mowerseemride",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_backpack_mowerseemride",
+    "newDisplayAsset": {
+     "id": "DAv2_Backpack_MowerSeemRide",
+     "cosmeticId": "Backpack_MowerSeemRide",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__5294c1a2f93cbe4c_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5294c1a2f93cbe4c/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__5294c1a2f93cbe4c_d2e71b6320aa32c2.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5294c1a2f93cbe4c/renderimage_1.png"
+      },
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__5294c1a2f93cbe4c_e0559e464b07edd9.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5294c1a2f93cbe4c/renderimage_2.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Backpack_MowerSeemRide",
+      "name": "La llamada",
+      "description": "1-800-HOTLINEBLING \r\n1-800-HOTLINEBLING \r\n1-800-HOTLINEBLING",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemride/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemride/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemride/featured.png"
+      },
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 500,
+    "finalPrice": 500,
+    "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_977) for 500 MtxCurrency",
+    "offerId": "v2:/38a1ccd828de40380f479ba83e09ec2cfab7d2087af6e5a76feed89d7aa04296",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -3,
+    "layoutId": "44Redacted1noViolators.97",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_1_x_1",
+    "newDisplayAssetPath": "sid_placeholder_977",
+    "tracks": [
+     {
+      "id": "sid_placeholder_977",
+      "devName": "duskymole",
+      "title": "Whisper My Name",
+      "artist": "Drake",
+      "releaseYear": 2026,
+      "bpm": 124,
+      "duration": 227,
+      "difficulty": {
+       "vocals": 4,
+       "guitar": 3,
+       "bass": 2,
+       "plasticBass": 2,
+       "drums": 2,
+       "plasticDrums": 2
+      },
+      "albumArt": "https://cdn.fortnite-api.com/tracks/8f9e3fefc8b67c84.jpg",
+      "added": "2026-12-05T20:30:54Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 500,
+    "finalPrice": 500,
+    "devName": "[VIRTUAL]1 x Owl Chain for 500 MtxCurrency",
+    "offerId": "v2:/58a15b605adb38e621c0354effc83d0c0f294fb79db42577141893d683a6da82",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -3,
+    "layoutId": "44Redacted1noViolators.95",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_pickaxe_mowerseemsoot",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_pickaxe_mowerseemsoot",
+    "newDisplayAsset": {
+     "id": "DAv2_Pickaxe_MowerSeemSoot",
+     "cosmeticId": "Pickaxe_MowerSeemSoot",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__04d099116550eed8_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/04d099116550eed8/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Pickaxe_MowerSeemSoot",
+      "name": "Cadena de búho",
+      "description": "Exclusiva.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemsoot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemsoot/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemsoot/featured.png"
+      },
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 500,
+    "finalPrice": 500,
+    "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_978) for 500 MtxCurrency",
+    "offerId": "v2:/6970f64d87f5f1b9452ad26d3ad3c1625abe473121e8db6e6c966cc69681b2a7",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -2,
+    "layoutId": "44Redacted1noViolators.97",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_1_x_1",
+    "newDisplayAssetPath": "sid_placeholder_978",
+    "tracks": [
+     {
+      "id": "sid_placeholder_978",
+      "devName": "mutebison",
+      "title": "NOKIA",
+      "artist": "Drake",
+      "releaseYear": 2025,
+      "bpm": 126,
+      "duration": 246,
+      "difficulty": {
+       "vocals": 4,
+       "guitar": 3,
+       "bass": 2,
+       "plasticBass": 2,
+       "drums": 3,
+       "plasticDrums": 4
+      },
+      "albumArt": "https://cdn.fortnite-api.com/tracks/cf6366cbbaf9dd77.jpg",
+      "added": "2026-12-05T20:30:54Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 3600,
+    "finalPrice": 2400,
+    "devName": "[VIRTUAL]1 x Drake, 1 x Hotline Backbling, 1 x Hotline Swing, 1 x Hotline Bling, 1 x TBD (SID_Placeholder_978) for -1 MtxCurrency",
+    "offerId": "v2:/6d608465588ccc87adf1506fc6a0ad45cce7ed6bfcf9c20163706ba16fbd69b9",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "bundle": {
+     "name": "Lote Drake",
+     "info": "Bundle",
+     "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/75c2bb0c0d2f8dbc/renderimage_0.png"
+    },
+    "banner": {
+     "value": "1200 monedas V de descuento",
+     "intensity": "Low",
+     "backendValue": "AmountOff"
+    },
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -3,
+    "layoutId": "44Redacted1noViolators.99",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "billboard",
+     "textureMetadata": [
+      {
+       "key": "background",
+       "value": "https://cdn2.unrealengine.com/sk-Billboard_MS_BG_Ride-d674cea2.png"
+      },
+      {
+       "key": "foreground",
+       "value": "https://cdn2.unrealengine.com/sk-Billboard_MSRide_Characters-7f3dd219.png"
+      },
+      {
+       "key": "bodyImage",
+       "value": "https://cdn2.unrealengine.com/sk-Billboard_MSRide_ItemStack-2f1195a1.png"
+      },
+      {
+       "key": "titleImage",
+       "value": "https://cdn2.unrealengine.com/sk-Billboard_MowerSeem_Logo-f5ae5141.png"
+      }
+     ],
+     "stringMetadata": [
+      {
+       "key": "alignment",
+       "value": "left"
+      },
+      {
+       "key": "highlightEnabled",
+       "value": "true"
+      },
+      {
+       "key": "parallaxEnabled",
+       "value": "true"
+      },
+      {
+       "key": "titleColorA",
+       "value": "FFFFFF"
+      },
+      {
+       "key": "titleColorB",
+       "value": "FFFFFF"
+      },
+      {
+       "key": "displayMode",
+       "value": "billboard"
+      }
+     ],
+     "textMetadata": [
+      {
+       "key": "cta",
+       "value": "Ver oferta"
+      },
+      {
+       "key": "subtitle",
+       "value": "Lote de 5 objetos"
+      }
+     ]
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_4_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_MowerSeemRide_Bundle",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_Bundle_Featured_MowerSeemRide",
+    "newDisplayAsset": {
+     "id": "DAv2_Bundle_Featured_MowerSeemRide",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__75c2bb0c0d2f8dbc_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/75c2bb0c0d2f8dbc/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_MowerSeemRide",
+      "name": "Drake",
+      "description": "Un guyzer.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Particle",
+        "type": "Reactividad",
+        "options": [
+         {
+          "tag": "Particle0",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/variants/particle/particle0.png"
+         },
+         {
+          "tag": "Particle1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/variants/particle/particle1.png"
+         }
+        ]
+       },
+       {
+        "channel": "Parts",
+        "type": "Abrigo",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/variants/parts/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/variants/parts/stage2.png"
+         }
+        ]
+       }
+      ],
+      "showcaseVideo": "n0MLAPKcMgw",
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "Backpack_MowerSeemRide",
+      "name": "La llamada",
+      "description": "1-800-HOTLINEBLING \r\n1-800-HOTLINEBLING \r\n1-800-HOTLINEBLING",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemride/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemride/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemride/featured.png"
+      },
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "Pickaxe_MowerSeemRide",
+      "name": "Llamada entrante",
+      "description": "Contesta.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemride/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemride/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemride/featured.png"
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.MowerSeemRide"
+      ],
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "EID_MowerSeemRide",
+      "name": "Hotline Bling",
+      "description": "Jimmy Thomas",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_mowerseemride/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_mowerseemride/icon.png"
+      },
+      "showcaseVideo": "YRpdrzZAnPk",
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ],
+    "tracks": [
+     {
+      "id": "sid_placeholder_978",
+      "devName": "mutebison",
+      "title": "NOKIA",
+      "artist": "Drake",
+      "releaseYear": 2025,
+      "bpm": 126,
+      "duration": 246,
+      "difficulty": {
+       "vocals": 4,
+       "guitar": 3,
+       "bass": 2,
+       "plasticBass": 2,
+       "drums": 3,
+       "plasticDrums": 4
+      },
+      "albumArt": "https://cdn.fortnite-api.com/tracks/cf6366cbbaf9dd77.jpg",
+      "added": "2026-12-05T20:30:54Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 400,
+    "finalPrice": 400,
+    "devName": "[VIRTUAL]1 x Daddy GOAT for 400 MtxCurrency",
+    "offerId": "v2:/de917e80d0cae276307c0ccdadd12512419f411d5bde605d1c3f6ea2b37b96e1",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -3,
+    "layoutId": "44Redacted1noViolators.94",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_backpack_mowerseemtile",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_backpack_mowerseemtile",
+    "newDisplayAsset": {
+     "id": "DAv2_Backpack_MowerSeemTile",
+     "cosmeticId": "Backpack_MowerSeemTile",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__a5cd7fe7b500c439_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a5cd7fe7b500c439/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Backpack_MowerSeemTile",
+      "name": "Daddy GOAT",
+      "description": "No dejes a nadie atrás.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Particle",
+        "type": "Estilo",
+        "options": [
+         {
+          "tag": "Particle1",
+          "name": "Blanco",
+          "image": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/variants/particle/particle1.png"
+         },
+         {
+          "tag": "Particle2",
+          "name": "Negro",
+          "image": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/variants/particle/particle2.png"
+         }
+        ]
+       }
+      ],
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 800,
+    "finalPrice": 800,
+    "devName": "[VIRTUAL]1 x Hotline Swing for 800 MtxCurrency",
+    "offerId": "v2:/40ee7fb7dbcd437b1f952a12903d48a5e6c714e0f5287f58700f9be61974d4cc",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "44Redacted1noViolators.97",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_1_x_1",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_pickaxe_mowerseemride",
+    "newDisplayAsset": {
+     "id": "DAv2_Pickaxe_MowerSeemRide",
+     "cosmeticId": "Pickaxe_MowerSeemRide",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__9787b0aa455dd3c7_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9787b0aa455dd3c7/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Pickaxe_MowerSeemRide",
+      "name": "Llamada entrante",
+      "description": "Contesta.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemride/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemride/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mowerseemride/featured.png"
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.MowerSeemRide"
+      ],
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 500,
+    "finalPrice": 500,
+    "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_979) for 500 MtxCurrency",
+    "offerId": "v2:/bf5cd78b1e88c55e6f773410b7746bd124e9fde25a5f1dcdbe1b9adf14574769",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -4,
+    "layoutId": "44Redacted1noViolators.97",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_1_x_1",
+    "newDisplayAssetPath": "sid_placeholder_979",
+    "tracks": [
+     {
+      "id": "sid_placeholder_979",
+      "devName": "rapidyak",
+      "title": "Princess",
+      "artist": "Drake",
+      "releaseYear": 2026,
+      "bpm": 167,
+      "duration": 193,
+      "difficulty": {
+       "vocals": 2,
+       "guitar": 1,
+       "bass": 0,
+       "plasticBass": 0,
+       "drums": 0,
+       "plasticDrums": 0
+      },
+      "albumArt": "https://cdn.fortnite-api.com/tracks/eeb30ba3cfb8c124.jpg",
+      "added": "2026-12-05T20:30:54Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 1800,
+    "finalPrice": 1800,
+    "devName": "[VIRTUAL]1 x Drake, 1 x Hotline Backbling for -1 MtxCurrency",
+    "offerId": "v2:/cd0464a57396b4bb6fb55acd89d625ed76b42006deaaafe37448f2b45e927182",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -2,
+    "layoutId": "44Redacted1noViolators.98",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_2_x_1",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_Character_MowerSeemRide",
+    "newDisplayAsset": {
+     "id": "DAv2_Character_MowerSeemRide",
+     "cosmeticId": "Character_MowerSeemRide",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__5099c2ea53963bd3_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5099c2ea53963bd3/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_MowerSeemRide",
+      "name": "Drake",
+      "description": "Un guyzer.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Particle",
+        "type": "Reactividad",
+        "options": [
+         {
+          "tag": "Particle0",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/variants/particle/particle0.png"
+         },
+         {
+          "tag": "Particle1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/variants/particle/particle1.png"
+         }
+        ]
+       },
+       {
+        "channel": "Parts",
+        "type": "Abrigo",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/variants/parts/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemride/variants/parts/stage2.png"
+         }
+        ]
+       }
+      ],
+      "showcaseVideo": "n0MLAPKcMgw",
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "Backpack_MowerSeemRide",
+      "name": "La llamada",
+      "description": "1-800-HOTLINEBLING \r\n1-800-HOTLINEBLING \r\n1-800-HOTLINEBLING",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemride/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemride/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemride/featured.png"
+      },
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 400,
+    "finalPrice": 400,
+    "devName": "[VIRTUAL]1 x SINODA for 400 MtxCurrency",
+    "offerId": "v2:/4dd38d69caa4404870722369758fec5766d5aeb5d81377d9b4d633013657e751",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -2,
+    "layoutId": "44Redacted1noViolators.95",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_backpack_mowerseemsoot",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_backpack_mowerseemsoot",
+    "newDisplayAsset": {
+     "id": "DAv2_Backpack_MowerSeemSoot",
+     "cosmeticId": "Backpack_MowerSeemSoot",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__d027781d5e12c0d6_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d027781d5e12c0d6/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Backpack_MowerSeemSoot",
+      "name": "SINODA",
+      "description": "NRTH-LNGZ",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemsoot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemsoot/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemsoot/featured.png"
+      },
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 1500,
+    "finalPrice": 1500,
+    "devName": "[VIRTUAL]1 x The Boy, 1 x SINODA for -1 MtxCurrency",
+    "offerId": "v2:/05eb0fd70c8230d1ceb31b738a98083c5433734cb246653a56b9c92581c001a7",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "44Redacted1noViolators.95",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_1_x_1",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_Character_MowerSeemSoot",
+    "newDisplayAsset": {
+     "id": "DAv2_Character_MowerSeemSoot",
+     "cosmeticId": "Character_MowerSeemSoot",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__3c4e42cdc5ad9192_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3c4e42cdc5ad9192/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_MowerSeemSoot",
+      "name": "The Boy",
+      "description": "Whisper my name.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "0",
+        "type": "Máscara",
+        "options": [
+         {
+          "tag": "Stage0",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/variants/0/stage0.png"
+         },
+         {
+          "tag": "Stage1",
+          "name": "Con brillo",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/variants/0/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "Sin brillo",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/variants/0/stage2.png"
+         }
+        ]
+       },
+       {
+        "channel": "Parts",
+        "type": "Abrigo",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/variants/parts/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemsoot/variants/parts/stage2.png"
+         }
+        ]
+       }
+      ],
+      "showcaseVideo": "ebH6GAEiOLw",
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "Backpack_MowerSeemSoot",
+      "name": "SINODA",
+      "description": "NRTH-LNGZ",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemsoot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemsoot/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemsoot/featured.png"
+      },
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 1500,
+    "finalPrice": 1500,
+    "devName": "[VIRTUAL]1 x Drizzy, 1 x Daddy GOAT for -1 MtxCurrency",
+    "offerId": "v2:/a2f0e90fa8f888ddf16e181127b2ff4d93f7849056721d30794571ca5e9768c3",
+    "inDate": "2026-12-05T00:00:00Z",
+    "outDate": "2026-12-26T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -2,
+    "layoutId": "44Redacted1noViolators.94",
+    "layout": {
+     "id": "44Redacted1noViolators",
+     "name": "Drake",
+     "index": 57,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "585767ff",
+     "color3": "181b2dff",
+     "textBackgroundColor": "30303dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_NeonSparkle",
+    "tileSize": "Size_2_x_1",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_Character_MowerSeemTile",
+    "newDisplayAsset": {
+     "id": "DAv2_Character_MowerSeemTile",
+     "cosmeticId": "Character_MowerSeemTile",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__de218b308b7bea47_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/de218b308b7bea47/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_MowerSeemTile",
+      "name": "Drizzy",
+      "description": "8 a.m. en Rascacielos Recostados.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemtile/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemtile/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemtile/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Material",
+        "type": "Estilo",
+        "options": [
+         {
+          "tag": "Mat1",
+          "name": "Negro",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemtile/variants/material/mat1.png"
+         },
+         {
+          "tag": "Mat2",
+          "name": "Blanco",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_mowerseemtile/variants/material/mat2.png"
+         }
+        ]
+       }
+      ],
+      "showcaseVideo": "NO1zyvMPo3E",
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     },
+     {
+      "id": "Backpack_MowerSeemTile",
+      "name": "Daddy GOAT",
+      "description": "No dejes a nadie atrás.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Drake",
+       "text": "Pieza del conjunto Drake.",
+       "backendValue": "SteadyWave"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Particle",
+        "type": "Estilo",
+        "options": [
+         {
+          "tag": "Particle1",
+          "name": "Blanco",
+          "image": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/variants/particle/particle1.png"
+         },
+         {
+          "tag": "Particle2",
+          "name": "Negro",
+          "image": "https://fortnite-api.com/images/cosmetics/br/backpack_mowerseemtile/variants/particle/particle2.png"
+         }
+        ]
+       }
+      ],
+      "dynamicPakId": "1035",
+      "added": "2026-12-05T21:00:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}

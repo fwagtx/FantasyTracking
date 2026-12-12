@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "Character_JoyfulGrin.json",
+   "source": "Epic cosmetics data for Miguel Ángel (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_JoyfulGrin?language=es-419",
+   "fetched_utc": "2026-12-12T17:35:02Z"
+  },
+  {
+   "file": "CID_395_Athena_Commando_F_ShatterFly.json",
+   "source": "Epic cosmetics data for Sueño (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_395_Athena_Commando_F_ShatterFly?language=es-419",
+   "fetched_utc": "2026-12-12T17:35:02Z"
+  },
+  {
+   "file": "Character_TerryBroke.json",
+   "source": "Epic cosmetics data for El ciervo (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_TerryBroke?language=es-419",
+   "fetched_utc": "2026-12-12T17:35:02Z"
+  }
+ ]
+}

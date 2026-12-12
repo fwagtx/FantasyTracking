@@ -69,6 +69,9 @@ def main(folder, name):
     (x0, y0, z0), (x2, y2, z2), (xe, ye, ze) = close_shots(x, y, *px(nq), name, near, ".POI." in me[0]["id"], top=90 if split else 0)
     d = direction(x, y, cx, cy)
     wx, wy = min(max(1010, x - 291), x + 436), min(max(1010, y - 145), y + 709)
+    # at z 0.55 the 1080-px frame shows 1964 map px across: kept between 982 and 1066 the 2048-px map fills the width,
+    # so no blue strip shows at a side (2026-12-12: Mirador Mural, on the east coast, showed a 69-px strip at the right)
+    wx = min(max(wx, 982), 1066)
     head = f"¿No encuentras {name} en Fortnite? 📍 Está {d}, cerca de {near}\n¿Ya lo visitaste? 👇\nUsa el código BAD en la tienda de objetos 💛"
     tag = "".join(ch for ch in name.lower() if ch.isalnum())
     post = {
@@ -104,7 +107,8 @@ def main(folder, name):
                {"text": "¡Guárdalo para tu próxima partida!", "pause": 0.2},
                {"text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.", "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.", "pause": 0.25},
                {"text": "¡Gracias por ver! Síguenos para más contenido diario.", "pause": 0.3}]
-    say = {"$": "S", "Buggy": "Bugui"}      # "$" is read as the letter S; Kokoro es-419 reads "Buggy" as "bug-ji"
+    say = {"$": "S", "Buggy": "Bugui",      # "$" is read as the letter S; Kokoro es-419 reads "Buggy" as "bug-ji"
+           "Rifted Relics": "Ríftid Rélics"}   # 2026-12-12: English name in the es-419 map; raw it came out "rif-TÉD re-LÍCS"
     for ph in phrases:
         s = ph.get("say", ph["text"])
         for a, b in say.items():

@@ -1,0 +1,57 @@
+{
+ "phrases": [
+  {
+   "text": "¿Drake sigue en Fortnite? Esto dice el juego:",
+   "pause": 0.25,
+   "say": "¿Dréik sigue en Fortnite? Esto dice el juego:"
+  },
+  {
+   "text": "¡Drizzy sigue en la cima!",
+   "pause": 0.1,
+   "say": "¡Drísi sigue en la cima!"
+  },
+  {
+   "text": "Vístete para el éxito con los atuendos Drizzy, The Boy y Drake,",
+   "pause": 0.02,
+   "say": "Vístete para el éxito con los atuendos Drísi, De Bói y Dréik,"
+  },
+  {
+   "text": "cada uno con opciones de estilo personalizables.",
+   "pause": 0.3
+  },
+  {
+   "text": "O sea: los tres siguen en la tienda hasta el 26 de diciembre.",
+   "pause": 0.1,
+   "say": "O sea: los tres siguen en la tienda hasta el veintiséis de diciembre."
+  },
+  {
+   "text": "Drake cuesta 1800 pavos,",
+   "pause": 0.05,
+   "say": "Dréik cuesta mil ochocientos pavos,"
+  },
+  {
+   "text": "y The Boy y Drizzy, 1500 cada uno.",
+   "pause": 0.3,
+   "say": "y De Bói y Drísi, mil quinientos cada uno."
+  },
+  {
+   "text": "¿Cuál es tu favorito: Drizzy, The Boy o Drake? ¡Cuéntame en los comentarios!",
+   "pause": 0.2,
+   "say": "¿Cuál es tu favorito: Drísi, De Bói o Dréik? ¡Cuéntame en los comentarios!"
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}

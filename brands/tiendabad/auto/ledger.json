@@ -1111,6 +1111,32 @@
    "format": "LONG",
    "topic": "Noticias de la semana (12 dic): la nueva era (el continente desconocido, Batalla campal en primera persona por tiempo limitado), cómo te conviertes en un infinito (gana, invade una partida en curso, sube de nivel; tu racha sigue), las Horas Infinitas del sábado (1-3 PM y 8-10 PM hora CDMX, progreso de infinito doble, variantes de espíritus que vuelven de la bóveda), las armas de Marvel (Rompetormentas de Thor, cartas de Gambito, visor de Cíclope) y Mjolnir desbloqueado, el mapa (14 lugares con nombre; 6 bóvedas infinitas y 8 ruinas infinitas) y la tienda (Marvel hasta el 14 dic: Shang-Chi después de 785 días, lote 1800 en vez de 2300; Kate Bishop, Sam Wilson y Gambito; Post Malone y Young Stoney por primera vez, lote 3200 en vez de 6200, hasta el 27 dic; Tortugas Ninja después de 376 días, lote 3400 en vez de 6400; sus adversarios después de 447 días, lote 3200 en vez de 8900, hasta el 16 dic)",
    "folder": "video/long/2026-12-12-noticias-semana"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "13:00",
+   "format": "Noticia del juego",
+   "topic": "Atuendos de Drake (estuvo en el feed es-419 del 6 al 9 dic y volvió el 12; nunca se había usado): ¡Drizzy sigue en la cima!, los atuendos Drizzy, The Boy y Drake con opciones de estilo personalizables; siguen en la tienda hasta el 26 dic (Drake 1800 pavos, The Boy y Drizzy 1500 cada uno)",
+   "folder": "video/auto/2026-12-12-noticia-drake"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "20:30",
+   "format": "¿Dónde está?",
+   "topic": "Mirador Mural (mapa nuevo del 6 dic): este de la isla, cerca de Rifted Relics",
+   "folder": "video/auto/2026-12-18-donde-mirador-mural"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Miguel Ángel (Cap. 5 T1), Sueño (Cap. 1 T8), El ciervo (Cap. 7 T4)",
+   "ids": [
+    "Character_JoyfulGrin",
+    "CID_395_Athena_Commando_F_ShatterFly",
+    "Character_TerryBroke"
+   ],
+   "folder": "video/auto/2026-12-19-adivina-temporada"
   }
  ]
 }

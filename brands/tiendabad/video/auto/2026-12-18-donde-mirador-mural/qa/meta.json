@@ -1,0 +1,52 @@
+{
+ "duration": 15.3,
+ "caption": "¿No encuentras Mirador Mural en Fortnite? 📍 Está en el este de la isla, cerca de Rifted Relics\n¿Ya lo visitaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #mapafortnite #miradormural #EpicPartner",
+ "claims": [
+  {
+   "text": "Mirador Mural es un lugar del mapa oficial",
+   "source": "map.json",
+   "match": [
+    "Mirador Mural"
+   ]
+  },
+  {
+   "text": "Está en el este de la isla, cerca de Rifted Relics",
+   "source": "map-labels.png",
+   "visual": "map pixel (1483, 927); nearest named place by coordinates: Rifted Relics"
+  }
+ ],
+ "text": [
+  "MIRADOR MURAL",
+  "¿DÓNDE ESTÁ / MIRADOR MURAL?",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¿NO ENCUENTRAS",
+  "MIRADOR MURAL EN",
+  "FORTNITE?",
+  "¡AQUÍ ESTÁ",
+  "EXACTAMENTE!",
+  "ESTÁ EN EL",
+  "ESTE DE LA",
+  "ISLA,",
+  "JUSTO AQUÍ,",
+  "CERCA DE RIFTED",
+  "RELICS.",
+  "¡GUÁRDALO PARA",
+  "TU PRÓXIMA",
+  "PARTIDA!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

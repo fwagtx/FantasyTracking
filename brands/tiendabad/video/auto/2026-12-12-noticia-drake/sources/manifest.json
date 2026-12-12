@@ -1,0 +1,17 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's in-game news and item shop, es-419). The tile 'Atuendos de Drake' was in the feed Dec 6-9, left it Dec 10 and is back in the 14:00 UTC Dec 12 feed (it took the slot of 'Botín digno de un héroe'); no short covered it before. shop.json holds the 16 entries of today's Drake section copied verbatim from shop/2026-12-12/shop.json (the 00:00 UTC Dec 12 rotation).",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-12-12T17:10:22Z"
+  },
+  {
+   "file": "shop.json",
+   "source": "Item shop (es-419): the Drake section of today's shop",
+   "url": "https://fortnite-api.com/v2/shop?language=es-419",
+   "fetched_utc": "2026-12-12T00:06:24Z"
+  }
+ ]
+}
