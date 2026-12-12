@@ -1,0 +1,23 @@
+{
+ "fetched": {
+  "news.json": "2026-12-12T11:19:37Z",
+  "news-en.json": "2026-12-12T11:19:37Z",
+  "map.json": "2026-12-12T11:19:37Z",
+  "cosmetics.json": "2026-12-12T11:19:42Z"
+ },
+ "ids": {
+  "Gambito": "CID_A_340_Athena_Commando_M_Gimmick_HK68X",
+  "Shang-Chi": "CID_A_193_Athena_Commando_M_Dragonfruit_7N3A3",
+  "Kate Bishop": "CID_A_331_Athena_Commando_F_Keen_B4LF5",
+  "Capitán América - Sam Wilson (MCU)": "Character_Elevate",
+  "Post Malone": "Character_HotRanchPit",
+  "Young Stoney": "Character_HotRanchTilt",
+  "Leonardo": "Character_QuietPeanuts",
+  "Miguel Ángel": "Character_JoyfulGrin",
+  "Donatello": "Character_QualityCreek",
+  "Rafael": "Character_PowerfulDozen",
+  "Androide de Krang": "Character_CrumbViolin",
+  "Bebop": "Character_BakerStep",
+  "Rocksteady": "Character_InkHoop"
+ }
+}

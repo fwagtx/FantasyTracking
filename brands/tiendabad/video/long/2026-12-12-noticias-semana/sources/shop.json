@@ -1,0 +1,3636 @@
+{
+ "status": 200,
+ "data": {
+  "hash": "7a41c493f5bc3dd3",
+  "date": "2026-12-12T00:00:00Z",
+  "vbuckIcon": "https://fortnite-api.com/images/vbuck.png",
+  "entries": [
+   {
+    "regularPrice": 1800,
+    "finalPrice": 1800,
+    "devName": "[VIRTUAL]1 x Post Malone for 1800 MtxCurrency",
+    "offerId": "v2:/3a9e0630c89ca0665f3d442eb6a07b86004ece7843941a10b7fe1273a9cbfbd2",
+    "inDate": "2026-12-11T00:00:00Z",
+    "outDate": "2026-12-27T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "44Redacted2noViolators.98",
+    "layout": {
+     "id": "44Redacted2noViolators",
+     "name": "Post Malone",
+     "index": 27,
+     "rank": 198,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "371e01ff",
+     "color2": "dbc13dff",
+     "color3": "a36c2eff",
+     "textBackgroundColor": "301f0dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_SnowFall",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_character_hotranchpit",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_character_hotranchpit",
+    "newDisplayAsset": {
+     "id": "DAv2_Character_HotRanchPit",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__dfed2eb1a68af771_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dfed2eb1a68af771/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_HotRanchPit",
+      "name": "Post Malone",
+      "description": "Siempre listo para dar el salto.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Particle",
+        "type": "Sombrero",
+        "options": [
+         {
+          "tag": "Particle1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle1.png"
+         },
+         {
+          "tag": "Particle2",
+          "name": "Vaquero",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle2.png"
+         },
+         {
+          "tag": "Particle3",
+          "name": "Gorra hacia adelante",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle3.png"
+         },
+         {
+          "tag": "Particle4",
+          "name": "Gorra de Dallas Cowboys (hacia adelante)",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle4.png"
+         },
+         {
+          "tag": "Particle5",
+          "name": "Gorra hacia atrás",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle5.png"
+         }
+        ]
+       },
+       {
+        "channel": "Parts",
+        "type": "Camiseta",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "Cuello de camiseta",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage2.png"
+         },
+         {
+          "tag": "Stage3",
+          "name": "Camiseta raglán",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage3.png"
+         },
+         {
+          "tag": "Stage4",
+          "name": "Camiseta de camuflaje",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage4.png"
+         },
+         {
+          "tag": "Stage5",
+          "name": "Camiseta de Dallas Cowboys (azul)",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage5.png"
+         },
+         {
+          "tag": "Stage6",
+          "name": "Camiseta de Dallas Cowboys (blanca)",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage6.png"
+         }
+        ]
+       },
+       {
+        "channel": "Outfit",
+        "type": "Abrigo sí/no",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/outfit/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "rojo",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/outfit/stage2.png"
+         }
+        ]
+       },
+       {
+        "channel": "JerseyColor",
+        "type": "Estilo de chaqueta",
+        "options": [
+         {
+          "tag": "Mat1",
+          "name": "antelina",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/jerseycolor/mat1.png"
+         },
+         {
+          "tag": "Mat2",
+          "name": "tela vaquera clara",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/jerseycolor/mat2.png"
+         },
+         {
+          "tag": "Mat3",
+          "name": "tela vaquera oscura",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/jerseycolor/mat3.png"
+         },
+         {
+          "tag": "Mat4",
+          "name": "tela vaquera desgastada",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/jerseycolor/mat4.png"
+         }
+        ]
+       },
+       {
+        "channel": "Material",
+        "type": "Largos",
+        "options": [
+         {
+          "tag": "Mat1",
+          "name": "tela vaquera clara",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/material/mat1.png"
+         },
+         {
+          "tag": "Mat2",
+          "name": "tela vaquera oscura",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/material/mat2.png"
+         },
+         {
+          "tag": "Mat3",
+          "name": "tela vaquera desgastada",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/material/mat3.png"
+         }
+        ]
+       },
+       {
+        "channel": "Emissive",
+        "type": "Calzado",
+        "options": [
+         {
+          "tag": "Emissive1",
+          "name": "leather",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/emissive/emissive1.png"
+         },
+         {
+          "tag": "Emissive2",
+          "name": "tan",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/emissive/emissive2.png"
+         }
+        ]
+       },
+       {
+        "channel": "Pattern",
+        "type": "Logo de camiseta sí/no",
+        "options": [
+         {
+          "tag": "Stage2",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/pattern/stage2.png"
+         },
+         {
+          "tag": "Stage1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/pattern/stage1.png"
+         }
+        ]
+       },
+       {
+        "channel": "0",
+        "type": "Número de camiseta sí/no",
+        "options": [
+         {
+          "tag": "Stage2",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/0/stage2.png"
+         },
+         {
+          "tag": "Stage1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/0/stage1.png"
+         }
+        ]
+       },
+       {
+        "channel": "Progressive",
+        "type": "Cuello de abrigo",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Pelaje",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/progressive/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "Suede",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/progressive/stage2.png"
+         },
+         {
+          "tag": "Stage3",
+          "name": "Gamuza oscura",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/progressive/stage3.png"
+         },
+         {
+          "tag": "Stage4",
+          "name": "Mezclilla",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/progressive/stage4.png"
+         }
+        ]
+       }
+      ],
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 1500,
+    "finalPrice": 1500,
+    "devName": "[VIRTUAL]1 x Gambit, 1 x Kinetic Cards for -1 MtxCurrency",
+    "offerId": "v2:/6068c294e019d428b5b6d7f59f9c4e042ebb8a9cc9ad0fc5869c908603bdadc0",
+    "inDate": "2026-12-11T00:00:00Z",
+    "outDate": "2026-12-14T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "ShangCaptGambit.99",
+    "layout": {
+     "id": "ShangCaptGambit",
+     "name": "Marvel",
+     "index": 54,
+     "rank": 192,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "616e6fff",
+     "color2": "000000ff",
+     "color3": "494f5aff",
+     "textBackgroundColor": "3a4044ff"
+    },
+    "tileBackgroundMaterial": "ShopTile_GrungeFrame",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_CID_A_340_Athena_Commando_M_Gimmick",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/DAv2_CID_A_340_M_Gimmick_HK68X",
+    "newDisplayAsset": {
+     "id": "DAv2_CID_A_340_M_Gimmick_HK68X",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__40e1a7c625b78838_785ac5f334039931.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/40e1a7c625b78838/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__40e1a7c625b78838_e9c9bfd9c617f2da.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/40e1a7c625b78838/renderimage_1.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "CID_A_340_Athena_Commando_M_Gimmick_HK68X",
+      "name": "Gambito",
+      "description": "Remy LeBeau, el curtido cajún.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Rogue y Gambito",
+       "text": "Pieza del conjunto Rogue y Gambito.",
+       "backendValue": "SpillSell"
+      },
+      "introduction": {
+       "chapter": "3",
+       "season": "1",
+       "text": "Introducido en Capítulo 3, Temporada 1.",
+       "backendValue": 19
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_340_athena_commando_m_gimmick_hk68x/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_340_athena_commando_m_gimmick_hk68x/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_340_athena_commando_m_gimmick_hk68x/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_340_athena_commando_m_gimmick_hk68x/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_340_athena_commando_m_gimmick_hk68x/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_340_athena_commando_m_gimmick_hk68x/wide.png"
+       }
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.GimmickMale"
+      ],
+      "showcaseVideo": "s45kbQihxTs",
+      "added": "2022-02-25T00:00:00Z"
+     },
+     {
+      "id": "BID_953_Gimmick_1I059",
+      "name": "Cartas cinéticas",
+      "description": "Juega para ganar o no juegues, mon ami.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Rogue y Gambito",
+       "text": "Pieza del conjunto Rogue y Gambito.",
+       "backendValue": "SpillSell"
+      },
+      "introduction": {
+       "chapter": "3",
+       "season": "1",
+       "text": "Introducido en Capítulo 3, Temporada 1.",
+       "backendValue": 19
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_953_gimmick_1i059/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/bid_953_gimmick_1i059/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/bid_953_gimmick_1i059/featured.png"
+      },
+      "added": "2022-02-25T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 2300,
+    "finalPrice": 1800,
+    "devName": "[VIRTUAL]1 x Shang-Chi, 1 x Great Protector's Shield, 1 x Blades of Brother Hand, 1 x Dragon's Scale for -1 MtxCurrency",
+    "offerId": "v2:/526ca8138ac084d91bc3aace40e052db6e4ff3ae67b785f6956b411cbdc03496",
+    "inDate": "2026-12-11T00:00:00Z",
+    "outDate": "2026-12-14T23:59:59.999Z",
+    "bundle": {
+     "name": "Lote Shang-Chi",
+     "info": "Bundle",
+     "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/53f41b45bb9f72cb/renderimage_0.png"
+    },
+    "banner": {
+     "value": "500 monedas V de descuento",
+     "intensity": "Low",
+     "backendValue": "AmountOff"
+    },
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "ShangCaptGambit.97",
+    "layout": {
+     "id": "ShangCaptGambit",
+     "name": "Marvel",
+     "index": 54,
+     "rank": 192,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "616e6fff",
+     "color2": "000000ff",
+     "color3": "494f5aff",
+     "textBackgroundColor": "3a4044ff"
+    },
+    "tileBackgroundMaterial": "ShopTile_GrungeFrame",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_DragonfruitBundle",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/DAv2_Bundle_Featured_Dragonfruit",
+    "newDisplayAsset": {
+     "id": "DAv2_Bundle_Featured_Dragonfruit",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__53f41b45bb9f72cb_1271f3581468ab5d.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/53f41b45bb9f72cb/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__53f41b45bb9f72cb_63550cc8358b6706.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/53f41b45bb9f72cb/renderimage_1.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "CID_A_193_Athena_Commando_M_Dragonfruit_7N3A3",
+      "name": "Shang-Chi",
+      "description": "El maestro de kung-fu.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Maestro del kung-fu",
+       "text": "Pieza del conjunto Maestro del kung-fu.",
+       "backendValue": "FightingKing"
+      },
+      "introduction": {
+       "chapter": "2",
+       "season": "7",
+       "text": "Introducido en Capítulo 2, Temporada 7.",
+       "backendValue": 17
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_193_athena_commando_m_dragonfruit_7n3a3/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_193_athena_commando_m_dragonfruit_7n3a3/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_193_athena_commando_m_dragonfruit_7n3a3/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_193_athena_commando_m_dragonfruit_7n3a3/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_193_athena_commando_m_dragonfruit_7n3a3/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_193_athena_commando_m_dragonfruit_7n3a3/wide.png"
+       }
+      },
+      "showcaseVideo": "FbgWu0Xan5E",
+      "added": "2021-09-02T15:31:05Z"
+     },
+     {
+      "id": "BID_837_Dragonfruit_0IZM3",
+      "name": "Escudo del Gran Protector",
+      "description": "Que los enemigos de la Sociedad de las Cinco Armas se anden con cuidado.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Maestro del kung-fu",
+       "text": "Pieza del conjunto Maestro del kung-fu.",
+       "backendValue": "FightingKing"
+      },
+      "introduction": {
+       "chapter": "2",
+       "season": "7",
+       "text": "Introducido en Capítulo 2, Temporada 7.",
+       "backendValue": 17
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_837_dragonfruit_0izm3/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/bid_837_dragonfruit_0izm3/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/bid_837_dragonfruit_0izm3/featured.png"
+      },
+      "added": "2021-09-02T15:31:05Z"
+     },
+     {
+      "id": "Pickaxe_ID_664_DragonfruitMale1H_4BIXL",
+      "name": "Estoques del Hermano de la Mano",
+      "description": "Ahora las Manos Mortales son aún más mortales.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Maestro del kung-fu",
+       "text": "Pieza del conjunto Maestro del kung-fu.",
+       "backendValue": "FightingKing"
+      },
+      "introduction": {
+       "chapter": "2",
+       "season": "7",
+       "text": "Introducido en Capítulo 2, Temporada 7.",
+       "backendValue": 17
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_664_dragonfruitmale1h_4bixl/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_664_dragonfruitmale1h_4bixl/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_664_dragonfruitmale1h_4bixl/featured.png"
+      },
+      "showcaseVideo": "7h9VzY6ov-U",
+      "added": "2021-09-02T15:31:05Z"
+     },
+     {
+      "id": "Wrap_391_Dragonfruit_YVN1M",
+      "name": "Escama de dragón",
+      "description": "Muestra tu estilo.",
+      "type": {
+       "value": "wrap",
+       "displayValue": "Papel",
+       "backendValue": "AthenaItemWrap"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Maestro del kung-fu",
+       "text": "Pieza del conjunto Maestro del kung-fu.",
+       "backendValue": "FightingKing"
+      },
+      "introduction": {
+       "chapter": "2",
+       "season": "7",
+       "text": "Introducido en Capítulo 2, Temporada 7.",
+       "backendValue": 17
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_391_dragonfruit_yvn1m/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_391_dragonfruit_yvn1m/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_391_dragonfruit_yvn1m/featured.png"
+      },
+      "showcaseVideo": "6UObWI-IVpA",
+      "added": "2021-09-02T15:31:05Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 6200,
+    "finalPrice": 3200,
+    "devName": "[VIRTUAL]1 x Post Malone, 1 x Young Stoney, 1 x Stoney Bat, 1 x Stoney Bat, 1 x rockstar, 1 x Congratulations, 1 x Posty's Claymore, 1 x Posty's Claymore, 1 x Claymore Summon, 1 x Posty’s Les Paul, 1 x Posty’s Les Paul, 1 x Posty’s Les Paul, 1 x Always Fatigued for -1 MtxCurrency",
+    "offerId": "v2:/da52304a0e70618ece07f355a7b4a82c3345104b0c427ac8bc15aca520ec4441",
+    "inDate": "2026-12-11T00:00:00Z",
+    "outDate": "2026-12-27T23:59:59.999Z",
+    "bundle": {
+     "name": "Lote Post Malone",
+     "info": "Bundle",
+     "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/26a1c5e283a874d2/renderimage_0.png"
+    },
+    "banner": {
+     "value": "3000 monedas V de descuento",
+     "intensity": "Low",
+     "backendValue": "AmountOff"
+    },
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "44Redacted2noViolators.99",
+    "layout": {
+     "id": "44Redacted2noViolators",
+     "name": "Post Malone",
+     "index": 27,
+     "rank": 198,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "billboard",
+     "textureMetadata": [
+      {
+       "key": "background",
+       "value": "https://cdn2.unrealengine.com/sk-Billboard_HotRanch_BG-c3d7825e.png"
+      },
+      {
+       "key": "foreground",
+       "value": "https://cdn2.unrealengine.com/sk-Billboard_HotRanch_Characters-ab6fb9a4.png"
+      },
+      {
+       "key": "bodyImage",
+       "value": "https://cdn2.unrealengine.com/sk-Billboard_HotRanch_ItemStack-adab5013.png"
+      },
+      {
+       "key": "titleImage",
+       "value": "https://cdn2.unrealengine.com/sk-Billboard_HotRanch_Logo-a8ae6eeb.png"
+      }
+     ],
+     "stringMetadata": [
+      {
+       "key": "alignment",
+       "value": "left"
+      },
+      {
+       "key": "highlightEnabled",
+       "value": "true"
+      },
+      {
+       "key": "parallaxEnabled",
+       "value": "true"
+      },
+      {
+       "key": "titleColorA",
+       "value": "FFFFFF"
+      },
+      {
+       "key": "titleColorB",
+       "value": "FFFFFF"
+      },
+      {
+       "key": "displayMode",
+       "value": "billboard"
+      }
+     ],
+     "textMetadata": [
+      {
+       "key": "cta",
+       "value": "Ver oferta"
+      },
+      {
+       "key": "subtitle",
+       "value": "Lote de 11 objetos"
+      }
+     ]
+    },
+    "colors": {
+     "color1": "371e01ff",
+     "color2": "dbc13dff",
+     "color3": "a36c2eff",
+     "textBackgroundColor": "301f0dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_SnowFall",
+    "tileSize": "Size_4_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_HotRanch_Bundle",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_Bundle_Featured_HotRanch",
+    "newDisplayAsset": {
+     "id": "DAv2_Bundle_Featured_HotRanch",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__26a1c5e283a874d2_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/26a1c5e283a874d2/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_HotRanchPit",
+      "name": "Post Malone",
+      "description": "Siempre listo para dar el salto.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Particle",
+        "type": "Sombrero",
+        "options": [
+         {
+          "tag": "Particle1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle1.png"
+         },
+         {
+          "tag": "Particle2",
+          "name": "Vaquero",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle2.png"
+         },
+         {
+          "tag": "Particle3",
+          "name": "Gorra hacia adelante",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle3.png"
+         },
+         {
+          "tag": "Particle4",
+          "name": "Gorra de Dallas Cowboys (hacia adelante)",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle4.png"
+         },
+         {
+          "tag": "Particle5",
+          "name": "Gorra hacia atrás",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle5.png"
+         }
+        ]
+       },
+       {
+        "channel": "Parts",
+        "type": "Camiseta",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "Cuello de camiseta",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage2.png"
+         },
+         {
+          "tag": "Stage3",
+          "name": "Camiseta raglán",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage3.png"
+         },
+         {
+          "tag": "Stage4",
+          "name": "Camiseta de camuflaje",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage4.png"
+         },
+         {
+          "tag": "Stage5",
+          "name": "Camiseta de Dallas Cowboys (azul)",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage5.png"
+         },
+         {
+          "tag": "Stage6",
+          "name": "Camiseta de Dallas Cowboys (blanca)",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage6.png"
+         }
+        ]
+       },
+       {
+        "channel": "Outfit",
+        "type": "Abrigo sí/no",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/outfit/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "rojo",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/outfit/stage2.png"
+         }
+        ]
+       },
+       {
+        "channel": "JerseyColor",
+        "type": "Estilo de chaqueta",
+        "options": [
+         {
+          "tag": "Mat1",
+          "name": "antelina",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/jerseycolor/mat1.png"
+         },
+         {
+          "tag": "Mat2",
+          "name": "tela vaquera clara",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/jerseycolor/mat2.png"
+         },
+         {
+          "tag": "Mat3",
+          "name": "tela vaquera oscura",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/jerseycolor/mat3.png"
+         },
+         {
+          "tag": "Mat4",
+          "name": "tela vaquera desgastada",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/jerseycolor/mat4.png"
+         }
+        ]
+       },
+       {
+        "channel": "Material",
+        "type": "Largos",
+        "options": [
+         {
+          "tag": "Mat1",
+          "name": "tela vaquera clara",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/material/mat1.png"
+         },
+         {
+          "tag": "Mat2",
+          "name": "tela vaquera oscura",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/material/mat2.png"
+         },
+         {
+          "tag": "Mat3",
+          "name": "tela vaquera desgastada",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/material/mat3.png"
+         }
+        ]
+       },
+       {
+        "channel": "Emissive",
+        "type": "Calzado",
+        "options": [
+         {
+          "tag": "Emissive1",
+          "name": "leather",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/emissive/emissive1.png"
+         },
+         {
+          "tag": "Emissive2",
+          "name": "tan",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/emissive/emissive2.png"
+         }
+        ]
+       },
+       {
+        "channel": "Pattern",
+        "type": "Logo de camiseta sí/no",
+        "options": [
+         {
+          "tag": "Stage2",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/pattern/stage2.png"
+         },
+         {
+          "tag": "Stage1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/pattern/stage1.png"
+         }
+        ]
+       },
+       {
+        "channel": "0",
+        "type": "Número de camiseta sí/no",
+        "options": [
+         {
+          "tag": "Stage2",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/0/stage2.png"
+         },
+         {
+          "tag": "Stage1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/0/stage1.png"
+         }
+        ]
+       },
+       {
+        "channel": "Progressive",
+        "type": "Cuello de abrigo",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Pelaje",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/progressive/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "Suede",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/progressive/stage2.png"
+         },
+         {
+          "tag": "Stage3",
+          "name": "Gamuza oscura",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/progressive/stage3.png"
+         },
+         {
+          "tag": "Stage4",
+          "name": "Mezclilla",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/progressive/stage4.png"
+         }
+        ]
+       }
+      ],
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     },
+     {
+      "id": "Character_HotRanchTilt",
+      "name": "Young Stoney",
+      "description": "La leyenda antes de la leyenda.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Parts",
+        "type": "Chaleco",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/variants/parts/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/variants/parts/stage2.png"
+         }
+        ]
+       },
+       {
+        "channel": "Particle",
+        "type": "reactividad",
+        "options": [
+         {
+          "tag": "Particle1",
+          "name": "sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/variants/particle/particle1.png"
+         },
+         {
+          "tag": "Particle2",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/variants/particle/particle2.png"
+         }
+        ]
+       }
+      ],
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     },
+     {
+      "id": "Pickaxe_HotRanchTilt",
+      "name": "Bate de Stoney",
+      "description": "Un verdadero romperécords.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hotranchtilt/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hotranchtilt/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hotranchtilt/featured.png"
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.PumpkinPunk"
+      ],
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     },
+     {
+      "id": "Backpack_HotRanchTilt",
+      "name": "Bate de Stoney",
+      "description": "Un verdadero romperécords.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_hotranchtilt/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_hotranchtilt/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_hotranchtilt/featured.png"
+      },
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     },
+     {
+      "id": "EID_HotRanchPit",
+      "name": "rockstar",
+      "description": "Las estrellas nunca descansan.",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_hotranchpit/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_hotranchpit/icon.png"
+      },
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     },
+     {
+      "id": "EID_HotRanchTilt",
+      "name": "Congratulations",
+      "description": "Los aplausos se venden por separado.",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_hotranchtilt/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_hotranchtilt/icon.png"
+      },
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     },
+     {
+      "id": "Pickaxe_HotRanchPit",
+      "name": "Claymore de Posty",
+      "description": "Para cuando los tatuajes no son suficiente.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hotranchpit/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hotranchpit/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hotranchpit/featured.png"
+      },
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     },
+     {
+      "id": "Backpack_HotRanchPit",
+      "name": "Claymore de Posty",
+      "description": "Para cuando los tatuajes no son suficiente.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_hotranchpit/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_hotranchpit/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_hotranchpit/featured.png"
+      },
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     },
+     {
+      "id": "EID_HotRanchRip",
+      "name": "Invación de arsenal",
+      "description": "Te encantaría el resto de su colección.",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_hotranchrip/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_hotranchrip/icon.png"
+      },
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     },
+     {
+      "id": "Backpack_HotRanch_Guitar",
+      "name": "Les Paul de Posty",
+      "description": "No rompas esta, por favor.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_hotranch_guitar/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_hotranch_guitar/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_hotranch_guitar/featured.png"
+      },
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     },
+     {
+      "id": "Pickaxe_HotRanch_Guitar",
+      "name": "Les Paul de Posty",
+      "description": "No rompas esta, por favor.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hotranch_guitar/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hotranch_guitar/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hotranch_guitar/featured.png"
+      },
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     },
+     {
+      "id": "Wrap_HotRanch",
+      "name": "Sin descanso",
+      "description": "Muestra tu estilo.",
+      "type": {
+       "value": "wrap",
+       "displayValue": "Papel",
+       "backendValue": "AthenaItemWrap"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "set": {
+       "value": "Set_09",
+       "text": "Pieza del conjunto Set_09.",
+       "backendValue": "MadTower"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_hotranch/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_hotranch/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_hotranch/featured.png"
+      },
+      "dynamicPakId": "1029",
+      "added": "2026-12-09T14:30:30Z"
+     }
+    ],
+    "instruments": [
+     {
+      "id": "Sparks_HotRanch_Guitar",
+      "name": "Les Paul de Posty",
+      "description": "No rompas esta, por favor.",
+      "type": {
+       "value": "guitar",
+       "displayValue": "Guitarra",
+       "backendValue": "SparksGuitar"
+      },
+      "rarity": {
+       "value": "icon",
+       "displayValue": "Serie de ídolos",
+       "backendValue": "EFortRarity::Common"
+      },
+      "images": {
+       "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_hotranch_guitar/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_hotranch_guitar/large.png"
+      },
+      "series": {
+       "value": "Serie de ídolos",
+       "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+       "colors": [
+        "5cf2f3ff",
+        "2bc9caff",
+        "004c71ff",
+        "025253ff",
+        "000f2bff"
+       ],
+       "backendValue": "CreatorCollabSeries"
+      },
+      "added": "2026-12-09T14:30:30Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 6400,
+    "finalPrice": 3400,
+    "devName": "[VIRTUAL]1 x Leonardo, 1 x Leo's Saya, 1 x Leo's Katana, 1 x Michelangelo, 1 x Mikey's Board & Chucks, 1 x Mikey's Nunchucks, 1 x Donatello, 1 x Donnie's Bo Sheath, 1 x Donnie's Bo Staff, 1 x Raphael, 1 x Raph's Sai Holster, 1 x Raph's Sai for -1 MtxCurrency",
+    "offerId": "v2:/d4b9754f18cadd8fc3ca491a220d94a3735b59dd169d73f520f60f2f4ab77057",
+    "inDate": "2026-12-12T00:00:00Z",
+    "outDate": "2026-12-16T23:59:59.999Z",
+    "bundle": {
+     "name": "Lote Tortugas Ninja",
+     "info": "Bundle",
+     "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/355bba2c90f3ab78/renderimage_0.png"
+    },
+    "banner": {
+     "value": "3000 monedas V de descuento",
+     "intensity": "Low",
+     "backendValue": "AmountOff"
+    },
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "TMNTALL.99",
+    "layout": {
+     "id": "TMNTALL",
+     "name": "Tortugas Ninja",
+     "index": 3,
+     "rank": 196,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "ad7acaff",
+     "color3": "502969ff",
+     "textBackgroundColor": "502969ff"
+    },
+    "tileSize": "Size_2_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_QuietPeanuts_Bundle",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S28/DAv2_Bundle_Featured_QuietPeanuts",
+    "newDisplayAsset": {
+     "id": "DAv2_Bundle_Featured_QuietPeanuts",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__355bba2c90f3ab78_798bd4d9b68909b0.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/355bba2c90f3ab78/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__355bba2c90f3ab78_c7f1421b07c07414.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/355bba2c90f3ab78/renderimage_1.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__355bba2c90f3ab78_721ad669986815b8.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/355bba2c90f3ab78/renderimage_2.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__355bba2c90f3ab78_0cfdb719fc50e502.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/355bba2c90f3ab78/renderimage_3.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_QuietPeanuts",
+      "name": "Leonardo",
+      "description": "Líder de equipo dedicado y maestro de la katana.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "1",
+       "text": "Introducido en Capítulo 5, Temporada 1.",
+       "backendValue": 28
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_quietpeanuts/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_quietpeanuts/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_quietpeanuts/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_quietpeanuts/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_quietpeanuts/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_quietpeanuts/wide.png"
+       }
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.Rejoice",
+       "Cosmetics.MetaTags.Special.BodySwap.Medium"
+      ],
+      "showcaseVideo": "8UgsDrCG4ps",
+      "added": "2023-12-07T17:39:21Z"
+     },
+     {
+      "id": "Backpack_QuietPeanuts",
+      "name": "Sayas de Leo",
+      "description": "Fundas personalizadas para las katanas de Leo.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "1",
+       "text": "Introducido en Capítulo 5, Temporada 1.",
+       "backendValue": 28
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_quietpeanuts/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_quietpeanuts/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_quietpeanuts/featured.png"
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.QuietPeanuts"
+      ],
+      "added": "2023-12-07T17:39:21Z"
+     },
+     {
+      "id": "Pickaxe_QuietPeanuts",
+      "name": "Katanas de Leo",
+      "description": "Un regalo de Splinter, el arma favorita de Leo.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "1",
+       "text": "Introducido en Capítulo 5, Temporada 1.",
+       "backendValue": 28
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_quietpeanuts/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_quietpeanuts/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_quietpeanuts/featured.png"
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.QuietPeanuts"
+      ],
+      "added": "2023-12-07T17:39:21Z"
+     },
+     {
+      "id": "Character_JoyfulGrin",
+      "name": "Miguel Ángel",
+      "description": "Gran skater y maestro de los nunchakus siempre listo para la fiesta.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "1",
+       "text": "Introducido en Capítulo 5, Temporada 1.",
+       "backendValue": 28
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_joyfulgrin/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_joyfulgrin/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_joyfulgrin/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_joyfulgrin/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_joyfulgrin/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_joyfulgrin/wide.png"
+       }
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.Rejoice",
+       "Cosmetics.MetaTags.Special.BodySwap.Medium"
+      ],
+      "showcaseVideo": "xOuITt6k2I8",
+      "added": "2023-12-07T17:39:21Z"
+     },
+     {
+      "id": "Backpack_JoyfulGrin",
+      "name": "Tabla y nunchakus de Mikey",
+      "description": "Una funda personalizada de patineta que también sirve para nunchakus.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "1",
+       "text": "Introducido en Capítulo 5, Temporada 1.",
+       "backendValue": 28
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_joyfulgrin/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_joyfulgrin/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_joyfulgrin/featured.png"
+      },
+      "added": "2023-12-07T17:39:21Z"
+     },
+     {
+      "id": "Pickaxe_JoyfulGrin",
+      "name": "Nunchakus de Mikey",
+      "description": "Un regalo de Splinter, el arma favorita de Mikey.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "1",
+       "text": "Introducido en Capítulo 5, Temporada 1.",
+       "backendValue": 28
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_joyfulgrin/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_joyfulgrin/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_joyfulgrin/featured.png"
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.JoyfulGrin"
+      ],
+      "added": "2023-12-07T17:39:21Z"
+     },
+     {
+      "id": "Character_QualityCreek",
+      "name": "Donatello",
+      "description": "Experto en tecnología, genio de los autos y maestro del bo.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "1",
+       "text": "Introducido en Capítulo 5, Temporada 1.",
+       "backendValue": 28
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_qualitycreek/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_qualitycreek/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_qualitycreek/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_qualitycreek/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_qualitycreek/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_qualitycreek/wide.png"
+       }
+      },
+      "variants": [
+       {
+        "channel": "Material",
+        "type": "audífonos",
+        "options": [
+         {
+          "tag": "Mat1",
+          "name": "sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_qualitycreek/variants/material/mat1.png"
+         },
+         {
+          "tag": "Mat2",
+          "name": "no",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_qualitycreek/variants/material/mat2.png"
+         }
+        ]
+       }
+      ],
+      "metaTags": [
+       "Cosmetics.MetaTags.Rejoice",
+       "Cosmetics.MetaTags.Special.BodySwap.Medium"
+      ],
+      "showcaseVideo": "VoE9BXS21Lc",
+      "added": "2023-12-07T17:39:21Z"
+     },
+     {
+      "id": "Backpack_QualityCreek",
+      "name": "Funda del bo de Donnie",
+      "description": "Diseñada por Donnie para acceder a su arma con facilidad.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "1",
+       "text": "Introducido en Capítulo 5, Temporada 1.",
+       "backendValue": 28
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_qualitycreek/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_qualitycreek/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_qualitycreek/featured.png"
+      },
+      "added": "2023-12-07T17:39:21Z"
+     },
+     {
+      "id": "Pickaxe_QualityCreek",
+      "name": "Bo de Donnie",
+      "description": "Un regalo de Splinter, el arma favorita de Donnie.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "1",
+       "text": "Introducido en Capítulo 5, Temporada 1.",
+       "backendValue": 28
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_qualitycreek/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_qualitycreek/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_qualitycreek/featured.png"
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.QualityCreek"
+      ],
+      "added": "2023-12-07T17:39:21Z"
+     },
+     {
+      "id": "Character_PowerfulDozen",
+      "name": "Rafael",
+      "description": "Maestro del sai siempre listo para luchar.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "1",
+       "text": "Introducido en Capítulo 5, Temporada 1.",
+       "backendValue": 28
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_powerfuldozen/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_powerfuldozen/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_powerfuldozen/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_powerfuldozen/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_powerfuldozen/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_powerfuldozen/wide.png"
+       }
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.Rejoice",
+       "Cosmetics.MetaTags.Special.BodySwap.Medium"
+      ],
+      "showcaseVideo": "A24jNkbYUAM",
+      "added": "2023-12-07T17:39:21Z"
+     },
+     {
+      "id": "Backpack_PowerfulDozen",
+      "name": "Funda de los sai de Rafa",
+      "description": "Guarda las armas de Rafa y un montón de shuriken.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "1",
+       "text": "Introducido en Capítulo 5, Temporada 1.",
+       "backendValue": 28
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_powerfuldozen/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_powerfuldozen/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_powerfuldozen/featured.png"
+      },
+      "added": "2023-12-07T17:39:21Z"
+     },
+     {
+      "id": "Pickaxe_PowerfulDozen",
+      "name": "Sai de Rafa",
+      "description": "Un regalo de Splinter, el arma favorita de Rafa.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "1",
+       "text": "Introducido en Capítulo 5, Temporada 1.",
+       "backendValue": 28
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_powerfuldozen/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_powerfuldozen/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_powerfuldozen/featured.png"
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.PowerfulDozen"
+      ],
+      "added": "2023-12-07T17:39:21Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 2000,
+    "finalPrice": 2000,
+    "devName": "[VIRTUAL]1 x Captain America - Sam Wilson (MCU), 1 x Cap's Shield, 1 x Cap's Shield, 1 x EXO-7 Falcon Wings for -1 MtxCurrency",
+    "offerId": "v2:/8d8562c71614d8574cc8491f4864f2d16609c58f8b6ea9ed038fa429b026c3bd",
+    "inDate": "2026-12-11T00:00:00Z",
+    "outDate": "2026-12-14T23:59:59.999Z",
+    "offerTag": {
+     "id": "promodesc87",
+     "text": "¡Equipa el <highlight>ESCUDO DEL CAPITÁN</> como mochila retro o pico! ¡El planeador <highlight>ALAS EXO-7 FALCON</> se desplegará desde la mochila retro <highlight>ESCUDO DEL CAPITÁN</> cuando ambos estén equipados!"
+    },
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "ShangCaptGambit.98",
+    "layout": {
+     "id": "ShangCaptGambit",
+     "name": "Marvel",
+     "index": 54,
+     "rank": 192,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "616e6fff",
+     "color2": "000000ff",
+     "color3": "494f5aff",
+     "textBackgroundColor": "3a4044ff"
+    },
+    "tileBackgroundMaterial": "ShopTile_GrungeFrame",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_Character_Elevate",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S23/DAv2_Character_Elevate",
+    "newDisplayAsset": {
+     "id": "DAv2_Character_Elevate",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__fe526b968bdccbbc_1fbd72d5573e4123.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fe526b968bdccbbc/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__fe526b968bdccbbc_472dc5db3d950881.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fe526b968bdccbbc/renderimage_1.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_Elevate",
+      "name": "Capitán América - Sam Wilson (MCU)",
+      "description": "De Falcon a vengador a Capitán América.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Capitán América",
+       "text": "Pieza del conjunto Capitán América.",
+       "backendValue": "RevealMug"
+      },
+      "introduction": {
+       "chapter": "4",
+       "season": "1",
+       "text": "Introducido en Capítulo 4, Temporada 1.",
+       "backendValue": 23
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_elevate/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_elevate/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_elevate/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_elevate/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_elevate/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_elevate/wide.png"
+       }
+      },
+      "showcaseVideo": "FziLWoiT9tI",
+      "added": "2023-02-19T00:00:00Z"
+     },
+     {
+      "id": "Backpack_Elevate",
+      "name": "Escudo del Capitán",
+      "description": "Herencia de Steve Rogers.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Capitán América",
+       "text": "Pieza del conjunto Capitán América.",
+       "backendValue": "RevealMug"
+      },
+      "introduction": {
+       "chapter": "4",
+       "season": "1",
+       "text": "Introducido en Capítulo 4, Temporada 1.",
+       "backendValue": 23
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_elevate/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_elevate/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_elevate/featured.png"
+      },
+      "added": "2023-02-19T00:00:00Z"
+     },
+     {
+      "id": "Pickaxe_Elevate",
+      "name": "Escudo del Capitán",
+      "description": "Herencia de Steve Rogers.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Capitán América",
+       "text": "Pieza del conjunto Capitán América.",
+       "backendValue": "RevealMug"
+      },
+      "introduction": {
+       "chapter": "4",
+       "season": "1",
+       "text": "Introducido en Capítulo 4, Temporada 1.",
+       "backendValue": 23
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_elevate/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_elevate/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_elevate/featured.png"
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.Elevate"
+      ],
+      "added": "2023-02-19T00:00:00Z"
+     },
+     {
+      "id": "Glider_Elevate",
+      "name": "Alas EXO-7 Falcon",
+      "description": "Recreadas por el Grupo de Diseño Wakandiano.",
+      "type": {
+       "value": "glider",
+       "displayValue": "Planeador",
+       "backendValue": "AthenaGlider"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Capitán América",
+       "text": "Pieza del conjunto Capitán América.",
+       "backendValue": "RevealMug"
+      },
+      "introduction": {
+       "chapter": "4",
+       "season": "1",
+       "text": "Introducido en Capítulo 4, Temporada 1.",
+       "backendValue": 23
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_elevate/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/glider_elevate/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/glider_elevate/featured.png"
+      },
+      "added": "2023-02-19T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 1600,
+    "finalPrice": 1600,
+    "devName": "[VIRTUAL]1 x Krang's Android, 1 x Dimension Axe for 1600 MtxCurrency",
+    "offerId": "v2:/c8ad568e8109a117958ab9da8779a2a562fb17a22a2a085b8417ebd9fdd91d7e",
+    "inDate": "2026-12-12T00:00:00Z",
+    "outDate": "2026-12-16T23:59:59.999Z",
+    "bundle": {
+     "name": "Androide de Krang",
+     "info": "Bundle",
+     "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5eaf4e7366d854d8/renderimage_0.png"
+    },
+    "offerTag": {
+     "id": "crumbviolin",
+     "text": "¡El Hacha de la Dimensión muestra un estilo distinto al equiparla con el atuendo Androide de Krang!"
+    },
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -3,
+    "layoutId": "TMNTALL.97",
+    "layout": {
+     "id": "TMNTALL",
+     "name": "Tortugas Ninja",
+     "index": 3,
+     "rank": 196,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "ad7acaff",
+     "color3": "502969ff",
+     "textBackgroundColor": "502969ff"
+    },
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_CrumbViolin_Static_Bundle",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S34/DAv2_Bundle_Featured_CrumbViolin_Static",
+    "newDisplayAsset": {
+     "id": "DAv2_Bundle_Featured_CrumbViolin_Static",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__5eaf4e7366d854d8_61b38eb869033734.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5eaf4e7366d854d8/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__5eaf4e7366d854d8_c36b30a322d54278.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5eaf4e7366d854d8/renderimage_1.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_CrumbViolin",
+      "name": "Androide de Krang",
+      "description": "Un androide equipado con armas, diseñado por Krang y Destructor.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_crumbviolin/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_crumbviolin/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_crumbviolin/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_crumbviolin/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_crumbviolin/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_crumbviolin/wide.png"
+       }
+      },
+      "builtInEmoteIds": [
+       "EID_CrumbViolin"
+      ],
+      "metaTags": [
+       "Cosmetics.MetaTags.Special.BodySwap.Full"
+      ],
+      "showcaseVideo": "a1z1m6Kih_4",
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "Pickaxe_CrumbViolin",
+      "name": "Hacha de la Dimensión",
+      "description": "Un hacha que cualquier habitante de la Dimensión X tiene a mano.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "rare",
+       "displayValue": "Raro",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_crumbviolin/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_crumbviolin/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_crumbviolin/featured.png"
+      },
+      "added": "2025-04-22T15:52:48Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 1200,
+    "finalPrice": 1200,
+    "devName": "[VIRTUAL]1 x Rocksteady for 1200 MtxCurrency",
+    "offerId": "v2:/3acc5e4b838d80d1056628a9f6944d4596f5e264393aa756897dd6045fec0dec",
+    "inDate": "2026-12-12T00:00:00Z",
+    "outDate": "2026-12-16T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -2,
+    "layoutId": "TMNTALL.97",
+    "layout": {
+     "id": "TMNTALL",
+     "name": "Tortugas Ninja",
+     "index": 3,
+     "rank": 196,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "ad7acaff",
+     "color3": "502969ff",
+     "textBackgroundColor": "502969ff"
+    },
+    "tileSize": "Size_1_x_1",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S34/DAv2_Character_InkHoop",
+    "newDisplayAsset": {
+     "id": "DAv2_Character_InkHoop",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__7c0a2a160946cf36_a3a0f26e3438e208.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7c0a2a160946cf36/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__7c0a2a160946cf36_1a904c27bac3b383.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7c0a2a160946cf36/renderimage_1.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__7c0a2a160946cf36_cf888ab2181a3249.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7c0a2a160946cf36/renderimage_2.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_InkHoop",
+      "name": "Rocksteady",
+      "description": "Un rinoceronte mutante, traficante de armas y uno de los mejores secuaces de Destructor.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_inkhoop/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_inkhoop/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_inkhoop/wide.png"
+       }
+      },
+      "variants": [
+       {
+        "channel": "Parts",
+        "type": "Casco",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/variants/parts/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/variants/parts/stage2.png"
+         }
+        ]
+       }
+      ],
+      "builtInEmoteIds": [
+       "EID_InkHoop"
+      ],
+      "metaTags": [
+       "Cosmetics.MetaTags.Special.BodySwap.Full"
+      ],
+      "showcaseVideo": "bh_YKiJe5S0",
+      "added": "2025-04-22T15:52:48Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 1200,
+    "finalPrice": 1200,
+    "devName": "[VIRTUAL]1 x Bebop for 1200 MtxCurrency",
+    "offerId": "v2:/edca2c840c5067fbaf332dc77956b8d7fc7e1fd151521cd2bb81e5d02d74455f",
+    "inDate": "2026-12-12T00:00:00Z",
+    "outDate": "2026-12-16T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "TMNTALL.97",
+    "layout": {
+     "id": "TMNTALL",
+     "name": "Tortugas Ninja",
+     "index": 3,
+     "rank": 196,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "ad7acaff",
+     "color3": "502969ff",
+     "textBackgroundColor": "502969ff"
+    },
+    "tileSize": "Size_1_x_1",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S34/DAv2_Character_BakerStep",
+    "newDisplayAsset": {
+     "id": "DAv2_Character_BakerStep",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__9cc7fc22ff0807b5_d69051908085e620.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9cc7fc22ff0807b5/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__9cc7fc22ff0807b5_05542443a25025e6.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9cc7fc22ff0807b5/renderimage_1.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_BakerStep",
+      "name": "Bebop",
+      "description": "Un jabalí verrugoso mutante, ladrón profesional y uno de los mejores secuaces de Destructor.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_bakerstep/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_bakerstep/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_bakerstep/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_bakerstep/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_bakerstep/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_bakerstep/wide.png"
+       }
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.Special.BodySwap.Medium"
+      ],
+      "showcaseVideo": "9ITCemkbFz8",
+      "added": "2025-04-22T15:52:48Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 8900,
+    "finalPrice": 3200,
+    "devName": "[VIRTUAL]1 x Krang's Android, 1 x Dimension Axe, 1 x Bebop, 1 x Rocksteady, 1 x Beatdown Boogie, 1 x Lil' Transport Drill, 1 x Chest Bump, 1 x Snout Smasher, 1 x Combat Machete, 1 x Combat Machete, 1 x Dimension X Portal, 1 x Oink Lid, 1 x Bebop Beats, 1 x Bebop Beats, 1 x Bebop Beats, 1 x Rock Steady, 1 x Rock Steady, 1 x Rock Steady for -1 MtxCurrency",
+    "offerId": "v2:/4cc54f6f10528a51a7fd2eef0b121d3dbcfb36a1c9e37629cf966df25a80e462",
+    "inDate": "2026-12-12T00:00:00Z",
+    "outDate": "2026-12-16T23:59:59.999Z",
+    "bundle": {
+     "name": "Lote Adversarios de las tortugas",
+     "info": "Bundle",
+     "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b7b52ce9cb760ba8/renderimage_0.png"
+    },
+    "banner": {
+     "value": "5700 monedas V de descuento",
+     "intensity": "Low",
+     "backendValue": "AmountOff"
+    },
+    "offerTag": {
+     "id": "crumbviolin",
+     "text": "¡El Hacha de la Dimensión muestra un estilo distinto al equiparla con el atuendo Androide de Krang!"
+    },
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -2,
+    "layoutId": "TMNTALL.99",
+    "layout": {
+     "id": "TMNTALL",
+     "name": "Tortugas Ninja",
+     "index": 3,
+     "rank": 196,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "ad7acaff",
+     "color3": "502969ff",
+     "textBackgroundColor": "502969ff"
+    },
+    "tileSize": "Size_2_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_EarthWax_Bundle",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S34/DAv2_Bundle_Featured_EarthWax",
+    "newDisplayAsset": {
+     "id": "DAv2_Bundle_Featured_EarthWax",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__b7b52ce9cb760ba8_b1660ec00d8dc597.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b7b52ce9cb760ba8/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__b7b52ce9cb760ba8_02dadefd60ac2410.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b7b52ce9cb760ba8/renderimage_1.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__b7b52ce9cb760ba8_7aa2a2293e659b78.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b7b52ce9cb760ba8/renderimage_2.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_CrumbViolin",
+      "name": "Androide de Krang",
+      "description": "Un androide equipado con armas, diseñado por Krang y Destructor.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_crumbviolin/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_crumbviolin/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_crumbviolin/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_crumbviolin/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_crumbviolin/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_crumbviolin/wide.png"
+       }
+      },
+      "builtInEmoteIds": [
+       "EID_CrumbViolin"
+      ],
+      "metaTags": [
+       "Cosmetics.MetaTags.Special.BodySwap.Full"
+      ],
+      "showcaseVideo": "a1z1m6Kih_4",
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "Pickaxe_CrumbViolin",
+      "name": "Hacha de la Dimensión",
+      "description": "Un hacha que cualquier habitante de la Dimensión X tiene a mano.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "rare",
+       "displayValue": "Raro",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_crumbviolin/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_crumbviolin/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_crumbviolin/featured.png"
+      },
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "Character_BakerStep",
+      "name": "Bebop",
+      "description": "Un jabalí verrugoso mutante, ladrón profesional y uno de los mejores secuaces de Destructor.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_bakerstep/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_bakerstep/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_bakerstep/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_bakerstep/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_bakerstep/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_bakerstep/wide.png"
+       }
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.Special.BodySwap.Medium"
+      ],
+      "showcaseVideo": "9ITCemkbFz8",
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "Character_InkHoop",
+      "name": "Rocksteady",
+      "description": "Un rinoceronte mutante, traficante de armas y uno de los mejores secuaces de Destructor.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "epic",
+       "displayValue": "Épico",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_inkhoop/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_inkhoop/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_inkhoop/wide.png"
+       }
+      },
+      "variants": [
+       {
+        "channel": "Parts",
+        "type": "Casco",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Sí",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/variants/parts/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "No",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/variants/parts/stage2.png"
+         }
+        ]
+       }
+      ],
+      "builtInEmoteIds": [
+       "EID_InkHoop"
+      ],
+      "metaTags": [
+       "Cosmetics.MetaTags.Special.BodySwap.Full"
+      ],
+      "showcaseVideo": "bh_YKiJe5S0",
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "EID_BakerStep",
+      "name": "Baile vapuleador",
+      "description": "Darle una paliza a una tortuga, listo. Aprender a bailar, en proceso.",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "uncommon",
+       "displayValue": "Poco común",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_bakerstep/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_bakerstep/icon.png"
+      },
+      "showcaseVideo": "Js3SHe3-jM4",
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "EID_CrumbViolin_Baguette",
+      "name": "Taladro transportín",
+      "description": "Da un paseo en un transporte del tecnódromo.",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "uncommon",
+       "displayValue": "Poco común",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_crumbviolin_baguette/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_crumbviolin_baguette/icon.png"
+      },
+      "showcaseVideo": "Q1rK2yFoEwM",
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "EID_InkHoop_Yodel",
+      "name": "Choque de pecho",
+      "description": "¡Ven aquí!",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "uncommon",
+       "displayValue": "Poco común",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_inkhoop_yodel/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_inkhoop_yodel/icon.png"
+      },
+      "showcaseVideo": "RPNzMO4P_88",
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "Pickaxe_BakerStep",
+      "name": "Machacahocicos",
+      "description": "Listo para romper algunos caparazones.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "rare",
+       "displayValue": "Raro",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bakerstep/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bakerstep/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bakerstep/featured.png"
+      },
+      "showcaseVideo": "2lHXSZCp-jU",
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "Pickaxe_InkHoop",
+      "name": "Machete de combate",
+      "description": "El arma personalizada de Rocksteady.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "rare",
+       "displayValue": "Raro",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_inkhoop/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_inkhoop/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_inkhoop/featured.png"
+      },
+      "metaTags": [
+       "Cosmetics.MetaTags.Style.OptionA"
+      ],
+      "showcaseVideo": "6F6wiAZ31Ts",
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "Backpack_InkHoop",
+      "name": "Machete de combate",
+      "description": "El arma personalizada de Rocksteady.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "rare",
+       "displayValue": "Raro",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_inkhoop/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_inkhoop/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_inkhoop/featured.png"
+      },
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "Backpack_CrumbViolin",
+      "name": "Portal a la Dimensión X",
+      "description": "Un portal móvil diseñado por Krang.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "rare",
+       "displayValue": "Raro",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_crumbviolin/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_crumbviolin/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_crumbviolin/featured.png"
+      },
+      "showcaseVideo": "4QGg16dW-qw",
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "Backpack_BakerStep",
+      "name": "Escudo con pinchos",
+      "description": "Una tapa de bote de basura que sirve como escudo.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "rare",
+       "displayValue": "Raro",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "introduction": {
+       "chapter": "6",
+       "season": "2",
+       "text": "Introducido en Capítulo 6, Temporada 2.",
+       "backendValue": 34
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_bakerstep/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_bakerstep/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_bakerstep/featured.png"
+      },
+      "showcaseVideo": "69i-CMuglcU",
+      "added": "2025-04-22T15:52:48Z"
+     },
+     {
+      "id": "Backpack_BakerStep_Drum",
+      "name": "Batería de Bebop",
+      "description": "Este kit de jabalí verrugoso tiene todo el ritmo que carecen las tortugas.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "rare",
+       "displayValue": "Raro",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_bakerstep_drum/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_bakerstep_drum/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_bakerstep_drum/featured.png"
+      },
+      "added": "2025-04-23T00:00:00Z"
+     },
+     {
+      "id": "Pickaxe_BakerStep_Drum",
+      "name": "Batería de Bebop",
+      "description": "Este kit de jabalí verrugoso tiene todo el ritmo que carecen las tortugas.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "rare",
+       "displayValue": "Raro",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bakerstep_drum/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bakerstep_drum/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bakerstep_drum/featured.png"
+      },
+      "added": "2025-04-23T00:00:00Z"
+     },
+     {
+      "id": "Backpack_InkHoop_Bass",
+      "name": "Rasgueo rocoso",
+      "description": "Resiste la fuerza de rasgueo de un rinoceronte.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "rare",
+       "displayValue": "Raro",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_inkhoop_bass/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_inkhoop_bass/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_inkhoop_bass/featured.png"
+      },
+      "added": "2025-04-23T00:00:00Z"
+     },
+     {
+      "id": "Pickaxe_InkHoop_Bass",
+      "name": "Rasgueo rocoso",
+      "description": "Resiste la fuerza de rasgueo de un rinoceronte.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "rare",
+       "displayValue": "Raro",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "set": {
+       "value": "Tortugas Ninja",
+       "text": "Pieza del conjunto Tortugas Ninja.",
+       "backendValue": "TumbleCourt"
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_inkhoop_bass/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_inkhoop_bass/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_inkhoop_bass/featured.png"
+      },
+      "added": "2025-04-23T00:00:00Z"
+     }
+    ],
+    "instruments": [
+     {
+      "id": "Sparks_Drum_BakerStep",
+      "name": "Batería de Bebop",
+      "description": "Este kit de jabalí verrugoso tiene todo el ritmo que carecen las tortugas.",
+      "type": {
+       "value": "drum",
+       "displayValue": "Batería",
+       "backendValue": "SparksDrum"
+      },
+      "rarity": {
+       "value": "common",
+       "displayValue": "Común",
+       "backendValue": "EFortRarity::Common"
+      },
+      "images": {
+       "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_drum_bakerstep/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_drum_bakerstep/large.png"
+      },
+      "added": "2025-04-22T15:51:59Z"
+     },
+     {
+      "id": "Sparks_Bass_InkHoop",
+      "name": "Rasgueo rocoso",
+      "description": "Resiste la fuerza de rasgueo de un rinoceronte.",
+      "type": {
+       "value": "bass",
+       "displayValue": "Bajo",
+       "backendValue": "SparksBass"
+      },
+      "rarity": {
+       "value": "common",
+       "displayValue": "Común",
+       "backendValue": "EFortRarity::Common"
+      },
+      "images": {
+       "small": "https://fortnite-api.com/images/cosmetics/instruments/sparks_bass_inkhoop/small.png",
+       "large": "https://fortnite-api.com/images/cosmetics/instruments/sparks_bass_inkhoop/large.png"
+      },
+      "added": "2025-04-22T15:51:59Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 1500,
+    "finalPrice": 1500,
+    "devName": "[VIRTUAL]1 x Shang-Chi, 1 x Great Protector's Shield for -1 MtxCurrency",
+    "offerId": "v2:/91a89e1e45fb1bce4dc59fc3eececaffb8e73fdaa2b20c00a24d4760ac3ffd4b",
+    "inDate": "2026-12-11T00:00:00Z",
+    "outDate": "2026-12-14T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -2,
+    "layoutId": "ShangCaptGambit.97",
+    "layout": {
+     "id": "ShangCaptGambit",
+     "name": "Marvel",
+     "index": 54,
+     "rank": 192,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "616e6fff",
+     "color2": "000000ff",
+     "color3": "494f5aff",
+     "textBackgroundColor": "3a4044ff"
+    },
+    "tileBackgroundMaterial": "ShopTile_GrungeFrame",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_CID_A_193_Athena_Commando_M_Dragonfruit",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/DAv2_CID_A_193_M_Dragonfruit",
+    "newDisplayAsset": {
+     "id": "DAv2_CID_A_193_M_Dragonfruit",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__58cd06ac482a80ab_380420099e5cb5d0.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/58cd06ac482a80ab/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__58cd06ac482a80ab_aec8b01187f3b82d.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/58cd06ac482a80ab/renderimage_1.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "CID_A_193_Athena_Commando_M_Dragonfruit_7N3A3",
+      "name": "Shang-Chi",
+      "description": "El maestro de kung-fu.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Maestro del kung-fu",
+       "text": "Pieza del conjunto Maestro del kung-fu.",
+       "backendValue": "FightingKing"
+      },
+      "introduction": {
+       "chapter": "2",
+       "season": "7",
+       "text": "Introducido en Capítulo 2, Temporada 7.",
+       "backendValue": 17
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_193_athena_commando_m_dragonfruit_7n3a3/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_193_athena_commando_m_dragonfruit_7n3a3/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_193_athena_commando_m_dragonfruit_7n3a3/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_193_athena_commando_m_dragonfruit_7n3a3/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_193_athena_commando_m_dragonfruit_7n3a3/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_193_athena_commando_m_dragonfruit_7n3a3/wide.png"
+       }
+      },
+      "showcaseVideo": "FbgWu0Xan5E",
+      "added": "2021-09-02T15:31:05Z"
+     },
+     {
+      "id": "BID_837_Dragonfruit_0IZM3",
+      "name": "Escudo del Gran Protector",
+      "description": "Que los enemigos de la Sociedad de las Cinco Armas se anden con cuidado.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Maestro del kung-fu",
+       "text": "Pieza del conjunto Maestro del kung-fu.",
+       "backendValue": "FightingKing"
+      },
+      "introduction": {
+       "chapter": "2",
+       "season": "7",
+       "text": "Introducido en Capítulo 2, Temporada 7.",
+       "backendValue": 17
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_837_dragonfruit_0izm3/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/bid_837_dragonfruit_0izm3/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/bid_837_dragonfruit_0izm3/featured.png"
+      },
+      "added": "2021-09-02T15:31:05Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 1500,
+    "finalPrice": 1500,
+    "devName": "[VIRTUAL]1 x Kate Bishop, 1 x Kate's Quiver for -1 MtxCurrency",
+    "offerId": "v2:/7831995a5934380f68df4fbab75976af91b2dc1578369ee3df7a4e32e8d95c18",
+    "inDate": "2026-12-11T00:00:00Z",
+    "outDate": "2026-12-14T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -3,
+    "layoutId": "ShangCaptGambit.98",
+    "layout": {
+     "id": "ShangCaptGambit",
+     "name": "Marvel",
+     "index": 54,
+     "rank": 192,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "616e6fff",
+     "color2": "000000ff",
+     "color3": "494f5aff",
+     "textBackgroundColor": "3a4044ff"
+    },
+    "tileBackgroundMaterial": "ShopTile_GrungeFrame",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_CID_A_331_Athena_Commando_F_Keen_B4LF5",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/DAv2_CID_A_331_F_Keen_B4LF5",
+    "newDisplayAsset": {
+     "id": "DAv2_CID_A_331_F_Keen_B4LF5",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__43941cf38c9c8a5f_cfefcf40df38d185.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/43941cf38c9c8a5f/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__43941cf38c9c8a5f_bcf0ff236d70bb42.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/43941cf38c9c8a5f/renderimage_1.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "CID_A_331_Athena_Commando_F_Keen_B4LF5",
+      "name": "Kate Bishop",
+      "description": "Ser superheroína es lo mejor. Todos deberían intentarlo.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Hawkeye",
+       "text": "Pieza del conjunto Hawkeye.",
+       "backendValue": "StrangeReady"
+      },
+      "introduction": {
+       "chapter": "3",
+       "season": "1",
+       "text": "Introducido en Capítulo 3, Temporada 1.",
+       "backendValue": 19
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_331_athena_commando_f_keen_b4lf5/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_331_athena_commando_f_keen_b4lf5/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_331_athena_commando_f_keen_b4lf5/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_331_athena_commando_f_keen_b4lf5/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_331_athena_commando_f_keen_b4lf5/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_331_athena_commando_f_keen_b4lf5/wide.png"
+       }
+      },
+      "showcaseVideo": "6I02rN_W-z0",
+      "added": "2022-01-21T00:00:00Z"
+     },
+     {
+      "id": "BID_936_KeenFemale_90W2B",
+      "name": "Carcaj de Kate",
+      "description": "La memoria muscular es la clave.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Hawkeye",
+       "text": "Pieza del conjunto Hawkeye.",
+       "backendValue": "StrangeReady"
+      },
+      "introduction": {
+       "chapter": "3",
+       "season": "1",
+       "text": "Introducido en Capítulo 3, Temporada 1.",
+       "backendValue": 19
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_936_keenfemale_90w2b/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/bid_936_keenfemale_90w2b/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/bid_936_keenfemale_90w2b/featured.png"
+      },
+      "added": "2022-01-21T00:00:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}

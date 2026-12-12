@@ -1,0 +1,1575 @@
+{
+ "CID_A_340_Athena_Commando_M_Gimmick_HK68X": {
+  "id": "CID_A_340_Athena_Commando_M_Gimmick_HK68X",
+  "name": "Gambito",
+  "description": "Remy LeBeau, el curtido cajún.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "marvel",
+   "displayValue": "SERIE DE MARVEL",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "SERIE DE MARVEL",
+   "colors": [
+    "ed1c24ff",
+    "d60203ff",
+    "b30102ff",
+    "610709ff",
+    "280102ff"
+   ],
+   "backendValue": "MarvelSeries"
+  },
+  "set": {
+   "value": "Rogue y Gambito",
+   "text": "Pieza del conjunto Rogue y Gambito.",
+   "backendValue": "SpillSell"
+  },
+  "introduction": {
+   "chapter": "3",
+   "season": "1",
+   "text": "Introducido en Capítulo 3, Temporada 1.",
+   "backendValue": 19
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_340_athena_commando_m_gimmick_hk68x/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_340_athena_commando_m_gimmick_hk68x/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_340_athena_commando_m_gimmick_hk68x/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_340_athena_commando_m_gimmick_hk68x/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_340_athena_commando_m_gimmick_hk68x/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_340_athena_commando_m_gimmick_hk68x/wide.png"
+   }
+  },
+  "metaTags": [
+   "Cosmetics.MetaTags.GimmickMale"
+  ],
+  "showcaseVideo": "s45kbQihxTs",
+  "added": "2022-02-25T00:00:00Z",
+  "shopHistory": [
+   "2022-02-25T00:00:00Z",
+   "2022-02-26T00:00:00Z",
+   "2022-02-27T00:00:00Z",
+   "2022-02-28T00:00:00Z",
+   "2022-03-01T00:00:00Z",
+   "2022-03-02T00:00:00Z",
+   "2022-03-03T00:00:00Z",
+   "2022-03-04T00:00:00Z",
+   "2022-03-05T00:00:00Z",
+   "2022-03-06T00:00:00Z",
+   "2022-03-07T00:00:00Z",
+   "2022-12-28T00:00:00Z",
+   "2022-12-29T00:00:00Z",
+   "2023-01-20T00:00:00Z",
+   "2023-01-21T00:00:00Z",
+   "2023-01-22T00:00:00Z",
+   "2023-01-23T00:00:00Z",
+   "2023-01-24T00:00:00Z",
+   "2023-01-25T00:00:00Z",
+   "2023-01-26T00:00:00Z",
+   "2023-03-05T00:00:00Z",
+   "2023-03-06T00:00:00Z",
+   "2023-03-07T00:00:00Z",
+   "2023-03-08T00:00:00Z",
+   "2023-03-09T00:00:00Z",
+   "2023-03-10T00:00:00Z",
+   "2023-03-11T00:00:00Z",
+   "2023-08-19T00:00:00Z",
+   "2023-08-20T00:00:00Z",
+   "2023-08-21T00:00:00Z",
+   "2023-08-22T00:00:00Z",
+   "2023-08-23T00:00:00Z",
+   "2023-08-24T00:00:00Z",
+   "2023-08-25T00:00:00Z",
+   "2023-08-26T00:00:00Z",
+   "2023-08-27T00:00:00Z",
+   "2023-08-28T00:00:00Z",
+   "2023-08-29T00:00:00Z",
+   "2023-08-30T00:00:00Z",
+   "2023-08-31T00:00:00Z",
+   "2024-01-14T00:00:00Z",
+   "2024-01-15T00:00:00Z",
+   "2024-01-16T00:00:00Z",
+   "2024-01-17T00:00:00Z",
+   "2024-05-15T00:00:00Z",
+   "2024-05-16T00:00:00Z",
+   "2024-05-17T00:00:00Z",
+   "2024-05-18T00:00:00Z",
+   "2024-06-29T00:00:00Z",
+   "2024-06-30T00:00:00Z",
+   "2024-07-01T00:00:00Z",
+   "2024-07-02T00:00:00Z",
+   "2024-07-03T00:00:00Z",
+   "2024-07-04T00:00:00Z",
+   "2024-08-30T00:00:00Z",
+   "2024-08-31T00:00:00Z",
+   "2024-09-01T00:00:00Z",
+   "2024-09-02T00:00:00Z",
+   "2024-12-31T00:00:00Z",
+   "2025-01-01T00:00:00Z",
+   "2025-01-02T00:00:00Z",
+   "2025-01-03T00:00:00Z",
+   "2025-01-04T00:00:00Z",
+   "2025-04-06T00:00:00Z",
+   "2025-04-07T00:00:00Z",
+   "2025-09-28T00:00:00Z",
+   "2025-09-29T00:00:00Z",
+   "2025-09-30T00:00:00Z",
+   "2025-10-01T00:00:00Z",
+   "2026-04-07T00:00:00Z",
+   "2026-04-08T00:00:00Z",
+   "2026-04-09T00:00:00Z",
+   "2026-04-10T00:00:00Z",
+   "2026-08-06T00:00:00Z",
+   "2026-08-07T00:00:00Z",
+   "2026-08-08T00:00:00Z",
+   "2026-08-09T00:00:00Z",
+   "2026-08-10T00:00:00Z",
+   "2026-12-11T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ },
+ "CID_A_193_Athena_Commando_M_Dragonfruit_7N3A3": {
+  "id": "CID_A_193_Athena_Commando_M_Dragonfruit_7N3A3",
+  "name": "Shang-Chi",
+  "description": "El maestro de kung-fu.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "marvel",
+   "displayValue": "SERIE DE MARVEL",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "SERIE DE MARVEL",
+   "colors": [
+    "ed1c24ff",
+    "d60203ff",
+    "b30102ff",
+    "610709ff",
+    "280102ff"
+   ],
+   "backendValue": "MarvelSeries"
+  },
+  "set": {
+   "value": "Maestro del kung-fu",
+   "text": "Pieza del conjunto Maestro del kung-fu.",
+   "backendValue": "FightingKing"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "7",
+   "text": "Introducido en Capítulo 2, Temporada 7.",
+   "backendValue": 17
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_193_athena_commando_m_dragonfruit_7n3a3/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_193_athena_commando_m_dragonfruit_7n3a3/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_193_athena_commando_m_dragonfruit_7n3a3/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_193_athena_commando_m_dragonfruit_7n3a3/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_193_athena_commando_m_dragonfruit_7n3a3/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_193_athena_commando_m_dragonfruit_7n3a3/wide.png"
+   }
+  },
+  "showcaseVideo": "FbgWu0Xan5E",
+  "added": "2021-09-02T15:31:05Z",
+  "shopHistory": [
+   "2021-09-03T00:00:00Z",
+   "2021-09-04T00:00:00Z",
+   "2021-09-05T00:00:00Z",
+   "2021-09-06T00:00:00Z",
+   "2021-09-07T00:00:00Z",
+   "2021-09-08T00:00:00Z",
+   "2021-09-09T00:00:00Z",
+   "2021-09-10T00:00:00Z",
+   "2021-09-11T00:00:00Z",
+   "2021-09-12T00:00:00Z",
+   "2021-12-28T00:00:00Z",
+   "2021-12-29T00:00:00Z",
+   "2022-08-07T00:00:00Z",
+   "2022-08-08T00:00:00Z",
+   "2022-08-09T00:00:00Z",
+   "2022-08-10T00:00:00Z",
+   "2022-08-11T00:00:00Z",
+   "2022-08-12T00:00:00Z",
+   "2022-08-13T00:00:00Z",
+   "2022-12-28T00:00:00Z",
+   "2022-12-29T00:00:00Z",
+   "2023-01-20T00:00:00Z",
+   "2023-01-21T00:00:00Z",
+   "2023-01-22T00:00:00Z",
+   "2023-01-23T00:00:00Z",
+   "2023-01-24T00:00:00Z",
+   "2023-01-25T00:00:00Z",
+   "2023-01-26T00:00:00Z",
+   "2023-03-05T00:00:00Z",
+   "2023-03-06T00:00:00Z",
+   "2023-03-07T00:00:00Z",
+   "2023-03-08T00:00:00Z",
+   "2023-03-09T00:00:00Z",
+   "2023-03-10T00:00:00Z",
+   "2023-03-11T00:00:00Z",
+   "2023-08-19T00:00:00Z",
+   "2023-08-20T00:00:00Z",
+   "2023-08-21T00:00:00Z",
+   "2023-08-22T00:00:00Z",
+   "2023-08-23T00:00:00Z",
+   "2023-08-24T00:00:00Z",
+   "2023-08-25T00:00:00Z",
+   "2023-08-26T00:00:00Z",
+   "2023-08-27T00:00:00Z",
+   "2023-08-28T00:00:00Z",
+   "2023-08-29T00:00:00Z",
+   "2023-08-30T00:00:00Z",
+   "2023-08-31T00:00:00Z",
+   "2024-06-22T00:00:00Z",
+   "2024-06-23T00:00:00Z",
+   "2024-06-24T00:00:00Z",
+   "2024-10-15T00:00:00Z",
+   "2024-10-16T00:00:00Z",
+   "2024-10-17T00:00:00Z",
+   "2026-12-11T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ },
+ "CID_A_331_Athena_Commando_F_Keen_B4LF5": {
+  "id": "CID_A_331_Athena_Commando_F_Keen_B4LF5",
+  "name": "Kate Bishop",
+  "description": "Ser superheroína es lo mejor. Todos deberían intentarlo.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "marvel",
+   "displayValue": "SERIE DE MARVEL",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "SERIE DE MARVEL",
+   "colors": [
+    "ed1c24ff",
+    "d60203ff",
+    "b30102ff",
+    "610709ff",
+    "280102ff"
+   ],
+   "backendValue": "MarvelSeries"
+  },
+  "set": {
+   "value": "Hawkeye",
+   "text": "Pieza del conjunto Hawkeye.",
+   "backendValue": "StrangeReady"
+  },
+  "introduction": {
+   "chapter": "3",
+   "season": "1",
+   "text": "Introducido en Capítulo 3, Temporada 1.",
+   "backendValue": 19
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_331_athena_commando_f_keen_b4lf5/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_331_athena_commando_f_keen_b4lf5/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_331_athena_commando_f_keen_b4lf5/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_331_athena_commando_f_keen_b4lf5/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_331_athena_commando_f_keen_b4lf5/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_331_athena_commando_f_keen_b4lf5/wide.png"
+   }
+  },
+  "showcaseVideo": "6I02rN_W-z0",
+  "added": "2022-01-21T00:00:00Z",
+  "shopHistory": [
+   "2022-01-21T00:00:00Z",
+   "2022-01-22T00:00:00Z",
+   "2022-01-23T00:00:00Z",
+   "2022-01-24T00:00:00Z",
+   "2022-01-25T00:00:00Z",
+   "2022-01-26T00:00:00Z",
+   "2022-01-27T00:00:00Z",
+   "2022-01-28T00:00:00Z",
+   "2022-01-29T00:00:00Z",
+   "2022-01-30T00:00:00Z",
+   "2022-08-07T00:00:00Z",
+   "2022-08-08T00:00:00Z",
+   "2022-08-09T00:00:00Z",
+   "2022-08-10T00:00:00Z",
+   "2022-08-11T00:00:00Z",
+   "2022-08-12T00:00:00Z",
+   "2022-08-13T00:00:00Z",
+   "2022-12-28T00:00:00Z",
+   "2022-12-29T00:00:00Z",
+   "2023-01-20T00:00:00Z",
+   "2023-01-21T00:00:00Z",
+   "2023-01-22T00:00:00Z",
+   "2023-01-23T00:00:00Z",
+   "2023-01-24T00:00:00Z",
+   "2023-01-25T00:00:00Z",
+   "2023-01-26T00:00:00Z",
+   "2023-03-05T00:00:00Z",
+   "2023-03-06T00:00:00Z",
+   "2023-03-07T00:00:00Z",
+   "2023-03-08T00:00:00Z",
+   "2023-03-09T00:00:00Z",
+   "2023-03-10T00:00:00Z",
+   "2023-03-11T00:00:00Z",
+   "2023-07-01T00:00:00Z",
+   "2023-07-02T00:00:00Z",
+   "2023-07-03T00:00:00Z",
+   "2023-07-04T00:00:00Z",
+   "2023-07-05T00:00:00Z",
+   "2023-08-19T00:00:00Z",
+   "2023-08-20T00:00:00Z",
+   "2023-08-21T00:00:00Z",
+   "2023-08-22T00:00:00Z",
+   "2023-08-23T00:00:00Z",
+   "2023-08-24T00:00:00Z",
+   "2023-08-25T00:00:00Z",
+   "2023-08-26T00:00:00Z",
+   "2023-08-27T00:00:00Z",
+   "2023-08-28T00:00:00Z",
+   "2023-08-29T00:00:00Z",
+   "2023-08-30T00:00:00Z",
+   "2023-08-31T00:00:00Z",
+   "2024-01-17T00:00:00Z",
+   "2024-01-18T00:00:00Z",
+   "2024-01-19T00:00:00Z",
+   "2024-01-20T00:00:00Z",
+   "2024-06-22T00:00:00Z",
+   "2024-06-23T00:00:00Z",
+   "2024-06-24T00:00:00Z",
+   "2024-10-01T00:00:00Z",
+   "2024-10-02T00:00:00Z",
+   "2024-10-03T00:00:00Z",
+   "2025-04-06T00:00:00Z",
+   "2025-04-07T00:00:00Z",
+   "2025-09-23T00:00:00Z",
+   "2025-09-24T00:00:00Z",
+   "2025-09-25T00:00:00Z",
+   "2026-04-13T00:00:00Z",
+   "2026-04-14T00:00:00Z",
+   "2026-04-15T00:00:00Z",
+   "2026-04-16T00:00:00Z",
+   "2026-12-11T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ },
+ "Character_Elevate": {
+  "id": "Character_Elevate",
+  "name": "Capitán América - Sam Wilson (MCU)",
+  "description": "De Falcon a vengador a Capitán América.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "marvel",
+   "displayValue": "SERIE DE MARVEL",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "SERIE DE MARVEL",
+   "colors": [
+    "ed1c24ff",
+    "d60203ff",
+    "b30102ff",
+    "610709ff",
+    "280102ff"
+   ],
+   "backendValue": "MarvelSeries"
+  },
+  "set": {
+   "value": "Capitán América",
+   "text": "Pieza del conjunto Capitán América.",
+   "backendValue": "RevealMug"
+  },
+  "introduction": {
+   "chapter": "4",
+   "season": "1",
+   "text": "Introducido en Capítulo 4, Temporada 1.",
+   "backendValue": 23
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_elevate/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_elevate/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_elevate/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_elevate/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_elevate/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_elevate/wide.png"
+   }
+  },
+  "showcaseVideo": "FziLWoiT9tI",
+  "added": "2023-02-19T00:00:00Z",
+  "shopHistory": [
+   "2023-02-19T00:00:00Z",
+   "2023-02-20T00:00:00Z",
+   "2023-02-21T00:00:00Z",
+   "2023-02-22T00:00:00Z",
+   "2023-02-23T00:00:00Z",
+   "2023-02-24T00:00:00Z",
+   "2023-02-25T00:00:00Z",
+   "2023-02-26T00:00:00Z",
+   "2023-02-27T00:00:00Z",
+   "2023-02-28T00:00:00Z",
+   "2023-03-01T00:00:00Z",
+   "2023-03-02T00:00:00Z",
+   "2023-03-03T00:00:00Z",
+   "2023-03-04T00:00:00Z",
+   "2023-03-05T00:00:00Z",
+   "2023-03-06T00:00:00Z",
+   "2023-03-07T00:00:00Z",
+   "2023-03-08T00:00:00Z",
+   "2023-03-09T00:00:00Z",
+   "2023-03-10T00:00:00Z",
+   "2023-03-11T00:00:00Z",
+   "2023-07-01T00:00:00Z",
+   "2023-07-02T00:00:00Z",
+   "2023-07-03T00:00:00Z",
+   "2023-07-04T00:00:00Z",
+   "2023-07-05T00:00:00Z",
+   "2023-08-19T00:00:00Z",
+   "2023-08-20T00:00:00Z",
+   "2023-08-21T00:00:00Z",
+   "2023-08-22T00:00:00Z",
+   "2023-08-23T00:00:00Z",
+   "2023-08-24T00:00:00Z",
+   "2023-08-25T00:00:00Z",
+   "2023-08-26T00:00:00Z",
+   "2023-08-27T00:00:00Z",
+   "2023-08-28T00:00:00Z",
+   "2023-08-29T00:00:00Z",
+   "2023-08-30T00:00:00Z",
+   "2023-08-31T00:00:00Z",
+   "2024-01-17T00:00:00Z",
+   "2024-01-19T00:00:00Z",
+   "2024-01-20T00:00:00Z",
+   "2024-01-21T00:00:00Z",
+   "2024-03-31T00:00:00Z",
+   "2024-04-01T00:00:00Z",
+   "2024-04-02T00:00:00Z",
+   "2024-04-03T00:00:00Z",
+   "2024-07-04T00:00:00Z",
+   "2024-07-05T00:00:00Z",
+   "2024-07-06T00:00:00Z",
+   "2024-07-07T00:00:00Z",
+   "2024-07-08T00:00:00Z",
+   "2024-08-25T00:00:00Z",
+   "2024-08-26T00:00:00Z",
+   "2024-08-27T00:00:00Z",
+   "2024-08-28T00:00:00Z",
+   "2024-08-29T00:00:00Z",
+   "2024-10-08T00:00:00Z",
+   "2024-10-09T00:00:00Z",
+   "2024-10-10T00:00:00Z",
+   "2024-10-11T00:00:00Z",
+   "2025-02-14T00:00:00Z",
+   "2025-02-15T00:00:00Z",
+   "2025-02-16T00:00:00Z",
+   "2025-02-17T00:00:00Z",
+   "2025-02-18T00:00:00Z",
+   "2025-05-09T00:00:00Z",
+   "2025-05-10T00:00:00Z",
+   "2025-05-11T00:00:00Z",
+   "2025-07-04T00:00:00Z",
+   "2025-07-05T00:00:00Z",
+   "2025-07-06T00:00:00Z",
+   "2026-07-03T00:00:00Z",
+   "2026-07-04T00:00:00Z",
+   "2026-07-05T00:00:00Z",
+   "2026-07-06T00:00:00Z",
+   "2026-12-11T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ },
+ "Character_HotRanchPit": {
+  "id": "Character_HotRanchPit",
+  "name": "Post Malone",
+  "description": "Siempre listo para dar el salto.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "Set_09",
+   "text": "Pieza del conjunto Set_09.",
+   "backendValue": "MadTower"
+  },
+  "introduction": {
+   "chapter": "8",
+   "season": "1",
+   "text": "Introducido en Capítulo 8, Temporada 1.",
+   "backendValue": 44
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Particle",
+    "type": "Sombrero",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "Vaquero",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle2.png"
+     },
+     {
+      "tag": "Particle3",
+      "name": "Gorra hacia adelante",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle3.png"
+     },
+     {
+      "tag": "Particle4",
+      "name": "Gorra de Dallas Cowboys (hacia adelante)",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle4.png"
+     },
+     {
+      "tag": "Particle5",
+      "name": "Gorra hacia atrás",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/particle/particle5.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "Camiseta",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Cuello de camiseta",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage2.png"
+     },
+     {
+      "tag": "Stage3",
+      "name": "Camiseta raglán",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage3.png"
+     },
+     {
+      "tag": "Stage4",
+      "name": "Camiseta de camuflaje",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage4.png"
+     },
+     {
+      "tag": "Stage5",
+      "name": "Camiseta de Dallas Cowboys (azul)",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage5.png"
+     },
+     {
+      "tag": "Stage6",
+      "name": "Camiseta de Dallas Cowboys (blanca)",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/parts/stage6.png"
+     }
+    ]
+   },
+   {
+    "channel": "Outfit",
+    "type": "Abrigo sí/no",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/outfit/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "rojo",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/outfit/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "JerseyColor",
+    "type": "Estilo de chaqueta",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "antelina",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/jerseycolor/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "tela vaquera clara",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/jerseycolor/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "tela vaquera oscura",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/jerseycolor/mat3.png"
+     },
+     {
+      "tag": "Mat4",
+      "name": "tela vaquera desgastada",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/jerseycolor/mat4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Material",
+    "type": "Largos",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "tela vaquera clara",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "tela vaquera oscura",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "tela vaquera desgastada",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/material/mat3.png"
+     }
+    ]
+   },
+   {
+    "channel": "Emissive",
+    "type": "Calzado",
+    "options": [
+     {
+      "tag": "Emissive1",
+      "name": "leather",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/emissive/emissive1.png"
+     },
+     {
+      "tag": "Emissive2",
+      "name": "tan",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/emissive/emissive2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Pattern",
+    "type": "Logo de camiseta sí/no",
+    "options": [
+     {
+      "tag": "Stage2",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/pattern/stage2.png"
+     },
+     {
+      "tag": "Stage1",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/pattern/stage1.png"
+     }
+    ]
+   },
+   {
+    "channel": "0",
+    "type": "Número de camiseta sí/no",
+    "options": [
+     {
+      "tag": "Stage2",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/0/stage2.png"
+     },
+     {
+      "tag": "Stage1",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/0/stage1.png"
+     }
+    ]
+   },
+   {
+    "channel": "Progressive",
+    "type": "Cuello de abrigo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Pelaje",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/progressive/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Suede",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/progressive/stage2.png"
+     },
+     {
+      "tag": "Stage3",
+      "name": "Gamuza oscura",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/progressive/stage3.png"
+     },
+     {
+      "tag": "Stage4",
+      "name": "Mezclilla",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/variants/progressive/stage4.png"
+     }
+    ]
+   }
+  ],
+  "dynamicPakId": "1029",
+  "added": "2026-12-09T14:30:30Z",
+  "shopHistory": [
+   "2026-12-11T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ },
+ "Character_HotRanchTilt": {
+  "id": "Character_HotRanchTilt",
+  "name": "Young Stoney",
+  "description": "La leyenda antes de la leyenda.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "Set_09",
+   "text": "Pieza del conjunto Set_09.",
+   "backendValue": "MadTower"
+  },
+  "introduction": {
+   "chapter": "8",
+   "season": "1",
+   "text": "Introducido en Capítulo 8, Temporada 1.",
+   "backendValue": 44
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Chaleco",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "reactividad",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/variants/particle/particle2.png"
+     }
+    ]
+   }
+  ],
+  "dynamicPakId": "1029",
+  "added": "2026-12-09T14:30:30Z",
+  "shopHistory": [
+   "2026-12-11T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ },
+ "Character_QuietPeanuts": {
+  "id": "Character_QuietPeanuts",
+  "name": "Leonardo",
+  "description": "Líder de equipo dedicado y maestro de la katana.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Tortugas Ninja",
+   "text": "Pieza del conjunto Tortugas Ninja.",
+   "backendValue": "TumbleCourt"
+  },
+  "introduction": {
+   "chapter": "5",
+   "season": "1",
+   "text": "Introducido en Capítulo 5, Temporada 1.",
+   "backendValue": 28
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_quietpeanuts/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_quietpeanuts/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_quietpeanuts/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_quietpeanuts/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_quietpeanuts/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_quietpeanuts/wide.png"
+   }
+  },
+  "metaTags": [
+   "Cosmetics.MetaTags.Rejoice",
+   "Cosmetics.MetaTags.Special.BodySwap.Medium"
+  ],
+  "showcaseVideo": "8UgsDrCG4ps",
+  "added": "2023-12-07T17:39:21Z",
+  "shopHistory": [
+   "2023-12-15T00:00:00Z",
+   "2023-12-16T00:00:00Z",
+   "2023-12-17T00:00:00Z",
+   "2023-12-18T00:00:00Z",
+   "2023-12-19T00:00:00Z",
+   "2023-12-20T00:00:00Z",
+   "2023-12-21T00:00:00Z",
+   "2023-12-22T00:00:00Z",
+   "2023-12-23T00:00:00Z",
+   "2023-12-24T00:00:00Z",
+   "2023-12-25T00:00:00Z",
+   "2023-12-26T00:00:00Z",
+   "2024-02-09T00:00:00Z",
+   "2024-02-10T00:00:00Z",
+   "2024-02-11T00:00:00Z",
+   "2024-02-12T00:00:00Z",
+   "2024-02-13T00:00:00Z",
+   "2024-02-14T00:00:00Z",
+   "2024-02-15T00:00:00Z",
+   "2024-02-16T00:00:00Z",
+   "2024-02-17T00:00:00Z",
+   "2024-02-18T00:00:00Z",
+   "2024-02-19T00:00:00Z",
+   "2024-02-20T00:00:00Z",
+   "2024-02-21T00:00:00Z",
+   "2024-02-22T00:00:00Z",
+   "2024-02-23T00:00:00Z",
+   "2024-02-24T00:00:00Z",
+   "2024-02-25T00:00:00Z",
+   "2024-02-26T00:00:00Z",
+   "2024-02-27T00:00:00Z",
+   "2024-04-24T00:00:00Z",
+   "2024-04-25T00:00:00Z",
+   "2024-04-26T00:00:00Z",
+   "2024-04-27T00:00:00Z",
+   "2024-04-28T00:00:00Z",
+   "2024-05-21T00:00:00Z",
+   "2024-05-22T00:00:00Z",
+   "2024-05-23T00:00:00Z",
+   "2024-05-24T00:00:00Z",
+   "2024-05-25T00:00:00Z",
+   "2024-05-26T00:00:00Z",
+   "2024-06-30T00:00:00Z",
+   "2024-07-01T00:00:00Z",
+   "2024-07-02T00:00:00Z",
+   "2024-07-03T00:00:00Z",
+   "2024-08-29T00:00:00Z",
+   "2024-08-30T00:00:00Z",
+   "2024-08-31T00:00:00Z",
+   "2024-09-01T00:00:00Z",
+   "2024-09-02T00:00:00Z",
+   "2024-09-03T00:00:00Z",
+   "2024-11-13T00:00:00Z",
+   "2024-11-14T00:00:00Z",
+   "2024-11-15T00:00:00Z",
+   "2024-11-16T00:00:00Z",
+   "2024-11-17T00:00:00Z",
+   "2024-12-15T00:00:00Z",
+   "2024-12-16T00:00:00Z",
+   "2024-12-17T00:00:00Z",
+   "2024-12-18T00:00:00Z",
+   "2024-12-19T00:00:00Z",
+   "2025-01-21T00:00:00Z",
+   "2025-01-22T00:00:00Z",
+   "2025-01-23T00:00:00Z",
+   "2025-04-26T00:00:00Z",
+   "2025-04-27T00:00:00Z",
+   "2025-04-28T00:00:00Z",
+   "2025-04-29T00:00:00Z",
+   "2025-04-30T00:00:00Z",
+   "2025-07-08T00:00:00Z",
+   "2025-07-09T00:00:00Z",
+   "2025-07-10T00:00:00Z",
+   "2025-07-11T00:00:00Z",
+   "2025-07-12T00:00:00Z",
+   "2025-07-13T00:00:00Z",
+   "2025-07-14T00:00:00Z",
+   "2025-07-15T00:00:00Z",
+   "2025-09-18T00:00:00Z",
+   "2025-09-19T00:00:00Z",
+   "2025-09-20T00:00:00Z",
+   "2025-09-21T00:00:00Z",
+   "2025-09-22T00:00:00Z",
+   "2025-09-23T00:00:00Z",
+   "2025-11-28T00:00:00Z",
+   "2025-11-29T00:00:00Z",
+   "2025-11-30T00:00:00Z",
+   "2025-12-01T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ },
+ "Character_JoyfulGrin": {
+  "id": "Character_JoyfulGrin",
+  "name": "Miguel Ángel",
+  "description": "Gran skater y maestro de los nunchakus siempre listo para la fiesta.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Tortugas Ninja",
+   "text": "Pieza del conjunto Tortugas Ninja.",
+   "backendValue": "TumbleCourt"
+  },
+  "introduction": {
+   "chapter": "5",
+   "season": "1",
+   "text": "Introducido en Capítulo 5, Temporada 1.",
+   "backendValue": 28
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_joyfulgrin/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_joyfulgrin/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_joyfulgrin/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_joyfulgrin/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_joyfulgrin/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_joyfulgrin/wide.png"
+   }
+  },
+  "metaTags": [
+   "Cosmetics.MetaTags.Rejoice",
+   "Cosmetics.MetaTags.Special.BodySwap.Medium"
+  ],
+  "showcaseVideo": "xOuITt6k2I8",
+  "added": "2023-12-07T17:39:21Z",
+  "shopHistory": [
+   "2023-12-15T00:00:00Z",
+   "2023-12-16T00:00:00Z",
+   "2023-12-17T00:00:00Z",
+   "2023-12-18T00:00:00Z",
+   "2023-12-19T00:00:00Z",
+   "2023-12-20T00:00:00Z",
+   "2023-12-21T00:00:00Z",
+   "2023-12-22T00:00:00Z",
+   "2023-12-23T00:00:00Z",
+   "2023-12-24T00:00:00Z",
+   "2023-12-25T00:00:00Z",
+   "2023-12-26T00:00:00Z",
+   "2024-02-09T00:00:00Z",
+   "2024-02-10T00:00:00Z",
+   "2024-02-11T00:00:00Z",
+   "2024-02-12T00:00:00Z",
+   "2024-02-13T00:00:00Z",
+   "2024-02-14T00:00:00Z",
+   "2024-02-15T00:00:00Z",
+   "2024-02-16T00:00:00Z",
+   "2024-02-17T00:00:00Z",
+   "2024-02-18T00:00:00Z",
+   "2024-02-19T00:00:00Z",
+   "2024-02-20T00:00:00Z",
+   "2024-02-21T00:00:00Z",
+   "2024-02-22T00:00:00Z",
+   "2024-02-23T00:00:00Z",
+   "2024-02-24T00:00:00Z",
+   "2024-02-25T00:00:00Z",
+   "2024-02-26T00:00:00Z",
+   "2024-02-27T00:00:00Z",
+   "2024-04-24T00:00:00Z",
+   "2024-04-25T00:00:00Z",
+   "2024-04-26T00:00:00Z",
+   "2024-04-27T00:00:00Z",
+   "2024-04-28T00:00:00Z",
+   "2024-05-21T00:00:00Z",
+   "2024-05-22T00:00:00Z",
+   "2024-05-23T00:00:00Z",
+   "2024-05-24T00:00:00Z",
+   "2024-05-25T00:00:00Z",
+   "2024-05-26T00:00:00Z",
+   "2024-06-30T00:00:00Z",
+   "2024-07-01T00:00:00Z",
+   "2024-07-02T00:00:00Z",
+   "2024-07-03T00:00:00Z",
+   "2024-08-29T00:00:00Z",
+   "2024-08-30T00:00:00Z",
+   "2024-08-31T00:00:00Z",
+   "2024-09-01T00:00:00Z",
+   "2024-09-02T00:00:00Z",
+   "2024-09-03T00:00:00Z",
+   "2024-11-13T00:00:00Z",
+   "2024-11-14T00:00:00Z",
+   "2024-11-15T00:00:00Z",
+   "2024-11-16T00:00:00Z",
+   "2024-11-17T00:00:00Z",
+   "2024-12-15T00:00:00Z",
+   "2024-12-16T00:00:00Z",
+   "2024-12-17T00:00:00Z",
+   "2024-12-18T00:00:00Z",
+   "2024-12-19T00:00:00Z",
+   "2025-01-21T00:00:00Z",
+   "2025-01-22T00:00:00Z",
+   "2025-01-23T00:00:00Z",
+   "2025-04-26T00:00:00Z",
+   "2025-04-27T00:00:00Z",
+   "2025-04-28T00:00:00Z",
+   "2025-04-29T00:00:00Z",
+   "2025-04-30T00:00:00Z",
+   "2025-07-08T00:00:00Z",
+   "2025-07-09T00:00:00Z",
+   "2025-07-10T00:00:00Z",
+   "2025-07-11T00:00:00Z",
+   "2025-07-12T00:00:00Z",
+   "2025-07-13T00:00:00Z",
+   "2025-07-14T00:00:00Z",
+   "2025-07-15T00:00:00Z",
+   "2025-09-18T00:00:00Z",
+   "2025-09-19T00:00:00Z",
+   "2025-09-20T00:00:00Z",
+   "2025-09-21T00:00:00Z",
+   "2025-09-22T00:00:00Z",
+   "2025-09-23T00:00:00Z",
+   "2025-11-28T00:00:00Z",
+   "2025-11-29T00:00:00Z",
+   "2025-11-30T00:00:00Z",
+   "2025-12-01T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ },
+ "Character_QualityCreek": {
+  "id": "Character_QualityCreek",
+  "name": "Donatello",
+  "description": "Experto en tecnología, genio de los autos y maestro del bo.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Tortugas Ninja",
+   "text": "Pieza del conjunto Tortugas Ninja.",
+   "backendValue": "TumbleCourt"
+  },
+  "introduction": {
+   "chapter": "5",
+   "season": "1",
+   "text": "Introducido en Capítulo 5, Temporada 1.",
+   "backendValue": 28
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_qualitycreek/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_qualitycreek/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_qualitycreek/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_qualitycreek/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_qualitycreek/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_qualitycreek/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "audífonos",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_qualitycreek/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_qualitycreek/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "metaTags": [
+   "Cosmetics.MetaTags.Rejoice",
+   "Cosmetics.MetaTags.Special.BodySwap.Medium"
+  ],
+  "showcaseVideo": "VoE9BXS21Lc",
+  "added": "2023-12-07T17:39:21Z",
+  "shopHistory": [
+   "2023-12-15T00:00:00Z",
+   "2023-12-16T00:00:00Z",
+   "2023-12-17T00:00:00Z",
+   "2023-12-18T00:00:00Z",
+   "2023-12-19T00:00:00Z",
+   "2023-12-20T00:00:00Z",
+   "2023-12-21T00:00:00Z",
+   "2023-12-22T00:00:00Z",
+   "2023-12-23T00:00:00Z",
+   "2023-12-24T00:00:00Z",
+   "2023-12-25T00:00:00Z",
+   "2023-12-26T00:00:00Z",
+   "2024-02-09T00:00:00Z",
+   "2024-02-10T00:00:00Z",
+   "2024-02-11T00:00:00Z",
+   "2024-02-12T00:00:00Z",
+   "2024-02-13T00:00:00Z",
+   "2024-02-14T00:00:00Z",
+   "2024-02-15T00:00:00Z",
+   "2024-02-16T00:00:00Z",
+   "2024-02-17T00:00:00Z",
+   "2024-02-18T00:00:00Z",
+   "2024-02-19T00:00:00Z",
+   "2024-02-20T00:00:00Z",
+   "2024-02-21T00:00:00Z",
+   "2024-02-22T00:00:00Z",
+   "2024-02-23T00:00:00Z",
+   "2024-02-24T00:00:00Z",
+   "2024-02-25T00:00:00Z",
+   "2024-02-26T00:00:00Z",
+   "2024-02-27T00:00:00Z",
+   "2024-04-24T00:00:00Z",
+   "2024-04-25T00:00:00Z",
+   "2024-04-26T00:00:00Z",
+   "2024-04-27T00:00:00Z",
+   "2024-04-28T00:00:00Z",
+   "2024-05-21T00:00:00Z",
+   "2024-05-22T00:00:00Z",
+   "2024-05-23T00:00:00Z",
+   "2024-05-24T00:00:00Z",
+   "2024-05-25T00:00:00Z",
+   "2024-05-26T00:00:00Z",
+   "2024-06-30T00:00:00Z",
+   "2024-07-01T00:00:00Z",
+   "2024-07-02T00:00:00Z",
+   "2024-07-03T00:00:00Z",
+   "2024-08-29T00:00:00Z",
+   "2024-08-30T00:00:00Z",
+   "2024-08-31T00:00:00Z",
+   "2024-09-01T00:00:00Z",
+   "2024-09-02T00:00:00Z",
+   "2024-09-03T00:00:00Z",
+   "2024-11-13T00:00:00Z",
+   "2024-11-14T00:00:00Z",
+   "2024-11-15T00:00:00Z",
+   "2024-11-16T00:00:00Z",
+   "2024-11-17T00:00:00Z",
+   "2024-12-15T00:00:00Z",
+   "2024-12-16T00:00:00Z",
+   "2024-12-17T00:00:00Z",
+   "2024-12-18T00:00:00Z",
+   "2024-12-19T00:00:00Z",
+   "2025-01-21T00:00:00Z",
+   "2025-01-22T00:00:00Z",
+   "2025-01-23T00:00:00Z",
+   "2025-04-26T00:00:00Z",
+   "2025-04-27T00:00:00Z",
+   "2025-04-28T00:00:00Z",
+   "2025-04-29T00:00:00Z",
+   "2025-04-30T00:00:00Z",
+   "2025-07-08T00:00:00Z",
+   "2025-07-09T00:00:00Z",
+   "2025-07-10T00:00:00Z",
+   "2025-07-11T00:00:00Z",
+   "2025-07-12T00:00:00Z",
+   "2025-07-13T00:00:00Z",
+   "2025-07-14T00:00:00Z",
+   "2025-07-15T00:00:00Z",
+   "2025-09-18T00:00:00Z",
+   "2025-09-19T00:00:00Z",
+   "2025-09-20T00:00:00Z",
+   "2025-09-21T00:00:00Z",
+   "2025-09-22T00:00:00Z",
+   "2025-09-23T00:00:00Z",
+   "2025-11-28T00:00:00Z",
+   "2025-11-29T00:00:00Z",
+   "2025-11-30T00:00:00Z",
+   "2025-12-01T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ },
+ "Character_PowerfulDozen": {
+  "id": "Character_PowerfulDozen",
+  "name": "Rafael",
+  "description": "Maestro del sai siempre listo para luchar.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Tortugas Ninja",
+   "text": "Pieza del conjunto Tortugas Ninja.",
+   "backendValue": "TumbleCourt"
+  },
+  "introduction": {
+   "chapter": "5",
+   "season": "1",
+   "text": "Introducido en Capítulo 5, Temporada 1.",
+   "backendValue": 28
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_powerfuldozen/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_powerfuldozen/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_powerfuldozen/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_powerfuldozen/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_powerfuldozen/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_powerfuldozen/wide.png"
+   }
+  },
+  "metaTags": [
+   "Cosmetics.MetaTags.Rejoice",
+   "Cosmetics.MetaTags.Special.BodySwap.Medium"
+  ],
+  "showcaseVideo": "A24jNkbYUAM",
+  "added": "2023-12-07T17:39:21Z",
+  "shopHistory": [
+   "2023-12-15T00:00:00Z",
+   "2023-12-16T00:00:00Z",
+   "2023-12-17T00:00:00Z",
+   "2023-12-18T00:00:00Z",
+   "2023-12-19T00:00:00Z",
+   "2023-12-20T00:00:00Z",
+   "2023-12-21T00:00:00Z",
+   "2023-12-22T00:00:00Z",
+   "2023-12-23T00:00:00Z",
+   "2023-12-24T00:00:00Z",
+   "2023-12-25T00:00:00Z",
+   "2023-12-26T00:00:00Z",
+   "2024-02-09T00:00:00Z",
+   "2024-02-10T00:00:00Z",
+   "2024-02-11T00:00:00Z",
+   "2024-02-12T00:00:00Z",
+   "2024-02-13T00:00:00Z",
+   "2024-02-14T00:00:00Z",
+   "2024-02-15T00:00:00Z",
+   "2024-02-16T00:00:00Z",
+   "2024-02-17T00:00:00Z",
+   "2024-02-18T00:00:00Z",
+   "2024-02-19T00:00:00Z",
+   "2024-02-20T00:00:00Z",
+   "2024-02-21T00:00:00Z",
+   "2024-02-22T00:00:00Z",
+   "2024-02-23T00:00:00Z",
+   "2024-02-24T00:00:00Z",
+   "2024-02-25T00:00:00Z",
+   "2024-02-26T00:00:00Z",
+   "2024-02-27T00:00:00Z",
+   "2024-04-24T00:00:00Z",
+   "2024-04-25T00:00:00Z",
+   "2024-04-26T00:00:00Z",
+   "2024-04-27T00:00:00Z",
+   "2024-04-28T00:00:00Z",
+   "2024-05-21T00:00:00Z",
+   "2024-05-22T00:00:00Z",
+   "2024-05-23T00:00:00Z",
+   "2024-05-24T00:00:00Z",
+   "2024-05-25T00:00:00Z",
+   "2024-05-26T00:00:00Z",
+   "2024-06-30T00:00:00Z",
+   "2024-07-01T00:00:00Z",
+   "2024-07-02T00:00:00Z",
+   "2024-07-03T00:00:00Z",
+   "2024-08-29T00:00:00Z",
+   "2024-08-30T00:00:00Z",
+   "2024-08-31T00:00:00Z",
+   "2024-09-01T00:00:00Z",
+   "2024-09-02T00:00:00Z",
+   "2024-09-03T00:00:00Z",
+   "2024-11-13T00:00:00Z",
+   "2024-11-14T00:00:00Z",
+   "2024-11-15T00:00:00Z",
+   "2024-11-16T00:00:00Z",
+   "2024-11-17T00:00:00Z",
+   "2024-12-15T00:00:00Z",
+   "2024-12-16T00:00:00Z",
+   "2024-12-17T00:00:00Z",
+   "2024-12-18T00:00:00Z",
+   "2024-12-19T00:00:00Z",
+   "2025-01-21T00:00:00Z",
+   "2025-01-22T00:00:00Z",
+   "2025-01-23T00:00:00Z",
+   "2025-04-26T00:00:00Z",
+   "2025-04-27T00:00:00Z",
+   "2025-04-28T00:00:00Z",
+   "2025-04-29T00:00:00Z",
+   "2025-04-30T00:00:00Z",
+   "2025-07-08T00:00:00Z",
+   "2025-07-09T00:00:00Z",
+   "2025-07-10T00:00:00Z",
+   "2025-07-11T00:00:00Z",
+   "2025-07-12T00:00:00Z",
+   "2025-07-13T00:00:00Z",
+   "2025-07-14T00:00:00Z",
+   "2025-07-15T00:00:00Z",
+   "2025-09-18T00:00:00Z",
+   "2025-09-19T00:00:00Z",
+   "2025-09-20T00:00:00Z",
+   "2025-09-21T00:00:00Z",
+   "2025-09-22T00:00:00Z",
+   "2025-09-23T00:00:00Z",
+   "2025-11-28T00:00:00Z",
+   "2025-11-29T00:00:00Z",
+   "2025-11-30T00:00:00Z",
+   "2025-12-01T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ },
+ "Character_CrumbViolin": {
+  "id": "Character_CrumbViolin",
+  "name": "Androide de Krang",
+  "description": "Un androide equipado con armas, diseñado por Krang y Destructor.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Tortugas Ninja",
+   "text": "Pieza del conjunto Tortugas Ninja.",
+   "backendValue": "TumbleCourt"
+  },
+  "introduction": {
+   "chapter": "6",
+   "season": "2",
+   "text": "Introducido en Capítulo 6, Temporada 2.",
+   "backendValue": 34
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_crumbviolin/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_crumbviolin/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_crumbviolin/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_crumbviolin/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_crumbviolin/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_crumbviolin/wide.png"
+   }
+  },
+  "builtInEmoteIds": [
+   "EID_CrumbViolin"
+  ],
+  "metaTags": [
+   "Cosmetics.MetaTags.Special.BodySwap.Full"
+  ],
+  "showcaseVideo": "a1z1m6Kih_4",
+  "added": "2025-04-22T15:52:48Z",
+  "shopHistory": [
+   "2025-04-23T00:00:00Z",
+   "2025-04-24T00:00:00Z",
+   "2025-04-25T00:00:00Z",
+   "2025-04-26T00:00:00Z",
+   "2025-04-27T00:00:00Z",
+   "2025-04-28T00:00:00Z",
+   "2025-04-29T00:00:00Z",
+   "2025-04-30T00:00:00Z",
+   "2025-05-01T00:00:00Z",
+   "2025-09-19T00:00:00Z",
+   "2025-09-20T00:00:00Z",
+   "2025-09-21T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ },
+ "Character_BakerStep": {
+  "id": "Character_BakerStep",
+  "name": "Bebop",
+  "description": "Un jabalí verrugoso mutante, ladrón profesional y uno de los mejores secuaces de Destructor.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Tortugas Ninja",
+   "text": "Pieza del conjunto Tortugas Ninja.",
+   "backendValue": "TumbleCourt"
+  },
+  "introduction": {
+   "chapter": "6",
+   "season": "2",
+   "text": "Introducido en Capítulo 6, Temporada 2.",
+   "backendValue": 34
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_bakerstep/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_bakerstep/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_bakerstep/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_bakerstep/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_bakerstep/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_bakerstep/wide.png"
+   }
+  },
+  "metaTags": [
+   "Cosmetics.MetaTags.Special.BodySwap.Medium"
+  ],
+  "showcaseVideo": "9ITCemkbFz8",
+  "added": "2025-04-22T15:52:48Z",
+  "shopHistory": [
+   "2025-04-23T00:00:00Z",
+   "2025-04-24T00:00:00Z",
+   "2025-04-25T00:00:00Z",
+   "2025-04-26T00:00:00Z",
+   "2025-04-27T00:00:00Z",
+   "2025-04-28T00:00:00Z",
+   "2025-04-29T00:00:00Z",
+   "2025-04-30T00:00:00Z",
+   "2025-05-01T00:00:00Z",
+   "2025-09-19T00:00:00Z",
+   "2025-09-20T00:00:00Z",
+   "2025-09-21T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ },
+ "Character_InkHoop": {
+  "id": "Character_InkHoop",
+  "name": "Rocksteady",
+  "description": "Un rinoceronte mutante, traficante de armas y uno de los mejores secuaces de Destructor.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Tortugas Ninja",
+   "text": "Pieza del conjunto Tortugas Ninja.",
+   "backendValue": "TumbleCourt"
+  },
+  "introduction": {
+   "chapter": "6",
+   "season": "2",
+   "text": "Introducido en Capítulo 6, Temporada 2.",
+   "backendValue": 34
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_inkhoop/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_inkhoop/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_inkhoop/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Casco",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_inkhoop/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "builtInEmoteIds": [
+   "EID_InkHoop"
+  ],
+  "metaTags": [
+   "Cosmetics.MetaTags.Special.BodySwap.Full"
+  ],
+  "showcaseVideo": "bh_YKiJe5S0",
+  "added": "2025-04-22T15:52:48Z",
+  "shopHistory": [
+   "2025-04-23T00:00:00Z",
+   "2025-04-24T00:00:00Z",
+   "2025-04-25T00:00:00Z",
+   "2025-04-26T00:00:00Z",
+   "2025-04-27T00:00:00Z",
+   "2025-04-28T00:00:00Z",
+   "2025-04-29T00:00:00Z",
+   "2025-04-30T00:00:00Z",
+   "2025-05-01T00:00:00Z",
+   "2025-09-19T00:00:00Z",
+   "2025-09-20T00:00:00Z",
+   "2025-09-21T00:00:00Z",
+   "2026-12-12T00:00:00Z"
+  ]
+ }
+}
