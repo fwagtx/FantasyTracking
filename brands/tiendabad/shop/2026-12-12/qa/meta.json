@@ -1,0 +1,117 @@
+{
+ "duration": 27.1,
+ "caption": "Tienda de objetos de Fortnite, 12 de diciembre: el Lote Adversarios de las tortugas cuesta 3200 V-Bucks en vez de 8900 (ahorras 5700), Caballero rojo y Renegada están en la tienda (Capítulo 1, Temporada 1) y 13 skins se van el 12 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Adversarios de las tortugas: 3200 V-Bucks, regular 8900",
+   "source": "shop.json",
+   "match": [
+    "Lote Adversarios de las tortugas",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 8900"
+   ]
+  },
+  {
+   "text": "Caballero rojo: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Caballero rojo",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "Renegada: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Renegada",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "1 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 1"
+   ]
+  },
+  {
+   "text": "13 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 13"
+   ]
+  }
+ ],
+ "text": [
+  "ANDROIDE DE KRANG",
+  "RENEGADA",
+  "BUTTERS STOTCH",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 12 DIC",
+  "1 · OFERTA",
+  "BEBOP",
+  "ROCKSTEADY",
+  "3200",
+  "8900",
+  "LOTE ADVERSARIOS DE LAS TORTUGAS · SE VA EL 16 DIC",
+  "-64% / AHORRAS 5700",
+  "2 · SKINS OG",
+  "CABALLERO ROJO",
+  "CAPÍTULO 1 · TEMPORADA 1",
+  "3 · ÚLTIMO DÍA",
+  "ERIC CARTMAN",
+  "KENNY MCCORMICK",
+  "KYLE BROFLOVSKI",
+  "STAN MARSH",
+  "BARRICADA",
+  "+7 MÁS",
+  "SE VAN EL 12 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "12 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE",
+  "ADVERSARIOS DE",
+  "LAS TORTUGAS:",
+  "3200 PAVOS,",
+  "EN VEZ DE",
+  "8900.",
+  "¡TE AHORRAS",
+  "5700!",
+  "CABALLERO ROJO Y",
+  "RENEGADA ESTÁN",
+  "EN LA TIENDA.",
+  "LAS DOS SON",
+  "DEL CAPÍTULO 1,",
+  "TEMPORADA 1.",
+  "Y 13 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "SIETE DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
