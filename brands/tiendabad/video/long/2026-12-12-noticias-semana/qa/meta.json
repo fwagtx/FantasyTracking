@@ -1,0 +1,551 @@
+{
+ "duration": 253.6,
+ "caption": "Las noticias de Fortnite de la semana ⚡ La nueva era, los infinitos, las Horas Infinitas de hoy (hora CDMX), las armas de Marvel y Mjolnir, lo infinito del mapa y la tienda: Marvel, Post Malone y las Tortugas Ninja.\n¿Qué te gustó más? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #NoticiasFortnite #FortniteEspañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego, palabra por palabra: Una nueva era comienza ahora",
+   "source": "news.json",
+   "match": [
+    "Una nueva era comienza ahora",
+    "¡Explora un continente desconocido, gana una partida para convertirte en un infinito y lleva el equipamiento ganador a una partida en curso!",
+    "Empuña nuevo y poderoso botín, prueba el modo por tiempo limitado de Batalla campal en primera persona y más."
+   ]
+  },
+  {
+   "text": "Hay un continente desconocido por explorar y un modo por tiempo limitado: Batalla campal en primera persona",
+   "source": "news.json",
+   "match": [
+    "Explora un continente desconocido",
+    "prueba el modo por tiempo limitado de Batalla campal en primera persona"
+   ]
+  },
+  {
+   "text": "Noticia del juego, palabra por palabra: Gana para convertirte en un infinito",
+   "source": "news.json",
+   "match": [
+    "Gana para convertirte en un infinito",
+    "¡Te damos la bienvenida a la próxima era! Consigue una victoria para convertirte en un infinito",
+    "y luego invade una partida en curso con el mismo equipamiento y escudos ligeramente aumentados. Cada victoria aumenta tu nivel de infinito.",
+    "Siempre está bien tomarse un descanso entre partidas: tu racha continuará justo donde la dejaste."
+   ]
+  },
+  {
+   "text": "Una victoria te convierte en infinito; invades una partida en curso con el mismo equipamiento y un poco más de escudo; cada victoria sube tu nivel de infinito; tu racha sigue donde la dejaste",
+   "source": "news.json",
+   "match": [
+    "Consigue una victoria para convertirte en un infinito",
+    "invade una partida en curso con el mismo equipamiento y escudos ligeramente aumentados",
+    "Cada victoria aumenta tu nivel de infinito",
+    "tu racha continuará justo donde la dejaste"
+   ],
+   "visual": "'un poco más de escudo' says 'escudos ligeramente aumentados'"
+  },
+  {
+   "text": "La noticia de las Horas Infinitas está en inglés en el feed en español; el video la muestra en inglés y la voz la traduce",
+   "source": "news.json",
+   "match": [
+    "Infinite Hours This Saturday",
+    "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET! Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale. Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track."
+   ]
+  },
+  {
+   "text": "Horas Infinitas hoy, sábado 12 de diciembre: de 1 a 3 PM y de 8 a 10 PM, hora de la Ciudad de México",
+   "source": "news.json",
+   "match": [
+    "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET!"
+   ],
+   "visual": "the tile is in today's feed and today is Saturday, December 12, 2026 ('this Saturday'); ET is UTC-5 and Mexico City UTC-6 in December (no daylight saving in either), so 2-4 PM ET = 1-3 PM CDMX and 9-11 PM ET = 8-10 PM CDMX. The video posts at 3:00 PM CDMX, when the first round has just ended, so the voice says it 'fue' 1-3 PM and the second is tonight 8-10 PM"
+  },
+  {
+   "text": "Caza infinitos; variantes de espíritus que vuelven de la bóveda en Batalla campal y en Batalla campal en primera persona; subfusil Infinite Stampede; progreso doble de infinito",
+   "source": "news.json",
+   "match": [
+    "Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale.",
+    "Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track."
+   ],
+   "visual": "translation: Sprite = espíritu (es-419), unvaulted = que vuelven de la bóveda, SMG = subfusil, First Person Battle Royale = Batalla campal en primera persona (the es-419 name in 'Una nueva era comienza ahora')"
+  },
+  {
+   "text": "Noticia del juego, palabra por palabra: Botín digno de un héroe (Rompetormentas de Thor, cartas de Gambito, visor de Cíclope)",
+   "source": "news.json",
+   "match": [
+    "Botín digno de un héroe",
+    "¡Las armas de Marvel llegaron al continente! Busca el Rompetormentas de Thor, las cartas de Gambito y el visor de Cíclope. Úsalos para luchar por la victoria."
+   ]
+  },
+  {
+   "text": "Hay otra noticia de Thor que en el feed en español todavía no tiene texto",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"-\", \"tabTitle\": \"-\", \"body\": \"-\"",
+    "7b068a8e904d44a0a0a51be0858fe82f"
+   ],
+   "visual": "the es-419 tile with title, tab title and body '-' uses the same image (7b068a8e…) and tile image (cd28484e…) as 'The Hammer Is Down' in the English feed, third in both feeds"
+  },
+  {
+   "text": "En inglés: The Hammer Is Down. ¡Empuña el poder de Thor! Mjolnir está desbloqueado y te espera en el continente. Encuéntralo para traer el trueno.",
+   "source": "news-en.json",
+   "match": [
+    "The Hammer Is Down",
+    "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder.",
+    "7b068a8e904d44a0a0a51be0858fe82f"
+   ],
+   "visual": "translated by the voice; 'el martillo de Thor' is the tile's own 'The Hammer' + 'the power of Thor! Mjolnir'"
+  },
+  {
+   "text": "Gambito volvió a la tienda (sección Marvel) y se queda hasta el 14 de diciembre, 1500 pavos",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Gambit, 1 x Kinetic Cards for -1 MtxCurrency\", \"offerId\": \"v2:/6068c294e019d428b5b6d7f59f9c4e042ebb8a9cc9ad0fc5869c908603bdadc0\", \"inDate\": \"2026-12-11T00:00:00Z\", \"outDate\": \"2026-12-14T23:59:59.999Z\"",
+    "\"name\": \"Marvel\""
+   ],
+   "visual": "outDate 2026-12-14T23:59:59.999Z is the 6 PM CDMX reset of Dec 14"
+  },
+  {
+   "text": "Gambito no estaba en la tienda desde el 10 de agosto de 2026 (volvió el 11 de diciembre)",
+   "source": "cosmetics.json",
+   "match": [
+    "2026-08-10T00:00:00Z",
+    "2026-12-11T00:00:00Z"
+   ],
+   "visual": "Gambito's shopHistory ends ... 2026-08-09, 2026-08-10, then 2026-12-11, 2026-12-12"
+  },
+  {
+   "text": "El mapa tiene 14 lugares con nombre; Cumbre Comunicada es el del norte y Cuestas Campanilla el del sur",
+   "source": "map.json",
+   "match": [
+    "\"name\": \"Aguas Afligidas\"",
+    "\"name\": \"Apartamentos Apetitosos\"",
+    "\"name\": \"Arrecife arruinado\"",
+    "\"name\": \"Base de Bananín\"",
+    "\"name\": \"Burdies\"",
+    "\"name\": \"Campos Calcinados\"",
+    "\"name\": \"Costa Cristalina\"",
+    "\"name\": \"Cráter Campocorto\"",
+    "\"name\": \"Cuestas Campanilla\"",
+    "\"name\": \"Cumbre Comunicada\"",
+    "\"name\": \"Estación de sorbo\"",
+    "\"name\": \"Marea Mordedura\"",
+    "\"name\": \"Mirador Mural\"",
+    "\"name\": \"Rifted Relics\""
+   ],
+   "visual": "the 14 Athena.Location.POI.Generic entries; by map y, Cumbre Comunicada (y -113174) is the northernmost and Cuestas Campanilla (y 85169) the southernmost"
+  },
+  {
+   "text": "Seis lugares se llaman Bóveda infinita y ocho Ruinas infinitas",
+   "source": "map.json",
+   "count": {
+    "Bóveda infinita": 6,
+    "Ruinas infinitas": 8
+   }
+  },
+  {
+   "text": "Las bóvedas infinitas están cerca de Arrecife arruinado, Campos Calcinados, Cuestas Campanilla, Cráter Campocorto, Mirador Mural y Cumbre Comunicada",
+   "source": "map.json",
+   "match": [
+    "\"name\": \"Bóveda infinita\"",
+    "\"name\": \"Arrecife arruinado\"",
+    "\"name\": \"Campos Calcinados\"",
+    "\"name\": \"Cuestas Campanilla\"",
+    "\"name\": \"Cráter Campocorto\"",
+    "\"name\": \"Mirador Mural\"",
+    "\"name\": \"Cumbre Comunicada\""
+   ],
+   "visual": "nearest named place to each vault by map coordinates (new_where.py's rule): 24 -> Mirador Mural; 25 -> Cráter Campocorto; 27 -> Campos Calcinados; 26 -> Cuestas Campanilla; 23 -> Cumbre Comunicada; 28 -> Arrecife arruinado"
+  },
+  {
+   "text": "Sección de Marvel hasta el 14 de diciembre: Gambito, Shang-Chi y Kate Bishop por 1500 cada uno; Capitán América - Sam Wilson por 2000",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Gambit, 1 x Kinetic Cards for -1 MtxCurrency\", \"offerId\": \"v2:/6068c294e019d428b5b6d7f59f9c4e042ebb8a9cc9ad0fc5869c908603bdadc0\", \"inDate\": \"2026-12-11T00:00:00Z\", \"outDate\": \"2026-12-14T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Shang-Chi, 1 x Great Protector's Shield for -1 MtxCurrency\", \"offerId\": \"v2:/91a89e1e45fb1bce4dc59fc3eececaffb8e73fdaa2b20c00a24d4760ac3ffd4b\", \"inDate\": \"2026-12-11T00:00:00Z\", \"outDate\": \"2026-12-14T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Kate Bishop, 1 x Kate's Quiver for -1 MtxCurrency\", \"offerId\": \"v2:/7831995a5934380f68df4fbab75976af91b2dc1578369ee3df7a4e32e8d95c18\", \"inDate\": \"2026-12-11T00:00:00Z\", \"outDate\": \"2026-12-14T23:59:59.999Z\"",
+    "\"regularPrice\": 2000, \"finalPrice\": 2000, \"devName\": \"[VIRTUAL]1 x Captain America - Sam Wilson (MCU), 1 x Cap's Shield, 1 x Cap's Shield, 1 x EXO-7 Falcon Wings for -1 MtxCurrency\", \"offerId\": \"v2:/8d8562c71614d8574cc8491f4864f2d16609c58f8b6ea9ed038fa429b026c3bd\", \"inDate\": \"2026-12-11T00:00:00Z\", \"outDate\": \"2026-12-14T23:59:59.999Z\""
+   ],
+   "visual": "each offer's outfit with its own extras at that price; the four offers are in the 'Marvel' section, in since 2026-12-11"
+  },
+  {
+   "text": "Shang-Chi no estaba en la tienda desde octubre de 2024: 785 días",
+   "source": "cosmetics.json",
+   "match": [
+    "2024-10-17T00:00:00Z",
+    "2026-12-11T00:00:00Z"
+   ],
+   "visual": "Shang-Chi's shopHistory: ... 2024-10-16, 2024-10-17, then 2026-12-11, 2026-12-12; Oct 17, 2024 to Dec 11, 2026 is 785 days"
+  },
+  {
+   "text": "Volvieron cuatro atuendos de Marvel: Kate Bishop (desde abril de 2026), Capitán América - Sam Wilson (desde julio), Gambito y Shang-Chi",
+   "source": "cosmetics.json",
+   "match": [
+    "2026-04-16T00:00:00Z",
+    "2026-07-06T00:00:00Z",
+    "Capitán América - Sam Wilson (MCU)",
+    "Kate Bishop"
+   ],
+   "visual": "every one of the four has an earlier shopHistory date before its 2026-12-11 return"
+  },
+  {
+   "text": "Lote Shang-Chi: 1800 pavos en vez de 2300",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 2300, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Shang-Chi, 1 x Great Protector's Shield, 1 x Blades of Brother Hand, 1 x Dragon's Scale for -1 MtxCurrency\", \"offerId\": \"v2:/526ca8138ac084d91bc3aace40e052db6e4ff3ae67b785f6956b411cbdc03496\", \"inDate\": \"2026-12-11T00:00:00Z\", \"outDate\": \"2026-12-14T23:59:59.999Z\"",
+    "\"name\": \"Lote Shang-Chi\""
+   ]
+  },
+  {
+   "text": "Kate Bishop no estaba desde abril (2026), Capitán América - Sam Wilson desde julio y Gambito desde agosto",
+   "source": "cosmetics.json",
+   "match": [
+    "2026-04-16T00:00:00Z",
+    "2026-07-06T00:00:00Z",
+    "2026-08-10T00:00:00Z",
+    "2026-12-11T00:00:00Z"
+   ],
+   "visual": "last shopHistory date before the 2026-12-11 return: Kate Bishop 2026-04-16, Capitán América - Sam Wilson (MCU) 2026-07-06, Gambito 2026-08-10"
+  },
+  {
+   "text": "Post Malone llegó por primera vez esta semana y sigue hasta el 27 de diciembre; su atuendo cuesta 1800",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Post Malone for 1800 MtxCurrency\", \"offerId\": \"v2:/3a9e0630c89ca0665f3d442eb6a07b86004ece7843941a10b7fe1273a9cbfbd2\", \"inDate\": \"2026-12-11T00:00:00Z\", \"outDate\": \"2026-12-27T23:59:59.999Z\""
+   ],
+   "visual": "cosmetics.json: Character_HotRanchPit's shopHistory is only 2026-12-11 and 2026-12-12 ('Introducido en Capítulo 8, Temporada 1.')"
+  },
+  {
+   "text": "Post Malone y Young Stoney: en la tienda solo desde el 11 de diciembre",
+   "source": "cosmetics.json",
+   "match": [
+    "Introducido en Capítulo 8, Temporada 1.",
+    "Young Stoney"
+   ],
+   "visual": "both shopHistory lists are 2026-12-11, 2026-12-12 only"
+  },
+  {
+   "text": "Lote Post Malone (Post Malone y Young Stoney): 3200 en vez de 6200",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 6200, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Post Malone, 1 x Young Stoney, 1 x Stoney Bat, 1 x Stoney Bat, 1 x rockstar, 1 x Congratulations, 1 x Posty's Claymore, 1 x Posty's Claymore, 1 x Claymore Summon, 1 x Posty’s Les Paul, 1 x Posty’s Les Paul, 1 x Posty’s Les Paul, 1 x Always Fatigued for -1 MtxCurrency\", \"offerId\": \"v2:/da52304a0e70618ece07f355a7b4a82c3345104b0c427ac8bc15aca520ec4441\", \"inDate\": \"2026-12-11T00:00:00Z\", \"outDate\": \"2026-12-27T23:59:59.999Z\"",
+    "\"name\": \"Lote Post Malone\""
+   ]
+  },
+  {
+   "text": "Hoy volvieron las Tortugas Ninja (Leonardo, Miguel Ángel, Donatello y Rafael) después de 376 días",
+   "source": "cosmetics.json",
+   "match": [
+    "2025-12-01T00:00:00Z",
+    "2026-12-12T00:00:00Z",
+    "Leonardo",
+    "Miguel Ángel",
+    "Donatello",
+    "Rafael"
+   ],
+   "visual": "each turtle's shopHistory ends 2025-11-29, 2025-11-30, 2025-12-01, then 2026-12-12; Dec 1, 2025 to Dec 12, 2026 is 376 days"
+  },
+  {
+   "text": "Lote Tortugas Ninja: 3400 en vez de 6400, nuevo en la tienda de hoy, hasta el 16 de diciembre",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 6400, \"finalPrice\": 3400, \"devName\": \"[VIRTUAL]1 x Leonardo, 1 x Leo's Saya, 1 x Leo's Katana, 1 x Michelangelo, 1 x Mikey's Board & Chucks, 1 x Mikey's Nunchucks, 1 x Donatello, 1 x Donnie's Bo Sheath, 1 x Donnie's Bo Staff, 1 x Raphael, 1 x Raph's Sai Holster, 1 x Raph's Sai for -1 MtxCurrency\", \"offerId\": \"v2:/d4b9754f18cadd8fc3ca491a220d94a3735b59dd169d73f520f60f2f4ab77057\", \"inDate\": \"2026-12-12T00:00:00Z\", \"outDate\": \"2026-12-16T23:59:59.999Z\"",
+    "\"name\": \"Lote Tortugas Ninja\""
+   ],
+   "visual": "inDate 2026-12-12 (today's shop); outDate 2026-12-16T23:59:59.999Z is the 6 PM CDMX reset of Dec 16"
+  },
+  {
+   "text": "Sus adversarios (Androide de Krang, Bebop y Rocksteady) volvieron después de 447 días",
+   "source": "cosmetics.json",
+   "match": [
+    "2025-09-21T00:00:00Z",
+    "Androide de Krang",
+    "Bebop",
+    "Rocksteady"
+   ],
+   "visual": "each one's shopHistory ends 2025-09-19, 2025-09-20, 2025-09-21, then 2026-12-12; Sep 21, 2025 to Dec 12, 2026 is 447 days"
+  },
+  {
+   "text": "Lote Adversarios de las tortugas: 3200 en vez de 8900 (ahorras 5700), hasta el 16 de diciembre",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 8900, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Krang's Android, 1 x Dimension Axe, 1 x Bebop, 1 x Rocksteady, 1 x Beatdown Boogie, 1 x Lil' Transport Drill, 1 x Chest Bump, 1 x Snout Smasher, 1 x Combat Machete, 1 x Combat Machete, 1 x Dimension X Portal, 1 x Oink Lid, 1 x Bebop Beats, 1 x Bebop Beats, 1 x Bebop Beats, 1 x Rock Steady, 1 x Rock Steady, 1 x Rock Steady for -1 MtxCurrency\", \"offerId\": \"v2:/4cc54f6f10528a51a7fd2eef0b121d3dbcfb36a1c9e37629cf966df25a80e462\", \"inDate\": \"2026-12-12T00:00:00Z\", \"outDate\": \"2026-12-16T23:59:59.999Z\"",
+    "\"name\": \"Lote Adversarios de las tortugas\""
+   ],
+   "visual": "8900 - 3200 = 5700"
+  },
+  {
+   "text": "Por separado: Androide de Krang 1600, Bebop 1200 y Rocksteady 1200",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Krang's Android, 1 x Dimension Axe for 1600 MtxCurrency\", \"offerId\": \"v2:/c8ad568e8109a117958ab9da8779a2a562fb17a22a2a085b8417ebd9fdd91d7e\", \"inDate\": \"2026-12-12T00:00:00Z\", \"outDate\": \"2026-12-16T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Bebop for 1200 MtxCurrency\", \"offerId\": \"v2:/edca2c840c5067fbaf332dc77956b8d7fc7e1fd151521cd2bb81e5d02d74455f\", \"inDate\": \"2026-12-12T00:00:00Z\", \"outDate\": \"2026-12-16T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Rocksteady for 1200 MtxCurrency\", \"offerId\": \"v2:/3acc5e4b838d80d1056628a9f6944d4596f5e264393aa756897dd6045fec0dec\", \"inDate\": \"2026-12-12T00:00:00Z\", \"outDate\": \"2026-12-16T23:59:59.999Z\""
+   ],
+   "visual": "the three single-outfit offers in the 'Tortugas Ninja' section, in today's shop until Dec 16"
+  }
+ ],
+ "text": [
+  "SÁBADO 12 DE DICIEMBRE / NOTICIAS DE / LA SEMANA",
+  "INTRO",
+  "NUEVA ERA / CONTINENTE · INFINITOS · MARVEL",
+  "HORAS INFINITAS / HOY · LA RONDA DE ESTA NOCHE",
+  "Y AL FINAL: LA TIENDA",
+  "GAMBITO",
+  "POST MALONE",
+  "LEONARDO",
+  "NOTICIAS DEL JUEGO / UNA NUEVA ERA COMIENZA AHORA",
+  "¡EXPLORA UN CONTINENTE DESCONOCIDO, GANA UNA PARTIDA PARA CONVERTIRTE EN UN INFINITO Y LLEVA EL EQUIPAMIENTO GANADOR A UNA PARTIDA EN CURSO!",
+  "EMPUÑA NUEVO Y PODEROSO BOTÍN, PRUEBA EL MODO POR TIEMPO LIMITADO DE BATALLA CAMPAL EN PRIMERA PERSONA Y MÁS.",
+  "UNA NUEVA ERA",
+  "UN CONTINENTE / DESCONOCIDO, POR EXPLORAR",
+  "PRIMERA PERSONA / BATALLA CAMPAL POR TIEMPO LIMITADO",
+  "NOTICIAS DEL JUEGO / GANA PARA CONVERTIRTE EN UN INFINITO",
+  "¡TE DAMOS LA BIENVENIDA A LA PRÓXIMA ERA! CONSIGUE UNA VICTORIA PARA CONVERTIRTE EN UN INFINITO",
+  "Y LUEGO INVADE UNA PARTIDA EN CURSO CON EL MISMO EQUIPAMIENTO Y ESCUDOS LIGERAMENTE AUMENTADOS. CADA VICTORIA AUMENTA TU NIVEL DE INFINITO.",
+  "SIEMPRE ESTÁ BIEN TOMARSE UN DESCANSO ENTRE PARTIDAS: TU RACHA CONTINUARÁ JUSTO DONDE LA DEJASTE.",
+  "LOS INFINITOS",
+  "1 · GANA / Y TE CONVIERTES EN UN INFINITO",
+  "2 · INVADE / UNA PARTIDA EN CURSO, CON TU EQUIPAMIENTO",
+  "3 · SUBE DE NIVEL / CON CADA VICTORIA",
+  "TU RACHA / SIGUE DONDE LA DEJASTE",
+  "NOTICIAS DEL JUEGO · EN INGLÉS / INFINITE HOURS THIS SATURDAY",
+  "INFINITE HOURS POWER UP THIS SATURDAY, 2-⁠4 PM ET AND 9-⁠11 PM ET!",
+  "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+  "DROP IN WITH THE INFINITE STAMPEDE SMG AND EARN DOUBLE PROGRESS ON THE INFINITE PROGRESSION TRACK.",
+  "HORAS INFINITAS",
+  "1-3 PM / LA PRIMERA RONDA · HORA CDMX",
+  "HOY 8-10 PM / LA SEGUNDA RONDA · HORA CDMX",
+  "×2 / PROGRESO DE INFINITO",
+  "ESPÍRITUS / VARIANTES QUE VUELVEN DE LA BÓVEDA",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "CÓDIGO BAD",
+  "NOTICIAS DEL JUEGO / BOTÍN DIGNO DE UN HÉROE",
+  "¡LAS ARMAS DE MARVEL LLEGARON AL CONTINENTE! BUSCA EL ROMPETORMENTAS DE THOR, LAS CARTAS DE GAMBITO Y EL VISOR DE CÍCLOPE.",
+  "ÚSALOS PARA LUCHAR POR LA VICTORIA.",
+  "ARMAS DE MARVEL",
+  "NOTICIAS DEL JUEGO · EN INGLÉS / THE HAMMER IS DOWN",
+  "WIELD THE POWER OF THOR! MJOLNIR IS UNLOCKED AND WAITING ON THE CONTINENT.",
+  "TRACK IT DOWN TO BRING THE THUNDER.",
+  "MJOLNIR / EL MARTILLO DE THOR, DESBLOQUEADO",
+  "GAMBITO: HASTA EL 14 DIC",
+  "EL CONTINENTE / 14 LUGARES CON NOMBRE",
+  "EL CONTINENTE",
+  "DE NORTE A SUR / ",
+  "BÓVEDA INFINITA / 6 EN EL MAPA",
+  "RUINAS INFINITAS / 8 EN EL MAPA",
+  "LA TIENDA DE HOY / ¿QUÉ HAY / EN LA TIENDA?",
+  "EN LA TIENDA",
+  "MARVEL · HASTA EL 14 DIC",
+  "SHANG-CHI",
+  "KATE BISHOP",
+  "SAM WILSON",
+  "785 DÍAS / SHANG-CHI, DESDE OCTUBRE DE 2024",
+  "1800 PAVOS / LOTE SHANG-CHI, EN VEZ DE 2300",
+  "NO ESTABAN DESDE ABRIL, JULIO Y AGOSTO",
+  "POST MALONE · HASTA EL 27 DIC",
+  "YOUNG STONEY",
+  "3200 PAVOS / LOTE POST MALONE, EN VEZ DE 6200",
+  "VOLVIERON DESPUÉS DE 376 DÍAS",
+  "MIGUEL ÁNGEL",
+  "DONATELLO",
+  "RAFAEL",
+  "3400 PAVOS / LOTE TORTUGAS NINJA, EN VEZ DE 6400",
+  "Y SUS ADVERSARIOS: 447 DÍAS",
+  "ANDROIDE DE KRANG",
+  "BEBOP",
+  "ROCKSTEADY",
+  "1600 · 1200 · 1200 / KRANG, BEBOP Y ROCKSTEADY, POR SEPARADO",
+  "AHORRAS 5700 / LOTE ADVERSARIOS · HASTA EL 16 DIC",
+  "TU TURNO / ¿QUÉ TE GUSTÓ MÁS / DE LA NUEVA ERA?",
+  "FINAL",
+  "¡ESTAS SON LAS NOTICIAS DE FORTNITE",
+  "DE LA SEMANA!",
+  "HOY ES SÁBADO 12 DE DICIEMBRE.",
+  "EMPEZÓ UNA NUEVA ERA:",
+  "HAY UN CONTINENTE DESCONOCIDO,",
+  "TE PUEDES CONVERTIR EN UN INFINITO",
+  "Y LLEGARON ARMAS DE MARVEL.",
+  "Y HOY HAY HORAS INFINITAS:",
+  "TE DIGO A QUÉ HORA ES",
+  "LA RONDA DE ESTA NOCHE.",
+  "Y AL FINAL,",
+  "LO QUE HAY EN LA TIENDA:",
+  "MARVEL,",
+  "POST MALONE Y LAS TORTUGAS NINJA.",
+  "EMPECEMOS CON LA NOTICIA MÁS GRANDE.",
+  "ESTO DICE EL JUEGO:",
+  "¡EXPLORA UN CONTINENTE DESCONOCIDO,",
+  "GANA UNA PARTIDA PARA CONVERTIRTE EN",
+  "UN INFINITO Y LLEVA EL EQUIPAMIENTO",
+  "GANADOR A UNA PARTIDA EN CURSO!",
+  "EMPUÑA NUEVO Y PODEROSO BOTÍN,",
+  "PRUEBA EL MODO POR TIEMPO LIMITADO",
+  "DE BATALLA CAMPAL EN PRIMERA PERSONA",
+  "Y MÁS.",
+  "O SEA:",
+  "HAY UN CONTINENTE DESCONOCIDO POR",
+  "EXPLORAR,",
+  "Y UN MODO POR TIEMPO LIMITADO:",
+  "BATALLA CAMPAL EN PRIMERA PERSONA.",
+  "¿Y CÓMO TE CONVIERTES EN UN",
+  "INFINITO?",
+  "LA OTRA NOTICIA LO EXPLICA:",
+  "¡TE DAMOS LA BIENVENIDA A LA",
+  "PRÓXIMA ERA!",
+  "CONSIGUE UNA VICTORIA PARA",
+  "CONVERTIRTE EN UN INFINITO",
+  "Y LUEGO INVADE UNA PARTIDA EN",
+  "CURSO CON EL MISMO EQUIPAMIENTO Y",
+  "ESCUDOS LIGERAMENTE AUMENTADOS.",
+  "CADA VICTORIA AUMENTA TU NIVEL DE",
+  "INFINITO.",
+  "SIEMPRE ESTÁ BIEN TOMARSE UN",
+  "DESCANSO ENTRE PARTIDAS:",
+  "TU RACHA CONTINUARÁ JUSTO DONDE LA",
+  "DEJASTE.",
+  "TE LO EXPLICO EN TRES PASOS.",
+  "UNO:",
+  "GANA UNA PARTIDA.",
+  "CON ESA VICTORIA,",
+  "TE CONVIERTES EN UN INFINITO.",
+  "DOS:",
+  "INVADES UNA PARTIDA QUE YA ESTÁ",
+  "EN CURSO,",
+  "CON EL MISMO EQUIPAMIENTO Y UN",
+  "POCO MÁS DE ESCUDO.",
+  "TRES:",
+  "CADA VICTORIA QUE CONSIGUES SUBE TU",
+  "NIVEL DE INFINITO.",
+  "¿Y SI TE CANSAS?",
+  "TÓMATE UN DESCANSO:",
+  "TU RACHA SIGUE JUSTO DONDE LA",
+  "Y HOY,",
+  "SÁBADO,",
+  "HAY HORAS INFINITAS.",
+  "ESTA NOTICIA SALIÓ EN INGLÉS,",
+  "ASÍ QUE TE LA TRADUZCO:",
+  "¡LAS HORAS INFINITAS LLEGAN ESTE",
+  "DE 1 A 3 DE LA",
+  "TARDE Y DE 8 A 10",
+  "DE LA NOCHE,",
+  "HORA DE MÉXICO!",
+  "CAZA INFINITOS Y BUSCA VARIANTES DE",
+  "ESPÍRITUS QUE VUELVEN DE LA BÓVEDA,",
+  "EN BATALLA CAMPAL Y EN BATALLA",
+  "CAMPAL EN PRIMERA PERSONA.",
+  "ENTRA CON EL SUBFUSIL INFINITE",
+  "STAMPEDE Y GANA PROGRESO DOBLE EN",
+  "TU PROGRESIÓN DE INFINITO.",
+  "LA PRIMERA RONDA FUE DE 1",
+  "A 3 DE LA TARDE,",
+  "Y LA SEGUNDA ES ESTA NOCHE,",
+  "DE 8 A 10,",
+  "HORA DE LA CIUDAD DE MÉXICO.",
+  "DURANTE LA RONDA,",
+  "TU PROGRESO DE INFINITO CUENTA",
+  "DOBLE,",
+  "Y PUEDES BUSCAR VARIANTES DE",
+  "TAMBIÉN EN PRIMERA PERSONA.",
+  "SI ESTE RESUMEN TE SIRVE,",
+  "USA EL CÓDIGO BAD EN LA",
+  "TIENDA DE OBJETOS.",
+  "LE AYUDA MUCHÍSIMO AL CANAL.",
+  "AHORA,",
+  "LAS ARMAS.",
+  "¡LAS ARMAS DE MARVEL LLEGARON AL",
+  "CONTINENTE!",
+  "BUSCA EL ROMPETORMENTAS DE THOR,",
+  "LAS CARTAS DE GAMBITO Y EL",
+  "VISOR DE CÍCLOPE.",
+  "Y HAY OTRA NOTICIA DE THOR.",
+  "EN ESPAÑOL TODAVÍA NO TIENE TEXTO,",
+  "PERO EN INGLÉS DICE ASÍ:",
+  "¡EMPUÑA EL PODER DE THOR!",
+  "MJOLNIR ESTÁ DESBLOQUEADO Y TE",
+  "ESPERA EN EL CONTINENTE.",
+  "ENCUÉNTRALO PARA TRAER EL TRUENO.",
+  "ADEMÁS DEL ROMPETORMENTAS,",
+  "AHORA PUEDES ENCONTRAR MJOLNIR,",
+  "EL MARTILLO DE THOR.",
+  "Y SI QUIERES JUGAR COMO GAMBITO",
+  "CON SUS CARTAS,",
+  "SU ATUENDO VOLVIÓ A LA TIENDA:",
+  "SE QUEDA HASTA EL 14 DE",
+  "DICIEMBRE.",
+  "¿Y CÓMO ES EL CONTINENTE?",
+  "EL MAPA TIENE 14 LUGARES CON",
+  "NOMBRE,",
+  "DESDE CUMBRE COMUNICADA,",
+  "EN EL NORTE,",
+  "HASTA CUESTAS CAMPANILLA,",
+  "EN EL SUR.",
+  "Y FÍJATE EN ESTOS NOMBRES:",
+  "SEIS LUGARES SE LLAMAN BÓVEDA",
+  "INFINITA.",
+  "ESTÁN CERCA DE ARRECIFE ARRUINADO,",
+  "CAMPOS CALCINADOS,",
+  "CUESTAS CAMPANILLA,",
+  "CRÁTER CAMPOCORTO,",
+  "MIRADOR MURAL Y CUMBRE COMUNICADA.",
+  "Y OCHO SE LLAMAN RUINAS INFINITAS.",
+  "AQUÍ ESTÁN TODAS,",
+  "PARA QUE SEPAS DÓNDE QUEDAN.",
+  "Y AHORA,",
+  "LA TIENDA.",
+  "HAY UNA SECCIÓN DE MARVEL HASTA",
+  "EL 14 DE DICIEMBRE,",
+  "Y VOLVIERON CUATRO ATUENDOS:",
+  "GAMBITO,",
+  "SHANG-CHI Y KATE BISHOP,",
+  "POR 1500 PAVOS CADA UNO,",
+  "Y CAPITÁN AMÉRICA,",
+  "SAM WILSON,",
+  "POR 2000.",
+  "EL REGRESO MÁS ESPERADO ES EL",
+  "DE SHANG-CHI:",
+  "NO ESTABA EN LA TIENDA DESDE",
+  "OCTUBRE DE 2024.",
+  "¡FUERON 785 DÍAS!",
+  "Y SU LOTE CUESTA 1800 PAVOS",
+  "EN VEZ DE 2300.",
+  "KATE BISHOP NO ESTABA EN LA",
+  "TIENDA DESDE ABRIL; CAPITÁN AMÉRICA,",
+  "DESDE JULIO; Y GAMBITO,",
+  "DESDE AGOSTO.",
+  "POST MALONE SIGUE EN LA TIENDA",
+  "HASTA EL 27 DE DICIEMBRE.",
+  "LLEGÓ POR PRIMERA VEZ ESTA SEMANA,",
+  "Y SU ATUENDO CUESTA 1800.",
+  "SU LOTE,",
+  "CON POST MALONE Y YOUNG STONEY,",
+  "CUESTA 3200 EN VEZ DE 6200.",
+  "Y HOY VOLVIERON LAS TORTUGAS NINJA:",
+  "LEONARDO,",
+  "MIGUEL ÁNGEL,",
+  "DONATELLO Y RAFAEL.",
+  "¡DESPUÉS DE 376 DÍAS!",
+  "EL LOTE DE LAS CUATRO CUESTA",
+  "3400 PAVOS EN VEZ DE 6400.",
+  "TAMBIÉN VOLVIERON SUS ADVERSARIOS,",
+  "DESPUÉS DE 447 DÍAS:",
+  "EL ANDROIDE DE KRANG,",
+  "BEBOP Y ROCKSTEADY.",
+  "POR SEPARADO,",
+  "EL ANDROIDE DE KRANG CUESTA 1600",
+  "PAVOS,",
+  "Y BEBOP Y ROCKSTEADY,",
+  "1200 CADA UNO.",
+  "SU LOTE CUESTA 3200 EN VEZ",
+  "DE 8900:",
+  "¡TE AHORRAS 5700!",
+  "LOS DOS LOTES SE QUEDAN HASTA",
+  "EL 16 DE DICIEMBRE.",
+  "Y ESAS FUERON LAS NOTICIAS DE",
+  "LA SEMANA.",
+  "¿QUÉ ES LO QUE MÁS TE",
+  "GUSTÓ DE LA NUEVA ERA?",
+  "¡CUÉNTAME EN LOS COMENTARIOS!",
+  "¡GRACIAS POR VER!",
+  "SÍGUENOS PARA MÁS CONTENIDO DIARIO.",
+  "LA TIENDITA BAD",
+  "#EPICPARTNER"
+ ]
+}
