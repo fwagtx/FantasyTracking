@@ -62,7 +62,8 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        "Drake": "Dréik", "Drizzy": "Drísi", "The Boy": "De Bói", "Headlock": "Jédlok", "Hedron": "Jédron",
        "Anakin Skywalker": "Ánakin Skáiuoker", "Stryker": "Stráiker", "Shay": "Shéi",
        "Marvel": "Márvel",                     # 2026-12-09: the voice stressed the last syllable ("mar-VÉL"); fans say "MÁR-vel"
-       "Post Malone": "Post Malón"}            # 2026-12-10: the voice read "ma-LÓ-ne" (three syllables)
+       "Post Malone": "Post Malón",            # 2026-12-10: the voice read "ma-LÓ-ne" (three syllables)
+       "Kung Fu Panda Bundle": "Kung Fu Panda Bándol"}   # 2026-12-13: the es-419 shop left this name in English; "Bundle" was read "BÚN-dle"
 
 
 def say_names(s):

@@ -1,0 +1,105 @@
+{
+ "duration": 24.6,
+ "caption": "Tienda de objetos de Fortnite, 13 de diciembre: el Kung Fu Panda Bundle cuesta 4000 V-Bucks en vez de 7700 (ahorras 3700), Encaje está en la tienda (Capítulo 1, Temporada 7) y 16 skins se van el 13 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Kung Fu Panda Bundle: 4000 V-Bucks, regular 7700",
+   "source": "shop.json",
+   "match": [
+    "Kung Fu Panda Bundle",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 7700"
+   ]
+  },
+  {
+   "text": "Encaje: Capítulo 1, Temporada 7",
+   "source": "history.json",
+   "match": [
+    "Encaje",
+    "\"chapter\": 1",
+    "\"season\": 7"
+   ]
+  },
+  {
+   "text": "1 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 1"
+   ]
+  },
+  {
+   "text": "16 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 16"
+   ]
+  }
+ ],
+ "text": [
+  "PO",
+  "ENCAJE",
+  "DAENERYS TARGARYEN",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 13 DIC",
+  "1 · OFERTA",
+  "MAESTRA TIGRESA",
+  "TAI LUNG",
+  "4000",
+  "7700",
+  "KUNG FU PANDA BUNDLE · SE VA EL 26 DIC",
+  "-48% / AHORRAS 3700",
+  "2 · SKIN OG",
+  "CAPÍTULO 1 · TEMPORADA 7",
+  "3 · ÚLTIMO DÍA",
+  "JON SNOW",
+  "AUGURIO TEMIBLE",
+  "DISIDENTE",
+  "REY DE LA NOCHE",
+  "CORNELIO",
+  "+10 MÁS",
+  "SE VAN EL 13 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "13 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL KUNG FU",
+  "PANDA BUNDLE:",
+  "4000 PAVOS,",
+  "EN VEZ DE",
+  "7700.",
+  "¡TE AHORRAS",
+  "3700!",
+  "ENCAJE ESTÁ EN",
+  "LA TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 7.",
+  "Y 16 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "NUEVE DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

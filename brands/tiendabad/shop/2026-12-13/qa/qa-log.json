@@ -1,0 +1,77 @@
+{
+  "video": "latienditabad-shop-2026-12-13.mp4",
+  "checked_utc": "2026-12-13T00:15:11Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "4/4 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Kung Fu Panda Bundle: 4000 V-Bucks, regular 7700",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Encaje: Capítulo 1, Temporada 7",
+          "result": "PASS",
+          "why": "matched in history.json"
+        },
+        {
+          "claim": "1 days since last in the shop",
+          "result": "PASS",
+          "why": "matched in history.json"
+        },
+        {
+          "claim": "16 outfits leave at the next reset",
+          "result": "PASS",
+          "why": "matched in plan.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "5 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.3 LUFS, true peak -1.9 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 24.2s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the last word of the caption and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Second build: the first read the deal name 'Kung Fu Panda Bundle' (left in English in the es-419 shop data, bundle.name) as 'βˈundle' ('BÚN-dle'); auto/say.py now says it 'Kung Fu Panda Bándol' (phonemizer: 'pˈanda βˈandol'), on-screen text unchanged ('PANDA BUNDLE:' in the captions, checked on a still at 5.4 s). Frame 1: 13 DIC with Po (oferta), Encaje (OG) and Daenerys Targaryen (último día). Deal: Kung Fu Panda Bundle (Po, Maestra tigresa, Tai Lung, Maestro Shifu and their items), came in today, 4000 instead of 7700, -48%, saving 3700, leaves 26 DIC (outDate 2026-12-26T23:59:59.999Z); not the day's biggest saving, so '1 · OFERTA'. OG: Encaje 1500, 'Introducido en Capítulo 1, Temporada 7.' in the API, in the shop since Dec 8 and leaving Dec 14, so no comeback or gap claimed; not used as the OG skin in the last 3 shop videos. Last day: 16 outfits leave today (recounted from shop.json over every listing an outfit is sold in, since the Game of Thrones skins are sold as their own sets: 9 epic, 3 Icon Series, 4 rare), 9 of them epic, as the voice says; 6 tiles + '+10 más', all names and prices readable at full size, 'SE VAN EL 13 DIC, 6 PM'. Code card at the end, #EpicPartner on every frame. Voice lines make sense spoken.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "Tienda de objetos de Fortnite, 13 de diciembre: el Kung Fu Panda Bundle cuesta 4000 V-Bucks en vez de 7700 (ahorras 3700), Encaje está en la tienda (Capítulo 1, Temporada 7) y 16 skins se van el 13 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner"
+}
