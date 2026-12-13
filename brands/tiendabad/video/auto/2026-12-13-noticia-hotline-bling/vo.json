@@ -1,0 +1,50 @@
+{
+ "phrases": [
+  {
+   "text": "¿Ya viste la noticia nueva de Fortnite? Salió en inglés, así que te la traduzco:",
+   "pause": 0.25
+  },
+  {
+   "text": "«Solo puede significar una cosa...»",
+   "pause": 0.35
+  },
+  {
+   "text": "¡El gesto Hotline Bling, del conjunto Drake!",
+   "pause": 0.2,
+   "say": "¡El gesto Jótlain Bling, del conjunto Dréik!"
+  },
+  {
+   "text": "Cuesta 500 pavos,",
+   "pause": 0.05,
+   "say": "Cuesta quinientos pavos,"
+  },
+  {
+   "text": "y está en la tienda hasta el 26 de diciembre.",
+   "pause": 0.2,
+   "say": "y está en la tienda hasta el veintiséis de diciembre."
+  },
+  {
+   "text": "También viene en el Lote Drake, con el atuendo: 2400 pavos en vez de 3600.",
+   "pause": 0.3,
+   "say": "También viene en el Lote Dréik, con el atuendo: dos mil cuatrocientos pavos en vez de tres mil seiscientos."
+  },
+  {
+   "text": "¿Ya lo tienes? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}

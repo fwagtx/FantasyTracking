@@ -1,0 +1,17 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's in-game news and item shop, es-419). The tile 'Gesto Hotline Bling' is new in the 17:10 UTC Dec 13 feed (never in the feed before; its body is in English in the es-419 feed); no short covered it before. shop.json holds the entries of today's Drake section copied verbatim from shop/2026-12-13/shop.json (the 00:00 UTC Dec 13 rotation).",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-12-13T17:10:20Z"
+  },
+  {
+   "file": "shop.json",
+   "source": "Item shop (es-419): the Drake section of today's shop",
+   "url": "https://fortnite-api.com/v2/shop?language=es-419",
+   "fetched_utc": "2026-12-13T00:10:38Z"
+  }
+ ]
+}
