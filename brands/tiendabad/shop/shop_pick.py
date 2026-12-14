@@ -93,7 +93,9 @@ def main():
     recent = [json.load(open(pp)) for k in (1, 2, 3)
               if os.path.exists(pp := os.path.join(HERE, (d0 - datetime.timedelta(days=k)).isoformat(), "plan.json"))]
     seen_deals = {r["deal"]["name"] for r in recent}
+    family = lambda n: n.split(" (")[0].strip()      # "As de la montaña (ALEMANIA)" is a version of "As de la montaña"
     seen_og = {o["id"] for r in recent for o in r["og"]["outfits"]}
+    seen_og_family = {family(o["name"]) for r in recent for o in r["og"]["outfits"]}
     rank = lambda b: (b["regular"] - b["final"], b["regular"])
     best = max(bundles, key=rank)
     fresh = [b for b in bundles if b["name"] not in seen_deals and b["regular"] - b["final"] >= 500]
@@ -114,9 +116,15 @@ def main():
     saving = deal["regular"] - deal["final"]
     pct = round(100 * saving / deal["regular"]) if deal["regular"] else 0
     priced = [o for o in outfits if outfits[o]["price"]]
-    pool = [o for o in priced if o not in seen_og] or priced
+    # 2026-12-14: the whole Alpine set came back (As de la montaña and Maestra de las colinas, each with six country versions)
+    # and the two OG picks read "As de la montaña y As de la montaña (ALEMANIA)": the two picks are two different skins, and a
+    # skin the last three videos featured keeps its other versions out too (else the next day leads with the same set again)
+    pool = [o for o in priced if o not in seen_og and family(outfits[o]["name"]) not in seen_og_family] or priced
     oldest = min((hist[o]["chapter"], hist[o]["season"]) for o in pool)
-    og = sorted([o for o in pool if (hist[o]["chapter"], hist[o]["season"]) == oldest], key=lambda o: (-(hist[o]["gapDays"] or 0), outfits[o]["name"]))[:2]
+    og = []
+    for o in sorted([o for o in pool if (hist[o]["chapter"], hist[o]["season"]) == oldest], key=lambda o: (-(hist[o]["gapDays"] or 0), outfits[o]["name"])):
+        if len(og) < 2 and all(family(outfits[o]["name"]) != family(outfits[q]["name"]) for q in og):
+            og.append(o)
     gap = max((hist[o]["gapDays"] or 0) for o in og)
     # an outfit is on its last day when every listing that has it, sets and bundles included, leaves today; one sold only in
     # sets or bundles shows the cheapest of them (2026-11-15: 4 of the 17 leaving outfits were sold only that way, the count said 13)

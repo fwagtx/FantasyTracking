@@ -1,0 +1,123 @@
+{
+ "duration": 30.9,
+ "caption": "Tienda de objetos de Fortnite, 14 de diciembre: el Lote Bart y Lisa Simpson cuesta 2400 V-Bucks en vez de 6100 (ahorras 3700), As de la montaña y Maestra de las colinas (ALEMANIA) están en la tienda (Capítulo 1, Temporada 2, 298 días sin salir) y 23 skins se van el 14 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Bart y Lisa Simpson: 2400 V-Bucks, regular 6100",
+   "source": "shop.json",
+   "match": [
+    "Lote Bart y Lisa Simpson",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 6100"
+   ]
+  },
+  {
+   "text": "As de la montaña: Capítulo 1, Temporada 2",
+   "source": "history.json",
+   "match": [
+    "As de la montaña",
+    "\"chapter\": 1",
+    "\"season\": 2"
+   ]
+  },
+  {
+   "text": "Maestra de las colinas (ALEMANIA): Capítulo 1, Temporada 2",
+   "source": "history.json",
+   "match": [
+    "Maestra de las colinas (ALEMANIA)",
+    "\"chapter\": 1",
+    "\"season\": 2"
+   ]
+  },
+  {
+   "text": "298 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 298"
+   ]
+  },
+  {
+   "text": "23 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 23"
+   ]
+  }
+ ],
+ "text": [
+  "BART SIMPSON",
+  "MAESTRA DE LAS COLINAS (ALEMANIA)",
+  "DYLAN FADEN",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 14 DIC",
+  "1 · OFERTA",
+  "LISA SIMPSON",
+  "2400",
+  "6100",
+  "LOTE BART Y LISA SIMPSON · SE VA EL 17 DIC",
+  "-61% / AHORRAS 3700",
+  "2 · REGRESO OG",
+  "AS DE LA MONTAÑA",
+  "CAPÍTULO 1 · TEMPORADA 2",
+  "¡298 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "EXCÁLIBUR",
+  "GRACE ASHCROFT",
+  "HIROSHI JACKSON",
+  "JEFE MAESTRO",
+  "KLIFF",
+  "+17 MÁS",
+  "SE VAN EL 14 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "14 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE BART",
+  "Y LISA SIMPSON:",
+  "2400 PAVOS,",
+  "EN VEZ DE",
+  "6100.",
+  "¡TE AHORRAS",
+  "3700!",
+  "AS DE LA",
+  "MONTAÑA Y",
+  "MAESTRA DE LAS",
+  "COLINAS",
+  "(ALEMANIA) ESTÁN",
+  "EN LA TIENDA.",
+  "LAS DOS SON",
+  "DEL CAPÍTULO 1,",
+  "TEMPORADA 2,",
+  "Y NO SALÍAN",
+  "DESDE HACE 298",
+  "DÍAS.",
+  "Y 23 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "SIETE DE ELLAS",
+  "DE LEYENDAS DE",
+  "VIDEOJUEGOS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

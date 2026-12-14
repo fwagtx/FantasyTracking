@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-14",
+ "dateLabel": "14 DIC",
+ "dateLong": "14 de diciembre",
+ "resetLabel": "6 PM",
+ "resetZone": "CDMX",
+ "dealOutLabel": "17 DIC",
+ "dealOutTime": "6 PM",
+ "deal": {
+  "name": "Lote Bart y Lisa Simpson",
+  "final": 2400,
+  "regular": 6100,
+  "out": "2026-12-17T23:59:59.999Z",
+  "in": "2026-12-14",
+  "outfits": [
+   {
+    "id": "Character_QueenTruth_Rind",
+    "name": "Bart Simpson",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_queentruth_rind/featured.png",
+    "price": 1500,
+    "out": "2026-12-17"
+   },
+   {
+    "id": "Character_FrostGalore",
+    "name": "Lisa Simpson",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_frostgalore/featured.png",
+    "price": 1500,
+    "out": "2026-12-17"
+   }
+  ],
+  "saving": 3700,
+  "pct": 61
+ },
+ "dealBest": false,
+ "og": {
+  "chapter": 1,
+  "season": 2,
+  "gapDays": 298,
+  "gapName": null,
+  "outfits": [
+   {
+    "id": "CID_053_Athena_Commando_M_SkiDude",
+    "name": "As de la montaña",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_053_athena_commando_m_skidude/featured.png",
+    "price": 1500,
+    "out": "2026-12-16",
+    "gapDays": 298
+   },
+   {
+    "id": "CID_066_Athena_Commando_F_SkiGirl_GER",
+    "name": "Maestra de las colinas (ALEMANIA)",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_066_athena_commando_f_skigirl_ger/featured.png",
+    "price": 1500,
+    "out": "2026-12-16",
+    "gapDays": 298
+   }
+  ]
+ },
+ "last": {
+  "count": 23,
+  "outfits": [
+   {
+    "id": "Character_NoonDoctor",
+    "name": "Dylan Faden",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_noondoctor/featured.png",
+    "price": 1500,
+    "out": "2026-12-14"
+   },
+   {
+    "id": "Character_ToffeeMood",
+    "name": "Excálibur",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_toffeemood/featured.png",
+    "price": 1500,
+    "out": "2026-12-14"
+   },
+   {
+    "id": "Character_GongFiddle",
+    "name": "Grace Ashcroft",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_gongfiddle/featured.png",
+    "price": 1500,
+    "out": "2026-12-14"
+   },
+   {
+    "id": "Character_BentCarpet",
+    "name": "Hiroshi Jackson",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_bentcarpet/featured.png",
+    "price": 1500,
+    "out": "2026-12-14"
+   },
+   {
+    "id": "CID_971_Athena_Commando_M_Jupiter_S0Z6M",
+    "name": "Jefe Maestro",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_971_athena_commando_m_jupiter_s0z6m/featured.png",
+    "price": 1500,
+    "out": "2026-12-14"
+   },
+   {
+    "id": "Character_SolveSolid",
+    "name": "Kliff",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_solvesolid/featured.png",
+    "price": 1500,
+    "out": "2026-12-14"
+   }
+  ]
+ },
+ "roles": [
+  "intro",
+  "hook",
+  "deal_name",
+  "deal_price",
+  "saving",
+  "og_name",
+  "og_era",
+  "last",
+  "ask",
+  "code",
+  "thanks"
+ ],
+ "phrases": [
+  "Esta es la tienda de objetos de hoy, 14 de diciembre.",
+  "¡Tres cosas antes de gastar un solo pavo!",
+  "El Lote Bart y Lisa Simpson:",
+  "2400 pavos, en vez de 6100.",
+  "¡Te ahorras 3700!",
+  "As de la montaña y Maestra de las colinas (ALEMANIA) están en la tienda.",
+  "Las dos son del Capítulo 1, Temporada 2, y no salían desde hace 298 días.",
+  "Y 23 skins están en su último día, siete de ellas de Leyendas de videojuegos.",
+  "¿Vas a comprar algo hoy?",
+  "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+  "¡Gracias por ver! Síguenos para más contenido diario."
+ ]
+}
