@@ -63,7 +63,15 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        "Anakin Skywalker": "Ánakin Skáiuoker", "Stryker": "Stráiker", "Shay": "Shéi",
        "Marvel": "Márvel",                     # 2026-12-09: the voice stressed the last syllable ("mar-VÉL"); fans say "MÁR-vel"
        "Post Malone": "Post Malón",            # 2026-12-10: the voice read "ma-LÓ-ne" (three syllables)
-       "Kung Fu Panda Bundle": "Kung Fu Panda Bándol"}   # 2026-12-13: the es-419 shop left this name in English; "Bundle" was read "BÚN-dle"
+       "Kung Fu Panda Bundle": "Kung Fu Panda Bándol",   # 2026-12-13: the es-419 shop left this name in English; "Bundle" was read "BÚN-dle"
+       # 2026-12-14 (the week's shop, checked with the phonemizer): left alone they came out as "Kate Bi-SÓP", "Clé-ve-land", "Te-o-dóre",
+       # "Je-lo Nei-bór" (jota), "Yóung Sto-ney", "Kó-fi Grá-ves", "Ty-pi-cál Gá-mer", "Lo-sér-fru-it", "Réd-guay", "efe-efe-ce" run
+       # together, "Splín-ter", "Cá-sey Jo-nes", "O-néil", "Bé-bop", "Rock-sté-a-dy", "Ble-ach", "Shi-jo-ín", "Bla-ír"
+       "Kate Bishop": "Kéit Bíshhop", "Cleveland Brown": "Clívland Bráun", "Theodore Peterson": "Tíodor Píterson",
+       "Hello Neighbor": "Jelóu Néibor", "Young Stoney": "Yang Stóuni", "Kofi Graves": "Kófi Gréivs", "Typical Gamer": "Típical Guéimer",
+       "Loserfruit": "Lúserfrut", "Rubí Redway": "Rubí Rédwei", "Bujía FFC": "Bujía efe efe ce", "Splinter": "Esplínter",
+       "Casey Jones": "Kéisi Yóuns", "Abril O'Neil": "Abril O Níl", "Bebop": "Bíbop", "Rocksteady": "Rocstédi", "BLEACH": "Blích",
+       "Yoruichi Shihoin": "Yoruichi Shijóin", "Blair": "Bler"}
 
 
 def say_names(s):
