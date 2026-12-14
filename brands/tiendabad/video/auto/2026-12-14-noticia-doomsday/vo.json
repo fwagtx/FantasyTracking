@@ -1,0 +1,51 @@
+{
+ "phrases": [
+  {
+   "text": "¿Ya viste la noticia nueva de Fortnite? Salió en inglés, así que te la traduzco:",
+   "pause": 0.25
+  },
+  {
+   "text": "¡Los héroes y villanos de Marvel se enfrentan en Reload el 17 de diciembre!",
+   "say": "¡Los héroes y villanos de Márvel se enfrentan en Rilóud el diecisiete de diciembre!",
+   "pause": 0.15
+  },
+  {
+   "text": "Únete a los poderosos Vengadores o ponte del lado del siniestro Doctor Doom para ganar botín único de facción.",
+   "say": "Únete a los poderosos Vengadores o ponte del lado del siniestro Doctor Dum para ganar botín único de facción.",
+   "pause": 0.3
+  },
+  {
+   "text": "O sea: Doomsday llega a Reload el 17 de diciembre,",
+   "say": "O sea: Dúmsdei llega a Rilóud el diecisiete de diciembre,",
+   "pause": 0.1
+  },
+  {
+   "text": "eliges tu bando: los Vengadores o Doctor Doom,",
+   "say": "eliges tu bando: los Vengadores o Doctor Dum,",
+   "pause": 0.1
+  },
+  {
+   "text": "y ganas botín único de tu facción.",
+   "pause": 0.3
+  },
+  {
+   "text": "¿Tú con quién te vas: con los Vengadores o con Doctor Doom? ¡Cuéntame en los comentarios!",
+   "say": "¿Tú con quién te vas: con los Vengadores o con Doctor Dum? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}

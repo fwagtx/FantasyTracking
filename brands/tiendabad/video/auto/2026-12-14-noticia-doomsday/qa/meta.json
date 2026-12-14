@@ -1,0 +1,98 @@
+{
+ "duration": 31.2,
+ "caption": "Noticia nueva en Fortnite (salió en inglés): «Doomsday Arrives December 17», o sea, Doomsday llega el 17 de diciembre 💥 Los héroes y villanos de Marvel se enfrentan en Reload: únete a los poderosos Vengadores o ponte del lado del siniestro Doctor Doom para ganar botín único de facción\n¿Tú con quién te vas? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «Doomsday Arrives December 17», «Marvel's heroes and villains clash in Reload on December 17! Join the mighty Avengers or side with the sinister Doctor Doom to earn unique faction loot.» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Doomsday Arrives December 17\"",
+    "\"body\": \"Marvel's heroes and villains clash in Reload on December 17! Join the mighty Avengers or side with the sinister Doctor Doom to earn unique faction loot.\""
+   ]
+  },
+  {
+   "text": "Salió en inglés en el juego en español (la noticia está así en el feed es-419)",
+   "source": "manifest.json",
+   "match": [
+    "https://fortnite-api.com/v2/news/br?language=es-419"
+   ]
+  },
+  {
+   "text": "Doomsday llega el 17 de diciembre: los héroes y villanos de Marvel se enfrentan en Reload el 17 de diciembre",
+   "source": "news.json",
+   "match": [
+    "Doomsday Arrives December 17",
+    "Marvel's heroes and villains clash in Reload on December 17!"
+   ],
+   "visual": "translation of the tile's English title and first sentence"
+  },
+  {
+   "text": "Únete a los poderosos Vengadores o ponte del lado del siniestro Doctor Doom para ganar botín único de facción",
+   "source": "news.json",
+   "match": [
+    "Join the mighty Avengers or side with the sinister Doctor Doom to earn unique faction loot."
+   ],
+   "visual": "translation of the tile's second sentence ('Avengers' is 'Vengadores' in Latin American Spanish)"
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+  "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+  "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+  "¿VENGADORES / O DOCTOR DOOM?",
+  "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+  "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+  "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¿YA VISTE LA",
+  "NOTICIA NUEVA DE",
+  "FORTNITE?",
+  "SALIÓ EN INGLÉS,",
+  "ASÍ QUE TE",
+  "LA TRADUZCO:",
+  "¡LOS HÉROES Y",
+  "VILLANOS DE",
+  "MARVEL SE",
+  "ENFRENTAN EN",
+  "RELOAD EL 17",
+  "DE DICIEMBRE!",
+  "ÚNETE A LOS",
+  "PODEROSOS",
+  "VENGADORES O",
+  "PONTE DEL LADO",
+  "DEL SINIESTRO",
+  "DOCTOR DOOM PARA",
+  "GANAR BOTÍN",
+  "ÚNICO DE",
+  "FACCIÓN.",
+  "O SEA: DOOMSDAY",
+  "LLEGA A RELOAD",
+  "EL 17 DE",
+  "DICIEMBRE,",
+  "ELIGES TU BANDO:",
+  "LOS VENGADORES O",
+  "DOCTOR DOOM,",
+  "Y GANAS BOTÍN",
+  "ÚNICO DE TU",
+  "¿TÚ CON QUIÉN",
+  "TE VAS: CON",
+  "CON DOCTOR DOOM?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

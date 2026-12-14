@@ -1,0 +1,5205 @@
+{
+ "duration": 31.2,
+ "samples": [
+  {
+   "t": 0,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 73.08982849121094,
+     "y": 342.4363098144531,
+     "w": 813.8203125,
+     "h": 530.28369140625
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 112.79998779296875,
+     "y": 958.56689453125,
+     "w": 774.4000244140625,
+     "h": 125.6474609375
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.52127456665039,
+     "y": 326.03497314453125,
+     "w": 864.9573974609375,
+     "h": 563.0863037109375
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60.24444580078125,
+     "y": 950.0396728515625,
+     "w": 879.5111083984375,
+     "h": 142.701904296875
+    },
+    {
+     "text": "¿YA VISTE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.674503326416016,
+     "y": 326.38372802734375,
+     "w": 864.6510009765625,
+     "h": 562.3887939453125
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "¿YA VISTE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.926021575927734,
+     "y": 326.77618408203125,
+     "w": 864.14794921875,
+     "h": 561.6038818359375
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "NOTICIA NUEVA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.14552307128906,
+     "y": 327.1184387207031,
+     "w": 863.708984375,
+     "h": 560.9193115234375
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "NOTICIA NUEVA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.324119567871094,
+     "y": 327.396728515625,
+     "w": 863.351806640625,
+     "h": 560.36279296875
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "NOTICIA NUEVA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.454559326171875,
+     "y": 327.599853515625,
+     "w": 863.0908203125,
+     "h": 559.95654296875
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "FORTNITE?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.531532287597656,
+     "y": 327.7196960449219,
+     "w": 862.9368896484375,
+     "h": 559.7169189453125
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "FORTNITE?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.5518913269043,
+     "y": 327.7513732910156,
+     "w": 862.896240234375,
+     "h": 559.6534423828125
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "SALIÓ EN INGLÉS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.514808654785156,
+     "y": 327.69366455078125,
+     "w": 862.9703369140625,
+     "h": 559.7689208984375
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "SALIÓ EN INGLÉS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.42179870605469,
+     "y": 327.5488586425781,
+     "w": 863.1563720703125,
+     "h": 560.05859375
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "ASÍ QUE TE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.27665328979492,
+     "y": 327.3227844238281,
+     "w": 863.4466552734375,
+     "h": 560.5107421875
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "ASÍ QUE TE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.08528137207031,
+     "y": 327.0245361328125,
+     "w": 863.8294677734375,
+     "h": 561.107177734375
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "LA TRADUZCO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.855445861816406,
+     "y": 326.6661071777344,
+     "w": 864.2890625,
+     "h": 561.823974609375
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "LA TRADUZCO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.59645080566406,
+     "y": 326.2618713378906,
+     "w": 864.80712890625,
+     "h": 562.632568359375
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "LA TRADUZCO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.318721771240234,
+     "y": 325.8280029296875,
+     "w": 865.362548828125,
+     "h": 563.500244140625
+    },
+    {
+     "text": "¿VENGADORES / O DOCTOR DOOM?",
+     "x": 60,
+     "y": 950,
+     "w": 880,
+     "h": 142.78125
+    },
+    {
+     "text": "LA TRADUZCO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.03339767456055,
+     "y": 325.3818359375,
+     "w": 865.9332275390625,
+     "h": 564.392578125
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.78099822998047,
+     "y": 580.954345703125,
+     "w": 781.0324096679688,
+     "h": 108.40057373046875
+    },
+    {
+     "text": "¡LOS HÉROES Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.751869201660156,
+     "y": 324.9411926269531,
+     "w": 866.4962158203125,
+     "h": 565.27392578125
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.76240539550781,
+     "y": 580.552001953125,
+     "w": 781.1265869140625,
+     "h": 109.20465087890625
+    },
+    {
+     "text": "¡LOS HÉROES Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.485313415527344,
+     "y": 324.5235900878906,
+     "w": 867.0294189453125,
+     "h": 566.109130859375
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.74514770507812,
+     "y": 580.1705322265625,
+     "w": 781.215087890625,
+     "h": 109.96697998046875
+    },
+    {
+     "text": "VILLANOS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.244266510009766,
+     "y": 324.1455993652344,
+     "w": 867.511474609375,
+     "h": 566.864990234375
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.72984313964844,
+     "y": 579.8250122070312,
+     "w": 781.2945556640625,
+     "h": 110.6573486328125
+    },
+    {
+     "text": "VILLANOS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.038211822509766,
+     "y": 323.822265625,
+     "w": 867.923583984375,
+     "h": 567.51171875
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.71698760986328,
+     "y": 579.529296875,
+     "w": 781.3621826171875,
+     "h": 111.2481689453125
+    },
+    {
+     "text": "MARVEL SE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 45.87522506713867,
+     "y": 323.56634521484375,
+     "w": 868.24951171875,
+     "h": 568.0235595703125
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.70697021484375,
+     "y": 579.295166015625,
+     "w": 781.4153442382812,
+     "h": 111.7159423828125
+    },
+    {
+     "text": "MARVEL SE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 45.76167678833008,
+     "y": 323.3879699707031,
+     "w": 868.4766845703125,
+     "h": 568.38037109375
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.70006561279297,
+     "y": 579.1318969726562,
+     "w": 781.4522705078125,
+     "h": 112.0421142578125
+    },
+    {
+     "text": "ENFRENTAN EN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 45.70198440551758,
+     "y": 323.2941589355469,
+     "w": 868.5960693359375,
+     "h": 568.5679931640625
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.69646453857422,
+     "y": 579.0460205078125,
+     "w": 781.4716186523438,
+     "h": 112.21368408203125
+    },
+    {
+     "text": "ENFRENTAN EN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 45.69847869873047,
+     "y": 323.28863525390625,
+     "w": 868.60302734375,
+     "h": 568.5789794921875
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.69625091552734,
+     "y": 579.041015625,
+     "w": 781.4727783203125,
+     "h": 112.22369384765625
+    },
+    {
+     "text": "RELOAD EL 17",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 45.75128936767578,
+     "y": 323.37164306640625,
+     "w": 868.4974365234375,
+     "h": 568.4129638671875
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.6994400024414,
+     "y": 579.116943359375,
+     "w": 781.45556640625,
+     "h": 112.07196044921875
+    },
+    {
+     "text": "RELOAD EL 17",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 45.85836410522461,
+     "y": 323.53985595703125,
+     "w": 868.2833251953125,
+     "h": 568.0765380859375
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.70594024658203,
+     "y": 579.2709350585938,
+     "w": 781.4208374023438,
+     "h": 111.76434326171875
+    },
+    {
+     "text": "RELOAD EL 17",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.015533447265625,
+     "y": 323.7866516113281,
+     "w": 867.9688720703125,
+     "h": 567.5828857421875
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.71559143066406,
+     "y": 579.4967041015625,
+     "w": 781.3695678710938,
+     "h": 111.313232421875
+    },
+    {
+     "text": "RELOAD EL 17",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.21665954589844,
+     "y": 324.102294921875,
+     "w": 867.566650390625,
+     "h": 566.95166015625
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.72811126708984,
+     "y": 579.785400390625,
+     "w": 781.3036499023438,
+     "h": 110.7364501953125
+    },
+    {
+     "text": "DE DICIEMBRE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.453861236572266,
+     "y": 324.4742736816406,
+     "w": 867.09228515625,
+     "h": 566.2076416015625
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.74313354492188,
+     "y": 580.1254272460938,
+     "w": 781.2254638671875,
+     "h": 110.0570068359375
+    },
+    {
+     "text": "DE DICIEMBRE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.717811584472656,
+     "y": 324.8878479003906,
+     "w": 866.5643310546875,
+     "h": 565.380615234375
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.76017761230469,
+     "y": 580.5032958984375,
+     "w": 781.1378784179688,
+     "h": 109.30194091796875
+    },
+    {
+     "text": "DE DICIEMBRE!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.998085021972656,
+     "y": 325.3265686035156,
+     "w": 866.0037841796875,
+     "h": 564.5030517578125
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.77864837646484,
+     "y": 580.9039306640625,
+     "w": 781.0443115234375,
+     "h": 108.5013427734375
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.28355407714844,
+     "y": 325.77301025390625,
+     "w": 865.432861328125,
+     "h": 563.6102294921875
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.7978515625,
+     "y": 581.3113403320312,
+     "w": 780.9482421875,
+     "h": 107.6871337890625
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.88262176513672,
+     "y": 691.3059692382812,
+     "w": 781.4412841796875,
+     "h": 157.68475341796875
+    },
+    {
+     "text": "ÚNETE A LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.562835693359375,
+     "y": 326.2093811035156,
+     "w": 864.874267578125,
+     "h": 562.737548828125
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.8170166015625,
+     "y": 581.7092895507812,
+     "w": 780.8535766601562,
+     "h": 106.89178466796875
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.78948974609375,
+     "y": 691.7049560546875,
+     "w": 781.2955932617188,
+     "h": 156.88983154296875
+    },
+    {
+     "text": "ÚNETE A LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.82474136352539,
+     "y": 326.6181945800781,
+     "w": 864.3504638671875,
+     "h": 561.9197998046875
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.83533477783203,
+     "y": 582.0819091796875,
+     "w": 780.7642211914062,
+     "h": 106.14697265625
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.70265197753906,
+     "y": 692.0784912109375,
+     "w": 781.158447265625,
+     "h": 156.1453857421875
+    },
+    {
+     "text": "PODEROSOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.058719635009766,
+     "y": 326.9831237792969,
+     "w": 863.882568359375,
+     "h": 561.18994140625
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.85197448730469,
+     "y": 582.4143676757812,
+     "w": 780.6838989257812,
+     "h": 105.482421875
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.62548828125,
+     "y": 692.41162109375,
+     "w": 781.0355224609375,
+     "h": 155.481201171875
+    },
+    {
+     "text": "PODEROSOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.25531005859375,
+     "y": 327.2895202636719,
+     "w": 863.4893798828125,
+     "h": 560.5771484375
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.86615753173828,
+     "y": 582.693359375,
+     "w": 780.6160888671875,
+     "h": 104.9246826171875
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.56095123291016,
+     "y": 692.691162109375,
+     "w": 780.931884765625,
+     "h": 154.9237060546875
+    },
+    {
+     "text": "VENGADORES O",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.40654373168945,
+     "y": 327.52508544921875,
+     "w": 863.1868896484375,
+     "h": 560.1060791015625
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.87718963623047,
+     "y": 582.9077758789062,
+     "w": 780.5636596679688,
+     "h": 104.49603271484375
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.51148986816406,
+     "y": 692.9059448242188,
+     "w": 780.8519897460938,
+     "h": 154.4952392578125
+    },
+    {
+     "text": "VENGADORES O",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.506263732910156,
+     "y": 327.68035888671875,
+     "w": 862.9874267578125,
+     "h": 559.7955322265625
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.88452911376953,
+     "y": 583.049072265625,
+     "w": 780.5289916992188,
+     "h": 104.21356201171875
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.47895812988281,
+     "y": 693.0474243164062,
+     "w": 780.7991943359375,
+     "h": 154.212890625
+    },
+    {
+     "text": "PONTE DEL LADO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.5504035949707,
+     "y": 327.74908447265625,
+     "w": 862.899169921875,
+     "h": 559.6580810546875
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.88778686523438,
+     "y": 583.111572265625,
+     "w": 780.513671875,
+     "h": 104.088623046875
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.46458435058594,
+     "y": 693.1100463867188,
+     "w": 780.7758178710938,
+     "h": 154.08795166015625
+    },
+    {
+     "text": "PONTE DEL LADO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.537166595458984,
+     "y": 327.72845458984375,
+     "w": 862.9256591796875,
+     "h": 559.6993408203125
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.88681030273438,
+     "y": 583.0928344726562,
+     "w": 780.5181884765625,
+     "h": 104.1260986328125
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.4688949584961,
+     "y": 693.0912475585938,
+     "w": 780.7828369140625,
+     "h": 154.12542724609375
+    },
+    {
+     "text": "PONTE DEL LADO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.46708297729492,
+     "y": 327.6193542480469,
+     "w": 863.0657958984375,
+     "h": 559.91748046875
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.88163757324219,
+     "y": 582.9935302734375,
+     "w": 780.5426025390625,
+     "h": 104.3245849609375
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.49172973632812,
+     "y": 692.9918212890625,
+     "w": 780.8199462890625,
+     "h": 154.3238525390625
+    },
+    {
+     "text": "DEL SINIESTRO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.343021392822266,
+     "y": 327.4261779785156,
+     "w": 863.31396484375,
+     "h": 560.303955078125
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.87254333496094,
+     "y": 582.8176879882812,
+     "w": 780.585693359375,
+     "h": 104.67608642578125
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.53224182128906,
+     "y": 692.8157348632812,
+     "w": 780.8855590820312,
+     "h": 154.6751708984375
+    },
+    {
+     "text": "DEL SINIESTRO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 48.1700325012207,
+     "y": 327.1566467285156,
+     "w": 863.659912109375,
+     "h": 560.843017578125
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.85997772216797,
+     "y": 582.5723266601562,
+     "w": 780.6455078125,
+     "h": 105.1666259765625
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.58891296386719,
+     "y": 692.5699462890625,
+     "w": 780.9768676757812,
+     "h": 155.16546630859375
+    },
+    {
+     "text": "DOCTOR DOOM PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 159.8125
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.95514678955078,
+     "y": 326.8216247558594,
+     "w": 864.0897216796875,
+     "h": 561.512939453125
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.84457397460938,
+     "y": 582.2672729492188,
+     "w": 780.719482421875,
+     "h": 105.7764892578125
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.65959930419922,
+     "y": 692.2642211914062,
+     "w": 781.0899658203125,
+     "h": 155.775146484375
+    },
+    {
+     "text": "DOCTOR DOOM PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 159.8125
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.707069396972656,
+     "y": 326.4345703125,
+     "w": 864.5858154296875,
+     "h": 562.287109375
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.82706451416016,
+     "y": 581.91455078125,
+     "w": 780.804443359375,
+     "h": 106.48150634765625
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.74160766601562,
+     "y": 691.9107666015625,
+     "w": 781.2200927734375,
+     "h": 156.479736328125
+    },
+    {
+     "text": "DOCTOR DOOM PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 159.8125
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.43580627441406,
+     "y": 326.0109558105469,
+     "w": 865.12841796875,
+     "h": 563.1343994140625
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.8082504272461,
+     "y": 581.5283813476562,
+     "w": 780.896728515625,
+     "h": 107.25335693359375
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.83177947998047,
+     "y": 691.5235595703125,
+     "w": 781.3619384765625,
+     "h": 157.25128173828125
+    },
+    {
+     "text": "GANAR BOTÍN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 47.15226364135742,
+     "y": 325.5677490234375,
+     "w": 865.6954345703125,
+     "h": 564.020751953125
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.78897094726562,
+     "y": 581.1240234375,
+     "w": 780.992431640625,
+     "h": 108.06146240234375
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 90.92659759521484,
+     "y": 691.1181640625,
+     "w": 781.5096435546875,
+     "h": 158.05877685546875
+    },
+    {
+     "text": "GANAR BOTÍN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.86777877807617,
+     "y": 325.1226501464844,
+     "w": 866.264404296875,
+     "h": 564.910888671875
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.77001190185547,
+     "y": 580.7177734375,
+     "w": 781.087890625,
+     "h": 108.8734130859375
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 91.02230834960938,
+     "y": 690.7106323242188,
+     "w": 781.6571044921875,
+     "h": 158.87017822265625
+    },
+    {
+     "text": "GANAR BOTÍN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.593666076660156,
+     "y": 324.6933898925781,
+     "w": 866.8126220703125,
+     "h": 565.76953125
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.75212097167969,
+     "y": 580.32568359375,
+     "w": 781.1791381835938,
+     "h": 109.65692138671875
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 91.11508178710938,
+     "y": 690.3171997070312,
+     "w": 781.7987060546875,
+     "h": 159.65313720703125
+    },
+    {
+     "text": "ÚNICO DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.340789794921875,
+     "y": 324.2969970703125,
+     "w": 867.3184814453125,
+     "h": 566.562255859375
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.7359390258789,
+     "y": 579.9634399414062,
+     "w": 781.2627563476562,
+     "h": 110.3807373046875
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 91.2011489868164,
+     "y": 689.9536743164062,
+     "w": 781.9287719726562,
+     "h": 160.3763427734375
+    },
+    {
+     "text": "FACCIÓN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 46.119110107421875,
+     "y": 323.9492492675781,
+     "w": 867.7618408203125,
+     "h": 567.2578125
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.72201538085938,
+     "y": 579.6454467773438,
+     "w": 781.335693359375,
+     "h": 111.01611328125
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 91.2769775390625,
+     "y": 689.6344604492188,
+     "w": 782.04248046875,
+     "h": 161.0111083984375
+    },
+    {
+     "text": "FACCIÓN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 45.93733215332031,
+     "y": 323.66387939453125,
+     "w": 868.1253662109375,
+     "h": 567.8284912109375
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.71076965332031,
+     "y": 579.3843994140625,
+     "w": 781.3951416015625,
+     "h": 111.53765869140625
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 91.33942413330078,
+     "y": 689.372314453125,
+     "w": 782.1353759765625,
+     "h": 161.5322265625
+    },
+    {
+     "text": "FACCIÓN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 45.80257034301758,
+     "y": 323.45220947265625,
+     "w": 868.3948974609375,
+     "h": 568.2518310546875
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.70254516601562,
+     "y": 579.190673828125,
+     "w": 781.43896484375,
+     "h": 111.9246826171875
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 91.38587951660156,
+     "y": 689.1777954101562,
+     "w": 782.2041015625,
+     "h": 161.9188232421875
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 45.72007369995117,
+     "y": 323.32257080078125,
+     "w": 868.559814453125,
+     "h": 568.5111083984375
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.69755554199219,
+     "y": 579.072021484375,
+     "w": 781.4656982421875,
+     "h": 112.16168212890625
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 91.41438293457031,
+     "y": 689.0586547851562,
+     "w": 782.2461547851562,
+     "h": 162.15557861328125
+    },
+    {
+     "text": "O SEA: DOOMSDAY",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+     "x": 45.69305419921875,
+     "y": 323.2801208496094,
+     "w": 868.6138916015625,
+     "h": 568.5960693359375
+    },
+    {
+     "text": "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+     "x": 89.6959228515625,
+     "y": 579.033203125,
+     "w": 781.4744873046875,
+     "h": 112.23931884765625
+    },
+    {
+     "text": "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+     "x": 91.4237289428711,
+     "y": 689.0195922851562,
+     "w": 782.2598876953125,
+     "h": 162.233154296875
+    },
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "O SEA: DOOMSDAY",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "O SEA: DOOMSDAY",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.25,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LLEGA A RELOAD",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.5,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LLEGA A RELOAD",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.75,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL 17 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL 17 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.25,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "EL 17 DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.5,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DICIEMBRE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.75,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DICIEMBRE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DICIEMBRE,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.25,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 132.3182373046875,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "ELIGES TU BANDO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.5,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "ELIGES TU BANDO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.75,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "LOS VENGADORES O",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "LOS VENGADORES O",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.25,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "LOS VENGADORES O",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.5,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DOCTOR DOOM,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.75,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DOCTOR DOOM,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DOCTOR DOOM,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.25,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "Y GANAS BOTÍN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.5,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "Y GANAS BOTÍN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.75,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "Y GANAS BOTÍN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ÚNICO DE TU",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.25,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ÚNICO DE TU",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.5,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "FACCIÓN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.75,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "FACCIÓN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "FACCIÓN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.25,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¿TÚ CON QUIÉN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.5,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¿TÚ CON QUIÉN",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.75,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "TE VAS: CON",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "TE VAS: CON",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.25,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LOS VENGADORES O",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.5,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LOS VENGADORES O",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.75,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LOS VENGADORES O",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CON DOCTOR DOOM?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.25,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CON DOCTOR DOOM?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.5,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CON DOCTOR DOOM?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.75,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.25,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.5,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.75,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.25,
+   "boxes": [
+    {
+     "text": "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 166.16168212890625,
+     "y": 356.7978820800781,
+     "w": 747.6766357421875,
+     "h": 623.748046875
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "LE AYUDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "LE AYUDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 171.58892822265625,
+     "y": 1010.2554931640625,
+     "w": 736.8221435546875,
+     "h": 118.489013671875
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "VER!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / DOOMSDAY ARRIVES DECEMBER 17",
+  "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+  "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+  "¿VENGADORES / O DOCTOR DOOM?",
+  "DOOMSDAY LLEGA A RELOAD EL / 17 DE DICIEMBRE",
+  "ELIGE TU BANDO / VENGADORES O DOCTOR DOOM",
+  "PARA GANAR / BOTÍN ÚNICO DE FACCIÓN",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¿YA VISTE LA",
+  "NOTICIA NUEVA DE",
+  "FORTNITE?",
+  "SALIÓ EN INGLÉS,",
+  "ASÍ QUE TE",
+  "LA TRADUZCO:",
+  "¡LOS HÉROES Y",
+  "VILLANOS DE",
+  "MARVEL SE",
+  "ENFRENTAN EN",
+  "RELOAD EL 17",
+  "DE DICIEMBRE!",
+  "ÚNETE A LOS",
+  "PODEROSOS",
+  "VENGADORES O",
+  "PONTE DEL LADO",
+  "DEL SINIESTRO",
+  "DOCTOR DOOM PARA",
+  "GANAR BOTÍN",
+  "ÚNICO DE",
+  "FACCIÓN.",
+  "O SEA: DOOMSDAY",
+  "LLEGA A RELOAD",
+  "EL 17 DE",
+  "DICIEMBRE,",
+  "ELIGES TU BANDO:",
+  "LOS VENGADORES O",
+  "DOCTOR DOOM,",
+  "Y GANAS BOTÍN",
+  "ÚNICO DE TU",
+  "¿TÚ CON QUIÉN",
+  "TE VAS: CON",
+  "CON DOCTOR DOOM?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
