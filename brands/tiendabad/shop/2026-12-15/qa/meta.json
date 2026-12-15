@@ -1,0 +1,112 @@
+{
+ "duration": 29.2,
+ "caption": "Tienda de objetos de Fortnite, 15 de diciembre: el Lote Ice Spice de Fondo de Bikini y Patricio Estrella cuesta 3400 V-Bucks en vez de 8700 (ahorras 5300), Experta en reconocimiento está en la tienda (Capítulo 1, Temporada 1, 106 días sin salir) y 9 skins se van el 15 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Ice Spice de Fondo de Bikini y Patricio Estrella: 3400 V-Bucks, regular 8700",
+   "source": "shop.json",
+   "match": [
+    "Lote Ice Spice de Fondo de Bikini y Patricio Estrella",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 8700"
+   ]
+  },
+  {
+   "text": "Experta en reconocimiento: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Experta en reconocimiento",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "106 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 106"
+   ]
+  },
+  {
+   "text": "9 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 9"
+   ]
+  }
+ ],
+ "text": [
+  "ICE SPICE DE FONDO DE BIKINI",
+  "EXPERTA EN RECONOCIMIENTO",
+  "ICHIGO KUROSAKI",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 15 DIC",
+  "1 · OFERTA",
+  "3400",
+  "8700",
+  "LOTE ICE SPICE DE FONDO DE BIKINI Y PATRICIO ESTRELLA · SE VA EL 19 DIC",
+  "-61% / AHORRAS 5300",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 1",
+  "¡106 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "RUKIA KUCHIKI",
+  "YORUICHI SHIHOIN",
+  "KISUKE URAHARA",
+  "ORIHIME INOUE",
+  "URYŪ ISHIDA",
+  "+3 MÁS",
+  "SE VAN EL 15 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "15 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE ICE",
+  "SPICE DE FONDO",
+  "DE BIKINI Y",
+  "PATRICIO",
+  "ESTRELLA:",
+  "3400 PAVOS,",
+  "EN VEZ DE",
+  "8700.",
+  "¡TE AHORRAS",
+  "5300!",
+  "EXPERTA EN",
+  "RECONOCIMIENTO",
+  "ESTÁ EN LA",
+  "TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 1,",
+  "Y NO SALÍA",
+  "DESDE HACE 106",
+  "DÍAS.",
+  "Y NUEVE SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "SEIS DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
