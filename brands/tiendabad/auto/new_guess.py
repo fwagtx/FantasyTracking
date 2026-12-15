@@ -14,8 +14,10 @@ vo.json and post.json, and prints the ids for the ledger entry. Then build and s
 cleanly).
 """
 import datetime
+import glob
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -46,23 +48,52 @@ def era(cid):
     return (int(ch), int(se)) if d["type"]["value"] == "outfit" and ch.isdigit() and se.isdigit() else None
 
 
+def family(name):
+    """'As de la montaña (EE. UU.)' is a version of 'As de la montaña' (the same rule as shop/shop_pick.py)."""
+    return name.split(" (")[0].strip()
+
+
 def said_lately(days=7):
-    """Outfits whose chapter and season a daily shop video of the past week said out loud (its "Regreso OG" part).
-    2026-11-14: the auto pick chose Detective, the shop video's OG that same day, so the quiz answer was already given."""
-    shop, today, out = os.path.join(os.path.dirname(LEDGER), "..", "shop"), datetime.date.today(), set()
+    """Outfits whose chapter and season a daily shop video of the past week said out loud (its "Regreso OG" part):
+    their ids, and their name families.
+    2026-11-14: the auto pick chose Detective, the shop video's OG that same day, so the quiz answer was already given.
+    2026-12-15: the ids alone let a country version through (As de la montaña (EE. UU.), the day after the Dec 14 shop video
+    said As de la montaña is from Chapter 1 Season 2), so every version of a skin said lately stays out too."""
+    shop, today, ids, fams = os.path.join(os.path.dirname(LEDGER), "..", "shop"), datetime.date.today(), set(), set()
     for k in range(-1, days + 1):
         p = os.path.join(shop, (today - datetime.timedelta(days=k)).isoformat(), "plan.json")
         if os.path.exists(p):
-            out |= {o["id"] for o in json.load(open(p))["og"]["outfits"]}
+            for o in json.load(open(p))["og"]["outfits"]:
+                ids.add(o["id"])
+                fams.add(family(o["name"]))
+    return ids, fams
+
+
+def said_in_long(days=7):
+    """Voice lines of the past week's long YouTube videos that give a chapter or season.
+    2026-12-15: the Dec 14 weekly shop video said 'Defensor escarlata, del Capítulo 1, Temporada 3' and 'Casey Jones, Bebop,
+    Rocksteady y el Androide de Krang, del Capítulo 6, Temporada 2', and the Dec 22 quiz then picked Defensor escarlata and Bebop."""
+    root, today, out = os.path.join(os.path.dirname(LEDGER), "..", "video", "long"), datetime.date.today(), []
+    for f in glob.glob(os.path.join(root, "*", "vo.json")):
+        try:
+            age = (today - datetime.date.fromisoformat(os.path.basename(os.path.dirname(f))[:10])).days
+        except ValueError:
+            continue
+        if -1 <= age <= days:
+            out += [t for ph in json.load(open(f)).get("phrases", []) if re.search(r"Cap[ií]tulo|Temporada", t := ph.get("text", ""))]
     return out
 
 
 def pick_auto():
-    used = {i for t in json.load(open(LEDGER))["topics"] for i in t.get("ids", [])} | said_lately()
+    said_ids, said_fams = said_lately()
+    long_said = said_in_long()
+    named = lambda n: any(re.search(r"(?<!\w)" + re.escape(family(n)) + r"(?!\w)", t) for t in long_said)
+    used = {i for t in json.load(open(LEDGER))["topics"] for i in t.get("ids", [])} | said_ids
     ids = []
     for e in json.loads(get(SHOP))["data"]["entries"]:
         for i in e.get("brItems") or []:
-            if i["type"]["value"] == "outfit" and i["id"] not in ids and i["id"] not in used:
+            if i["type"]["value"] == "outfit" and i["id"] not in ids and i["id"] not in used and family(i.get("name") or "") not in said_fams \
+                    and not named(i.get("name") or ""):
                 ids.append(i["id"])
     eras = {cid: e for cid in ids if (e := era(cid))}
     if not eras:
@@ -114,7 +145,8 @@ def main(folder, ids):
                                                       "window.SCENE = TPL.guess(" + json.dumps(cfg, indent=1, ensure_ascii=False) + ");\n")
     phrases = [{"text": "¡Adivina la temporada! Solo los verdaderos OG aciertan las tres.", "pause": 0.25}]
     for r in rounds:
-        phrases += [{"text": f"{r['name']}.", "pause": 1.7}, {"text": f"¡Capítulo {r['chapter']}, Temporada {r['season']}!", "pause": 0.4}]
+        # a name that ends in its own mark keeps it (2026-12-15: '¡Yija!' read '¡Yija!.' in the captions)
+        phrases += [{"text": r["name"] if r["name"][-1:] in ".!?" else f"{r['name']}.", "pause": 1.7}, {"text": f"¡Capítulo {r['chapter']}, Temporada {r['season']}!", "pause": 0.4}]
     phrases += [{"text": "¿Cuántas acertaste? Dímelo en los comentarios.", "pause": 0.2},
                 {"text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.", "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.", "pause": 0.25},
                 {"text": "¡Gracias por ver! Síguenos para más contenido diario.", "pause": 0.3}]

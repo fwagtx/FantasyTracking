@@ -1,0 +1,11 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's in-game news, es-419). The tile 'El Festival de invierno comienza el 17 de diciembre' is new in the 17:10 UTC Dec 15 feed (it was not in the Dec 14 feed); no short covered it before.",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-12-15T17:10:30Z"
+  }
+ ]
+}

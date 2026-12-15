@@ -1172,6 +1172,25 @@
    "format": "¿Dónde está?",
    "topic": "Burdies (mapa nuevo del 6 dic): extremo sureste de la isla, cerca de Cráter Campocorto",
    "folder": "video/auto/2026-12-21-donde-burdies"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "13:00",
+   "format": "Noticia del juego",
+   "topic": "El Festival de invierno comienza el 17 de diciembre (nueva en el feed es-419 del 15 dic, en español, citada tal cual): ¡Adorna los pasillos con espíritus animados!; el Festival de invierno empieza el 17 de diciembre, con regalos que podrás abrir hasta el 8 de enero",
+   "folder": "video/auto/2026-12-15-noticia-festival-invierno"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Silencio dinámica (Cap. 5 T2), ¡Yija! (Cap. 1 T6), Kisuke Urahara (Cap. 7 T3)",
+   "ids": [
+    "Character_NoiseLess",
+    "CID_266_Athena_Commando_F_LlamaRider",
+    "Character_TeddyPermit"
+   ],
+   "folder": "video/auto/2026-12-22-adivina-temporada"
   }
  ]
 }

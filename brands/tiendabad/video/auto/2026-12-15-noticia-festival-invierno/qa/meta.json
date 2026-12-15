@@ -1,0 +1,96 @@
+{
+ "duration": 29.2,
+ "caption": "Noticia nueva en Fortnite: el Festival de invierno comienza el 17 de diciembre ❄️ Según el juego, trae regalos que podrás abrir hasta el 8 de enero 🎁\n¿Qué es lo que más esperas? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «El Festival de invierno comienza el 17 de diciembre», «¡Adorna los pasillos con espíritus animados! El Festival de invierno comienza el 17 de diciembre, con regalos que podrás abrir hasta el 8 de enero.» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"El Festival de invierno comienza el 17 de diciembre\"",
+    "\"body\": \"¡Adorna los pasillos con espíritus animados! El Festival de invierno comienza el 17 de diciembre, con regalos que podrás abrir hasta el 8 de enero.\""
+   ]
+  },
+  {
+   "text": "La noticia está en el feed del juego en español (es-419)",
+   "source": "manifest.json",
+   "match": [
+    "https://fortnite-api.com/v2/news/br?language=es-419"
+   ]
+  },
+  {
+   "text": "El Festival de invierno empieza el 17 de diciembre",
+   "source": "news.json",
+   "match": [
+    "El Festival de invierno comienza el 17 de diciembre"
+   ]
+  },
+  {
+   "text": "Trae regalos, y tienes hasta el 8 de enero para abrirlos",
+   "source": "news.json",
+   "match": [
+    "con regalos que podrás abrir hasta el 8 de enero"
+   ],
+   "visual": "plain restatement of the tile's 'con regalos que podrás abrir hasta el 8 de enero'"
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / EL FESTIVAL DE INVIERNO COMIENZA EL 17 DE DICIEMBRE",
+  "¡ADORNA LOS PASILLOS CON ESPÍRITUS ANIMADOS!",
+  "EL FESTIVAL DE INVIERNO COMIENZA EL 17 DE DICIEMBRE,",
+  "CON REGALOS QUE PODRÁS ABRIR HASTA EL 8 DE ENERO.",
+  "¿CUÁNDO EMPIEZA / EL FESTIVAL / DE INVIERNO?",
+  "EMPIEZA EL / 17 DE DICIEMBRE",
+  "¿QUÉ TRAE? / REGALOS",
+  "ÁBRELOS HASTA EL / 8 DE ENERO",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¿CUÁNDO EMPIEZA",
+  "EL FESTIVAL DE",
+  "INVIERNO DE",
+  "FORTNITE?",
+  "ESTO DICE LA",
+  "NOTICIA NUEVA",
+  "DEL JUEGO:",
+  "¡ADORNA LOS",
+  "PASILLOS CON",
+  "ESPÍRITUS",
+  "ANIMADOS!",
+  "INVIERNO",
+  "COMIENZA EL 17",
+  "DE DICIEMBRE,",
+  "CON REGALOS QUE",
+  "PODRÁS ABRIR",
+  "HASTA EL 8",
+  "DE ENERO.",
+  "O SEA: EL",
+  "FESTIVAL DE",
+  "INVIERNO EMPIEZA",
+  "EL 17 DE",
+  "DICIEMBRE,",
+  "TRAE REGALOS,",
+  "Y TIENES HASTA",
+  "EL 8 DE",
+  "ENERO PARA",
+  "ABRIRLOS.",
+  "¿QUÉ ES LO",
+  "QUE MÁS ESPERAS",
+  "DEL FESTIVAL DE",
+  "INVIERNO?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

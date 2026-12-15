@@ -1,0 +1,54 @@
+{
+ "phrases": [
+  {
+   "text": "¿Cuándo empieza el Festival de invierno de Fortnite? Esto dice la noticia nueva del juego:",
+   "pause": 0.25
+  },
+  {
+   "text": "¡Adorna los pasillos con espíritus animados!",
+   "pause": 0.1
+  },
+  {
+   "text": "El Festival de invierno comienza el 17 de diciembre,",
+   "say": "El Festival de invierno comienza el diecisiete de diciembre,",
+   "pause": 0.02
+  },
+  {
+   "text": "con regalos que podrás abrir hasta el 8 de enero.",
+   "say": "con regalos que podrás abrir hasta el ocho de enero.",
+   "pause": 0.3
+  },
+  {
+   "text": "O sea: el Festival de invierno empieza el 17 de diciembre,",
+   "say": "O sea: el Festival de invierno empieza el diecisiete de diciembre,",
+   "pause": 0.1
+  },
+  {
+   "text": "trae regalos,",
+   "pause": 0.05
+  },
+  {
+   "text": "y tienes hasta el 8 de enero para abrirlos.",
+   "say": "y tienes hasta el ocho de enero para abrirlos.",
+   "pause": 0.3
+  },
+  {
+   "text": "¿Qué es lo que más esperas del Festival de invierno? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}
