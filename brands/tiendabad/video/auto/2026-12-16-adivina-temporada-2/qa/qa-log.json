@@ -1,0 +1,72 @@
+{
+  "video": "latienditabad-2026-12-16-adivina-temporada-2.mp4",
+  "checked_utc": "2026-12-16T17:24:38Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "3/3 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Delictiva: Capítulo 4, Temporada 4",
+          "result": "PASS",
+          "why": "matched in Character_Jumpsuit_Scrap_Mutable.json"
+        },
+        {
+          "claim": "Destello: Capítulo 1, Temporada 7",
+          "result": "PASS",
+          "why": "matched in CID_298_Athena_Commando_F_IceMaiden.json"
+        },
+        {
+          "claim": "Typical Gamer: Capítulo 7, Temporada 2",
+          "result": "PASS",
+          "why": "matched in Character_QuarterClaspZoom.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "35 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.2 LUFS, true peak -2.1 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 25.3s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the last word of the caption and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Replacement video for tonight's queued 8:30 PM quiz (made Dec 11): its Encaje round asked a season the Dec 13 shop video had already said (Encaje was that day's Regreso OG). Fresh auto pick from today's shop with new_guess.py's exclusions: Delictiva (Capítulo 4, Temporada 4), Destello (Capítulo 1, Temporada 7), Typical Gamer (Capítulo 7, Temporada 2), each exactly as its introduction in Epic's es-419 cosmetics data (sources/); none said with its season in any shop or long video since Dec 10 (Typical Gamer only shown with its price in the Dec 14 weekly video). 25.3 s. Frame 1: the three cards with question marks, stops the scroll; each round shows the card and '¿Qué temporada?', then the answer badge as the voice says it; every word readable on a phone; nothing overlapping or cut off. Voice: the digits read cuatro, uno, siete, dos; Typical Gamer said 'Típical Guéimer' (say.py). Code card and ¡Gracias por ver! at the end, #EpicPartner on every frame. The video makes no shop claim, so Typical Gamer leaving the shop at 6 PM changes nothing. Captions stay exactly as queued.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "Adivina la temporada 👀 Solo los verdaderos OG aciertan las 3\n¿Cuántas acertaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #fortniteog #adivinalatemporada #EpicPartner"
+}

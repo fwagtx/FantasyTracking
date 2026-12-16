@@ -1090,13 +1090,13 @@
    "date": "2026-12-16",
    "slot": "20:30",
    "format": "Adivina la temporada",
-   "topic": "Hana (Cap. 4 T1), Encaje (Cap. 1 T7), Lil Uzi Vert de gira (Cap. 7 T5)",
+   "topic": "Delictiva (Cap. 4 T4), Destello (Cap. 1 T7), Typical Gamer (Cap. 7 T2)",
    "ids": [
-    "CID_A_452_Athena_Commando_F_Barium",
-    "CID_310_Athena_Commando_F_StreetGoth",
-    "Character_RookGeckoRye"
+    "Character_Jumpsuit_Scrap_Mutable",
+    "CID_298_Athena_Commando_F_IceMaiden",
+    "Character_QuarterClaspZoom"
    ],
-   "folder": "video/auto/2026-12-16-adivina-temporada"
+   "folder": "video/auto/2026-12-16-adivina-temporada-2"
   },
   {
    "date": "2026-12-17",
@@ -1198,6 +1198,13 @@
    "format": "LONG",
    "topic": "El mapa nuevo: tour completo (mapa oficial del 16 dic): los 14 lugares con nombre región por región, con su ubicación y su vecino más cercano (norte: Cumbre Comunicada, Aguas Afligidas, Estación de sorbo; este: Mirador Mural, Rifted Relics; sur: Burdies, Cráter Campocorto, Cuestas Campanilla, Apartamentos Apetitosos; oeste: Campos Calcinados, Arrecife arruinado; noroeste: Marea Mordedura, Costa Cristalina, Base de Bananín), los 14 puntos de referencia con nombre propio de norte a sur, dónde están las 8 Ruinas infinitas y las 6 Bóvedas infinitas, y los récords (más al norte Cumbre Comunicada, más al sur y más solitario Cuestas Campanilla, más al oeste Campos Calcinados, más al este Mirador Mural, el más céntrico Base de Bananín, los más alejados y los más cercanos; contando los 42 puntos, Mirador abandonado y Campamento Campanilla)",
    "folder": "video/long/2026-12-16-tour-mapa-nuevo"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "13:00",
+   "format": "¿Dónde está?",
+   "topic": "Aguas Afligidas (mapa nuevo del 6 dic): noreste de la isla, cerca de Estación de sorbo",
+   "folder": "video/auto/2026-12-16-donde-aguas-afligidas"
   }
  ]
 }
