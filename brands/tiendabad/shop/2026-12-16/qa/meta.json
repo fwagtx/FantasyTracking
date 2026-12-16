@@ -1,0 +1,106 @@
+{
+ "duration": 26.8,
+ "caption": "Tienda de objetos de Fortnite, 16 de diciembre: el Lote Amenaza triple cuesta 2200 V-Bucks en vez de 6400 (ahorras 4200), Defensor escarlata está en la tienda (Capítulo 1, Temporada 3) y 33 skins se van el 16 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Amenaza triple: 2200 V-Bucks, regular 6400",
+   "source": "shop.json",
+   "match": [
+    "Lote Amenaza triple",
+    "\"finalPrice\": 2200",
+    "\"regularPrice\": 6400"
+   ]
+  },
+  {
+   "text": "Defensor escarlata: Capítulo 1, Temporada 3",
+   "source": "history.json",
+   "match": [
+    "Defensor escarlata",
+    "\"chapter\": 1",
+    "\"season\": 3"
+   ]
+  },
+  {
+   "text": "1 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 1"
+   ]
+  },
+  {
+   "text": "33 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 33"
+   ]
+  }
+ ],
+ "text": [
+  "SOMMERSET AMENAZA TRIPLE",
+  "DEFENSOR ESCARLATA",
+  "ANDROIDE DE KRANG",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 16 DIC",
+  "1 · OFERTA",
+  "REDDYSH AMENAZA TRIPLE",
+  "MOXIE AMENAZA TRIPLE",
+  "2200",
+  "6400",
+  "LOTE AMENAZA TRIPLE · SE VA EL 18 DIC",
+  "-66% / AHORRAS 4200",
+  "2 · SKIN OG",
+  "CAPÍTULO 1 · TEMPORADA 3",
+  "3 · ÚLTIMO DÍA",
+  "DONATELLO",
+  "LEONARDO",
+  "MIGUEL ÁNGEL",
+  "RAFAEL",
+  "ABRIL O'NEIL",
+  "+27 MÁS",
+  "SE VAN EL 16 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "16 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE AMENAZA",
+  "TRIPLE:",
+  "2200 PAVOS,",
+  "EN VEZ DE",
+  "6400.",
+  "¡TE AHORRAS",
+  "4200!",
+  "DEFENSOR",
+  "ESCARLATA ESTÁ",
+  "EN LA TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 3.",
+  "Y 33 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "26 DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
