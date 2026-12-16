@@ -1,0 +1,1463 @@
+{
+ "title": "El mapa nuevo: tour completo",
+ "caption": "Recorremos TODO el mapa nuevo de Fortnite 🗺️ Los 14 lugares con nombre, los puntos de referencia, dónde están las Ruinas infinitas y las Bóvedas infinitas, y los récords del mapa.\n¿Cuál es tu lugar favorito para caer? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #MapaFortnite #FortniteEspañol #EpicPartner",
+ "claims": [
+  {
+   "text": "42 puntos en el mapa oficial: 14 lugares con nombre y 28 puntos de referencia (8 Ruinas infinitas, 6 Bóvedas infinitas y 14 con nombre propio)",
+   "source": "map.json",
+   "match": [
+    "Cuestas Campanilla",
+    "Burdies",
+    "Marea Mordedura",
+    "Arrecife arruinado",
+    "Cráter Campocorto",
+    "Costa Cristalina",
+    "Campos Calcinados",
+    "Mirador Mural",
+    "Apartamentos Apetitosos",
+    "Estación de sorbo",
+    "Base de Bananín",
+    "Cumbre Comunicada",
+    "Aguas Afligidas",
+    "Rifted Relics",
+    "Playa potásica",
+    "Morada invernal",
+    "Central de energía Solana",
+    "Casa elevada",
+    "Reparaciones de Wally",
+    "Mirador abandonado",
+    "Diana descomunal",
+    "Terra-Bull Tractors",
+    "Camino equivocado",
+    "El escondite",
+    "Establo Enmantequillado",
+    "Pequeñines",
+    "Castillo de Carl",
+    "Campamento Campanilla",
+    "Ruinas infinitas",
+    "Bóveda infinita"
+   ],
+   "visual": "map.json lists 42 pois: 14 with ids Athena.Location.POI.Generic.01-14 and 28 with ids Athena.Location.UnNamedPOI.Landmark.01-28 (Landmark.01-08 'Ruinas infinitas', 23-28 'Bóveda infinita', the other 14 each a different name)"
+  },
+  {
+   "text": "Noticia del juego: Una nueva era comienza ahora. ¡Explora un continente desconocido, gana una partida para convertirte en un infinito y lleva el equipamiento ganador a una partida en curso!",
+   "source": "news.json",
+   "match": [
+    "Una nueva era comienza ahora",
+    "¡Explora un continente desconocido, gana una partida para convertirte en un infinito y lleva el equipamiento ganador a una partida en curso!"
+   ]
+  },
+  {
+   "text": "Cumbre Comunicada: en el norte de la isla, cerca de Aguas Afligidas",
+   "source": "map.json",
+   "match": [
+    "Cumbre Comunicada",
+    "Aguas Afligidas"
+   ],
+   "visual": "map pixel (983, 269); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Aguas Afligidas"
+  },
+  {
+   "text": "Cumbre Comunicada en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (983, 269); in the snow (white snowy area at the top of the island)"
+  },
+  {
+   "text": "Aguas Afligidas: en el noreste de la isla, cerca de Estación de sorbo",
+   "source": "map.json",
+   "match": [
+    "Aguas Afligidas",
+    "Estación de sorbo"
+   ],
+   "visual": "map pixel (1053, 554); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Estación de sorbo"
+  },
+  {
+   "text": "Aguas Afligidas en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1053, 554); among light-blue rivers and blue trees"
+  },
+  {
+   "text": "Estación de sorbo: en el noreste de la isla, cerca de Aguas Afligidas",
+   "source": "map.json",
+   "match": [
+    "Estación de sorbo",
+    "Aguas Afligidas"
+   ],
+   "visual": "map pixel (1314, 512); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Aguas Afligidas"
+  },
+  {
+   "text": "Estación de sorbo en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1314, 512); just east of Aguas Afligidas"
+  },
+  {
+   "text": "Mirador Mural: en el este de la isla, cerca de Rifted Relics",
+   "source": "map.json",
+   "match": [
+    "Mirador Mural",
+    "Rifted Relics"
+   ],
+   "visual": "map pixel (1483, 927); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Rifted Relics"
+  },
+  {
+   "text": "Mirador Mural en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1483, 927); on the east side, nearest named place Rifted Relics to the west"
+  },
+  {
+   "text": "Rifted Relics: en el este de la isla, cerca de Mirador Mural",
+   "source": "map.json",
+   "match": [
+    "Rifted Relics",
+    "Mirador Mural"
+   ],
+   "visual": "map pixel (1160, 939); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Mirador Mural"
+  },
+  {
+   "text": "Rifted Relics en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1160, 939); among yellow trees"
+  },
+  {
+   "text": "Burdies: en el extremo sureste de la isla, cerca de Cráter Campocorto",
+   "source": "map.json",
+   "match": [
+    "Burdies",
+    "Cráter Campocorto"
+   ],
+   "visual": "map pixel (1388, 1251); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Cráter Campocorto"
+  },
+  {
+   "text": "Burdies en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1388, 1251); next to a dark-blue lake, among orange-red trees"
+  },
+  {
+   "text": "Cráter Campocorto: en el sureste de la isla, cerca de Burdies",
+   "source": "map.json",
+   "match": [
+    "Cráter Campocorto",
+    "Burdies"
+   ],
+   "visual": "map pixel (1115, 1302); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Burdies"
+  },
+  {
+   "text": "Cráter Campocorto en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1115, 1302); in the middle of the orange forest, west of Burdies"
+  },
+  {
+   "text": "Cuestas Campanilla: en el extremo sur de la isla, cerca de Apartamentos Apetitosos",
+   "source": "map.json",
+   "match": [
+    "Cuestas Campanilla",
+    "Apartamentos Apetitosos"
+   ],
+   "visual": "map pixel (696, 1579); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Apartamentos Apetitosos"
+  },
+  {
+   "text": "Cuestas Campanilla en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (696, 1579); by the south coast (ocean just below it)"
+  },
+  {
+   "text": "Apartamentos Apetitosos: en el suroeste de la isla, cerca de Campos Calcinados",
+   "source": "map.json",
+   "match": [
+    "Apartamentos Apetitosos",
+    "Campos Calcinados"
+   ],
+   "visual": "map pixel (696, 1174); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Campos Calcinados"
+  },
+  {
+   "text": "Apartamentos Apetitosos en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (696, 1174); next to a river (a winding river runs by it)"
+  },
+  {
+   "text": "Campos Calcinados: en el oeste de la isla, cerca de Arrecife arruinado",
+   "source": "map.json",
+   "match": [
+    "Campos Calcinados",
+    "Arrecife arruinado"
+   ],
+   "visual": "map pixel (334, 1085); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Arrecife arruinado"
+  },
+  {
+   "text": "Campos Calcinados en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (334, 1085); among orange and red fields"
+  },
+  {
+   "text": "Arrecife arruinado: en el oeste de la isla, cerca de Marea Mordedura",
+   "source": "map.json",
+   "match": [
+    "Arrecife arruinado",
+    "Marea Mordedura"
+   ],
+   "visual": "map pixel (367, 790); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Marea Mordedura"
+  },
+  {
+   "text": "Arrecife arruinado en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (367, 790); in a bay of turquoise water, up the west coast from Campos Calcinados"
+  },
+  {
+   "text": "Marea Mordedura: en el noroeste de la isla, cerca de Arrecife arruinado",
+   "source": "map.json",
+   "match": [
+    "Marea Mordedura",
+    "Arrecife arruinado"
+   ],
+   "visual": "map pixel (411, 534); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Arrecife arruinado"
+  },
+  {
+   "text": "Marea Mordedura en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (411, 534); among turquoise lagoons"
+  },
+  {
+   "text": "Costa Cristalina: en el noroeste de la isla, cerca de Marea Mordedura",
+   "source": "map.json",
+   "match": [
+    "Costa Cristalina",
+    "Marea Mordedura"
+   ],
+   "visual": "map pixel (688, 389); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Marea Mordedura"
+  },
+  {
+   "text": "Costa Cristalina en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (688, 389); north(-east) of Marea Mordedura"
+  },
+  {
+   "text": "Base de Bananín: en el noroeste de la isla, cerca de Aguas Afligidas",
+   "source": "map.json",
+   "match": [
+    "Base de Bananín",
+    "Aguas Afligidas"
+   ],
+   "visual": "map pixel (742, 763); direction by the same rule as new_where.py (centroid of the 14 named places (888, 862)); nearest named place by coordinates: Aguas Afligidas"
+  },
+  {
+   "text": "Base de Bananín en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (742, 763); among palm trees, toward the centre"
+  },
+  {
+   "text": "Rifted Relics, Burdies y Terra-Bull Tractors se llaman igual en inglés y en español",
+   "source": "map_en.json",
+   "match": [
+    "Rifted Relics",
+    "Burdies",
+    "Terra-Bull Tractors"
+   ],
+   "visual": "same ids in map.json (es-419) and map_en.json carry the same names: Athena.Location.POI.Generic.12, Athena.Location.POI.Generic.03, Athena.Location.UnNamedPOI.Landmark.15"
+  },
+  {
+   "text": "Playa potásica: en el extremo noroeste de la isla, cerca de Marea Mordedura",
+   "source": "map.json",
+   "match": [
+    "Playa potásica",
+    "Marea Mordedura"
+   ],
+   "visual": "map pixel (459, 324); same direction rule; nearest named place Marea Mordedura (215 map px)"
+  },
+  {
+   "text": "Morada invernal: en el noreste de la isla, cerca de Estación de sorbo",
+   "source": "map.json",
+   "match": [
+    "Morada invernal",
+    "Estación de sorbo"
+   ],
+   "visual": "map pixel (1166, 372); same direction rule; nearest named place Estación de sorbo (203 map px)"
+  },
+  {
+   "text": "Central de energía Solana: en el norte de la isla, cerca de Costa Cristalina",
+   "source": "map.json",
+   "match": [
+    "Central de energía Solana",
+    "Costa Cristalina"
+   ],
+   "visual": "map pixel (842, 487); same direction rule; nearest named place Costa Cristalina (183 map px)"
+  },
+  {
+   "text": "Casa elevada: en el noreste de la isla, cerca de Estación de sorbo",
+   "source": "map.json",
+   "match": [
+    "Casa elevada",
+    "Estación de sorbo"
+   ],
+   "visual": "map pixel (1299, 685); same direction rule; nearest named place Estación de sorbo (173 map px)"
+  },
+  {
+   "text": "Reparaciones de Wally: en el este de la isla, cerca de Mirador Mural",
+   "source": "map.json",
+   "match": [
+    "Reparaciones de Wally",
+    "Mirador Mural"
+   ],
+   "visual": "map pixel (1450, 701); same direction rule; nearest named place Mirador Mural (228 map px)"
+  },
+  {
+   "text": "Mirador abandonado: en el extremo oeste de la isla, cerca de Arrecife arruinado",
+   "source": "map.json",
+   "match": [
+    "Mirador abandonado",
+    "Arrecife arruinado"
+   ],
+   "visual": "map pixel (201, 829); same direction rule; nearest named place Arrecife arruinado (171 map px)"
+  },
+  {
+   "text": "Diana descomunal: cerca del centro de la isla, cerca de Base de Bananín",
+   "source": "map.json",
+   "match": [
+    "Diana descomunal",
+    "Base de Bananín"
+   ],
+   "visual": "map pixel (895, 916); same direction rule; nearest named place Base de Bananín (217 map px)"
+  },
+  {
+   "text": "Terra-Bull Tractors: en el oeste de la isla, cerca de Base de Bananín",
+   "source": "map.json",
+   "match": [
+    "Terra-Bull Tractors",
+    "Base de Bananín"
+   ],
+   "visual": "map pixel (619, 944); same direction rule; nearest named place Base de Bananín (219 map px)"
+  },
+  {
+   "text": "Camino equivocado: en el sureste de la isla, cerca de Burdies",
+   "source": "map.json",
+   "match": [
+    "Camino equivocado",
+    "Burdies"
+   ],
+   "visual": "map pixel (1387, 1113); same direction rule; nearest named place Burdies (138 map px)"
+  },
+  {
+   "text": "El escondite: en el sur de la isla, cerca de Apartamentos Apetitosos",
+   "source": "map.json",
+   "match": [
+    "El escondite",
+    "Apartamentos Apetitosos"
+   ],
+   "visual": "map pixel (822, 1140); same direction rule; nearest named place Apartamentos Apetitosos (130 map px)"
+  },
+  {
+   "text": "Establo Enmantequillado: en el suroeste de la isla, cerca de Apartamentos Apetitosos",
+   "source": "map.json",
+   "match": [
+    "Establo Enmantequillado",
+    "Apartamentos Apetitosos"
+   ],
+   "visual": "map pixel (509, 1163); same direction rule; nearest named place Apartamentos Apetitosos (187 map px)"
+  },
+  {
+   "text": "Pequeñines: en el sur de la isla, cerca de Cráter Campocorto",
+   "source": "map.json",
+   "match": [
+    "Pequeñines",
+    "Cráter Campocorto"
+   ],
+   "visual": "map pixel (923, 1217); same direction rule; nearest named place Cráter Campocorto (211 map px)"
+  },
+  {
+   "text": "Castillo de Carl: en el extremo sur de la isla, cerca de Cráter Campocorto",
+   "source": "map.json",
+   "match": [
+    "Castillo de Carl",
+    "Cráter Campocorto"
+   ],
+   "visual": "map pixel (1012, 1553); same direction rule; nearest named place Cráter Campocorto (271 map px)"
+  },
+  {
+   "text": "Campamento Campanilla: en el extremo suroeste de la isla, cerca de Cuestas Campanilla",
+   "source": "map.json",
+   "match": [
+    "Campamento Campanilla",
+    "Cuestas Campanilla"
+   ],
+   "visual": "map pixel (468, 1590); same direction rule; nearest named place Cuestas Campanilla (229 map px)"
+  },
+  {
+   "text": "8 Ruinas infinitas: norte (cerca de Aguas Afligidas), noroeste (Marea Mordedura), cerca del centro, este (Rifted Relics), sureste (Rifted Relics), y suroeste, sur y extremo suroeste (las tres cerca de Apartamentos Apetitosos)",
+   "source": "map.json",
+   "match": [
+    "Ruinas infinitas"
+   ],
+   "visual": "(960, 438) en el norte de la isla, nearest Aguas Afligidas; (543, 658) en el noroeste de la isla, nearest Marea Mordedura; (1274, 773) en el este de la isla, nearest Rifted Relics; (888, 793) cerca del centro de la isla, nearest Base de Bananín; (770, 1027) en el suroeste de la isla, nearest Apartamentos Apetitosos; (1271, 1054) en el sureste de la isla, nearest Rifted Relics; (824, 1338) en el sur de la isla, nearest Apartamentos Apetitosos; (526, 1368) en el extremo suroeste de la isla, nearest Apartamentos Apetitosos"
+  },
+  {
+   "text": "6 Bóvedas infinitas; cuatro muy cerca de Arrecife arruinado, Cuestas Campanilla, Cráter Campocorto y Mirador Mural; las otras en el norte (cerca de Cumbre Comunicada) y el suroeste (cerca de Campos Calcinados)",
+   "source": "map.json",
+   "match": [
+    "Bóveda infinita"
+   ],
+   "visual": "(1057, 400) en el norte de la isla, nearest Cumbre Comunicada 150 px; (392, 832) en el oeste de la isla, nearest Arrecife arruinado 49 px; (1432, 855) en el este de la isla, nearest Mirador Mural 87 px; (456, 1079) en el suroeste de la isla, nearest Campos Calcinados 122 px; (1163, 1354) en el sureste de la isla, nearest Cráter Campocorto 70 px; (745, 1573) en el extremo sur de la isla, nearest Cuestas Campanilla 49 px"
+  },
+  {
+   "text": "Récords de los 14 lugares con nombre: más al norte Cumbre Comunicada, más al sur Cuestas Campanilla (y el más solitario), más al oeste Campos Calcinados, más al este Mirador Mural, más céntrico Base de Bananín; más alejados Cumbre Comunicada y Cuestas Campanilla; más cercanos Marea Mordedura y Arrecife arruinado",
+   "source": "map.json",
+   "match": [
+    "Cumbre Comunicada",
+    "Cuestas Campanilla",
+    "Campos Calcinados",
+    "Mirador Mural",
+    "Base de Bananín",
+    "Marea Mordedura",
+    "Arrecife arruinado"
+   ],
+   "visual": "by map pixel: min y Cumbre Comunicada 269; max y Cuestas Campanilla 1579; min x Campos Calcinados 334; max x Mirador Mural 1483; nearest the centroid Base de Bananín 177 px; loneliest Cuestas Campanilla (nearest named place 406 px); farthest pair 1341 px; closest pair 259 px"
+  },
+  {
+   "text": "Contando los 42 puntos: el más al oeste es Mirador abandonado y el más al sur Campamento Campanilla",
+   "source": "map.json",
+   "match": [
+    "Mirador abandonado",
+    "Campamento Campanilla"
+   ],
+   "visual": "min x of all 42: Mirador abandonado 201; max y of all 42: Campamento Campanilla 1590"
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "kicker": "TOUR COMPLETO",
+   "lines": [
+    "El mapa nuevo",
+    "lugar por lugar"
+   ],
+   "p": 0
+  },
+  {
+   "type": "stat",
+   "big": "14",
+   "label": "lugares con nombre",
+   "p": 1
+  },
+  {
+   "type": "stat",
+   "big": "28",
+   "label": "puntos de referencia",
+   "p": 2
+  },
+  {
+   "type": "quote",
+   "chapter": "La nueva era",
+   "kicker": "NOTICIAS DEL JUEGO",
+   "title": "Una nueva era comienza ahora",
+   "lines": [
+    {
+     "p": 6,
+     "text": "¡Explora un continente desconocido, gana una partida para convertirte en un infinito y lleva el equipamiento ganador a una partida en curso!"
+    }
+   ],
+   "p": 5
+  },
+  {
+   "type": "map",
+   "p": 8,
+   "x": 1148.5,
+   "y": 480.4,
+   "z": 1.6,
+   "name": "El norte",
+   "sub": "3 lugares",
+   "pins": [
+    {
+     "x": 983.2,
+     "y": 269.1,
+     "label": ""
+    },
+    {
+     "x": 1053.0,
+     "y": 554.3,
+     "label": ""
+    },
+    {
+     "x": 1313.7,
+     "y": 511.9,
+     "label": ""
+    }
+   ],
+   "chapter": "El norte"
+  },
+  {
+   "type": "map",
+   "p": 9,
+   "x": 983.2,
+   "y": 295.0,
+   "z": 2.0,
+   "name": "Cumbre Comunicada",
+   "sub": "Norte · en la nieve",
+   "pins": [
+    {
+     "x": 983.2,
+     "y": 269.1,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 11,
+   "x": 1053.0,
+   "y": 554.3,
+   "z": 2.0,
+   "name": "Aguas Afligidas",
+   "sub": "Noreste · ríos azules",
+   "pins": [
+    {
+     "x": 1053.0,
+     "y": 554.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 13,
+   "x": 1313.7,
+   "y": 511.9,
+   "z": 2.0,
+   "name": "Estación de sorbo",
+   "sub": "Noreste · al este de Aguas Afligidas",
+   "pins": [
+    {
+     "x": 1313.7,
+     "y": 511.9,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 14,
+   "x": 1321.2,
+   "y": 1001.5,
+   "z": 1.6,
+   "name": "El este",
+   "sub": "2 lugares",
+   "pins": [
+    {
+     "x": 1482.7,
+     "y": 926.6,
+     "label": ""
+    },
+    {
+     "x": 1159.7,
+     "y": 939.0,
+     "label": ""
+    }
+   ],
+   "chapter": "El este"
+  },
+  {
+   "type": "map",
+   "p": 15,
+   "x": 1482.7,
+   "y": 926.6,
+   "z": 2.0,
+   "name": "Mirador Mural",
+   "sub": "Este · cerca de Rifted Relics",
+   "pins": [
+    {
+     "x": 1482.7,
+     "y": 926.6,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 17,
+   "x": 1159.7,
+   "y": 939.0,
+   "z": 2.0,
+   "name": "Rifted Relics",
+   "sub": "Este · árboles amarillos",
+   "pins": [
+    {
+     "x": 1159.7,
+     "y": 939.0,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 19,
+   "x": 1042.1,
+   "y": 1465.9,
+   "z": 1.23,
+   "name": "El sur",
+   "sub": "4 lugares",
+   "pins": [
+    {
+     "x": 1388.4,
+     "y": 1251.2,
+     "label": ""
+    },
+    {
+     "x": 1115.1,
+     "y": 1302.1,
+     "label": ""
+    },
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": ""
+    },
+    {
+     "x": 695.8,
+     "y": 1173.6,
+     "label": ""
+    }
+   ],
+   "chapter": "El sur"
+  },
+  {
+   "type": "map",
+   "p": 20,
+   "x": 1388.4,
+   "y": 1251.2,
+   "z": 2.0,
+   "name": "Burdies",
+   "sub": "Extremo sureste · junto a un lago",
+   "pins": [
+    {
+     "x": 1388.4,
+     "y": 1251.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 22,
+   "x": 1115.1,
+   "y": 1302.1,
+   "z": 2.0,
+   "name": "Cráter Campocorto",
+   "sub": "Sureste · bosque naranja",
+   "pins": [
+    {
+     "x": 1115.1,
+     "y": 1302.1,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 24,
+   "x": 696.4,
+   "y": 1579.3,
+   "z": 2.0,
+   "name": "Cuestas Campanilla",
+   "sub": "Extremo sur · junto a la costa",
+   "pins": [
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 26,
+   "x": 695.8,
+   "y": 1173.6,
+   "z": 2.0,
+   "name": "Apartamentos Apetitosos",
+   "sub": "Suroeste · junto a un río",
+   "pins": [
+    {
+     "x": 695.8,
+     "y": 1173.6,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 28,
+   "x": 615.0,
+   "y": 1006.4,
+   "z": 1.6,
+   "name": "El oeste",
+   "sub": "2 lugares",
+   "pins": [
+    {
+     "x": 334.4,
+     "y": 1085.0,
+     "label": ""
+    },
+    {
+     "x": 367.0,
+     "y": 790.2,
+     "label": ""
+    }
+   ],
+   "chapter": "El oeste"
+  },
+  {
+   "type": "map",
+   "p": 29,
+   "x": 495.0,
+   "y": 1085.0,
+   "z": 2.0,
+   "name": "Campos Calcinados",
+   "sub": "Oeste · campos naranjas y rojos",
+   "pins": [
+    {
+     "x": 334.4,
+     "y": 1085.0,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 31,
+   "x": 495.0,
+   "y": 790.2,
+   "z": 2.0,
+   "name": "Arrecife arruinado",
+   "sub": "Oeste · bahía turquesa",
+   "pins": [
+    {
+     "x": 367.0,
+     "y": 790.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 32,
+   "x": 731.4,
+   "y": 657.9,
+   "z": 1.34,
+   "name": "El noroeste",
+   "sub": "3 lugares",
+   "pins": [
+    {
+     "x": 411.0,
+     "y": 534.5,
+     "label": ""
+    },
+    {
+     "x": 687.7,
+     "y": 388.9,
+     "label": ""
+    },
+    {
+     "x": 741.9,
+     "y": 762.7,
+     "label": ""
+    }
+   ],
+   "chapter": "El noroeste"
+  },
+  {
+   "type": "map",
+   "p": 33,
+   "x": 495.0,
+   "y": 534.5,
+   "z": 2.0,
+   "name": "Marea Mordedura",
+   "sub": "Noroeste · entre lagunas",
+   "pins": [
+    {
+     "x": 411.0,
+     "y": 534.5,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 35,
+   "x": 687.7,
+   "y": 388.9,
+   "z": 2.0,
+   "name": "Costa Cristalina",
+   "sub": "Noroeste · cerca de Marea Mordedura",
+   "pins": [
+    {
+     "x": 687.7,
+     "y": 388.9,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 37,
+   "x": 741.9,
+   "y": 762.7,
+   "z": 2.0,
+   "name": "Base de Bananín",
+   "sub": "Noroeste · entre palmeras",
+   "pins": [
+    {
+     "x": 741.9,
+     "y": 762.7,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "chapter": "Código BAD",
+   "p": 40
+  },
+  {
+   "type": "title",
+   "chapter": "Puntos de referencia",
+   "kicker": "14 CON NOMBRE PROPIO",
+   "lines": [
+    "Puntos de",
+    "referencia"
+   ],
+   "p": 41
+  },
+  {
+   "type": "map",
+   "p": 43,
+   "x": 495.0,
+   "y": 324.4,
+   "z": 2.0,
+   "name": "Playa potásica",
+   "sub": "Extremo noroeste · cerca de Marea Mordedura",
+   "pins": [
+    {
+     "x": 458.8,
+     "y": 324.4,
+     "label": "PLAYA POTÁSICA"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 44,
+   "x": 1166.3,
+   "y": 372.4,
+   "z": 2.0,
+   "name": "Morada invernal",
+   "sub": "Noreste · cerca de Estación de sorbo",
+   "pins": [
+    {
+     "x": 1166.3,
+     "y": 372.4,
+     "label": "MORADA INVERNAL"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 45,
+   "x": 842.4,
+   "y": 487.4,
+   "z": 2.0,
+   "name": "Central de energía Solana",
+   "sub": "Norte · cerca de Costa Cristalina",
+   "pins": [
+    {
+     "x": 842.4,
+     "y": 487.4,
+     "label": "CENTRAL DE ENERGÍA SOLANA"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 46,
+   "x": 1298.6,
+   "y": 684.6,
+   "z": 2.0,
+   "name": "Casa elevada",
+   "sub": "Noreste · cerca de Estación de sorbo",
+   "pins": [
+    {
+     "x": 1298.6,
+     "y": 684.6,
+     "label": "CASA ELEVADA"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 47,
+   "x": 1450.1,
+   "y": 701.0,
+   "z": 2.0,
+   "name": "Reparaciones de Wally",
+   "sub": "Este · cerca de Mirador Mural",
+   "pins": [
+    {
+     "x": 1450.1,
+     "y": 701.0,
+     "label": "REPARACIONES DE WALLY"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 48,
+   "x": 495.0,
+   "y": 829.1,
+   "z": 2.0,
+   "name": "Mirador abandonado",
+   "sub": "Extremo oeste · cerca de Arrecife arruinado",
+   "pins": [
+    {
+     "x": 200.8,
+     "y": 829.1,
+     "label": "MIRADOR ABANDONADO"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 49,
+   "x": 894.6,
+   "y": 916.4,
+   "z": 2.0,
+   "name": "Diana descomunal",
+   "sub": "Centro · cerca de Base de Bananín",
+   "pins": [
+    {
+     "x": 894.6,
+     "y": 916.4,
+     "label": "DIANA DESCOMUNAL"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 50,
+   "x": 618.9,
+   "y": 944.1,
+   "z": 2.0,
+   "name": "Terra-Bull Tractors",
+   "sub": "Oeste · cerca de Base de Bananín",
+   "pins": [
+    {
+     "x": 618.9,
+     "y": 944.1,
+     "label": "TERRA-BULL TRACTORS"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 51,
+   "x": 1387.1,
+   "y": 1113.3,
+   "z": 2.0,
+   "name": "Camino equivocado",
+   "sub": "Sureste · cerca de Burdies",
+   "pins": [
+    {
+     "x": 1387.1,
+     "y": 1113.3,
+     "label": "CAMINO EQUIVOCADO"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 52,
+   "x": 821.7,
+   "y": 1140.3,
+   "z": 2.0,
+   "name": "El escondite",
+   "sub": "Sur · cerca de Apartamentos Apetitosos",
+   "pins": [
+    {
+     "x": 821.7,
+     "y": 1140.3,
+     "label": "EL ESCONDITE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 53,
+   "x": 509.0,
+   "y": 1163.3,
+   "z": 2.0,
+   "name": "Establo Enmantequillado",
+   "sub": "Suroeste · cerca de Apartamentos Apetitosos",
+   "pins": [
+    {
+     "x": 509.0,
+     "y": 1163.3,
+     "label": "ESTABLO ENMANTEQUILLADO"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 54,
+   "x": 922.7,
+   "y": 1216.6,
+   "z": 2.0,
+   "name": "Pequeñines",
+   "sub": "Sur · cerca de Cráter Campocorto",
+   "pins": [
+    {
+     "x": 922.7,
+     "y": 1216.6,
+     "label": "PEQUEÑINES"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 55,
+   "x": 1012.1,
+   "y": 1553.2,
+   "z": 2.0,
+   "name": "Castillo de Carl",
+   "sub": "Extremo sur · cerca de Cráter Campocorto",
+   "pins": [
+    {
+     "x": 1012.1,
+     "y": 1553.2,
+     "label": "CASTILLO DE CARL"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 56,
+   "x": 495.0,
+   "y": 1589.9,
+   "z": 2.0,
+   "name": "Campamento Campanilla",
+   "sub": "Extremo suroeste · cerca de Cuestas Campanilla",
+   "pins": [
+    {
+     "x": 467.8,
+     "y": 1589.9,
+     "label": "CAMPAMENTO CAMPANILLA"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 57,
+   "x": 1024,
+   "y": 1070.0,
+   "z": 0.54,
+   "name": "Ruinas infinitas",
+   "sub": "8 en el mapa",
+   "pins": [
+    {
+     "x": 959.5,
+     "y": 438.3,
+     "label": "",
+     "p": 58,
+     "dt": 0.2
+    },
+    {
+     "x": 543.4,
+     "y": 658.2,
+     "label": "",
+     "p": 58,
+     "dt": 2.4
+    },
+    {
+     "x": 888.0,
+     "y": 793.4,
+     "label": "",
+     "p": 59,
+     "dt": 0.2
+    },
+    {
+     "x": 1274.2,
+     "y": 773.2,
+     "label": "",
+     "p": 59,
+     "dt": 1.4
+    },
+    {
+     "x": 1270.8,
+     "y": 1053.9,
+     "label": "",
+     "p": 60,
+     "dt": 1.6
+    },
+    {
+     "x": 770.1,
+     "y": 1026.8,
+     "label": "",
+     "p": 61,
+     "dt": 2.6
+    },
+    {
+     "x": 824.2,
+     "y": 1338.0,
+     "label": "",
+     "p": 61,
+     "dt": 3.3
+    },
+    {
+     "x": 526.5,
+     "y": 1368.4,
+     "label": "",
+     "p": 61,
+     "dt": 4.0
+    }
+   ],
+   "chapter": "Ruinas infinitas"
+  },
+  {
+   "type": "map",
+   "p": 62,
+   "x": 1024,
+   "y": 1024,
+   "z": 0.43,
+   "name": "Bóvedas infinitas",
+   "sub": "6 en el mapa",
+   "pins": [
+    {
+     "x": 391.6,
+     "y": 832.5,
+     "label": "",
+     "p": 63,
+     "dt": 0.1
+    },
+    {
+     "x": 745.4,
+     "y": 1573.2,
+     "label": "",
+     "p": 63,
+     "dt": 1.1
+    },
+    {
+     "x": 1162.9,
+     "y": 1353.7,
+     "label": "",
+     "p": 63,
+     "dt": 2.2
+    },
+    {
+     "x": 1432.0,
+     "y": 855.3,
+     "label": "",
+     "p": 63,
+     "dt": 3.4
+    },
+    {
+     "x": 1056.6,
+     "y": 399.9,
+     "label": "",
+     "p": 64,
+     "dt": 1.4
+    },
+    {
+     "x": 456.2,
+     "y": 1079.0,
+     "label": "",
+     "p": 64,
+     "dt": 4.2
+    }
+   ],
+   "chapter": "Bóvedas infinitas"
+  },
+  {
+   "type": "title",
+   "chapter": "Récords",
+   "kicker": "DATOS CURIOSOS",
+   "lines": [
+    "Los récords",
+    "del mapa"
+   ],
+   "p": 66
+  },
+  {
+   "type": "map",
+   "p": 67,
+   "x": 983.2,
+   "y": 445.8,
+   "z": 1.3,
+   "name": "Cumbre Comunicada",
+   "sub": "El más al norte",
+   "pins": [
+    {
+     "x": 983.2,
+     "y": 269.1,
+     "label": "MÁS AL NORTE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 68,
+   "x": 753.5,
+   "y": 1579.3,
+   "z": 1.3,
+   "name": "Cuestas Campanilla",
+   "sub": "El más al sur · y el más solitario",
+   "pins": [
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": "MÁS AL SUR"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 70,
+   "x": 753.5,
+   "y": 1085.0,
+   "z": 1.3,
+   "name": "Campos Calcinados",
+   "sub": "El más al oeste",
+   "pins": [
+    {
+     "x": 334.4,
+     "y": 1085.0,
+     "label": "MÁS AL OESTE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 71,
+   "x": 1294.5,
+   "y": 926.6,
+   "z": 1.3,
+   "name": "Mirador Mural",
+   "sub": "El más al este",
+   "pins": [
+    {
+     "x": 1482.7,
+     "y": 926.6,
+     "label": "MÁS AL ESTE",
+     "lx": -330
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 72,
+   "x": 753.5,
+   "y": 762.7,
+   "z": 1.3,
+   "name": "Base de Bananín",
+   "sub": "El más céntrico",
+   "pins": [
+    {
+     "x": 741.9,
+     "y": 762.7,
+     "label": "EL MÁS CÉNTRICO"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 73,
+   "x": 1024,
+   "y": 1024,
+   "z": 0.38,
+   "name": "Los más alejados",
+   "sub": "De punta a punta de la isla",
+   "pins": [
+    {
+     "x": 983.2,
+     "y": 269.1,
+     "label": ""
+    },
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 74,
+   "x": 655.0,
+   "y": 735.7,
+   "z": 1.5,
+   "name": "Los más cercanos",
+   "sub": "Marea Mordedura y Arrecife arruinado",
+   "pins": [
+    {
+     "x": 411.0,
+     "y": 534.5,
+     "label": ""
+    },
+    {
+     "x": 367.0,
+     "y": 790.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 75,
+   "x": 753.5,
+   "y": 829.1,
+   "z": 1.3,
+   "name": "Mirador abandonado",
+   "sub": "El punto más al oeste del mapa",
+   "pins": [
+    {
+     "x": 200.8,
+     "y": 829.1,
+     "label": "MIRADOR ABANDONADO"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 76,
+   "x": 753.5,
+   "y": 1589.9,
+   "z": 1.3,
+   "name": "Campamento Campanilla",
+   "sub": "El punto más al sur del mapa",
+   "pins": [
+    {
+     "x": 467.8,
+     "y": 1589.9,
+     "label": "CAMPAMENTO CAMPANILLA"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 77,
+   "x": 1024,
+   "y": 1024,
+   "z": 0.38,
+   "name": "Mapa completo",
+   "sub": "14 lugares con nombre",
+   "pins": [
+    {
+     "x": 983.2,
+     "y": 269.1,
+     "label": "",
+     "p": 78,
+     "dt": 0.5
+    },
+    {
+     "x": 1053.0,
+     "y": 554.3,
+     "label": "",
+     "p": 78,
+     "dt": 1.3
+    },
+    {
+     "x": 1313.7,
+     "y": 511.9,
+     "label": "",
+     "p": 78,
+     "dt": 2.1
+    },
+    {
+     "x": 1482.7,
+     "y": 926.6,
+     "label": "",
+     "p": 79,
+     "dt": 0.5
+    },
+    {
+     "x": 1159.7,
+     "y": 939.0,
+     "label": "",
+     "p": 79,
+     "dt": 1.3
+    },
+    {
+     "x": 1388.4,
+     "y": 1251.2,
+     "label": "",
+     "p": 80,
+     "dt": 0.5
+    },
+    {
+     "x": 1115.1,
+     "y": 1302.1,
+     "label": "",
+     "p": 80,
+     "dt": 1.3
+    },
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": "",
+     "p": 80,
+     "dt": 2.1
+    },
+    {
+     "x": 695.8,
+     "y": 1173.6,
+     "label": "",
+     "p": 80,
+     "dt": 2.9
+    },
+    {
+     "x": 334.4,
+     "y": 1085.0,
+     "label": "",
+     "p": 81,
+     "dt": 0.5
+    },
+    {
+     "x": 367.0,
+     "y": 790.2,
+     "label": "",
+     "p": 81,
+     "dt": 1.3
+    },
+    {
+     "x": 411.0,
+     "y": 534.5,
+     "label": "",
+     "p": 82,
+     "dt": 0.5
+    },
+    {
+     "x": 687.7,
+     "y": 388.9,
+     "label": "",
+     "p": 82,
+     "dt": 1.3
+    },
+    {
+     "x": 741.9,
+     "y": 762.7,
+     "label": "",
+     "p": 82,
+     "dt": 2.1
+    }
+   ],
+   "chapter": "Repaso"
+  },
+  {
+   "type": "title",
+   "chapter": "Final",
+   "kicker": "TU TURNO",
+   "lines": [
+    "¿Dónde",
+    "caes tú?"
+   ],
+   "p": 84
+  },
+  {
+   "type": "code",
+   "p": 86
+  }
+ ]
+}
