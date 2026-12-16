@@ -119,7 +119,17 @@ def main():
     # 2026-12-14: the whole Alpine set came back (As de la montaña and Maestra de las colinas, each with six country versions)
     # and the two OG picks read "As de la montaña y As de la montaña (ALEMANIA)": the two picks are two different skins, and a
     # skin the last three videos featured keeps its other versions out too (else the next day leads with the same set again)
-    pool = [o for o in priced if o not in seen_og and family(outfits[o]["name"]) not in seen_og_family] or priced
+    # 2026-12-15: the Dec 16 quiz (made Dec 11) asks Encaje's season, and the Dec 13 video had already said it as its OG: a skin
+    # a queued "Adivina la temporada" asks about (auto/ledger.json, dated from the day before D on) stays out of the OG pick too
+    try:
+        quiz = [t for t in json.load(open(os.path.join(HERE, "..", "auto", "ledger.json"), encoding="utf-8"))["topics"]
+                if t.get("ids") and t["date"] >= (d0 - datetime.timedelta(days=1)).isoformat()]
+    except Exception:
+        quiz = []
+    quiz_ids = {i for t in quiz for i in t["ids"]}
+    quiz_fams = {family(n) for t in quiz for n in t["topic"].split("), ")}
+    pool = [o for o in priced if o not in seen_og and o not in quiz_ids
+            and family(outfits[o]["name"]) not in seen_og_family | quiz_fams] or priced
     oldest = min((hist[o]["chapter"], hist[o]["season"]) for o in pool)
     og = []
     for o in sorted([o for o in pool if (hist[o]["chapter"], hist[o]["season"]) == oldest], key=lambda o: (-(hist[o]["gapDays"] or 0), outfits[o]["name"])):
