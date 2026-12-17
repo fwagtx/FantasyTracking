@@ -1,0 +1,77 @@
+{
+  "video": "latienditabad-2026-12-17-noticia-territorios-recarga.mp4",
+  "checked_utc": "2026-12-17T17:21:15Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "4/4 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Noticia del juego: «Conquista territorios emblemáticos», «¡Los héroes de Marvel y las fuerzas de Doctor Doom se enfrentan por el control de Fortnite: Recarga! Descubre y combate en una variedad de ubicaciones clásicas y totalmente nuevas, como Castillo de Doom, Mansión X y Ciudad Bigtown.» (cita textual)",
+          "result": "PASS",
+          "why": "matched in news.json"
+        },
+        {
+          "claim": "La noticia está en el feed del juego en español (es-419)",
+          "result": "PASS",
+          "why": "matched in manifest.json"
+        },
+        {
+          "claim": "Los héroes de Marvel y las fuerzas de Doctor Doom se enfrentan por el control de Fortnite: Recarga",
+          "result": "PASS",
+          "why": "matched in news.json"
+        },
+        {
+          "claim": "Hay ubicaciones clásicas y nuevas, como Castillo de Doom, Mansión X y Ciudad Bigtown",
+          "result": "PASS",
+          "why": "matched in news.json; plain restatement of the tile's 'ubicaciones clásicas y totalmente nuevas, como Castillo de Doom, Mansión X y Ciudad Bigtown'"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "40 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.1 LUFS, true peak -3.0 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 33.0s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the last word of the caption and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Review sheet plus 8 extra stills (1.2, 6, 14, 21.5, 25, 28, 31.5 s and the last frame) checked at 1080x1920, 33.6 s. The quoted tile text matches sources/news.json word for word; the three quote lines and the three toasts (Marvel vs. Doctor Doom / por el control de Fortnite: Recarga / Castillo de Doom, Mansión X y Ciudad Bigtown) stay clear of the captions (lowest toast ends near y 1075, captions near y 1190). Voice reads Márvel, Doctor Dum, Mansión equis, Ciudad Bigtáun. #EpicPartner shows in every frame and on the code card; the code is never next to a price; no 'regalos', 'gratis' or discount wording.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "Noticia nueva en Fortnite: los héroes de Marvel y las fuerzas de Doctor Doom se enfrentan por el control de Fortnite: Recarga 💥 Según el juego, hay ubicaciones clásicas y totalmente nuevas, como Castillo de Doom, Mansión X y Ciudad Bigtown 🏰\n¿Dónde vas a caer primero? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner"
+}

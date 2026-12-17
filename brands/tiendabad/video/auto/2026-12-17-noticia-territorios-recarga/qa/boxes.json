@@ -1,0 +1,5770 @@
+{
+ "duration": 33.6,
+ "samples": [
+  {
+   "t": 0,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 72.30235290527344,
+     "y": 347.24041748046875,
+     "w": 815.395263671875,
+     "h": 680.6753540039062
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 112.79998779296875,
+     "y": 672.850341796875,
+     "w": 774.4000244140625,
+     "h": 188.47125244140625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 46.7669563293457,
+     "y": 326.0607604980469,
+     "w": 866.466064453125,
+     "h": 723.03466796875
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60.24444580078125,
+     "y": 660.0595092773438,
+     "w": 879.5111083984375,
+     "h": 214.05291748046875
+    },
+    {
+     "text": "¿QUÉ LUGARES",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 46.999874114990234,
+     "y": 326.3865661621094,
+     "w": 866.000244140625,
+     "h": 722.383056640625
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60,
+     "y": 660,
+     "w": 880,
+     "h": 214.171875
+    },
+    {
+     "text": "¿QUÉ LUGARES",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.32478713989258,
+     "y": 326.7784729003906,
+     "w": 865.3504638671875,
+     "h": 721.599365234375
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60,
+     "y": 660,
+     "w": 880,
+     "h": 214.171875
+    },
+    {
+     "text": "TRAE FORTNITE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.608253479003906,
+     "y": 327.1202392578125,
+     "w": 864.783447265625,
+     "h": 720.915771484375
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60,
+     "y": 660,
+     "w": 880,
+     "h": 214.171875
+    },
+    {
+     "text": "TRAE FORTNITE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.83884048461914,
+     "y": 327.398193359375,
+     "w": 864.322265625,
+     "h": 720.35986328125
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60,
+     "y": 660,
+     "w": 880,
+     "h": 214.171875
+    },
+    {
+     "text": "TRAE FORTNITE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 48.00721740722656,
+     "y": 327.6011047363281,
+     "w": 863.985595703125,
+     "h": 719.9541015625
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60,
+     "y": 660,
+     "w": 880,
+     "h": 214.171875
+    },
+    {
+     "text": "RECARGA?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 48.10655975341797,
+     "y": 327.7208251953125,
+     "w": 863.786865234375,
+     "h": 719.714599609375
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60,
+     "y": 660,
+     "w": 880,
+     "h": 214.171875
+    },
+    {
+     "text": "ESTO DICE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 48.132835388183594,
+     "y": 327.7524719238281,
+     "w": 863.734375,
+     "h": 719.6513671875
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60,
+     "y": 660,
+     "w": 880,
+     "h": 214.171875
+    },
+    {
+     "text": "ESTO DICE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 48.08497619628906,
+     "y": 327.69482421875,
+     "w": 863.830078125,
+     "h": 719.7666015625
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60,
+     "y": 660,
+     "w": 880,
+     "h": 214.171875
+    },
+    {
+     "text": "NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.964927673339844,
+     "y": 327.5501403808594,
+     "w": 864.0701904296875,
+     "h": 720.055908203125
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60,
+     "y": 660,
+     "w": 880,
+     "h": 214.171875
+    },
+    {
+     "text": "NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.77756118774414,
+     "y": 327.3243408203125,
+     "w": 864.44482421875,
+     "h": 720.507568359375
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60,
+     "y": 660,
+     "w": 880,
+     "h": 214.171875
+    },
+    {
+     "text": "NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.53046417236328,
+     "y": 327.0264587402344,
+     "w": 864.9390869140625,
+     "h": 721.103271484375
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60,
+     "y": 660,
+     "w": 880,
+     "h": 214.171875
+    },
+    {
+     "text": "DEL JUEGO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.23362731933594,
+     "y": 326.66851806640625,
+     "w": 865.53271484375,
+     "h": 721.8191528320312
+    },
+    {
+     "text": "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+     "x": 60,
+     "y": 660,
+     "w": 880,
+     "h": 214.171875
+    },
+    {
+     "text": "DEL JUEGO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 46.89902114868164,
+     "y": 326.264892578125,
+     "w": 866.201904296875,
+     "h": 722.62646484375
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.12191772460938,
+     "y": 581.7601928710938,
+     "w": 781.278076171875,
+     "h": 156.794189453125
+    },
+    {
+     "text": "¡LOS HÉROES DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 46.54008865356445,
+     "y": 325.831787109375,
+     "w": 866.9197998046875,
+     "h": 723.49267578125
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.0216064453125,
+     "y": 581.365234375,
+     "w": 781.4229736328125,
+     "h": 157.5845947265625
+    },
+    {
+     "text": "¡LOS HÉROES DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 46.171207427978516,
+     "y": 325.386474609375,
+     "w": 867.6575927734375,
+     "h": 724.38330078125
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.91880798339844,
+     "y": 580.958984375,
+     "w": 781.5712890625,
+     "h": 158.397705078125
+    },
+    {
+     "text": "¡LOS HÉROES DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 45.807090759277344,
+     "y": 324.9467468261719,
+     "w": 868.3858642578125,
+     "h": 725.2626953125
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.817626953125,
+     "y": 580.5576171875,
+     "w": 781.717041015625,
+     "h": 159.20111083984375
+    },
+    {
+     "text": "MARVEL Y LAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 45.46221923828125,
+     "y": 324.5301208496094,
+     "w": 869.0755615234375,
+     "h": 726.095947265625
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.72205352783203,
+     "y": 580.1770629882812,
+     "w": 781.8544921875,
+     "h": 159.962890625
+    },
+    {
+     "text": "MARVEL Y LAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 45.150245666503906,
+     "y": 324.153076171875,
+     "w": 869.699462890625,
+     "h": 726.85009765625
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.63582611083984,
+     "y": 579.8324584960938,
+     "w": 781.9783935546875,
+     "h": 160.6527099609375
+    },
+    {
+     "text": "FUERZAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.88348388671875,
+     "y": 323.8305969238281,
+     "w": 870.2330322265625,
+     "h": 727.4951171875
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.56226348876953,
+     "y": 579.53759765625,
+     "w": 782.0838623046875,
+     "h": 161.24298095703125
+    },
+    {
+     "text": "FUERZAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.672428131103516,
+     "y": 323.57537841796875,
+     "w": 870.6551513671875,
+     "h": 728.0054321289062
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.5041732788086,
+     "y": 579.30419921875,
+     "w": 782.1671142578125,
+     "h": 161.7103271484375
+    },
+    {
+     "text": "DOCTOR DOOM SE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.525360107421875,
+     "y": 323.39752197265625,
+     "w": 870.94921875,
+     "h": 728.3612670898438
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.46375274658203,
+     "y": 579.1414184570312,
+     "w": 782.2249755859375,
+     "h": 162.03619384765625
+    },
+    {
+     "text": "DOCTOR DOOM SE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.44804382324219,
+     "y": 323.3039855957031,
+     "w": 871.1038818359375,
+     "h": 728.54833984375
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.44252014160156,
+     "y": 579.0558471679688,
+     "w": 782.2553100585938,
+     "h": 162.20751953125
+    },
+    {
+     "text": "DOCTOR DOOM SE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.44350051879883,
+     "y": 323.2984924316406,
+     "w": 871.113037109375,
+     "h": 728.559326171875
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.44127655029297,
+     "y": 579.0508422851562,
+     "w": 782.257080078125,
+     "h": 162.21759033203125
+    },
+    {
+     "text": "ENFRENTAN POR EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.51190948486328,
+     "y": 323.3812255859375,
+     "w": 870.9761962890625,
+     "h": 728.393798828125
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.4600601196289,
+     "y": 579.1265258789062,
+     "w": 782.230224609375,
+     "h": 162.06597900390625
+    },
+    {
+     "text": "ENFRENTAN POR EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.65059280395508,
+     "y": 323.5489807128906,
+     "w": 870.6988525390625,
+     "h": 728.058349609375
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.4981689453125,
+     "y": 579.280029296875,
+     "w": 782.1756591796875,
+     "h": 161.7586669921875
+    },
+    {
+     "text": "ENFRENTAN POR EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.854122161865234,
+     "y": 323.79510498046875,
+     "w": 870.291748046875,
+     "h": 727.5661010742188
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.5541763305664,
+     "y": 579.5051879882812,
+     "w": 782.0953979492188,
+     "h": 161.30792236328125
+    },
+    {
+     "text": "CONTROL DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 45.11450958251953,
+     "y": 324.1098937988281,
+     "w": 869.77099609375,
+     "h": 726.9365234375
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.62596130371094,
+     "y": 579.7930297851562,
+     "w": 781.9924926757812,
+     "h": 160.731689453125
+    },
+    {
+     "text": "CONTROL DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 45.4215202331543,
+     "y": 324.4809265136719,
+     "w": 869.156982421875,
+     "h": 726.1943359375
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.7107925415039,
+     "y": 580.1321411132812,
+     "w": 781.8706665039062,
+     "h": 160.05279541015625
+    },
+    {
+     "text": "FORTNITE:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 45.76303482055664,
+     "y": 324.8935546875,
+     "w": 868.473876953125,
+     "h": 725.369140625
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.80540466308594,
+     "y": 580.509033203125,
+     "w": 781.734619140625,
+     "h": 159.29833984375
+    },
+    {
+     "text": "FORTNITE:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 46.12553787231445,
+     "y": 325.3313293457031,
+     "w": 867.7489013671875,
+     "h": 724.49365234375
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.9061050415039,
+     "y": 580.90869140625,
+     "w": 781.589599609375,
+     "h": 158.4984130859375
+    },
+    {
+     "text": "RECARGA!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 46.49462890625,
+     "y": 325.77691650390625,
+     "w": 867.0107421875,
+     "h": 723.6024780273438
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.00892639160156,
+     "y": 581.3152465820312,
+     "w": 781.4413452148438,
+     "h": 157.6846923828125
+    },
+    {
+     "text": "RECARGA!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 46.855587005615234,
+     "y": 326.2124938964844,
+     "w": 866.288818359375,
+     "h": 722.731201171875
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.1097640991211,
+     "y": 581.71240234375,
+     "w": 781.295654296875,
+     "h": 156.88983154296875
+    },
+    {
+     "text": "RECARGA!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.19396209716797,
+     "y": 326.6206970214844,
+     "w": 865.612060546875,
+     "h": 721.914794921875
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.20455169677734,
+     "y": 582.0844116210938,
+     "w": 781.1585083007812,
+     "h": 156.1453857421875
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.46611022949219,
+     "y": 742.0794067382812,
+     "w": 781.158447265625,
+     "h": 156.14544677734375
+    },
+    {
+     "text": "DESCUBRE Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.49616241455078,
+     "y": 326.985107421875,
+     "w": 865.0076904296875,
+     "h": 721.18603515625
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.28942108154297,
+     "y": 582.4163208007812,
+     "w": 781.0355224609375,
+     "h": 155.481201171875
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.4145278930664,
+     "y": 742.412353515625,
+     "w": 781.0354614257812,
+     "h": 155.481201171875
+    },
+    {
+     "text": "DESCUBRE Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.75000762939453,
+     "y": 327.2911376953125,
+     "w": 864.5,
+     "h": 720.573974609375
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.36085510253906,
+     "y": 582.6949462890625,
+     "w": 780.931884765625,
+     "h": 154.9237060546875
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.3714599609375,
+     "y": 742.6917724609375,
+     "w": 780.931884765625,
+     "h": 154.9237060546875
+    },
+    {
+     "text": "COMBATE EN UNA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.94524002075195,
+     "y": 327.52642822265625,
+     "w": 864.1094970703125,
+     "h": 720.1034545898438
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.41588592529297,
+     "y": 582.9091186523438,
+     "w": 780.8519897460938,
+     "h": 154.49517822265625
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.3385009765625,
+     "y": 742.9064331054688,
+     "w": 780.8519897460938,
+     "h": 154.4952392578125
+    },
+    {
+     "text": "COMBATE EN UNA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 48.073951721191406,
+     "y": 327.6815185546875,
+     "w": 863.85205078125,
+     "h": 719.793212890625
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.45221710205078,
+     "y": 583.0502319335938,
+     "w": 780.7991943359375,
+     "h": 154.21282958984375
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.31684112548828,
+     "y": 743.0478515625,
+     "w": 780.7991943359375,
+     "h": 154.212890625
+    },
+    {
+     "text": "VARIEDAD DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 48.130916595458984,
+     "y": 327.75018310546875,
+     "w": 863.7381591796875,
+     "h": 719.6559448242188
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.46829986572266,
+     "y": 583.1126708984375,
+     "w": 780.7758178710938,
+     "h": 154.08795166015625
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.30728149414062,
+     "y": 743.1104736328125,
+     "w": 780.7757568359375,
+     "h": 154.08795166015625
+    },
+    {
+     "text": "VARIEDAD DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 48.11383056640625,
+     "y": 327.7295837402344,
+     "w": 863.7723388671875,
+     "h": 719.697021484375
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.4634780883789,
+     "y": 583.0939331054688,
+     "w": 780.7828369140625,
+     "h": 154.12542724609375
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.31014251708984,
+     "y": 743.0916748046875,
+     "w": 780.7828369140625,
+     "h": 154.12542724609375
+    },
+    {
+     "text": "VARIEDAD DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 48.023380279541016,
+     "y": 327.62060546875,
+     "w": 863.9532470703125,
+     "h": 719.9150390625
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.43793487548828,
+     "y": 582.9947509765625,
+     "w": 780.8199462890625,
+     "h": 154.32379150390625
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.3253402709961,
+     "y": 742.9923095703125,
+     "w": 780.8199462890625,
+     "h": 154.32379150390625
+    },
+    {
+     "text": "UBICACIONES",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.86323928833008,
+     "y": 327.4276123046875,
+     "w": 864.2735595703125,
+     "h": 720.301025390625
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.39276123046875,
+     "y": 582.8191528320312,
+     "w": 780.8855590820312,
+     "h": 154.6751708984375
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.35232543945312,
+     "y": 742.8162841796875,
+     "w": 780.8856201171875,
+     "h": 154.6751708984375
+    },
+    {
+     "text": "UBICACIONES",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.6399040222168,
+     "y": 327.15838623046875,
+     "w": 864.72021484375,
+     "h": 720.8394165039062
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.32984924316406,
+     "y": 582.5740966796875,
+     "w": 780.9768676757812,
+     "h": 155.16546630859375
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.3901138305664,
+     "y": 742.5706176757812,
+     "w": 780.9768676757812,
+     "h": 155.16546630859375
+    },
+    {
+     "text": "CLÁSICAS Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.362403869628906,
+     "y": 326.8238220214844,
+     "w": 865.275146484375,
+     "h": 721.508544921875
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.2518310546875,
+     "y": 582.2694091796875,
+     "w": 781.0899658203125,
+     "h": 155.775146484375
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.43731689453125,
+     "y": 742.2650756835938,
+     "w": 781.0899658203125,
+     "h": 155.77508544921875
+    },
+    {
+     "text": "CLÁSICAS Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 47.04194641113281,
+     "y": 326.43731689453125,
+     "w": 865.9161376953125,
+     "h": 722.2815551757812
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.16194152832031,
+     "y": 581.9172973632812,
+     "w": 781.2201538085938,
+     "h": 156.47979736328125
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.4921875,
+     "y": 741.9118041992188,
+     "w": 781.2201538085938,
+     "h": 156.479736328125
+    },
+    {
+     "text": "TOTALMENTE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 46.69142532348633,
+     "y": 326.014404296875,
+     "w": 866.6171875,
+     "h": 723.12744140625
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 89.0638656616211,
+     "y": 581.5317993164062,
+     "w": 781.3619995117188,
+     "h": 157.25128173828125
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.5526351928711,
+     "y": 741.52490234375,
+     "w": 781.3619995117188,
+     "h": 157.251220703125
+    },
+    {
+     "text": "TOTALMENTE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 46.32489776611328,
+     "y": 325.572021484375,
+     "w": 867.3502197265625,
+     "h": 724.01220703125
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.96160125732422,
+     "y": 581.1282958984375,
+     "w": 781.5095825195312,
+     "h": 158.058837890625
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.6163330078125,
+     "y": 741.1197509765625,
+     "w": 781.5095825195312,
+     "h": 158.05877685546875
+    },
+    {
+     "text": "NUEVAS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 45.95701599121094,
+     "y": 325.1278381347656,
+     "w": 868.0859375,
+     "h": 724.900634765625
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.8592529296875,
+     "y": 580.7229614257812,
+     "w": 781.6571044921875,
+     "h": 158.87017822265625
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.68077087402344,
+     "y": 740.7125854492188,
+     "w": 781.6571044921875,
+     "h": 158.87017822265625
+    },
+    {
+     "text": "NUEVAS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 45.60242462158203,
+     "y": 324.69952392578125,
+     "w": 868.795166015625,
+     "h": 725.7572631835938
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.76087951660156,
+     "y": 580.331787109375,
+     "w": 781.7987060546875,
+     "h": 159.65313720703125
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.74336242675781,
+     "y": 740.3195190429688,
+     "w": 781.7987060546875,
+     "h": 159.653076171875
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 92.72584533691406,
+     "y": 900.3072509765625,
+     "w": 781.17919921875,
+     "h": 109.65692138671875
+    },
+    {
+     "text": "COMO CASTILLO DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 45.27518081665039,
+     "y": 324.3041076660156,
+     "w": 869.4495849609375,
+     "h": 726.548095703125
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.67033386230469,
+     "y": 579.9705200195312,
+     "w": 781.9287719726562,
+     "h": 160.3763427734375
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.80154418945312,
+     "y": 739.956298828125,
+     "w": 781.9288330078125,
+     "h": 160.3763427734375
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 92.93275451660156,
+     "y": 899.942138671875,
+     "w": 781.2628173828125,
+     "h": 110.3807373046875
+    },
+    {
+     "text": "COMO CASTILLO DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.98822784423828,
+     "y": 323.9572448730469,
+     "w": 870.0235595703125,
+     "h": 727.24169921875
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.59112548828125,
+     "y": 579.6534423828125,
+     "w": 782.04248046875,
+     "h": 161.0111083984375
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.85289764404297,
+     "y": 739.637451171875,
+     "w": 782.04248046875,
+     "h": 161.0111083984375
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 93.11466217041016,
+     "y": 899.6214599609375,
+     "w": 781.3356323242188,
+     "h": 111.01611328125
+    },
+    {
+     "text": "COMO CASTILLO DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.75286102294922,
+     "y": 323.6726379394531,
+     "w": 870.4942626953125,
+     "h": 727.81103515625
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.52629852294922,
+     "y": 579.3931884765625,
+     "w": 782.1353759765625,
+     "h": 161.53216552734375
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.89524841308594,
+     "y": 739.3756103515625,
+     "w": 782.1353759765625,
+     "h": 161.5322265625
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 93.26419067382812,
+     "y": 899.3580932617188,
+     "w": 781.3951416015625,
+     "h": 111.53765869140625
+    },
+    {
+     "text": "COMO CASTILLO DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.57832717895508,
+     "y": 323.4615783691406,
+     "w": 870.8433837890625,
+     "h": 728.233154296875
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.47830200195312,
+     "y": 579.2000732421875,
+     "w": 782.2041015625,
+     "h": 161.91876220703125
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.92678833007812,
+     "y": 739.1813354492188,
+     "w": 782.2041015625,
+     "h": 161.91876220703125
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 93.3752670288086,
+     "y": 899.16259765625,
+     "w": 781.43896484375,
+     "h": 111.92462158203125
+    },
+    {
+     "text": "DOOM,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.47146987915039,
+     "y": 323.33233642578125,
+     "w": 871.0570068359375,
+     "h": 728.4916381835938
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.4489517211914,
+     "y": 579.081787109375,
+     "w": 782.24609375,
+     "h": 162.15557861328125
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.94615173339844,
+     "y": 739.0623168945312,
+     "w": 782.24609375,
+     "h": 162.15557861328125
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 93.443359375,
+     "y": 899.0428466796875,
+     "w": 781.4657592773438,
+     "h": 112.16162109375
+    },
+    {
+     "text": "MANSIÓN X Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.43647384643555,
+     "y": 323.28997802734375,
+     "w": 871.1270751953125,
+     "h": 728.5762329101562
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.43934631347656,
+     "y": 579.0430297851562,
+     "w": 782.2598876953125,
+     "h": 162.233154296875
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.95250701904297,
+     "y": 739.0233154296875,
+     "w": 782.2598266601562,
+     "h": 162.233154296875
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 93.46566772460938,
+     "y": 899.0036010742188,
+     "w": 781.4744873046875,
+     "h": 112.23931884765625
+    },
+    {
+     "text": "MANSIÓN X Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.474700927734375,
+     "y": 323.33624267578125,
+     "w": 871.050537109375,
+     "h": 728.4838256835938
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.44983673095703,
+     "y": 579.0853881835938,
+     "w": 782.244873046875,
+     "h": 162.1484375
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.94557189941406,
+     "y": 739.06591796875,
+     "w": 782.244873046875,
+     "h": 162.1484375
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 93.44129943847656,
+     "y": 899.0464477539062,
+     "w": 781.4649658203125,
+     "h": 112.15447998046875
+    },
+    {
+     "text": "MANSIÓN X Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.584659576416016,
+     "y": 323.46923828125,
+     "w": 870.8306884765625,
+     "h": 728.2177734375
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.48004150390625,
+     "y": 579.2070922851562,
+     "w": 782.2015991210938,
+     "h": 161.90472412109375
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.92564392089844,
+     "y": 739.1883544921875,
+     "w": 782.2015991210938,
+     "h": 161.90478515625
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 93.3712387084961,
+     "y": 899.169677734375,
+     "w": 781.4373779296875,
+     "h": 111.91058349609375
+    },
+    {
+     "text": "CIUDAD BIGTOWN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.76205062866211,
+     "y": 323.6837463378906,
+     "w": 870.4759521484375,
+     "h": 727.788818359375
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.5288314819336,
+     "y": 579.4033203125,
+     "w": 782.1317749023438,
+     "h": 161.5118408203125
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.89359283447266,
+     "y": 739.3858642578125,
+     "w": 782.1317138671875,
+     "h": 161.5118408203125
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 93.25834655761719,
+     "y": 899.368408203125,
+     "w": 781.3927612304688,
+     "h": 111.51727294921875
+    },
+    {
+     "text": "CIUDAD BIGTOWN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 44.99991226196289,
+     "y": 323.9713439941406,
+     "w": 870.0001220703125,
+     "h": 727.213623046875
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.59435272216797,
+     "y": 579.6663208007812,
+     "w": 782.037841796875,
+     "h": 160.98529052734375
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.85079956054688,
+     "y": 739.6504516601562,
+     "w": 782.037841796875,
+     "h": 160.9852294921875
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 93.10724639892578,
+     "y": 899.634521484375,
+     "w": 781.3327026367188,
+     "h": 110.990234375
+    },
+    {
+     "text": "CIUDAD BIGTOWN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 45.288902282714844,
+     "y": 324.3206787109375,
+     "w": 869.4222412109375,
+     "h": 726.514892578125
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.67412567138672,
+     "y": 579.9856567382812,
+     "w": 781.92333984375,
+     "h": 160.34600830078125
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.7990951538086,
+     "y": 739.9715576171875,
+     "w": 781.9234008789062,
+     "h": 160.34600830078125
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 92.92406463623047,
+     "y": 899.9574584960938,
+     "w": 781.2593383789062,
+     "h": 110.35040283203125
+    },
+    {
+     "text": "CIUDAD BIGTOWN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 45.617637634277344,
+     "y": 324.7178955078125,
+     "w": 868.7647705078125,
+     "h": 725.720458984375
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.76509094238281,
+     "y": 580.3485717773438,
+     "w": 781.7926635742188,
+     "h": 159.6195068359375
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.74066925048828,
+     "y": 740.33642578125,
+     "w": 781.7926635742188,
+     "h": 159.61944580078125
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 92.71623992919922,
+     "y": 900.32421875,
+     "w": 781.17529296875,
+     "h": 109.623291015625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+     "x": 45.97312545776367,
+     "y": 325.14727783203125,
+     "w": 868.0537109375,
+     "h": 724.8616333007812
+    },
+    {
+     "text": "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+     "x": 88.86372375488281,
+     "y": 580.7406616210938,
+     "w": 781.6506958007812,
+     "h": 158.83465576171875
+    },
+    {
+     "text": "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+     "x": 90.67794036865234,
+     "y": 740.7304077148438,
+     "w": 781.6506958007812,
+     "h": 158.83465576171875
+    },
+    {
+     "text": "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+     "x": 92.49215698242188,
+     "y": 900.7200927734375,
+     "w": 781.083740234375,
+     "h": 108.837890625
+    },
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 137.89041137695312,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "O SEA: LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.75,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "HÉROES DE MARVEL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "HÉROES DE MARVEL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.25,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "HÉROES DE MARVEL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.5,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CONTRA LAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.75,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "CONTRA LAS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "FUERZAS DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.25,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DOCTOR DOOM,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.5,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DOCTOR DOOM,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.75,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DOCTOR DOOM,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "PELEAN POR EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.25,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PELEAN POR EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.5,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "PELEAN POR EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.75,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CONTROL DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "CONTROL DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.25,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "RECARGA,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.5,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "RECARGA,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.75,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 136.30767822265625,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "EN LUGARES",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "EN LUGARES",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.25,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "CLÁSICOS Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.5,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "NUEVOS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.75,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "NUEVOS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "COMO CASTILLO DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.25,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "COMO CASTILLO DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.5,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "COMO CASTILLO DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.75,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "DOOM,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "MANSIÓN X Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.25,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "MANSIÓN X Y",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.5,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "CIUDAD BIGTOWN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.75,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "CIUDAD BIGTOWN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "CIUDAD BIGTOWN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.25,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "CIUDAD BIGTOWN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.5,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.75,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "¿DÓNDE VAS A",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "¿DÓNDE VAS A",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.25,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "CAER PRIMERO?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.5,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "CAER PRIMERO?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.75,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "CAER PRIMERO?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.25,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.5,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.75,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.25,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.5,
+   "boxes": [
+    {
+     "text": "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "POR EL CONTROL DE / FORTNITE: RECARGA",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 215.5625
+    },
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 208.351318359375,
+     "y": 391.9945373535156,
+     "w": 663.29736328125,
+     "h": 553.354736328125
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 26.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 167.11868286132812,
+     "y": 357.59625244140625,
+     "w": 745.7626953125,
+     "h": 622.1512451171875
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 27.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "LE AYUDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 28.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "LE AYUDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 29.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 203.61480712890625,
+     "y": 1015.4056396484375,
+     "w": 672.7703857421875,
+     "h": 108.188720703125
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 167.43017578125,
+     "y": 1009.5867309570312,
+     "w": 745.1396484375,
+     "h": 119.82647705078125
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 30.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "VER!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 31.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 32.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 33,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 33.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 33.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / CONQUISTA TERRITORIOS EMBLEMÁTICOS",
+  "¡LOS HÉROES DE MARVEL Y LAS FUERZAS DE DOCTOR DOOM SE ENFRENTAN POR EL CONTROL DE FORTNITE: RECARGA!",
+  "DESCUBRE Y COMBATE EN UNA VARIEDAD DE UBICACIONES CLÁSICAS Y TOTALMENTE NUEVAS,",
+  "COMO CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN.",
+  "¿QUÉ LUGARES / TRAE FORTNITE / RECARGA?",
+  "SE ENFRENTAN / MARVEL VS. DOCTOR DOOM",
+  "POR EL CONTROL DE / FORTNITE: RECARGA",
+  "LUGARES CLÁSICOS Y NUEVOS, COMO / CASTILLO DE DOOM, MANSIÓN X Y CIUDAD BIGTOWN",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¿QUÉ LUGARES",
+  "TRAE FORTNITE",
+  "RECARGA?",
+  "ESTO DICE LA",
+  "NOTICIA NUEVA",
+  "DEL JUEGO:",
+  "¡LOS HÉROES DE",
+  "MARVEL Y LAS",
+  "FUERZAS DE",
+  "DOCTOR DOOM SE",
+  "ENFRENTAN POR EL",
+  "CONTROL DE",
+  "FORTNITE:",
+  "RECARGA!",
+  "DESCUBRE Y",
+  "COMBATE EN UNA",
+  "VARIEDAD DE",
+  "UBICACIONES",
+  "CLÁSICAS Y",
+  "TOTALMENTE",
+  "NUEVAS,",
+  "COMO CASTILLO DE",
+  "DOOM,",
+  "MANSIÓN X Y",
+  "CIUDAD BIGTOWN.",
+  "O SEA: LOS",
+  "HÉROES DE MARVEL",
+  "CONTRA LAS",
+  "DOCTOR DOOM,",
+  "PELEAN POR EL",
+  "RECARGA,",
+  "EN LUGARES",
+  "CLÁSICOS Y",
+  "NUEVOS,",
+  "¿DÓNDE VAS A",
+  "CAER PRIMERO?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "phrases": [
+  {
+   "text": "¿Qué lugares trae Fortnite Recarga? Esto dice la noticia nueva del juego:",
+   "pause": 0.25
+  },
+  {
+   "text": "¡Los héroes de Marvel y las fuerzas de Doctor Doom se enfrentan por el control de Fortnite: Recarga!",
+   "pause": 0.1,
+   "say": "¡Los héroes de Márvel y las fuerzas de Doctor Dum se enfrentan por el control de Fortnite Recarga!"
+  },
+  {
+   "text": "Descubre y combate en una variedad de ubicaciones clásicas y totalmente nuevas,",
+   "pause": 0.02
+  },
+  {
+   "text": "como Castillo de Doom, Mansión X y Ciudad Bigtown.",
+   "pause": 0.3,
+   "say": "como Castillo de Dum, Mansión equis y Ciudad Bigtáun."
+  },
+  {
+   "text": "O sea: los héroes de Marvel contra las fuerzas de Doctor Doom,",
+   "pause": 0.1,
+   "say": "O sea: los héroes de Márvel contra las fuerzas de Doctor Dum,"
+  },
+  {
+   "text": "pelean por el control de Recarga,",
+   "pause": 0.05
+  },
+  {
+   "text": "en lugares clásicos y nuevos, como Castillo de Doom, Mansión X y Ciudad Bigtown.",
+   "pause": 0.3,
+   "say": "en lugares clásicos y nuevos, como Castillo de Dum, Mansión equis y Ciudad Bigtáun."
+  },
+  {
+   "text": "¿Dónde vas a caer primero? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}
