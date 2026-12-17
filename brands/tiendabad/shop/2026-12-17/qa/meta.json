@@ -1,0 +1,106 @@
+{
+ "duration": 26.8,
+ "caption": "Tienda de objetos de Fortnite, 17 de diciembre: el Lote MrBeast cuesta 1800 V-Bucks en vez de 2800 (ahorras 1000), Magnus está en la tienda (Capítulo 1, Temporada 5, 156 días sin salir) y 15 skins se van el 17 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote MrBeast: 1800 V-Bucks, regular 2800",
+   "source": "shop.json",
+   "match": [
+    "Lote MrBeast",
+    "\"finalPrice\": 1800",
+    "\"regularPrice\": 2800"
+   ]
+  },
+  {
+   "text": "Magnus: Capítulo 1, Temporada 5",
+   "source": "history.json",
+   "match": [
+    "Magnus",
+    "\"chapter\": 1",
+    "\"season\": 5"
+   ]
+  },
+  {
+   "text": "156 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 156"
+   ]
+  },
+  {
+   "text": "15 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 15"
+   ]
+  }
+ ],
+ "text": [
+  "MRBEAST",
+  "MAGNUS",
+  "BART SIMPSON",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 17 DIC",
+  "1 · OFERTA",
+  "1800",
+  "2800",
+  "LOTE MRBEAST · SE VA EL 21 DIC",
+  "-36% / AHORRAS 1000",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 5",
+  "¡156 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "CLEVELAND BROWN",
+  "HOMERO EN CALZONCILLOS",
+  "LISA SIMPSON",
+  "¡YIJA!",
+  "BLAIR",
+  "+9 MÁS",
+  "SE VAN EL 17 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "17 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE MRBEAST:",
+  "1800 PAVOS,",
+  "EN VEZ DE",
+  "2800.",
+  "¡TE AHORRAS",
+  "1000!",
+  "MAGNUS ESTÁ EN",
+  "LA TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 5,",
+  "Y NO SALÍA",
+  "DESDE HACE 156",
+  "DÍAS.",
+  "Y 15 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "SEIS DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
