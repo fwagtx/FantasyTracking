@@ -1,0 +1,53 @@
+{
+ "phrases": [
+  {
+   "text": "¡Noticia nueva en Fortnite! Salió en inglés, así que te la traduzco:",
+   "pause": 0.25
+  },
+  {
+   "text": "Gana XP doble en Batalla campal, Batalla campal en primera persona y Recarga, del sábado a las 8 de la mañana al domingo a las 8 de la mañana, hora de México.",
+   "pause": 0.15,
+   "say": "Gana equis pe doble en Batalla campal, Batalla campal en primera persona y Recarga, del sábado a las ocho de la mañana al domingo a las ocho de la mañana, hora de México."
+  },
+  {
+   "text": "Luego, entra a las Horas Infinitas en Batalla campal y en primera persona: de 1 a 3 de la tarde y de 8 a 10 de la noche,",
+   "pause": 0.05,
+   "say": "Luego, entra a las Horas Infinitas en Batalla campal y en primera persona: de una a tres de la tarde y de ocho a diez de la noche,"
+  },
+  {
+   "text": "con tres ondas de choque y más variantes de espíritus infinitos en todos los cofres.",
+   "pause": 0.3
+  },
+  {
+   "text": "O sea: el sábado 19 empieza la XP doble y dura 24 horas,",
+   "pause": 0.1,
+   "say": "O sea: el sábado diecinueve empieza la equis pe doble y dura veinticuatro horas,"
+  },
+  {
+   "text": "hay Horas Infinitas en dos horarios,",
+   "pause": 0.1
+  },
+  {
+   "text": "y salen más variantes de espíritus infinitos en los cofres.",
+   "pause": 0.3
+  },
+  {
+   "text": "¿Vas a jugar este fin de semana? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}

@@ -1120,7 +1120,7 @@
    "folder": "video/auto/2026-12-12-noticia-drake"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "slot": "20:30",
    "format": "¿Dónde está?",
    "topic": "Mirador Mural (mapa nuevo del 6 dic): este de la isla, cerca de Rifted Relics",
@@ -1224,8 +1224,22 @@
    "date": "2026-12-24",
    "slot": "20:30",
    "format": "¿Dónde está?",
-   "topic": "Rifted Relics (mapa nuevo del 6 dic): este de la isla, cerca de Mirador Mural",
+   "topic": "Rifted Relics (mapa nuevo del 6 dic): este de la isla, cerca de Cabaña de Cascadisparos (desde el mapa del 18 dic; antes decía cerca de Mirador Mural)",
    "folder": "video/auto/2026-12-24-donde-rifted-relics"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "20:30",
+   "format": "¿Dónde está?",
+   "topic": "Cabaña de Cascadisparos (nueva en el mapa del 18 dic): noreste de la isla, cerca de Aguas Afligidas",
+   "folder": "video/auto/2026-12-18-donde-cabana-cascadisparos"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "13:00",
+   "format": "Noticia del juego",
+   "topic": "Double XP and Infinite Hours (nueva en el feed es-419 del 18 dic, en inglés, traducida): XP doble en Batalla campal, Batalla campal en primera persona y Recarga del sábado 19 a las 8 AM al domingo 20 a las 8 AM hora de México; luego Horas Infinitas de 1 a 3 PM y de 8 a 10 PM, con tres ondas de choque y más variantes de espíritus infinitos en todos los cofres",
+   "folder": "video/auto/2026-12-18-noticia-xp-doble"
   }
  ]
 }

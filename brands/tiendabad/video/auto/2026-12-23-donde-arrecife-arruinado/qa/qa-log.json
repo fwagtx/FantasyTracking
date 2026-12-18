@@ -1,6 +1,6 @@
 {
   "video": "latienditabad-2026-12-23-donde-arrecife-arruinado.mp4",
-  "checked_utc": "2026-12-16T17:36:32Z",
+  "checked_utc": "2026-12-18T17:43:28Z",
   "verdict": "READY TO POST",
   "results": [
     {
@@ -53,7 +53,7 @@
     {
       "check": "7. Would a fan stop scrolling? Made by a person?",
       "status": "PASS",
-      "detail": "¿Dónde está Arrecife arruinado? (15.2 s, 8:30 PM evergreen for Dec 23). Frame 1: the question in big type over the map zoomed on the place, stops the scroll. The ring lands on the ARRECIFE ARRUINADO label with the AQUÍ scrawl under it (the name is 18 letters, so the pin says AQUÍ); the wide shot of the whole island shows it on the west side, and the close-ups keep Marea Mordedura fully on screen above it, as new_where.py printed from today's map.json (oeste de la isla, nearest named place Marea Mordedura; the same region as in the 3 PM long video). The camera stays inside the map at every shot (no strip past the island's west edge; Campos Calcinados was passed over for that reason). The voice matches the screen; every word is readable on a phone; nothing overlaps or is cut off (only the map's own labels run past the frame edge, as in every map short). Code card at the end, #EpicPartner on every frame. Review sheet plus 8 more stills checked (0.05, 1.2, 2.0, 3.3, 4.6, 7.5, 10.5, 15.1 s; 3.3 and 4.6 are the zoom whooshes). First ¿Dónde está? for this place in the ledger.",
+      "detail": "Rebuilt 2026-12-18 for the new map (fetch_sources: Winterfest snow on the labeled map, Cabaña de Cascadisparos added). Still 'en el oeste de la isla, cerca de Marea Mordedura'; scene, voice and caption unchanged (new_where.py on the new map gives the same place point, direction and nearest place); only the map image under it changed. 15.4 s. Checked the review sheet (7 frames at 360 px: ring, red circle, wide shot, both close shots, code card, thanks): ring and red circle on the Arrecife arruinado label with the AQUÍ tag under it, Marea Mordedura fully on screen above it in every close shot, the wide shot shows it on the west side; title '¿DÓNDE ESTÁ ARRECIFE ARRUINADO?' readable from frame 1; captions clear. Instagram, Facebook, YouTube and Threads only (no TikTok at 8:30 PM). Captions end with #EpicPartner once; code card and thanks strip at the end, #EpicPartner on every frame, no price anywhere.",
       "items": []
     },
     {

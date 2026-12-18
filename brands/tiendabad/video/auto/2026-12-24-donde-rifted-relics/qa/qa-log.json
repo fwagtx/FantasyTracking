@@ -1,6 +1,6 @@
 {
   "video": "latienditabad-2026-12-24-donde-rifted-relics.mp4",
-  "checked_utc": "2026-12-17T17:25:35Z",
+  "checked_utc": "2026-12-18T17:31:48Z",
   "verdict": "READY TO POST",
   "results": [
     {
@@ -14,9 +14,9 @@
           "why": "matched in map.json"
         },
         {
-          "claim": "Está en el este de la isla, cerca de Mirador Mural",
+          "claim": "Está en el este de la isla, cerca de Cabaña de Cascadisparos",
           "result": "PASS",
-          "why": "visual check against map-labels.png: map pixel (1160, 939); nearest named place by coordinates: Mirador Mural"
+          "why": "visual check against map-labels.png: map pixel (1160, 952); nearest named place by coordinates: Cabaña de Cascadisparos"
         }
       ]
     },
@@ -35,13 +35,13 @@
     {
       "check": "4. Audio",
       "status": "PASS",
-      "detail": "Integrated -14.2 LUFS, true peak -2.4 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "detail": "Integrated -14.2 LUFS, true peak -2.3 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
       "items": []
     },
     {
       "check": "5. Specs and safe zones",
       "status": "PASS",
-      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 14.9s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 15.4s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
       "items": []
     },
     {
@@ -53,7 +53,7 @@
     {
       "check": "7. Would a fan stop scrolling? Made by a person?",
       "status": "PASS",
-      "detail": "8:30 PM evergreen ¿Dónde está?, 15.3 s: Rifted Relics, a named place on the current map never used as a topic in the ledger (official es-419 map.json, fetched today). Says only where it is: 'en el este de la isla, cerca de Mirador Mural' (direction from the map's center; nearest named place). Checked the review sheet plus 6 stills at 540 px (0.05, 2.0, 4.2, 5.7, 7.4 s and the last frame): the ring and then the red circle sit on the Rifted Relics label, Mirador Mural just east of it; the wide shot shows it east of the center; title '¿DÓNDE ESTÁ RIFTED RELICS?' readable from frame 1, captions clear, code card and thanks strip at the end, #EpicPartner on every frame, no price anywhere. Voice says 'Ríftid Rélics' (phonemes checked). As in earlier map shorts, the wide shot shows the map image's bottom edge (cosmetic, accepted before). Instagram, Facebook, YouTube and Threads only (no TikTok at 8:30 PM). Captions end with #EpicPartner.",
+      "detail": "Rebuilt 2026-12-18 for the new map (fetch_sources: Winterfest snow on the labeled map, Cabaña de Cascadisparos added; Rifted Relics' map.json point moved 13 map px south). new_where.py on the new map: still 'en el este de la isla', but the nearest named place is now Cabaña de Cascadisparos (224 map px; Mirador Mural is second at 325), so the old line 'cerca de Mirador Mural' no longer held: scene, voice and caption regenerated to 'cerca de Cabaña de Cascadisparos' and the queued posts' text updated to match (PLAYBOOK, Facts change). 15.4 s. Checked the review sheet plus 4 stills at 540 px (1.0, 2.2, 7.2 s and the last frame): ring and red circle on the Rifted Relics label of the snowy map with the yellow RIFTED RELICS tag under it, the Cabaña de Cascadisparos label fully readable above it in every close shot, wide shot shows it east of the center; title '¿DÓNDE ESTÁ RIFTED RELICS?' readable from frame 1; captions clear; code card and thanks strip at the end, #EpicPartner on every frame, no price anywhere. Voice says 'Ríftid Rélics' and 'Cabaña de Cascadisparos' (phonemes checked). Instagram, Facebook, YouTube and Threads only (no TikTok at 8:30 PM). Captions end with #EpicPartner once.",
       "items": []
     },
     {
@@ -63,5 +63,5 @@
       "items": []
     }
   ],
-  "caption": "¿No encuentras Rifted Relics en Fortnite? 📍 Está en el este de la isla, cerca de Mirador Mural\n¿Ya lo visitaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #mapafortnite #riftedrelics #EpicPartner"
+  "caption": "¿No encuentras Rifted Relics en Fortnite? 📍 Está en el este de la isla, cerca de Cabaña de Cascadisparos\n¿Ya lo visitaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #mapafortnite #riftedrelics #EpicPartner"
 }

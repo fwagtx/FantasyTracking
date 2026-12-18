@@ -1,0 +1,131 @@
+{
+ "duration": 41.1,
+ "caption": "Noticia nueva en Fortnite (salió en inglés): XP doble en Batalla campal, Batalla campal en primera persona y Recarga, del sábado 19 de diciembre a las 8 AM al domingo 20 a las 8 AM, hora de México ⏰ Luego, Horas Infinitas en Batalla campal y en primera persona, de 1 a 3 PM y de 8 a 10 PM, con tres ondas de choque y más variantes de espíritus infinitos en todos los cofres\n¿Vas a jugar este fin de semana? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «Double XP and Infinite Hours» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Double XP and Infinite Hours\"",
+    "\"body\": \"Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday! Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET, with three Shockwaves and boosted rates of Infinite Sprite variants in all chests.\""
+   ]
+  },
+  {
+   "text": "Salió en inglés en el juego en español (la noticia está así en el feed es-419)",
+   "source": "manifest.json",
+   "match": [
+    "https://fortnite-api.com/v2/news/br?language=es-419"
+   ]
+  },
+  {
+   "text": "XP doble en Batalla campal, Batalla campal en primera persona y Recarga",
+   "source": "news.json",
+   "match": [
+    "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload"
+   ],
+   "visual": "es-419 names: Batalla campal and Batalla campal en primera persona (Dec 11 short), Recarga (Dec 17 tile 'Fortnite: Recarga')"
+  },
+  {
+   "text": "Del sábado 19 de diciembre a las 8 AM al domingo 20 a las 8 AM, hora de México (24 horas)",
+   "source": "news.json",
+   "match": [
+    "from 9 AM ET Saturday to 9 AM ET Sunday"
+   ],
+   "visual": "the tile is new in the Fri Dec 18, 2026 feed, so Saturday is Dec 19 and Sunday Dec 20; in December ET is UTC-5 and Mexico City UTC-6, so 9 AM ET = 8 AM MX; 9 AM to 9 AM is 24 hours"
+  },
+  {
+   "text": "Luego, Horas Infinitas en Batalla campal y en primera persona, de 1 a 3 PM y de 8 a 10 PM hora de México",
+   "source": "news.json",
+   "match": [
+    "Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET"
+   ],
+   "visual": "2-4 PM ET = 1-3 PM MX and 9-11 PM ET = 8-10 PM MX; the day is left as the tile gives it ('Then'), not stated"
+  },
+  {
+   "text": "Tres ondas de choque y más variantes de espíritus infinitos en todos los cofres",
+   "source": "news.json",
+   "match": [
+    "with three Shockwaves and boosted rates of Infinite Sprite variants in all chests"
+   ],
+   "visual": "es-419 calls Sprites 'espíritus' (Dec 11 short); 'boosted rates' = more of them in chests"
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / DOUBLE XP AND INFINITE HOURS",
+  "EARN DOUBLE XP IN BATTLE ROYALE, BATTLE ROYALE FIRST-PERSON, AND RELOAD FROM 9 AM ET SATURDAY TO 9 AM ET SUNDAY!",
+  "THEN DROP INTO INFINITE HOURS IN BATTLE ROYALE AND BATTLE ROYALE FIRST-PERSON, 2-4 PM ET AND 9-11 PM ET,",
+  "WITH THREE SHOCKWAVES AND BOOSTED RATES OF INFINITE SPRITE VARIANTS IN ALL CHESTS.",
+  "¡XP DOBLE / ESTE SÁBADO!",
+  "XP DOBLE 24 HORAS · HORA DE MÉXICO / DESDE EL SÁB 19, 8 AM",
+  "HORAS INFINITAS · HORA DE MÉXICO / 1 A 3 PM Y 8 A 10 PM",
+  "EN TODOS LOS COFRES / MÁS VARIANTES DE ESPÍRITUS INFINITOS",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¡NOTICIA NUEVA",
+  "EN FORTNITE!",
+  "SALIÓ EN INGLÉS,",
+  "ASÍ QUE TE",
+  "LA TRADUZCO:",
+  "GANA XP DOBLE",
+  "EN BATALLA",
+  "CAMPAL,",
+  "BATALLA CAMPAL",
+  "EN PRIMERA",
+  "PERSONA Y",
+  "RECARGA,",
+  "DEL SÁBADO A",
+  "LAS 8 DE",
+  "LA MAÑANA AL",
+  "DOMINGO A LAS",
+  "8 DE LA",
+  "MAÑANA,",
+  "HORA DE MÉXICO.",
+  "LUEGO,",
+  "ENTRA A LAS",
+  "HORAS INFINITAS",
+  "CAMPAL Y EN",
+  "PRIMERA PERSONA:",
+  "DE 1 A",
+  "3 DE LA",
+  "TARDE Y DE",
+  "8 A 10",
+  "DE LA NOCHE,",
+  "CON TRES ONDAS",
+  "DE CHOQUE Y",
+  "MÁS VARIANTES DE",
+  "ESPÍRITUS",
+  "INFINITOS EN",
+  "TODOS LOS",
+  "COFRES.",
+  "O SEA: EL",
+  "SÁBADO 19",
+  "EMPIEZA LA XP",
+  "DOBLE Y DURA",
+  "24 HORAS,",
+  "HAY HORAS",
+  "INFINITAS EN DOS",
+  "HORARIOS,",
+  "Y SALEN MÁS",
+  "VARIANTES DE",
+  "INFINITOS EN LOS",
+  "¿VAS A JUGAR",
+  "ESTE FIN DE",
+  "SEMANA?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

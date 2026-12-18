@@ -1,6 +1,6 @@
 # Pre-post check: latienditabad-2026-12-21-donde-burdies.mp4
 
-Checked 2026-12-14T17:44:05Z · **READY TO POST**
+Checked 2026-12-18T17:42:06Z · **READY TO POST**
 
 ## 1. Facts: PASS
 2/2 claims verified against saved official data
@@ -23,7 +23,7 @@ Integrated -14.2 LUFS, true peak -2.2 dBTP, no clipping, no silence gaps. All so
 #EpicPartner is the last word of the caption and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.
 
 ## 7. Would a fan stop scrolling? Made by a person?: PASS
-8:30 PM evergreen '¿Dónde está Burdies?' (map of Dec 6, place never in the ledger): extremo sureste de la isla, cerca de Cráter Campocorto (new_where.py). 15.4 s. Picked over Cuestas Campanilla, which was built first and not shipped (its close shots show the map's bottom edge; see that folder's review.json). Voiced 'Búrdis' (raw 'BUR-dyes'). Two fixes: the yellow pin label at the default lx -160/ly 90 touched the end of the map's 'CAMPOCORTO' label; lx -90 cleared it but pushed the label into the app rail (right of 940 px), where the template hides it; final lx -190/ly 150 puts it under the circle, about 40 px below 'CRÁTER CAMPOCORTO' and left of the rail at every zoom. Checked the review sheet and 8 stills from the final mp4 (0.6, 1.4, 4.2, 5.4, 5.9, 7.7, 8.6, 9.3 s) plus a full-size crop of the pin: map fills every close shot (no map edge), title and captions readable, label visible and not overlapping, overview as in earlier shorts, code card and end card, #EpicPartner on every frame. Captions end with #EpicPartner.
+Rebuilt 2026-12-18 for the new map (fetch_sources: Winterfest snow on the labeled map, Cabaña de Cascadisparos added). Still 'en el extremo sureste de la isla, cerca de Cráter Campocorto'; the hand-placed pin tag (lx -190, ly 150) and the voice's 'Búrdis' from the Dec 14 build kept. 15.4 s. Checked the review sheet plus 3 stills at 540 px (0.6, 2.0, 7.0 s): ring and red circle on the Burdies label of the snowy map with the yellow BURDIES tag under it, Cráter Campocorto fully on screen west of it in every close shot, the wide shot shows it in the far south-east; title '¿DÓNDE ESTÁ BURDIES?' readable from frame 1 (the Rifted Relics and Mirador Mural map labels stay dimmed behind the title shade, as in the Dec 14 build); captions clear. Scene, voice and caption unchanged (new_where.py on the new map gives the same place point, direction and nearest place); only the map image under it changed. Instagram, Facebook, YouTube and Threads only (no TikTok at 8:30 PM). Captions end with #EpicPartner once; code card and thanks strip at the end, #EpicPartner on every frame, no price anywhere.
 
 ## 8. Owner approval: PASS
 Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.

@@ -1,6 +1,6 @@
 {
- "duration": 15.3,
- "caption": "¿No encuentras Rifted Relics en Fortnite? 📍 Está en el este de la isla, cerca de Mirador Mural\n¿Ya lo visitaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #mapafortnite #riftedrelics #EpicPartner",
+ "duration": 15.8,
+ "caption": "¿No encuentras Rifted Relics en Fortnite? 📍 Está en el este de la isla, cerca de Cabaña de Cascadisparos\n¿Ya lo visitaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #mapafortnite #riftedrelics #EpicPartner",
  "claims": [
   {
    "text": "Rifted Relics es un lugar del mapa oficial",
@@ -10,9 +10,9 @@
    ]
   },
   {
-   "text": "Está en el este de la isla, cerca de Mirador Mural",
+   "text": "Está en el este de la isla, cerca de Cabaña de Cascadisparos",
    "source": "map-labels.png",
-   "visual": "map pixel (1160, 939); nearest named place by coordinates: Mirador Mural"
+   "visual": "map pixel (1160, 952); nearest named place by coordinates: Cabaña de Cascadisparos"
   }
  ],
  "text": [
@@ -29,8 +29,9 @@
   "ESTE DE LA",
   "ISLA,",
   "JUSTO AQUÍ,",
-  "CERCA DE MIRADOR",
-  "MURAL.",
+  "CERCA DE CABAÑA",
+  "DE",
+  "CASCADISPAROS.",
   "¡GUÁRDALO PARA",
   "TU PRÓXIMA",
   "PARTIDA!",

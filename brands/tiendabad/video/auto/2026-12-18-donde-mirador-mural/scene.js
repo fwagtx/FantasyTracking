@@ -10,7 +10,7 @@ window.SCENE = TPL.map({
   {
    "p": 0,
    "x": 1364.8,
-   "y": 926.6,
+   "y": 913.3,
    "z": 1.44
   },
   {
@@ -24,7 +24,7 @@ window.SCENE = TPL.map({
   {
    "p": 2,
    "x": 1343.6,
-   "y": 926.6,
+   "y": 913.3,
    "z": 1.53,
    "ease": "out5",
    "whoosh": 1
@@ -32,14 +32,14 @@ window.SCENE = TPL.map({
   {
    "p": "end",
    "x": 1324.7,
-   "y": 926.6,
+   "y": 913.3,
    "z": 1.62
   }
  ],
  "pins": [
   {
    "x": 1482.7,
-   "y": 926.6,
+   "y": 913.3,
    "p": 0,
    "dt": 0.35,
    "label": "Mirador Mural",
@@ -59,7 +59,7 @@ window.SCENE = TPL.map({
   {
    "text": "Está en el este de la isla, cerca de Rifted Relics",
    "source": "map-labels.png",
-   "visual": "map pixel (1483, 927); nearest named place by coordinates: Rifted Relics"
+   "visual": "map pixel (1483, 913); nearest named place by coordinates: Rifted Relics"
   }
  ]
 });
