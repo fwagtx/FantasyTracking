@@ -1,0 +1,106 @@
+{
+ "duration": 26.7,
+ "caption": "Tienda de objetos de Fortnite, 18 de diciembre: el Lote Usada Pekora y Shirakami Fubuki cuesta 3400 V-Bucks en vez de 8200 (ahorras 4800), Cascadisparos está en la tienda (Capítulo 1, Temporada 1) y 11 skins se van el 18 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Usada Pekora y Shirakami Fubuki: 3400 V-Bucks, regular 8200",
+   "source": "shop.json",
+   "match": [
+    "Lote Usada Pekora y Shirakami Fubuki",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 8200"
+   ]
+  },
+  {
+   "text": "Cascadisparos: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Cascadisparos",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "1 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 1"
+   ]
+  },
+  {
+   "text": "11 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 11"
+   ]
+  }
+ ],
+ "text": [
+  "USADA PEKORA",
+  "CASCADISPAROS",
+  "FYRA",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 18 DIC",
+  "1 · OFERTA",
+  "SHIRAKAMI FUBUKI",
+  "3400",
+  "8200",
+  "LOTE USADA PEKORA Y SHIRAKAMI FUBUKI · SE VA EL 20 DIC",
+  "-59% / AHORRAS 4800",
+  "2 · SKIN OG",
+  "CAPÍTULO 1 · TEMPORADA 1",
+  "3 · ÚLTIMO DÍA",
+  "JÄGER",
+  "LUPITA",
+  "DESTELLO",
+  "MAGNUS",
+  "MOXIE AMENAZA TRIPLE",
+  "+5 MÁS",
+  "SE VAN EL 18 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "18 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE USADA",
+  "PEKORA Y",
+  "SHIRAKAMI",
+  "FUBUKI:",
+  "3400 PAVOS,",
+  "EN VEZ DE",
+  "8200.",
+  "¡TE AHORRAS",
+  "4800!",
+  "ESTÁ EN LA",
+  "TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 1.",
+  "Y ONCE SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "TRES DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
