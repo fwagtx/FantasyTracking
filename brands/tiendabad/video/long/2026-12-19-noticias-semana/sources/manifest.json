@@ -1,0 +1,35 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's own data) for the in-game news in es-419 and in English, the map with its named places (es-419) and its labeled image, today's Item Shop (shop_daily.py's fetch; shop.json keeps only the offers this video uses, copied verbatim) and every outfit shown with its description and full shop history (responseFlags=4), which dates the returns and the first appearances.",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "fetched_utc": "2026-12-19T11:14:28Z"
+  },
+  {
+   "file": "news-en.json",
+   "source": "In-game news feed, Battle Royale (English)",
+   "fetched_utc": "2026-12-19T11:14:28Z"
+  },
+  {
+   "file": "map.json",
+   "source": "Official map and its named places (es-419)",
+   "fetched_utc": "2026-12-19T11:14:28Z"
+  },
+  {
+   "file": "map-labels.png",
+   "source": "Official map image with Spanish labels",
+   "fetched_utc": "2026-12-19T11:17:13Z"
+  },
+  {
+   "file": "shop.json",
+   "source": "Item Shop for 2026-12-19 (subset: the offers in this video)",
+   "fetched_utc": "2026-12-19T00:06:25Z"
+  },
+  {
+   "file": "cosmetics.json",
+   "source": "The outfits shown, with description, introduction, set and full shop history (es-419)",
+   "fetched_utc": "2026-12-19T11:16:49Z"
+  }
+ ]
+}

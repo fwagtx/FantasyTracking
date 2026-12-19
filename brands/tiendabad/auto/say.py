@@ -71,7 +71,12 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        "Hello Neighbor": "Jelóu Néibor", "Young Stoney": "Yang Stóuni", "Kofi Graves": "Kófi Gréivs", "Typical Gamer": "Típical Guéimer",
        "Loserfruit": "Lúserfrut", "Rubí Redway": "Rubí Rédwei", "Bujía FFC": "Bujía efe efe ce", "Splinter": "Esplínter",
        "Casey Jones": "Kéisi Yóuns", "Abril O'Neil": "Abril O Níl", "Bebop": "Bíbop", "Rocksteady": "Rocstédi", "BLEACH": "Blích",
-       "Yoruichi Shihoin": "Yoruichi Shijóin", "Blair": "Bler"}
+       "Yoruichi Shihoin": "Yoruichi Shijóin", "Blair": "Bler",
+       # 2026-12-19 (the week's news video, checked with the phonemizer): left alone they came out as "eme-erre Be-ást", "Doctor Do-om",
+       # "A-ben-jérs: Doomsdái" (jota), "Pa-úl", "Dú-ne", "Tuff" (Spanish u), "Eme-jolnír", "O-káido"
+       "MrBeast6000": "Míster Bist seis mil", "MrBeast": "Míster Bist",   # the longer name first
+       "Avengers: Doomsday": "Avényers: Dúmsdei", "Doctor Doom": "Doctor Dum", "Paul Atreides": "Pol Atréides", "Dune": "Diun",
+       "Tuff": "Taf", "Mjolnir": "Miólnir", "Hokkaido": "Jokáido"}
 
 
 def say_names(s):

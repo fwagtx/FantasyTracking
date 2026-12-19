@@ -1,0 +1,602 @@
+{
+ "duration": 279.5,
+ "caption": "Las noticias de Fortnite de la semana ⚡ XP doble este fin de semana y las Horas Infinitas (hora CDMX), los atuendos de Drake, el mapa con nieve y la Cabaña de Cascadisparos, y la tienda: el Festival de invierno, Doctor Doom, Dune, Snow Miku y MrBeast.\n¿Qué te gustó más? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #NoticiasFortnite #FortniteEspañol #EpicPartner",
+ "claims": [
+  {
+   "text": "La noticia 'Double XP and Infinite Hours' está en el feed en español, en inglés",
+   "source": "news.json",
+   "match": [
+    "Double XP and Infinite Hours",
+    "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday!",
+    "Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET, with three Shockwaves and boosted rates of Infinite Sprite variants in all chests."
+   ]
+  },
+  {
+   "text": "XP doble en Batalla campal, Batalla campal en primera persona y Recarga, del sábado 8 AM al domingo 8 AM, hora CDMX",
+   "source": "news-en.json",
+   "match": [
+    "Double XP and Infinite Hours",
+    "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday!"
+   ],
+   "visual": "ET (Eastern Time) is UTC-5 in December and Mexico City UTC-6, so 9 AM ET = 8 AM, 2-4 PM ET = 1-3 PM and 9-11 PM ET = 8-10 PM CDMX; the tile was added to the feed on Friday Dec 18, so 'Saturday' is today, Dec 19, and the video goes out at 3 PM, after it started"
+  },
+  {
+   "text": "Luego, Horas Infinitas en Batalla campal y en primera persona, de 1 a 3 PM y de 8 a 10 PM hora CDMX, con tres ondas de choque y más probabilidad de variantes de espíritus infinitos en todos los cofres",
+   "source": "news-en.json",
+   "match": [
+    "Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET, with three Shockwaves and boosted rates of Infinite Sprite variants in all chests."
+   ],
+   "visual": "ET (Eastern Time) is UTC-5 in December and Mexico City UTC-6, so 9 AM ET = 8 AM, 2-4 PM ET = 1-3 PM and 9-11 PM ET = 8-10 PM CDMX; 'Then' is kept as 'Luego': the tile names no day for the Infinite Hours, so the video names none"
+  },
+  {
+   "text": "Un infinito: ganas una partida, invades otra en curso con el mismo equipamiento, y cada victoria sube tu nivel de infinito",
+   "source": "news.json",
+   "match": [
+    "Gana para convertirte en un infinito",
+    "Consigue una victoria para convertirte en un infinito y luego invade una partida en curso con el mismo equipamiento y escudos ligeramente aumentados. Cada victoria aumenta tu nivel de infinito."
+   ]
+  },
+  {
+   "text": "Mjolnir, el martillo de Thor, está desbloqueado y te espera en el continente (la noticia en inglés; en español el texto es '-')",
+   "source": "news-en.json",
+   "match": [
+    "The Hammer Is Down",
+    "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder."
+   ]
+  },
+  {
+   "text": "Noticia del juego, palabra por palabra: Atuendos de Drake",
+   "source": "news.json",
+   "match": [
+    "Atuendos de Drake",
+    "¡Drizzy sigue en la cima! Vístete para el éxito con los atuendos Drizzy, The Boy y Drake, cada uno con opciones de estilo personalizables."
+   ]
+  },
+  {
+   "text": "Drake 1800, The Boy 1500 y Drizzy 1500, hasta el 26 de diciembre",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Drake, 1 x Hotline Backbling for -1 MtxCurrency\", \"offerId\": \"v2:/cd0464a57396b4bb6fb55acd89d625ed76b42006deaaafe37448f2b45e927182\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x The Boy, 1 x SINODA for -1 MtxCurrency\", \"offerId\": \"v2:/05eb0fd70c8230d1ceb31b738a98083c5433734cb246653a56b9c92581c001a7\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Drizzy, 1 x Daddy GOAT for -1 MtxCurrency\", \"offerId\": \"v2:/a2f0e90fa8f888ddf16e181127b2ff4d93f7849056721d30794571ca5e9768c3\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Lote Drake: 2400 en vez de 3600; Lote The Boy y Drizzy: 2800 en vez de 5300",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 3600, \"finalPrice\": 2400, \"devName\": \"[VIRTUAL]1 x Drake, 1 x Hotline Backbling, 1 x Hotline Swing, 1 x Hotline Bling, 1 x TBD (SID_Placeholder_978) for -1 MtxCurrency\", \"offerId\": \"v2:/6d608465588ccc87adf1506fc6a0ad45cce7ed6bfcf9c20163706ba16fbd69b9\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 5300, \"finalPrice\": 2800, \"devName\": \"[VIRTUAL]1 x The Boy, 1 x SINODA, 1 x Drizzy, 1 x Daddy GOAT, 1 x Burning Bridges, 1 x Owl Chain, 1 x The 6, 1 x The 6, 1 x The 6, 1 x TBD (SID_Placeholder_979) for -1 MtxCurrency\", \"offerId\": \"v2:/07b1e649c96903c44f999c8c39e5881a8db62ae41b5fc896ed21a9d2e8999b86\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "El mapa tiene nieve en el norte y en el sur de la isla",
+   "source": "map-labels.png",
+   "visual": "the official labeled map (fetched today, identical to the copy the video shows): snow over the north (Cumbre Comunicada, Aguas Afligidas) and the south (Apartamentos Apetitosos, Cráter Campocorto, Cuestas Campanilla, Burdies); the west coast stays green; last week's map (the Dec 12 video) had none"
+  },
+  {
+   "text": "Lugar nuevo con nombre: Cabaña de Cascadisparos, en el noreste de la isla, cerca de Aguas Afligidas",
+   "source": "map.json",
+   "match": [
+    "\"name\": \"Cabaña de Cascadisparos\"",
+    "\"name\": \"Aguas Afligidas\""
+   ],
+   "visual": "new_where.py's rule (the '¿Dónde está?' shorts): map px (1107.3, 734.7), northeast of the center of the named places; nearest named place Aguas Afligidas, 188 map px"
+  },
+  {
+   "text": "Cascadisparos: atuendo del Capítulo 1, Temporada 1, del conjunto Cascanueces",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Cascadisparos\"",
+    "Introducido en Capítulo 1, Temporada 1.",
+    "Pieza del conjunto Cascanueces."
+   ]
+  },
+  {
+   "text": "Cascadisparos está en la sección del Festival de invierno, hoy es su último día (hasta las 6 PM CDMX): 2000 con su mochila; Lote Cascanueces, con Cascabella, 2800 en vez de 5100",
+   "source": "shop.json",
+   "match": [
+    "\"layout\": {\"id\": \"WF121926\", \"name\": \"Festival de invierno \", \"index\": 15, \"rank\": 192, \"showIneligibleOffers\": \"always\", \"useWidePreview\": false, \"displayType\": \"tileGrid\"}",
+    "\"regularPrice\": 2000, \"finalPrice\": 2000, \"devName\": \"[VIRTUAL]1 x Crackshot, 1 x Birdshot for -1 MtxCurrency\", \"offerId\": \"v2:/00105233fe6fbb66e5cfae94a8147f327bb8c2687cd5c09af1c7b9cbb1a5abbe\", \"inDate\": \"2026-12-17T00:00:00Z\", \"outDate\": \"2026-12-19T23:59:59.999Z\"",
+    "\"regularPrice\": 5100, \"finalPrice\": 2800, \"devName\": \"[VIRTUAL]1 x Crackshot, 1 x Birdshot, 1 x Crackabella, 1 x Snackshot, 1 x Snow Globe, 1 x Crackdown for -1 MtxCurrency\", \"offerId\": \"v2:/909ec3f19d2c75436143291a9b996fd3debc64f034a29f258a5871331536fe54\", \"inDate\": \"2026-12-17T00:00:00Z\", \"outDate\": \"2026-12-19T23:59:59.999Z\"",
+    "\"name\": \"Cascapájaro\"",
+    "\"name\": \"Cascabella\""
+   ],
+   "visual": "outDate 2026-12-19T23:59:59.999Z = 5:59 PM CDMX (UTC-6), when the shop turns over at 6 PM; Cascapájaro is a backpack"
+  },
+  {
+   "text": "El mapa tiene 15 lugares con nombre",
+   "source": "map.json",
+   "match": [
+    "\"name\": \"Aguas Afligidas\"",
+    "\"name\": \"Apartamentos Apetitosos\"",
+    "\"name\": \"Arrecife arruinado\"",
+    "\"name\": \"Base de Bananín\"",
+    "\"name\": \"Burdies\"",
+    "\"name\": \"Cabaña de Cascadisparos\"",
+    "\"name\": \"Campos Calcinados\"",
+    "\"name\": \"Costa Cristalina\"",
+    "\"name\": \"Cráter Campocorto\"",
+    "\"name\": \"Cuestas Campanilla\"",
+    "\"name\": \"Cumbre Comunicada\"",
+    "\"name\": \"Estación de sorbo\"",
+    "\"name\": \"Marea Mordedura\"",
+    "\"name\": \"Mirador Mural\"",
+    "\"name\": \"Rifted Relics\""
+   ],
+   "visual": "15 pois with a .POI. id (the Dec 12 and Dec 16 videos counted 14; Cabaña de Cascadisparos is the new one)"
+  },
+  {
+   "text": "La tienda tiene una sección del Festival de invierno",
+   "source": "shop.json",
+   "match": [
+    "\"layout\": {\"id\": \"WF121926\", \"name\": \"Festival de invierno \", \"index\": 15, \"rank\": 192, \"showIneligibleOffers\": \"always\", \"useWidePreview\": false, \"displayType\": \"tileGrid\"}"
+   ]
+  },
+  {
+   "text": "Tuff y Rudy llegaron por primera vez esta semana; son del conjunto Escuadrón del Festival de invierno, y sus descripciones dicen así",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Tuff\"",
+    "\"name\": \"Rudy\"",
+    "Pieza del conjunto Escuadrón del Festival de invierno.",
+    "\"description\": \"Decora todo a tu paso.\"",
+    "\"description\": \"El mejor compañero del Festival de invierno.\""
+   ],
+   "visual": "both shopHistory lists are 2026-12-18, 2026-12-19 only"
+  },
+  {
+   "text": "Tuff y Rudy: 1200 cada uno; su lote, 1800 en vez de 3400, hasta el 24 de diciembre",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Tuff, 1 x Sharpflake for -1 MtxCurrency\", \"offerId\": \"v2:/07d2c084631044bab812f91ab2bf259eac95e6d25a1f037aa0af461794119f22\", \"inDate\": \"2026-12-18T00:00:00Z\", \"outDate\": \"2026-12-24T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Rudy, 1 x Winterfest Cookie Tin for -1 MtxCurrency\", \"offerId\": \"v2:/2de44432fef082436f3c1cd8aec9c2ed0465cab71c321770779cff1130f009dc\", \"inDate\": \"2026-12-18T00:00:00Z\", \"outDate\": \"2026-12-24T23:59:59.999Z\"",
+    "\"regularPrice\": 3400, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Tuff, 1 x Sharpflake, 1 x Rudy, 1 x Winterfest Cookie Tin, 1 x Winterfest Cookie, 1 x Flakey Night for -1 MtxCurrency\", \"offerId\": \"v2:/597484e5c581ab650384b277ef3127bb33d4b837b8675fc4f9b7798a33b9da0b\", \"inDate\": \"2026-12-18T00:00:00Z\", \"outDate\": \"2026-12-24T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Copito de avenieve, Árbol de Guffidad y Bola de nieve no estaban desde el invierno pasado",
+   "source": "cosmetics.json",
+   "match": [
+    "2025-12-18T00:00:00Z",
+    "2025-12-28T00:00:00Z",
+    "2026-01-06T00:00:00Z",
+    "\"name\": \"Copito de avenieve\"",
+    "\"name\": \"Árbol de Guffidad\"",
+    "\"name\": \"Bola de nieve\""
+   ],
+   "visual": "last shopHistory date before this week: Copito de avenieve 2025-12-18, Árbol de Guffidad 2025-12-28, Bola de nieve 2026-01-06; back 2026-12-18, 2026-12-18 and 2026-12-19"
+  },
+  {
+   "text": "Copito de avenieve volvió después de 365 días",
+   "source": "cosmetics.json",
+   "match": [
+    "2025-12-18T00:00:00Z",
+    "2026-12-18T00:00:00Z"
+   ],
+   "visual": "Copito de avenieve's shopHistory: ... 2025-12-18, then 2026-12-18; Dec 18, 2025 to Dec 18, 2026 is 365 days"
+  },
+  {
+   "text": "Copito de avenieve 1200 y Árbol de Guffidad 1200, hasta el 20 de diciembre; Bola de nieve 1500, hasta el 21",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Flakey the Snowbird, 1 x Flakey's Snowbag for -1 MtxCurrency\", \"offerId\": \"v2:/3e8570f1323e61708f469da2c950226311a41d9bebccc332d410cb4f798ed660\", \"inDate\": \"2026-12-18T00:00:00Z\", \"outDate\": \"2026-12-20T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Guffmas Tree, 1 x Celebration Bell for -1 MtxCurrency\", \"offerId\": \"v2:/6cb354f48bf2357e1701e1ac43d08831140493fd5bb5209f884bee20c8f7c932\", \"inDate\": \"2026-12-18T00:00:00Z\", \"outDate\": \"2026-12-20T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Globe Shaker, 1 x Ornament for -1 MtxCurrency\", \"offerId\": \"v2:/7b0e2890e618c10dc1873c737d55938b952472c9ffd1684b6afe981a6a22c78a\", \"inDate\": \"2026-12-19T00:00:00Z\", \"outDate\": \"2026-12-21T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Pulgoso volvió hoy",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Pulgoso\"",
+    "2026-11-27T00:00:00Z",
+    "2026-12-19T00:00:00Z"
+   ],
+   "visual": "Pulgoso's shopHistory: ... 2026-11-27, then 2026-12-19"
+  },
+  {
+   "text": "Pulgoso 1500 con su mochila; Lote Pandilla gruñona 1800 en vez de 2900, hasta el 21 de diciembre",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Doggo, 1 x Chow Down for -1 MtxCurrency\", \"offerId\": \"v2:/746e185e7c890e938e2ad5906970786528f0d638a86e0e89062f9f90e929f162\", \"inDate\": \"2026-12-19T00:00:00Z\", \"outDate\": \"2026-12-21T23:59:59.999Z\"",
+    "\"regularPrice\": 2900, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Doggo, 1 x Chow Down, 1 x Holiday Hydrant, 1 x Holiday Ham for -1 MtxCurrency\", \"offerId\": \"v2:/4158878d6eafbf14437c3a8bde847489d62bb8aef9ee6092b2b63b10379c567c\", \"inDate\": \"2026-12-19T00:00:00Z\", \"outDate\": \"2026-12-21T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Doctor Doom y Cíclope (Avengers: Doomsday) llegaron por primera vez esta semana, en la sección de Marvel; sus descripciones",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Doctor Doom (Avengers: Doomsday)\"",
+    "\"name\": \"Cíclope (Avengers: Doomsday)\"",
+    "\"description\": \"Todos los caminos llevan a Doom.\"",
+    "\"description\": \"¡A mí, mis X-Men!\""
+   ],
+   "visual": "both shopHistory lists are 2026-12-18, 2026-12-19 only"
+  },
+  {
+   "text": "Doctor Doom y Cíclope (Avengers: Doomsday): 1500 cada uno, en la sección de Marvel; su lote, 2400 en vez de 4600, hasta el 1 de enero",
+   "source": "shop.json",
+   "match": [
+    "\"layout\": {\"id\": \"44REDACTED3mcClaren\", \"name\": \"Marvel\", \"index\": 1, \"rank\": 194, \"showIneligibleOffers\": \"always\", \"useWidePreview\": false, \"displayType\": \"tileGrid\"}",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Doctor Doom (Avengers: Doomsday), 1 x Doctor Doom's Book of Spells for -1 MtxCurrency\", \"offerId\": \"v2:/e33f7a709f7b87655bb2b5c75ccacb928682317ef92554b00b81571b7495ab8c\", \"inDate\": \"2026-12-18T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Cyclops (Avengers: Doomsday), 1 x Scorched Sentinel Head for -1 MtxCurrency\", \"offerId\": \"v2:/79775a3a3584aafd75f43efe3d67231f05196a7b87a7f5d73024fe11e087cf6c\", \"inDate\": \"2026-12-18T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 4600, \"finalPrice\": 2400, \"devName\": \"[VIRTUAL]1 x Doctor Doom (Avengers: Doomsday), 1 x Doctor Doom's Book of Spells, 1 x Cyclops (Avengers: Doomsday), 1 x Scorched Sentinel Head, 1 x Latverian Magic, 1 x Sliced Sentinel Arm, 1 x Stormbreaker Block for -1 MtxCurrency\", \"offerId\": \"v2:/3a733ad18d548364aa687c0054b089cde04e7143c6169e5cda8900893a87df92\", \"inDate\": \"2026-12-18T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\""
+   ],
+   "visual": "outDate 2027-01-01T23:59:59.999Z: through Jan 1 (5:59 PM CDMX)"
+  },
+  {
+   "text": "Dune: Parte tres llegó por primera vez en la tienda de hoy, con su propia sección: Chani (Dune 3) y Paul Atreides (con capa); sus descripciones",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Chani (Dune 3)\"",
+    "\"name\": \"Paul Atreides (con capa)\"",
+    "\"description\": \"Los fremen cumplen su palabra.\"",
+    "\"description\": \"Abrumado por un terrible propósito.\""
+   ],
+   "visual": "both shopHistory lists are 2026-12-19 only"
+  },
+  {
+   "text": "Chani y Paul Atreides: 1500 cada uno; Lote Dune: Parte tres, 2400 en vez de 4300, hasta el 1 de enero",
+   "source": "shop.json",
+   "match": [
+    "\"layout\": {\"id\": \"dune3new\", \"name\": \"Dune: Parte tres\", \"index\": 16, \"rank\": 197, \"showIneligibleOffers\": \"always\", \"useWidePreview\": false, \"displayType\": \"tileGrid\"}",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Chani (Dune 3), 1 x Chani's Crysknife for -1 MtxCurrency\", \"offerId\": \"v2:/e20414a3b13bd040ee4419d64ef66461460cd397b247e06475ba60eecc85c52c\", \"inDate\": \"2026-12-19T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Paul Atreides (Cloaked), 1 x Imperial Guard Sword for -1 MtxCurrency\", \"offerId\": \"v2:/e945638a39d58037b75209fb17dbd94323d02307a4ac1f66b743b87c823d6d9d\", \"inDate\": \"2026-12-19T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 4300, \"finalPrice\": 2400, \"devName\": \"[VIRTUAL]1 x Chani (Dune 3), 1 x Chani's Crysknife, 1 x Paul Atreides (Cloaked), 1 x Imperial Guard Sword, 1 x Thumper, 1 x Portable Sandworm, 1 x Fremen War Chant, 1 x Atreides for -1 MtxCurrency\", \"offerId\": \"v2:/e6f82a5a1f760703d0d691c54fe9315cbc55a5b4cc7181d69430d9575d38bfe0\", \"inDate\": \"2026-12-19T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Snow Miku volvió hoy después de 157 días; su descripción",
+   "source": "cosmetics.json",
+   "match": [
+    "2026-07-15T00:00:00Z",
+    "2026-12-19T00:00:00Z",
+    "\"name\": \"Snow Miku\"",
+    "\"description\": \"Le da vida al invierno de Hokkaido.\""
+   ],
+   "visual": "Snow Miku's shopHistory: ... 2026-07-15, then 2026-12-19; Jul 15 to Dec 19, 2026 is 157 days"
+  },
+  {
+   "text": "Snow Miku 1500; su lote, 2200 en vez de 3300, hasta el 23 de diciembre",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Snow Miku, 1 x Rabbit Yukine for -1 MtxCurrency\", \"offerId\": \"v2:/eefc8b00553b8f12954d915582ed30a60fb619e8fe4356c107b7c2b58a257df9\", \"inDate\": \"2026-12-19T00:00:00Z\", \"outDate\": \"2026-12-23T23:59:59.999Z\"",
+    "\"regularPrice\": 3300, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x Snow Miku, 1 x Rabbit Yukine, 1 x Snow Mix, 1 x TBD (SID_Placeholder_699), 1 x Snowy Song, 1 x Snowy Song, 1 x Snowy Song for -1 MtxCurrency\", \"offerId\": \"v2:/66abcc1dcc81dbe9a93cab96ed45d780f64dff6d18fa23f8caf07d974f5f2836\", \"inDate\": \"2026-12-19T00:00:00Z\", \"outDate\": \"2026-12-23T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "MrBeast y MrBeast6000 no estaban en la tienda desde junio de 2024: 918 días; la descripción de MrBeast",
+   "source": "cosmetics.json",
+   "match": [
+    "2024-06-12T00:00:00Z",
+    "2026-12-17T00:00:00Z",
+    "\"name\": \"MrBeast6000\"",
+    "\"description\": \"¡Puedes jugar como yo en Fortnite!\""
+   ],
+   "visual": "both shopHistory lists: ... 2024-06-11, 2024-06-12, then 2026-12-17, 2026-12-18, 2026-12-19; Jun 12, 2024 to Dec 17, 2026 is 918 days"
+  },
+  {
+   "text": "MrBeast 1200 y MrBeast6000 1500, hasta el 21 de diciembre; Lote MrBeast 1800 en vez de 2800, Lote MrBeast6000 2200 en vez de 3100",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x MrBeast for 1200 MtxCurrency\", \"offerId\": \"v2:/23ffde09a2c1d6c0e051dfb7dd0ac5f3ebb19c967122689970866eaadd814b61\", \"inDate\": \"2026-12-17T00:00:00Z\", \"outDate\": \"2026-12-21T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x MrBeast6000, 1 x Prize Package for -1 MtxCurrency\", \"offerId\": \"v2:/84051ffbd657d62fde5d93fb8e00b31ffe4ecca86167772e1eef41967a22a6e6\", \"inDate\": \"2026-12-17T00:00:00Z\", \"outDate\": \"2026-12-21T23:59:59.999Z\"",
+    "\"regularPrice\": 2800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x MrBeast, 1 x MrDiamond Eyes, 1 x MrBeast Smasher, 1 x Beast Backdrop, 1 x Beast Blastin' for -1 MtxCurrency\", \"offerId\": \"v2:/f4a7d249054c98756e7faf38fb229f42a674f970ddb3edfa014a280a2c67e0f8\", \"inDate\": \"2026-12-17T00:00:00Z\", \"outDate\": \"2026-12-21T23:59:59.999Z\"",
+    "\"regularPrice\": 3100, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x MrBeast6000, 1 x Prize Package, 1 x Beast Claw, 1 x Wrapped and Revved for -1 MtxCurrency\", \"offerId\": \"v2:/4b5207095feae84eb55e2e29fc81e7982835f4b6f968f490c4f010b5d748f8e3\", \"inDate\": \"2026-12-17T00:00:00Z\", \"outDate\": \"2026-12-21T23:59:59.999Z\""
+   ]
+  }
+ ],
+ "text": [
+  "SÁBADO 19 DE DICIEMBRE / NOTICIAS DE / LA SEMANA",
+  "INTRO",
+  "XP DOBLE / Y LUEGO, HORAS INFINITAS",
+  "MAPA NEVADO / Y UN LUGAR NUEVO",
+  "Y AL FINAL: LA TIENDA",
+  "DOCTOR DOOM",
+  "CHANI (DUNE 3)",
+  "SNOW MIKU",
+  "MRBEAST",
+  "NOTICIAS DEL JUEGO · EN INGLÉS / DOUBLE XP AND INFINITE HOURS",
+  "EARN DOUBLE XP IN BATTLE ROYALE, BATTLE ROYALE FIRST-PERSON, AND RELOAD FROM 9 AM ET SATURDAY TO 9 AM ET SUNDAY!",
+  "THEN DROP INTO INFINITE HOURS IN BATTLE ROYALE AND BATTLE ROYALE FIRST-PERSON, 2-⁠4 PM ET AND 9-⁠11 PM ET,",
+  "WITH THREE SHOCKWAVES AND BOOSTED RATES OF INFINITE SPRITE VARIANTS IN ALL CHESTS.",
+  "XP DOBLE Y HORAS INFINITAS",
+  "XP DOBLE / EN 3 MODOS, TAMBIÉN EN RECARGA",
+  "HASTA EL DOMINGO / 8 AM · HORA CDMX",
+  "1-⁠3 PM Y 8-⁠10 PM / HORAS INFINITAS · HORA CDMX",
+  "3 ONDAS DE CHOQUE / MÁS ESPÍRITUS INFINITOS EN COFRES",
+  "GANA · INVADE · SUBE / ASÍ FUNCIONA UN INFINITO",
+  "MJOLNIR / EL MARTILLO DE THOR, EN EL CONTINENTE",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "CÓDIGO BAD",
+  "NOTICIAS DEL JUEGO / ATUENDOS DE DRAKE",
+  "¡DRIZZY SIGUE EN LA CIMA! VÍSTETE PARA EL ÉXITO CON LOS ATUENDOS DRIZZY, THE BOY Y DRAKE, CADA UNO CON OPCIONES DE ESTILO PERSONALIZABLES.",
+  "ATUENDOS DE DRAKE",
+  "DRAKE · HASTA EL 26 DIC",
+  "DRAKE",
+  "THE BOY",
+  "DRIZZY",
+  "2400 PAVOS / LOTE DRAKE, EN VEZ DE 3600",
+  "2800 PAVOS / LOTE THE BOY Y DRIZZY, EN VEZ DE 5300",
+  "EL MAPA, CON NIEVE / EL NORTE Y EL SUR, DE BLANCO",
+  "EL MAPA",
+  "CABAÑA DE CASCADISPAROS / NORESTE · CERCA DE AGUAS AFLIGIDAS",
+  "CASCADISPAROS · CAPÍTULO 1",
+  "CASCADISPAROS",
+  "HOY, HASTA LAS 6 PM / CASCADISPAROS · HORA CDMX",
+  "2800 PAVOS / LOTE CASCANUECES, EN VEZ DE 5100",
+  "15 LUGARES / CON NOMBRE EN EL MAPA",
+  "LA TIENDA DE HOY / ¿QUÉ HAY / EN LA TIENDA?",
+  "LA TIENDA",
+  "FESTIVAL DE INVIERNO: POR PRIMERA VEZ",
+  "TUFF",
+  "RUDY",
+  "EN EL JUEGO · SUS DESCRIPCIONES / TUFF Y RUDY",
+  "TUFF: DECORA TODO A TU PASO.",
+  "RUDY: EL MEJOR COMPAÑERO DEL FESTIVAL DE INVIERNO.",
+  "1800 PAVOS / LOTE DE TUFF Y RUDY, EN VEZ DE 3400",
+  "VOLVIERON DEL INVIERNO PASADO",
+  "COPITO DE AVENIEVE",
+  "ÁRBOL DE GUFFIDAD",
+  "BOLA DE NIEVE",
+  "365 DÍAS / COPITO DE AVENIEVE: JUSTO UN AÑO",
+  "PULGOSO · HASTA EL 21 DIC",
+  "PULGOSO",
+  "MARVEL · HASTA EL 1 ENE",
+  "CÍCLOPE",
+  "EN EL JUEGO · SUS DESCRIPCIONES / AVENGERS: DOOMSDAY",
+  "DOCTOR DOOM: TODOS LOS CAMINOS LLEVAN A DOOM.",
+  "CÍCLOPE: ¡A MÍ, MIS X-MEN!",
+  "2400 PAVOS / AVENGERS: DOOMSDAY, EN VEZ DE 4600",
+  "DUNE: PARTE TRES · HASTA EL 1 ENE",
+  "CHANI",
+  "PAUL ATREIDES",
+  "EN EL JUEGO · SUS DESCRIPCIONES / DUNE: PARTE TRES",
+  "CHANI: LOS FREMEN CUMPLEN SU PALABRA.",
+  "PAUL ATREIDES: ABRUMADO POR UN TERRIBLE PROPÓSITO.",
+  "2400 PAVOS / LOTE DUNE: PARTE TRES, EN VEZ DE 4300",
+  "SNOW MIKU · DESPUÉS DE 157 DÍAS",
+  "EN EL JUEGO · SU DESCRIPCIÓN / SNOW MIKU",
+  "LE DA VIDA AL INVIERNO DE HOKKAIDO.",
+  "2200 PAVOS / LOTE SNOW MIKU, EN VEZ DE 3300",
+  "MRBEAST · HASTA EL 21 DIC",
+  "MRBEAST6000",
+  "918 DÍAS / MRBEAST, DESDE JUNIO DE 2024",
+  "EN EL JUEGO · SU DESCRIPCIÓN / MRBEAST",
+  "¡PUEDES JUGAR COMO YO EN FORTNITE!",
+  "1200 · 1500 / HASTA EL 21 DE DICIEMBRE",
+  "1800 · 2200 / LOTE MRBEAST Y LOTE MRBEAST6000",
+  "TU TURNO / ¿QUÉ TE GUSTÓ MÁS / DE LA SEMANA?",
+  "FINAL",
+  "¡ESTAS SON LAS NOTICIAS DE FORTNITE",
+  "DE LA SEMANA!",
+  "HOY ES SÁBADO 19 DE DICIEMBRE.",
+  "ESTE FIN DE SEMANA HAY XP",
+  "DOBLE,",
+  "Y LUEGO,",
+  "HORAS INFINITAS:",
+  "TE DIGO LOS HORARIOS EN HORA",
+  "DE MÉXICO.",
+  "EL MAPA SE LLENÓ DE NIEVE,",
+  "Y TIENE UN LUGAR NUEVO.",
+  "Y AL FINAL,",
+  "LA TIENDA:",
+  "DOCTOR DOOM,",
+  "DUNE,",
+  "SNOW MIKU Y EL REGRESO DE",
+  "MRBEAST.",
+  "EMPECEMOS CON LA NOTICIA MÁS",
+  "IMPORTANTE.",
+  "SALIÓ EN INGLÉS,",
+  "ASÍ QUE TE LA TRADUZCO:",
+  "¡GANA XP DOBLE EN BATALLA CAMPAL,",
+  "BATALLA CAMPAL EN PRIMERA PERSONA Y",
+  "RECARGA,",
+  "DESDE EL SÁBADO A LAS 8",
+  "DE LA MAÑANA HASTA EL DOMINGO",
+  "A LAS 8 DE LA MAÑANA,",
+  "HORA DE MÉXICO!",
+  "LUEGO,",
+  "ENTRA A LAS HORAS INFINITAS EN",
+  "BATALLA CAMPAL Y EN PRIMERA PERSONA,",
+  "DE 1 A 3 DE LA",
+  "TARDE Y DE 8 A 10",
+  "DE LA NOCHE,",
+  "HORA DE MÉXICO,",
+  "CON TRES ONDAS DE CHOQUE Y",
+  "MÁS PROBABILIDAD DE ENCONTRAR",
+  "VARIANTES DE ESPÍRITUS INFINITOS EN",
+  "TODOS LOS COFRES.",
+  "O SEA:",
+  "EL XP DOBLE CUENTA EN TRES",
+  "MODOS:",
+  "BATALLA CAMPAL,",
+  "RECARGA.",
+  "EMPEZÓ HOY,",
+  "SÁBADO,",
+  "Y SIGUE HASTA EL DOMINGO A",
+  "LAS 8 DE LA MAÑANA,",
+  "HORA DE LA CIUDAD DE MÉXICO.",
+  "Y LAS HORAS INFINITAS SON DOS",
+  "RONDAS:",
+  "TARDE,",
+  "Y DE 8 A 10 DE",
+  "LA NOCHE,",
+  "TAMBIÉN EN HORA DE LA CIUDAD",
+  "EN ESAS HORAS HAY TRES ONDAS",
+  "DE CHOQUE,",
+  "Y ES MÁS FÁCIL ENCONTRAR VARIANTES",
+  "DE ESPÍRITUS INFINITOS EN TODOS LOS",
+  "COFRES.",
+  "¿Y QUÉ ES UN INFINITO?",
+  "SI ERES NUEVO:",
+  "GANAS UNA PARTIDA,",
+  "INVADES OTRA QUE YA ESTÁ EN",
+  "CURSO CON EL MISMO EQUIPAMIENTO,",
+  "Y CADA VICTORIA SUBE TU NIVEL",
+  "DE INFINITO.",
+  "Y SI JUEGAS EN ESAS HORAS,",
+  "BUSCA TAMBIÉN A MJOLNIR,",
+  "EL MARTILLO DE THOR:",
+  "SEGÚN LA NOTICIA EN INGLÉS,",
+  "ESTÁ DESBLOQUEADO Y TE ESPERA EN",
+  "EL CONTINENTE.",
+  "SI ESTE RESUMEN TE SIRVE,",
+  "USA EL CÓDIGO BAD EN LA",
+  "TIENDA DE OBJETOS.",
+  "LE AYUDA MUCHÍSIMO AL CANAL.",
+  "AHORA,",
+  "LA OTRA NOTICIA DEL JUEGO.",
+  "DICE ASÍ:",
+  "¡DRIZZY SIGUE EN LA CIMA!",
+  "VÍSTETE PARA EL ÉXITO CON LOS",
+  "ATUENDOS DRIZZY,",
+  "THE BOY Y DRAKE,",
+  "CADA UNO CON OPCIONES DE ESTILO",
+  "PERSONALIZABLES.",
+  "LOS TRES SIGUEN EN LA TIENDA",
+  "HASTA EL 26 DE DICIEMBRE:",
+  "DRAKE CUESTA 1800 PAVOS,",
+  "Y THE BOY Y DRIZZY,",
+  "1500 CADA UNO.",
+  "EL LOTE DE DRAKE CUESTA 2400",
+  "PAVOS EN VEZ DE 3600,",
+  "Y EL LOTE DE THE BOY",
+  "Y DRIZZY,",
+  "2800 EN VEZ DE 5300.",
+  "¿Y EL MAPA?",
+  "AHORA TIENE NIEVE.",
+  "MIRA EL NORTE Y EL SUR",
+  "DE LA ISLA:",
+  "ESTÁN CUBIERTOS DE BLANCO.",
+  "Y HAY UN LUGAR NUEVO CON",
+  "NOMBRE:",
+  "LA CABAÑA DE CASCADISPAROS,",
+  "EN EL NORESTE DE LA ISLA,",
+  "CERCA DE AGUAS AFLIGIDAS.",
+  "¿Y QUIÉN ES CASCADISPAROS?",
+  "ES UN CASCANUECES:",
+  "SU ATUENDO SALIÓ EN EL CAPÍTULO",
+  "1,",
+  "TEMPORADA 1,",
+  "Y HOY ESTÁ EN LA SECCIÓN",
+  "DEL FESTIVAL DE INVIERNO.",
+  "PERO HOY ES SU ÚLTIMO DÍA:",
+  "SE VA A LAS 6 DE",
+  "LA TARDE,",
+  "HORA DE MÉXICO.",
+  "CUESTA 2000 PAVOS,",
+  "CON SU MOCHILA,",
+  "Y EL LOTE CASCANUECES,",
+  "CON CASCABELLA,",
+  "2800 EN VEZ DE 5100.",
+  "CON LA CABAÑA,",
+  "EL MAPA YA TIENE 15 LUGARES",
+  "CON NOMBRE.",
+  "Y AHORA,",
+  "LA TIENDA.",
+  "EMPECEMOS CON EL FESTIVAL DE",
+  "INVIERNO,",
+  "QUE TIENE SU PROPIA SECCIÓN.",
+  "LLEGARON POR PRIMERA VEZ ESTA SEMANA",
+  "DOS ATUENDOS:",
+  "TUFF Y RUDY,",
+  "POR 1200 PAVOS CADA UNO.",
+  "SON DEL CONJUNTO ESCUADRÓN DEL",
+  "FESTIVAL DE INVIERNO,",
+  "Y EN EL JUEGO,",
+  "SUS DESCRIPCIONES DICEN ASÍ:",
+  "TUFF:",
+  "DECORA TODO A TU PASO.",
+  "RUDY:",
+  "EL MEJOR COMPAÑERO DEL FESTIVAL DE",
+  "INVIERNO.",
+  "SU LOTE CUESTA 1800 EN VEZ",
+  "DE 3400,",
+  "Y SE QUEDA HASTA EL 24",
+  "DE DICIEMBRE.",
+  "TAMBIÉN VOLVIERON TRES ATUENDOS QUE",
+  "NO ESTABAN DESDE EL INVIERNO PASADO:",
+  "COPITO DE AVENIEVE,",
+  "ÁRBOL DE GUFFIDAD Y BOLA DE",
+  "NIEVE.",
+  "COPITO DE AVENIEVE VOLVIÓ DESPUÉS DE",
+  "365 DÍAS:",
+  "¡JUSTO UN AÑO!",
+  "PERO SE VAN PRONTO:",
+  "COPITO Y EL ÁRBOL,",
+  "EL 20 DE DICIEMBRE,",
+  "Y BOLA DE NIEVE,",
+  "EL 21.",
+  "Y HOY VOLVIÓ PULGOSO:",
+  "CUESTA 1500 PAVOS,",
+  "Y EL LOTE PANDILLA GRUÑONA,",
+  "1800 EN VEZ DE 2900.",
+  "SE QUEDA HASTA EL 21 DE",
+  "DICIEMBRE.",
+  "EN LA SECCIÓN DE MARVEL LLEGARON",
+  "POR PRIMERA VEZ DOCTOR DOOM Y",
+  "CÍCLOPE,",
+  "EN SUS VERSIONES DE AVENGERS:",
+  "DOOMSDAY,",
+  "POR 1500 PAVOS CADA UNO.",
+  "SUS DESCRIPCIONES:",
+  "DOCTOR DOOM:",
+  "TODOS LOS CAMINOS LLEVAN A DOOM.",
+  "CÍCLOPE:",
+  "¡A MÍ,",
+  "MIS X-MEN!",
+  "SU LOTE CUESTA 2400 EN VEZ",
+  "DE 4600,",
+  "Y SE QUEDAN HASTA EL 1",
+  "DE ENERO.",
+  "Y HOY LLEGÓ POR PRIMERA VEZ",
+  "UNA SECCIÓN DE DUNE:",
+  "PARTE TRES,",
+  "CON CHANI Y PAUL ATREIDES,",
+  "CON CAPA,",
+  "CHANI:",
+  "LOS FREMEN CUMPLEN SU PALABRA.",
+  "PAUL ATREIDES:",
+  "ABRUMADO POR UN TERRIBLE PROPÓSITO.",
+  "DE 4300,",
+  "Y TAMBIÉN SE QUEDA HASTA EL",
+  "1 DE ENERO.",
+  "SNOW MIKU VOLVIÓ HOY,",
+  "DESPUÉS DE 157 DÍAS,",
+  "Y CUESTA 1500 PAVOS.",
+  "SU DESCRIPCIÓN:",
+  "LE DA VIDA AL INVIERNO DE",
+  "HOKKAIDO.",
+  "SU LOTE CUESTA 2200 EN VEZ",
+  "DE 3300,",
+  "Y SE QUEDA HASTA EL 23",
+  "Y EL REGRESO MÁS ESPERADO DE",
+  "LA SEMANA:",
+  "MRBEAST Y MRBEAST6000.",
+  "NO ESTABAN EN LA TIENDA DESDE",
+  "JUNIO DE 2024:",
+  "¡FUERON 918 DÍAS!",
+  "Y LA DESCRIPCIÓN DE MRBEAST DICE:",
+  "MRBEAST CUESTA 1200 PAVOS,",
+  "Y MRBEAST6000,",
+  "1500.",
+  "SE QUEDAN HASTA EL 21 DE",
+  "SUS LOTES:",
+  "EL DE MRBEAST,",
+  "1800 EN VEZ DE 2800,",
+  "Y EL DE MRBEAST6000,",
+  "2200 EN VEZ DE 3100.",
+  "Y ESAS FUERON LAS NOTICIAS DE",
+  "LA SEMANA.",
+  "¿VAS A APROVECHAR EL XP DOBLE?",
+  "¿QUÉ TE GUSTÓ MÁS?",
+  "¡CUÉNTAME EN LOS COMENTARIOS!",
+  "¡GRACIAS POR VER!",
+  "SÍGUENOS PARA MÁS CONTENIDO DIARIO.",
+  "LA TIENDITA BAD",
+  "#EPICPARTNER"
+ ]
+}

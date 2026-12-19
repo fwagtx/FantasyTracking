@@ -1,0 +1,29 @@
+{
+ "fetched": {
+  "news.json": "2026-12-19T11:14:28Z",
+  "news-en.json": "2026-12-19T11:14:28Z",
+  "map.json": "2026-12-19T11:14:28Z",
+  "map-labels.png": "2026-12-19T11:17:13Z",
+  "cosmetics.json": "2026-12-19T11:16:49Z"
+ },
+ "ids": {
+  "Drake": "Character_MowerSeemRide",
+  "The Boy": "Character_MowerSeemSoot",
+  "Drizzy": "Character_MowerSeemTile",
+  "Doctor Doom (Avengers: Doomsday)": "Character_DashCrumpled",
+  "Cíclope (Avengers: Doomsday)": "Character_YachtApricot",
+  "Chani (Dune 3)": "Character_StokeCrepe",
+  "Paul Atreides (con capa)": "Character_GearRecent",
+  "Snow Miku": "Character_FlossYawn",
+  "MrBeast": "Character_Lettuce",
+  "MrBeast6000": "Character_LettuceCat",
+  "Tuff": "Character_BicepCardio",
+  "Rudy": "Character_SpicyCaviar",
+  "Copito de avenieve": "Character_AirKringle",
+  "Árbol de Guffidad": "Character_CometHoliday",
+  "Bola de nieve": "CID_629_Athena_Commando_M_SnowGlobe",
+  "Pulgoso": "CID_419_Athena_Commando_M_Pug",
+  "Cascadisparos": "CID_050_Athena_Commando_M_HolidayNutcracker"
+ },
+ "also": "map-en.json (English map, used only to read the new place's English name, Crackshot's Cabin) is kept out of the folder"
+}
