@@ -1,0 +1,56 @@
+{
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow",
+ "phrases": [
+  {
+   "text": "Esta es la tienda de objetos de hoy, 19 de diciembre.",
+   "pause": 0.08
+  },
+  {
+   "text": "¡Tres cosas antes de gastar un solo pavo!",
+   "pause": 0.22
+  },
+  {
+   "text": "El Lote Dune: Parte tres:",
+   "pause": 0.06
+  },
+  {
+   "text": "2400 pavos, en vez de 4300.",
+   "pause": 0.1,
+   "say": "2400 pavos, en vez de 4300."
+  },
+  {
+   "text": "¡Te ahorras 1900!",
+   "pause": 0.26,
+   "say": "¡Te ahorras 1900!"
+  },
+  {
+   "text": "Experta en reconocimiento está en la tienda.",
+   "pause": 0.06
+  },
+  {
+   "text": "Es del Capítulo 1, Temporada 1.",
+   "pause": 0.26
+  },
+  {
+   "text": "Y doce skins están en su último día, tres de ellas de Serie de ídolos.",
+   "pause": 0.3
+  },
+  {
+   "text": "¿Vas a comprar algo hoy?",
+   "pause": 0.06
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.25,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.3
+  }
+ ]
+}

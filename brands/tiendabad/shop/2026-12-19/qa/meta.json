@@ -1,0 +1,107 @@
+{
+ "duration": 26.6,
+ "caption": "Tienda de objetos de Fortnite, 19 de diciembre: el Lote Dune: Parte tres cuesta 2400 V-Bucks en vez de 4300 (ahorras 1900), Experta en reconocimiento está en la tienda (Capítulo 1, Temporada 1) y 12 skins se van el 19 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Dune: Parte tres: 2400 V-Bucks, regular 4300",
+   "source": "shop.json",
+   "match": [
+    "Lote Dune: Parte tres",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 4300"
+   ]
+  },
+  {
+   "text": "Experta en reconocimiento: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Experta en reconocimiento",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "1 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 1"
+   ]
+  },
+  {
+   "text": "12 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 12"
+   ]
+  }
+ ],
+ "text": [
+  "CHANI (DUNE 3)",
+  "EXPERTA EN RECONOCIMIENTO",
+  "DAVID BECKHAM",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 19 DIC",
+  "1 · OFERTA",
+  "PAUL ATREIDES (CON CAPA)",
+  "2400",
+  "4300",
+  "LOTE DUNE: PARTE TRES · SE VA EL 1 ENE",
+  "-44% / AHORRAS 1900",
+  "2 · SKIN OG",
+  "CAPÍTULO 1 · TEMPORADA 1",
+  "3 · ÚLTIMO DÍA",
+  "DAVID BECKHAM, PROPIETARIO DEL CLUB",
+  "ICE SPICE DE FONDO DE BIKINI",
+  "CASCADISPAROS",
+  "CASCABELLA",
+  "CHISPAZO",
+  "+6 MÁS",
+  "SE VAN EL 19 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "19 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE DUNE:",
+  "PARTE TRES:",
+  "2400 PAVOS,",
+  "EN VEZ DE",
+  "4300.",
+  "¡TE AHORRAS",
+  "1900!",
+  "EXPERTA EN",
+  "RECONOCIMIENTO",
+  "ESTÁ EN LA",
+  "TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 1.",
+  "Y DOCE SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "TRES DE ELLAS",
+  "DE SERIE DE",
+  "ÍDOLOS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
