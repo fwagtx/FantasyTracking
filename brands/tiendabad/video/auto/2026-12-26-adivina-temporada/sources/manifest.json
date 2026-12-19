@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "Character_StaticShades.json",
+   "source": "Epic cosmetics data for Chispazo (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_StaticShades?language=es-419",
+   "fetched_utc": "2026-12-19T17:12:10Z"
+  },
+  {
+   "file": "CID_126_Athena_Commando_M_AuroraGlow.json",
+   "source": "Epic cosmetics data for Juego de luces (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_126_Athena_Commando_M_AuroraGlow?language=es-419",
+   "fetched_utc": "2026-12-19T17:12:10Z"
+  },
+  {
+   "file": "Character_FlossYawn.json",
+   "source": "Epic cosmetics data for Snow Miku (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_FlossYawn?language=es-419",
+   "fetched_utc": "2026-12-19T17:12:10Z"
+  }
+ ]
+}

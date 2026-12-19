@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "Review sheet and end frames (11.85, 12.3, 16.6, 19.2, 23.2, 24.9 s) checked on the rebuilt mp4: every word readable, nothing cut off, #EpicPartner in every frame, cards and answer labels clear. First build ran '¡Capítulo 1, Temporada 4!' straight into 'Snow Miku.' with no pause (vo.py could not find that boundary in the audio); phrase 5 now says 'Snow Miku…' (caption unchanged) and every phrase boundary sits in a real silence (0.4 s after each answer, 1.7 s think time). Seasons from Epic's cosmetics data; no shop or long video of the past week gave them."
+}
