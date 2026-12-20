@@ -1259,6 +1259,19 @@
     "Character_FlossYawn"
    ],
    "folder": "video/auto/2026-12-26-adivina-temporada"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Bananín bajo cero (Cap. 3 T1), Alegrín (Cap. 1 T7), Iridia Vayne (Cap. 6 T3)",
+   "ids": [
+    "CID_A_323_Athena_Commando_M_BananaWinter",
+    "CID_304_Athena_Commando_M_Gnome",
+    "Character_AzureBlade"
+   ],
+   "folder": "video/auto/2026-12-27-adivina-temporada",
+   "note": "No map place is left without its '¿Dónde está?' except the two edge places held for the owner's map-edge decision, so this slot got a quiz the day after the Dec 26 quiz (as on Dec 11)."
   }
  ]
 }

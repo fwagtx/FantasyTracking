@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "Review sheet and frames at 7.85, 8.3, 16.6, 19.5, 23.4 and 25.1 s checked on the final mp4: every word readable, nothing of the layout cut off, #EpicPartner in every frame, cards and answer labels clear. Bananín bajo cero's banana tip touches the top of its card because Epic's own featured art is cropped there (the figure starts at the image's top edge); left as the official art. Before building, the voice was checked in the scratchpad: '¡Capítulo 3, Temporada 1!' ran straight into 'Alegrín.' with no pause (vo.py found no gap there), so phrase 3 says 'Alegrín…' (caption unchanged); every phrase boundary now sits in a real silence (0.4 s after each answer, 1.7 s think time), and the built timings match the tested ones. Seasons from Epic's cosmetics data; no shop or long video of the past week gave them (last night's shop video showed Iridia Vayne with its price only)."
+}

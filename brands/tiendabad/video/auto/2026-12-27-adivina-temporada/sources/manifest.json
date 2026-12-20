@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "CID_A_323_Athena_Commando_M_BananaWinter.json",
+   "source": "Epic cosmetics data for Bananín bajo cero (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_A_323_Athena_Commando_M_BananaWinter?language=es-419",
+   "fetched_utc": "2026-12-20T17:11:34Z"
+  },
+  {
+   "file": "CID_304_Athena_Commando_M_Gnome.json",
+   "source": "Epic cosmetics data for Alegrín (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_304_Athena_Commando_M_Gnome?language=es-419",
+   "fetched_utc": "2026-12-20T17:11:34Z"
+  },
+  {
+   "file": "Character_AzureBlade.json",
+   "source": "Epic cosmetics data for Iridia Vayne (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_AzureBlade?language=es-419",
+   "fetched_utc": "2026-12-20T17:11:34Z"
+  }
+ ]
+}
