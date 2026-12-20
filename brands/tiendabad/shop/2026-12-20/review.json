@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "Frame 1 shows TIENDA DE HOY 20 DIC with Seafue (oferta), Percepción (OG) and Copito de avenieve (último día) at once; real items on every tile; prices and names readable (Lote de Tfue 2400 instead of 4700, -49%, se va el 29 dic; Percepción 1200, Capítulo 1 · Temporada 6; 6 último-día tiles plus '+2 más' = 8, se van el 20 dic, 6 PM); nothing cut off or overlapping; #EpicPartner in every frame; code card at the end. Voice lines all make sense; the first is 'Esta es la tienda de objetos de hoy, 20 de diciembre.' The first build read Tfue as 'Te-fué': say.py now has Tfue -> 'Tifiú' (checked with the phonemizer) and the video was rebuilt. vo.py placed the 'Tfue:' / '2400 pavos' boundary by estimate (0.06 s pause asked); the audio shows it within about 30 ms of the real word change, so the cue is right."
+}

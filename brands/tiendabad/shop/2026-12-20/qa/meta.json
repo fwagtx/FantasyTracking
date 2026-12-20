@@ -1,0 +1,107 @@
+{
+ "duration": 27.2,
+ "caption": "Tienda de objetos de Fortnite, 20 de diciembre: el Lote de Tfue cuesta 2400 V-Bucks en vez de 4700 (ahorras 2300), Percepción está en la tienda (Capítulo 1, Temporada 6, 182 días sin salir) y 8 skins se van el 20 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote de Tfue: 2400 V-Bucks, regular 4700",
+   "source": "shop.json",
+   "match": [
+    "Lote de Tfue",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 4700"
+   ]
+  },
+  {
+   "text": "Percepción: Capítulo 1, Temporada 6",
+   "source": "history.json",
+   "match": [
+    "Percepción",
+    "\"chapter\": 1",
+    "\"season\": 6"
+   ]
+  },
+  {
+   "text": "182 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 182"
+   ]
+  },
+  {
+   "text": "8 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 8"
+   ]
+  }
+ ],
+ "text": [
+  "SEAFUE",
+  "PERCEPCIÓN",
+  "COPITO DE AVENIEVE",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 20 DIC",
+  "1 · OFERTA",
+  "TFUE",
+  "2400",
+  "4700",
+  "LOTE DE TFUE · SE VA EL 29 DIC",
+  "-49% / AHORRAS 2300",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 6",
+  "¡182 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "ÁRBOL DE GUFFIDAD",
+  "IRIDIA VAYNE",
+  "SHIRAKAMI FUBUKI",
+  "USADA PEKORA",
+  "+2 MÁS",
+  "SE VAN EL 20 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "20 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE DE",
+  "TFUE:",
+  "2400 PAVOS,",
+  "EN VEZ DE",
+  "4700.",
+  "¡TE AHORRAS",
+  "2300!",
+  "PERCEPCIÓN ESTÁ",
+  "EN LA TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 6,",
+  "Y NO SALÍA",
+  "DESDE HACE 182",
+  "DÍAS.",
+  "Y OCHO SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "TRES DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

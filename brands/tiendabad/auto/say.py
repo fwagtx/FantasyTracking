@@ -76,7 +76,8 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        # "A-ben-jérs: Doomsdái" (jota), "Pa-úl", "Dú-ne", "Tuff" (Spanish u), "Eme-jolnír", "O-káido"
        "MrBeast6000": "Míster Bist seis mil", "MrBeast": "Míster Bist",   # the longer name first
        "Avengers: Doomsday": "Avényers: Dúmsdei", "Doctor Doom": "Doctor Dum", "Paul Atreides": "Pol Atréides", "Dune": "Diun",
-       "Tuff": "Taf", "Mjolnir": "Miólnir", "Hokkaido": "Jokáido"}
+       "Tuff": "Taf", "Mjolnir": "Miólnir", "Hokkaido": "Jokáido",
+       "Tfue": "Tifiú"}                        # 2026-12-20: Lote de Tfue would have been "Te-fué"
 
 
 def say_names(s):
