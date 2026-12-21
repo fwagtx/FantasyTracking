@@ -1,0 +1,120 @@
+{
+ "duration": 29.7,
+ "caption": "Tienda de objetos de Fortnite, 21 de diciembre: el Lote de Padre de familia cuesta 3800 V-Bucks en vez de 7900 (ahorras 4100), Guarda navideño y Operación navideña están en la tienda (Capítulo 1, Temporada 1, 159 días sin salir) y 14 skins se van el 21 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote de Padre de familia: 3800 V-Bucks, regular 7900",
+   "source": "shop.json",
+   "match": [
+    "Lote de Padre de familia",
+    "\"finalPrice\": 3800",
+    "\"regularPrice\": 7900"
+   ]
+  },
+  {
+   "text": "Guarda navideño: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Guarda navideño",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "Operación navideña: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Operación navideña",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "159 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 159"
+   ]
+  },
+  {
+   "text": "14 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 14"
+   ]
+  }
+ ],
+ "text": [
+  "PETER GRIFFIN CLÁSICO",
+  "OPERACIÓN NAVIDEÑA",
+  "BOLA DE NIEVE",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 21 DIC",
+  "1 · MEJOR OFERTA",
+  "GLENN QUAGMIRE",
+  "3800",
+  "7900",
+  "LOTE DE PADRE DE FAMILIA · SE VA EL 3 ENE",
+  "-52% / AHORRAS 4100",
+  "2 · REGRESO OG",
+  "GUARDA NAVIDEÑO",
+  "CAPÍTULO 1 · TEMPORADA 1",
+  "¡159 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "PULGOSO",
+  "DELICTIVA",
+  "ELADIA",
+  "FUTURA",
+  "SUPERSÓNICO",
+  "+8 MÁS",
+  "SE VAN EL 21 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "21 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE DE",
+  "PADRE DE",
+  "FAMILIA:",
+  "3800 PAVOS,",
+  "EN VEZ DE",
+  "7900.",
+  "¡TE AHORRAS",
+  "4100!",
+  "Y OPERACIÓN",
+  "NAVIDEÑA ESTÁN",
+  "EN LA TIENDA.",
+  "LAS DOS SON",
+  "DEL CAPÍTULO 1,",
+  "TEMPORADA 1,",
+  "Y NO SALÍAN",
+  "DESDE HACE 159",
+  "DÍAS.",
+  "Y 14 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "CINCO DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

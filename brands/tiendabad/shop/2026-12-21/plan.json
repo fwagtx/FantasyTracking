@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-21",
+ "dateLabel": "21 DIC",
+ "dateLong": "21 de diciembre",
+ "resetLabel": "6 PM",
+ "resetZone": "CDMX",
+ "dealOutLabel": "3 ENE",
+ "dealOutTime": "6 PM",
+ "deal": {
+  "name": "Lote de Padre de familia",
+  "final": 3800,
+  "regular": 7900,
+  "out": "2027-01-03T23:59:59.999Z",
+  "in": "2026-12-21",
+  "outfits": [
+   {
+    "id": "Character_IslandDepth",
+    "name": "Peter Griffin clásico",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_islanddepth/featured.png",
+    "price": 1500,
+    "out": "2027-01-03"
+   },
+   {
+    "id": "Character_WhistleSlogan",
+    "name": "Glenn Quagmire",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_whistleslogan/featured.png",
+    "price": 1500,
+    "out": "2027-01-03"
+   }
+  ],
+  "saving": 4100,
+  "pct": 52
+ },
+ "dealBest": true,
+ "og": {
+  "chapter": 1,
+  "season": 1,
+  "gapDays": 159,
+  "gapName": null,
+  "outfits": [
+   {
+    "id": "CID_045_Athena_Commando_M_HolidaySweater",
+    "name": "Guarda navideño",
+    "rarity": "Poco común",
+    "rarityKey": "uncommon",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_045_athena_commando_m_holidaysweater/featured.png",
+    "price": 800,
+    "out": "2026-12-23",
+    "gapDays": 159
+   },
+   {
+    "id": "CID_046_Athena_Commando_F_HolidaySweater",
+    "name": "Operación navideña",
+    "rarity": "Poco común",
+    "rarityKey": "uncommon",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_046_athena_commando_f_holidaysweater/featured.png",
+    "price": 800,
+    "out": "2026-12-23",
+    "gapDays": 159
+   }
+  ]
+ },
+ "last": {
+  "count": 14,
+  "outfits": [
+   {
+    "id": "CID_629_Athena_Commando_M_SnowGlobe",
+    "name": "Bola de nieve",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_629_athena_commando_m_snowglobe/featured.png",
+    "price": 1500,
+    "out": "2026-12-21"
+   },
+   {
+    "id": "CID_419_Athena_Commando_M_Pug",
+    "name": "Pulgoso",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_419_athena_commando_m_pug/featured.png",
+    "price": 1500,
+    "out": "2026-12-21"
+   },
+   {
+    "id": "Character_Jumpsuit_Scrap_Mutable",
+    "name": "Delictiva",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_jumpsuit_scrap_mutable/featured.png",
+    "price": 1200,
+    "out": null
+   },
+   {
+    "id": "Character_FineDining",
+    "name": "Eladia",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_finedining/featured.png",
+    "price": 800,
+    "out": "2026-12-21"
+   },
+   {
+    "id": "Character_LucidVibe",
+    "name": "Futura",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_lucidvibe/featured.png",
+    "price": 800,
+    "out": "2026-12-21"
+   },
+   {
+    "id": "CID_385_Athena_Commando_M_PilotSkull",
+    "name": "Supersónico",
+    "rarity": "Legendario",
+    "rarityKey": "legendary",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_385_athena_commando_m_pilotskull/featured.png",
+    "price": 2000,
+    "out": "2026-12-21"
+   }
+  ]
+ },
+ "roles": [
+  "intro",
+  "hook",
+  "deal_name",
+  "deal_price",
+  "saving",
+  "og_name",
+  "og_era",
+  "last",
+  "ask",
+  "code",
+  "thanks"
+ ],
+ "phrases": [
+  "Esta es la tienda de objetos de hoy, 21 de diciembre.",
+  "¡Tres cosas antes de gastar un solo pavo!",
+  "El Lote de Padre de familia:",
+  "3800 pavos, en vez de 7900.",
+  "¡Te ahorras 4100!",
+  "Guarda navideño y Operación navideña están en la tienda.",
+  "Las dos son del Capítulo 1, Temporada 1, y no salían desde hace 159 días.",
+  "Y 14 skins están en su último día, cinco de ellas épicas.",
+  "¿Vas a comprar algo hoy?",
+  "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+  "¡Gracias por ver! Síguenos para más contenido diario."
+ ]
+}
