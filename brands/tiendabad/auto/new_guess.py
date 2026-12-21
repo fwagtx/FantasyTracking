@@ -11,7 +11,7 @@ Or name exactly three outfit ids yourself.
 Writes <folder>/: sources/<id>.json + sources/manifest.json (the facts), img/<id>.png (the art), scene.js (TPL.guess),
 vo.json and post.json, and prints the ids for the ledger entry. Then build and ship with make_short.py, passing
 --sources <folder>/sources. Outfits whose chapter or season isn't a plain number are refused (the voice can't say them
-cleanly).
+cleanly), and so are outfits from a season whose label in this data isn't what Epic calls it (DISPUTED below).
 """
 import datetime
 import glob
@@ -26,6 +26,16 @@ import urllib.request
 API = "https://fortnite-api.com/v2/cosmetics/br"
 SHOP = "https://fortnite-api.com/v2/shop?language=es-419"
 LEDGER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ledger.json")
+# Seasons (Epic's own count, introduction.backendValue) whose chapter/season label in this data is not what Epic calls them,
+# so a quiz answer would be disputed (2026-12-21: Eladia came up as "Capítulo 6, Temporada 6", the Simpsons mini season,
+# and Iridia Vayne as "Capítulo 6, Temporada 3", which is Galactic Battle, Epic's "Chapter 6 Mini Season 1"; Epic's Season 3
+# is Super, labeled 4 here): Fortnite OG 27, Remix 32, Chapter 6 from Galactic Battle on 35-38, Treasure Hunters 43.
+# Seasons after LAST_CHECKED are left out too until someone checks their labels the same way.
+DISPUTED, LAST_CHECKED = {27, 32, 35, 36, 37, 38, 43}, 43
+
+
+def clear_label(backend):
+    return isinstance(backend, int) and backend <= LAST_CHECKED and backend not in DISPUTED
 
 
 def get(url, tries=3):
@@ -40,12 +50,21 @@ def get(url, tries=3):
             time.sleep(3 * (i + 1))
 
 
+INTROS = {}
+
+
+def intro_of(cid):
+    if cid not in INTROS:
+        d = json.loads(get(f"{API}/{urllib.parse.quote(cid)}?language=es-419"))["data"]
+        INTROS[cid] = (d["type"]["value"], d.get("introduction") or {})
+    return INTROS[cid]
+
+
 def era(cid):
     """(chapter, season) Epic gives for an outfit, or None when it isn't a plain number or it isn't an outfit."""
-    d = json.loads(get(f"{API}/{urllib.parse.quote(cid)}?language=es-419"))["data"]
-    intro = d.get("introduction") or {}
+    kind, intro = intro_of(cid)
     ch, se = str(intro.get("chapter", "")), str(intro.get("season", ""))
-    return (int(ch), int(se)) if d["type"]["value"] == "outfit" and ch.isdigit() and se.isdigit() else None
+    return (int(ch), int(se)) if kind == "outfit" and ch.isdigit() and se.isdigit() else None
 
 
 def family(name):
@@ -102,9 +121,10 @@ def pick_auto():
     quiz = [t for t in json.load(open(LEDGER))["topics"] if t.get("ids")]
     # no answer of the last two quizzes again (2026-11-14: Mega Man X came up right after Zero, same collab and season)
     last = {e for t in sorted(quiz, key=lambda t: t["date"])[-2:] for cid in t["ids"] if (e := era(cid))}
-    pool = sorted((e, cid) for cid, e in eras.items() if e != newest and e not in last)
+    clear = lambda cid: clear_label(intro_of(cid)[1].get("backendValue"))
+    pool = sorted((e, cid) for cid, e in eras.items() if e != newest and e not in last and clear(cid))
     if len(pool) < 3:
-        pool = sorted((e, cid) for cid, e in eras.items() if e != newest)
+        pool = sorted((e, cid) for cid, e in eras.items() if e != newest and clear(cid))
     if len(pool) < 3:
         raise SystemExit(f"STOP: only {len(pool)} usable outfits in today's shop")
     old, new = pool[0], pool[-1]
@@ -127,6 +147,8 @@ def main(folder, ids):
         ch, se = str(intro.get("chapter", "")), str(intro.get("season", ""))
         if not (ch.isdigit() and se.isdigit()):
             raise SystemExit(f"STOP: {d['name']}: no usable season ({intro!r})")
+        if not clear_label(intro.get("backendValue")):
+            raise SystemExit(f"STOP: {d['name']}: '{intro.get('text')}' is season {intro.get('backendValue')}, whose label isn't what Epic calls it (DISPUTED)")
         open(os.path.join(folder, "sources", f"{d['id']}.json"), "wb").write(raw)
         files.append({"file": f"{d['id']}.json", "source": f"Epic cosmetics data for {d['name']} (es-419)", "url": url, "fetched_utc": now})
         art = d["images"].get("featured") or d["images"]["icon"]

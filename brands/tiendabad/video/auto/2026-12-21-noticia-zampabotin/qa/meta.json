@@ -1,0 +1,82 @@
+{
+ "duration": 25.7,
+ "caption": "Noticia nueva en Fortnite: ¡es la temporada de Zampabotín! 🎄 Abre cuatro regalos en la cabaña del Festival de invierno para desbloquear el atuendo Zampabotín\n¿Ya lo desbloqueaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «Abre cuatro regalos para Zampabotín» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Abre cuatro regalos para Zampabotín\"",
+    "\"body\": \"¡Es la temporada de Zampabotín! Abre cuatro regalos en la cabaña del Festival de invierno para desbloquear el atuendo Zampabotín.\""
+   ]
+  },
+  {
+   "text": "Salió en español en el juego (feed es-419), así que se cita tal cual",
+   "source": "manifest.json",
+   "match": [
+    "https://fortnite-api.com/v2/news/br?language=es-419"
+   ]
+  },
+  {
+   "text": "Dónde: la cabaña del Festival de invierno; qué hacer: abrir cuatro regalos; lo que desbloqueas: el atuendo Zampabotín",
+   "source": "news.json",
+   "match": [
+    "Abre cuatro regalos en la cabaña del Festival de invierno para desbloquear el atuendo Zampabotín"
+   ],
+   "visual": "the three takeaways only restate the tile; no date, price or 'gratis' is claimed (the tile gives none)"
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+  "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+  "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+  "PARA DESBLOQUEAR EL ATUENDO ZAMPABOTÍN.",
+  "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+  "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+  "QUÉ HACER / ABRE CUATRO REGALOS",
+  "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¿CÓMO SE",
+  "CONSIGUE EL",
+  "ATUENDO",
+  "ZAMPABOTÍN?",
+  "ESTO DICE LA",
+  "NOTICIA NUEVA",
+  "DEL JUEGO:",
+  "¡ES LA TEMPORADA",
+  "DE ZAMPABOTÍN!",
+  "ABRE CUATRO",
+  "REGALOS EN LA",
+  "CABAÑA DEL",
+  "FESTIVAL DE",
+  "INVIERNO",
+  "PARA DESBLOQUEAR",
+  "EL ATUENDO",
+  "ZAMPABOTÍN.",
+  "O SEA: ENTRA",
+  "A LA CABAÑA",
+  "DEL FESTIVAL DE",
+  "INVIERNO,",
+  "REGALOS,",
+  "Y DESBLOQUEAS EL",
+  "¿YA LO",
+  "DESBLOQUEASTE?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

@@ -1,0 +1,4339 @@
+{
+ "duration": 25.7,
+ "samples": [
+  {
+   "t": 0,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 73.04061126708984,
+     "y": 342.736572265625,
+     "w": 813.9188232421875,
+     "h": 539.68310546875
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 112.79998779296875,
+     "y": 658.0775146484375,
+     "w": 774.4000244140625,
+     "h": 118.469970703125
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 47.4741325378418,
+     "y": 326.0365905761719,
+     "w": 865.0517578125,
+     "h": 573.0831298828125
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60.24444580078125,
+     "y": 650.0374145507812,
+     "w": 879.5111083984375,
+     "h": 134.55023193359375
+    },
+    {
+     "text": "¿CÓMO SE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 47.63233947753906,
+     "y": 326.3839111328125,
+     "w": 864.7353515625,
+     "h": 572.388427734375
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "¿CÓMO SE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 0.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 47.88844299316406,
+     "y": 326.7763366699219,
+     "w": 864.22314453125,
+     "h": 571.603515625
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "CONSIGUE EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.111942291259766,
+     "y": 327.1185607910156,
+     "w": 863.776123046875,
+     "h": 570.919189453125
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "CONSIGUE EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.29378890991211,
+     "y": 327.3968200683594,
+     "w": 863.4124755859375,
+     "h": 570.3626708984375
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "ATUENDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.42660140991211,
+     "y": 327.5999450683594,
+     "w": 863.1468505859375,
+     "h": 569.9564208984375
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "ZAMPABOTÍN?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 1.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.50497055053711,
+     "y": 327.7197570800781,
+     "w": 862.9901123046875,
+     "h": 569.7166748046875
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "ZAMPABOTÍN?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.525699615478516,
+     "y": 327.75146484375,
+     "w": 862.9486083984375,
+     "h": 569.6533203125
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "ESTO DICE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.487945556640625,
+     "y": 327.6937255859375,
+     "w": 863.024169921875,
+     "h": 569.768798828125
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "ESTO DICE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.393245697021484,
+     "y": 327.5489196777344,
+     "w": 863.2135009765625,
+     "h": 570.058349609375
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "ESTO DICE LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 2.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.245460510253906,
+     "y": 327.3228759765625,
+     "w": 863.509033203125,
+     "h": 570.510498046875
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.05060577392578,
+     "y": 327.024658203125,
+     "w": 863.8988037109375,
+     "h": 571.10693359375
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "NOTICIA NUEVA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 47.816585540771484,
+     "y": 326.666259765625,
+     "w": 864.3668212890625,
+     "h": 571.82373046875
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "DEL JUEGO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 47.552860260009766,
+     "y": 326.2620544433594,
+     "w": 864.894287109375,
+     "h": 572.6322021484375
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "DEL JUEGO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 3.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 47.270057678222656,
+     "y": 325.8282165527344,
+     "w": 865.4598388671875,
+     "h": 573.499755859375
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "DEL JUEGO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 46.97951126098633,
+     "y": 325.3821105957031,
+     "w": 866.041015625,
+     "h": 574.3919677734375
+    },
+    {
+     "text": "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+     "x": 60,
+     "y": 650,
+     "w": 880,
+     "h": 134.625
+    },
+    {
+     "text": "DEL JUEGO:",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 46.69282150268555,
+     "y": 324.9415283203125,
+     "w": 866.6143798828125,
+     "h": 575.273193359375
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.70335388183594,
+     "y": 580.5523681640625,
+     "w": 780.5360717773438,
+     "h": 59.20806884765625
+    },
+    {
+     "text": "¡ES LA TEMPORADA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 46.42136764526367,
+     "y": 324.52398681640625,
+     "w": 867.1572265625,
+     "h": 576.1082763671875
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.68120574951172,
+     "y": 580.1708984375,
+     "w": 780.5756225585938,
+     "h": 59.9710693359375
+    },
+    {
+     "text": "¡ES LA TEMPORADA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 4.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 46.17588806152344,
+     "y": 324.1460876464844,
+     "w": 867.648193359375,
+     "h": 576.8641357421875
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.66146850585938,
+     "y": 579.8255004882812,
+     "w": 780.61083984375,
+     "h": 60.6619873046875
+    },
+    {
+     "text": "¡ES LA TEMPORADA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 45.966041564941406,
+     "y": 323.8227844238281,
+     "w": 868.06787109375,
+     "h": 577.5107421875
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.64482116699219,
+     "y": 579.52978515625,
+     "w": 780.6404418945312,
+     "h": 61.25341796875
+    },
+    {
+     "text": "DE ZAMPABOTÍN!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 45.800048828125,
+     "y": 323.56689453125,
+     "w": 868.39990234375,
+     "h": 578.0224609375
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.63179779052734,
+     "y": 579.2957153320312,
+     "w": 780.66357421875,
+     "h": 61.72161865234375
+    },
+    {
+     "text": "DE ZAMPABOTÍN!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 45.68440628051758,
+     "y": 323.3885498046875,
+     "w": 868.6312255859375,
+     "h": 578.379150390625
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.62279510498047,
+     "y": 579.1325073242188,
+     "w": 780.6795654296875,
+     "h": 62.048095703125
+    },
+    {
+     "text": "DE ZAMPABOTÍN!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 5.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 45.62361526489258,
+     "y": 323.2947692871094,
+     "w": 868.7528076171875,
+     "h": 578.566650390625
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.61809539794922,
+     "y": 579.046630859375,
+     "w": 780.6878662109375,
+     "h": 62.21978759765625
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.55854797363281,
+     "y": 639.0392456054688,
+     "w": 781.4716186523438,
+     "h": 112.21368408203125
+    },
+    {
+     "text": "ABRE CUATRO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 45.62004089355469,
+     "y": 323.28924560546875,
+     "w": 868.7598876953125,
+     "h": 578.5777587890625
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.61781311035156,
+     "y": 579.0416259765625,
+     "w": 780.6884155273438,
+     "h": 62.2298583984375
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.55905151367188,
+     "y": 639.0342407226562,
+     "w": 781.4727783203125,
+     "h": 112.22369384765625
+    },
+    {
+     "text": "ABRE CUATRO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 45.673828125,
+     "y": 323.3722229003906,
+     "w": 868.65234375,
+     "h": 578.4117431640625
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.62197875976562,
+     "y": 579.1175537109375,
+     "w": 780.6810302734375,
+     "h": 62.0780029296875
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.551513671875,
+     "y": 639.1103515625,
+     "w": 781.4556274414062,
+     "h": 112.07196044921875
+    },
+    {
+     "text": "REGALOS EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 45.78287887573242,
+     "y": 323.5404357910156,
+     "w": 868.4342041015625,
+     "h": 578.075439453125
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.63045501708984,
+     "y": 579.271484375,
+     "w": 780.666015625,
+     "h": 61.77008056640625
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.53628540039062,
+     "y": 639.2646484375,
+     "w": 781.4207763671875,
+     "h": 111.764404296875
+    },
+    {
+     "text": "REGALOS EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 6.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 45.94294738769531,
+     "y": 323.7872009277344,
+     "w": 868.1141357421875,
+     "h": 577.5819091796875
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.64299774169922,
+     "y": 579.4972534179688,
+     "w": 780.6436767578125,
+     "h": 61.3184814453125
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.5140609741211,
+     "y": 639.4909057617188,
+     "w": 781.3695678710938,
+     "h": 111.313232421875
+    },
+    {
+     "text": "REGALOS EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 46.14777374267578,
+     "y": 324.102783203125,
+     "w": 867.7044677734375,
+     "h": 576.95068359375
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.65922546386719,
+     "y": 579.785888671875,
+     "w": 780.6148071289062,
+     "h": 60.7412109375
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.48583984375,
+     "y": 639.7802124023438,
+     "w": 781.3036499023438,
+     "h": 110.7364501953125
+    },
+    {
+     "text": "CABAÑA DEL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 46.389339447021484,
+     "y": 324.4747009277344,
+     "w": 867.2213134765625,
+     "h": 576.2069091796875
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.6786117553711,
+     "y": 580.1258544921875,
+     "w": 780.580322265625,
+     "h": 60.0611572265625
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.45287322998047,
+     "y": 640.120849609375,
+     "w": 781.2254638671875,
+     "h": 110.0570068359375
+    },
+    {
+     "text": "FESTIVAL DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 46.658138275146484,
+     "y": 324.8882141113281,
+     "w": 866.6837158203125,
+     "h": 575.3798828125
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.70050048828125,
+     "y": 580.503662109375,
+     "w": 780.5411987304688,
+     "h": 59.3055419921875
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.41658782958984,
+     "y": 640.4993896484375,
+     "w": 781.137939453125,
+     "h": 109.30194091796875
+    },
+    {
+     "text": "FESTIVAL DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 7.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 46.94355010986328,
+     "y": 325.3268737792969,
+     "w": 866.1129150390625,
+     "h": 574.50244140625
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.72411346435547,
+     "y": 580.9042358398438,
+     "w": 780.4989624023438,
+     "h": 58.50433349609375
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.37852478027344,
+     "y": 640.900634765625,
+     "w": 781.0442504882812,
+     "h": 108.50140380859375
+    },
+    {
+     "text": "INVIERNO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 47.23424530029297,
+     "y": 325.77325439453125,
+     "w": 865.531494140625,
+     "h": 573.6097412109375
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.74854278564453,
+     "y": 581.3115844726562,
+     "w": 780.4551391601562,
+     "h": 57.6895751953125
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.3402328491211,
+     "y": 641.3086547851562,
+     "w": 780.9482421875,
+     "h": 107.6871337890625
+    },
+    {
+     "text": "INVIERNO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 47.51863479614258,
+     "y": 326.2095642089844,
+     "w": 864.9627685546875,
+     "h": 572.737060546875
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.77281188964844,
+     "y": 581.70947265625,
+     "w": 780.4115600585938,
+     "h": 56.89373779296875
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.30325317382812,
+     "y": 641.7071533203125,
+     "w": 780.8536376953125,
+     "h": 106.89178466796875
+    },
+    {
+     "text": "INVIERNO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 47.785316467285156,
+     "y": 326.61834716796875,
+     "w": 864.4293212890625,
+     "h": 571.9195556640625
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.79590606689453,
+     "y": 582.08203125,
+     "w": 780.3699951171875,
+     "h": 56.1485595703125
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.26898956298828,
+     "y": 642.0802001953125,
+     "w": 780.7642211914062,
+     "h": 106.14697265625
+    },
+    {
+     "text": "PARA DESBLOQUEAR EL ATUENDO ZAMPABOTÍN.",
+     "x": 91.13631439208984,
+     "y": 752.0767822265625,
+     "w": 780.7642211914062,
+     "h": 106.14697265625
+    },
+    {
+     "text": "PARA DESBLOQUEAR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 8.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.0235595703125,
+     "y": 326.9832458496094,
+     "w": 863.952880859375,
+     "h": 571.189697265625
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.81681060791016,
+     "y": 582.4144897460938,
+     "w": 780.332275390625,
+     "h": 55.483642578125
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.23873138427734,
+     "y": 642.4129638671875,
+     "w": 780.6839599609375,
+     "h": 105.48248291015625
+    },
+    {
+     "text": "PARA DESBLOQUEAR EL ATUENDO ZAMPABOTÍN.",
+     "x": 91.01224517822266,
+     "y": 752.4102783203125,
+     "w": 780.6838989257812,
+     "h": 105.482421875
+    },
+    {
+     "text": "PARA DESBLOQUEAR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.22372817993164,
+     "y": 327.2896423339844,
+     "w": 863.552490234375,
+     "h": 570.5770263671875
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.8345718383789,
+     "y": 582.6934204101562,
+     "w": 780.3002319335938,
+     "h": 54.92572021484375
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.21355438232422,
+     "y": 642.6922607421875,
+     "w": 780.6160888671875,
+     "h": 104.9246826171875
+    },
+    {
+     "text": "PARA DESBLOQUEAR EL ATUENDO ZAMPABOTÍN.",
+     "x": 90.9083480834961,
+     "y": 752.6900634765625,
+     "w": 780.6160888671875,
+     "h": 104.9246826171875
+    },
+    {
+     "text": "EL ATUENDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.37771224975586,
+     "y": 327.5251770019531,
+     "w": 863.24462890625,
+     "h": 570.1058349609375
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.84835815429688,
+     "y": 582.9078369140625,
+     "w": 780.275390625,
+     "h": 54.49688720703125
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.1943359375,
+     "y": 642.9068603515625,
+     "w": 780.5636596679688,
+     "h": 104.49603271484375
+    },
+    {
+     "text": "PARA DESBLOQUEAR EL ATUENDO ZAMPABOTÍN.",
+     "x": 90.8286361694336,
+     "y": 752.905029296875,
+     "w": 780.5636596679688,
+     "h": 104.49603271484375
+    },
+    {
+     "text": "EL ATUENDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.479244232177734,
+     "y": 327.680419921875,
+     "w": 863.04150390625,
+     "h": 569.79541015625
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.85750579833984,
+     "y": 583.0491333007812,
+     "w": 780.2588500976562,
+     "h": 54.21429443359375
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.18174743652344,
+     "y": 643.0482177734375,
+     "w": 780.5289916992188,
+     "h": 104.213623046875
+    },
+    {
+     "text": "PARA DESBLOQUEAR EL ATUENDO ZAMPABOTÍN.",
+     "x": 90.77617645263672,
+     "y": 753.046630859375,
+     "w": 780.5289916992188,
+     "h": 104.213623046875
+    },
+    {
+     "text": "ZAMPABOTÍN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 9.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.52418899536133,
+     "y": 327.7491455078125,
+     "w": 862.95166015625,
+     "h": 569.657958984375
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.861572265625,
+     "y": 583.1116333007812,
+     "w": 780.25146484375,
+     "h": 54.08929443359375
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.17618560791016,
+     "y": 643.1107788085938,
+     "w": 780.5136108398438,
+     "h": 104.088623046875
+    },
+    {
+     "text": "PARA DESBLOQUEAR EL ATUENDO ZAMPABOTÍN.",
+     "x": 90.75298309326172,
+     "y": 753.1093139648438,
+     "w": 780.5136108398438,
+     "h": 104.088623046875
+    },
+    {
+     "text": "ZAMPABOTÍN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.51070785522461,
+     "y": 327.7285461425781,
+     "w": 862.9786376953125,
+     "h": 569.69921875
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.8603515625,
+     "y": 583.0928955078125,
+     "w": 780.253662109375,
+     "h": 54.12677001953125
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.1778564453125,
+     "y": 643.092041015625,
+     "w": 780.5182495117188,
+     "h": 104.1260986328125
+    },
+    {
+     "text": "PARA DESBLOQUEAR EL ATUENDO ZAMPABOTÍN.",
+     "x": 90.75994110107422,
+     "y": 753.0905151367188,
+     "w": 780.5182495117188,
+     "h": 104.1260986328125
+    },
+    {
+     "text": "ZAMPABOTÍN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.25,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.439353942871094,
+     "y": 327.61944580078125,
+     "w": 863.121337890625,
+     "h": 569.9173583984375
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.85391235351562,
+     "y": 582.9935913085938,
+     "w": 780.2652587890625,
+     "h": 54.32537841796875
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.18668365478516,
+     "y": 642.99267578125,
+     "w": 780.5426025390625,
+     "h": 104.3245849609375
+    },
+    {
+     "text": "PARA DESBLOQUEAR EL ATUENDO ZAMPABOTÍN.",
+     "x": 90.7967758178711,
+     "y": 752.9910278320312,
+     "w": 780.5426635742188,
+     "h": 104.32452392578125
+    },
+    {
+     "text": "ZAMPABOTÍN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.5,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.31303405761719,
+     "y": 327.42626953125,
+     "w": 863.3739013671875,
+     "h": 570.3037109375
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.84255981445312,
+     "y": 582.8178100585938,
+     "w": 780.285888671875,
+     "h": 54.67694091796875
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.202392578125,
+     "y": 642.8167114257812,
+     "w": 780.585693359375,
+     "h": 104.67608642578125
+    },
+    {
+     "text": "PARA DESBLOQUEAR EL ATUENDO ZAMPABOTÍN.",
+     "x": 90.86209106445312,
+     "y": 752.8147583007812,
+     "w": 780.585693359375,
+     "h": 104.67608642578125
+    },
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 118.15945434570312,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "O SEA: ENTRA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 10.75,
+   "boxes": [
+    {
+     "text": "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+     "x": 48.136898040771484,
+     "y": 327.15673828125,
+     "w": 863.7261962890625,
+     "h": 570.8427734375
+    },
+    {
+     "text": "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+     "x": 89.82685089111328,
+     "y": 582.5724487304688,
+     "w": 780.314208984375,
+     "h": 55.16766357421875
+    },
+    {
+     "text": "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 90.22444915771484,
+     "y": 642.5711669921875,
+     "w": 780.6455688476562,
+     "h": 105.16656494140625
+    },
+    {
+     "text": "PARA DESBLOQUEAR EL ATUENDO ZAMPABOTÍN.",
+     "x": 90.95337677001953,
+     "y": 752.5687255859375,
+     "w": 780.6455688476562,
+     "h": 105.16656494140625
+    },
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "O SEA: ENTRA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "A LA CABAÑA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.25,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "A LA CABAÑA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.5,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DEL FESTIVAL DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 11.75,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DEL FESTIVAL DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DEL FESTIVAL DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.25,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "DEL FESTIVAL DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.5,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "INVIERNO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 12.75,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "INVIERNO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "INVIERNO,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.25,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 137.72393798828125,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ABRE CUATRO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.5,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ABRE CUATRO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 13.75,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "REGALOS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "REGALOS,",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.25,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "Y DESBLOQUEAS EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.5,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "Y DESBLOQUEAS EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 14.75,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "Y DESBLOQUEAS EL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ATUENDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.25,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ATUENDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.5,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ZAMPABOTÍN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 15.75,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ZAMPABOTÍN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "ZAMPABOTÍN.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.25,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¿YA LO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.5,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEASTE?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 16.75,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEASTE?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEASTE?",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.25,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.5,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 17.75,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "¡CUÉNTAME EN LOS",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.25,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.5,
+   "boxes": [
+    {
+     "text": "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+     "x": 140,
+     "y": 480,
+     "w": 800,
+     "h": 169.375
+    },
+    {
+     "text": "QUÉ HACER / ABRE CUATRO REGALOS",
+     "x": 140,
+     "y": 670,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+     "x": 140,
+     "y": 860,
+     "w": 800,
+     "h": 123.1875
+    },
+    {
+     "text": "COMENTARIOS!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 18.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 188.6883544921875,
+     "y": 375.5907287597656,
+     "w": 702.623291015625,
+     "h": 586.162353515625
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 169.0992431640625,
+     "y": 359.24853515625,
+     "w": 741.801513671875,
+     "h": 618.8466796875
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "USA EL CÓDIGO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 19.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "BAD EN LA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "TIENDA DE",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "OBJETOS.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 20.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "LE AYUDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "LE AYUDA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "MUCHÍSIMO AL",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 21.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "CANAL.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 171.73025512695312,
+     "y": 1010.2782592773438,
+     "w": 736.53955078125,
+     "h": 118.44354248046875
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 22.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "¡GRACIAS POR",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "VER!",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 23.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "SÍGUENOS PARA",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "MÁS CONTENIDO",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 24.75,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "DIARIO.",
+     "x": 60,
+     "y": 1150,
+     "w": 880,
+     "h": 79.90625
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.25,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  },
+  {
+   "t": 25.5,
+   "boxes": [
+    {
+     "text": "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+     "x": 170,
+     "y": 360,
+     "w": 740,
+     "h": 617.34375
+    },
+    {
+     "text": "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+     "x": 170,
+     "y": 1010,
+     "w": 740,
+     "h": 119
+    },
+    {
+     "text": "#EPICPARTNER",
+     "x": 44,
+     "y": 166,
+     "w": 205.34375,
+     "h": 45
+    },
+    {
+     "text": "LA TIENDITA BAD",
+     "x": 836,
+     "y": 154,
+     "w": 200,
+     "h": 82.765625
+    }
+   ]
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / ABRE CUATRO REGALOS PARA ZAMPABOTÍN",
+  "¡ES LA TEMPORADA DE ZAMPABOTÍN!",
+  "ABRE CUATRO REGALOS EN LA CABAÑA DEL FESTIVAL DE INVIERNO",
+  "PARA DESBLOQUEAR EL ATUENDO ZAMPABOTÍN.",
+  "¿CÓMO SE CONSIGUE / ZAMPABOTÍN?",
+  "DÓNDE / LA CABAÑA DEL FESTIVAL DE INVIERNO",
+  "QUÉ HACER / ABRE CUATRO REGALOS",
+  "DESBLOQUEAS / EL ATUENDO ZAMPABOTÍN",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¿CÓMO SE",
+  "CONSIGUE EL",
+  "ATUENDO",
+  "ZAMPABOTÍN?",
+  "ESTO DICE LA",
+  "NOTICIA NUEVA",
+  "DEL JUEGO:",
+  "¡ES LA TEMPORADA",
+  "DE ZAMPABOTÍN!",
+  "ABRE CUATRO",
+  "REGALOS EN LA",
+  "CABAÑA DEL",
+  "FESTIVAL DE",
+  "INVIERNO",
+  "PARA DESBLOQUEAR",
+  "EL ATUENDO",
+  "ZAMPABOTÍN.",
+  "O SEA: ENTRA",
+  "A LA CABAÑA",
+  "DEL FESTIVAL DE",
+  "INVIERNO,",
+  "REGALOS,",
+  "Y DESBLOQUEAS EL",
+  "¿YA LO",
+  "DESBLOQUEASTE?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

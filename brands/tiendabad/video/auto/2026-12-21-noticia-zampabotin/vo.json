@@ -1,0 +1,50 @@
+{
+ "phrases": [
+  {
+   "text": "¿Cómo se consigue el atuendo Zampabotín? Esto dice la noticia nueva del juego:",
+   "pause": 0.25
+  },
+  {
+   "text": "¡Es la temporada de Zampabotín!",
+   "pause": 0.1
+  },
+  {
+   "text": "Abre cuatro regalos en la cabaña del Festival de invierno",
+   "pause": 0.05
+  },
+  {
+   "text": "para desbloquear el atuendo Zampabotín.",
+   "pause": 0.3
+  },
+  {
+   "text": "O sea: entra a la cabaña del Festival de invierno,",
+   "pause": 0.1
+  },
+  {
+   "text": "abre cuatro regalos,",
+   "pause": 0.1
+  },
+  {
+   "text": "y desbloqueas el atuendo Zampabotín.",
+   "pause": 0.3
+  },
+  {
+   "text": "¿Ya lo desbloqueaste? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}

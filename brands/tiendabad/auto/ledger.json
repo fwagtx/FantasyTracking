@@ -1264,14 +1264,14 @@
    "date": "2026-12-27",
    "slot": "20:30",
    "format": "Adivina la temporada",
-   "topic": "Bananín bajo cero (Cap. 3 T1), Alegrín (Cap. 1 T7), Iridia Vayne (Cap. 6 T3)",
+   "topic": "Llamarada (Cap. 2 T3), Pulgoso (Cap. 1 T9), Artillera rebelde (Cap. 4 T2)",
    "ids": [
-    "CID_A_323_Athena_Commando_M_BananaWinter",
-    "CID_304_Athena_Commando_M_Gnome",
-    "Character_AzureBlade"
+    "CID_784_Athena_Commando_F_RenegadeRaiderFire",
+    "CID_419_Athena_Commando_M_Pug",
+    "Character_MechPilotSharkVelocity"
    ],
-   "folder": "video/auto/2026-12-27-adivina-temporada",
-   "note": "No map place is left without its '¿Dónde está?' except the two edge places held for the owner's map-edge decision, so this slot got a quiz the day after the Dec 26 quiz (as on Dec 11)."
+   "folder": "video/auto/2026-12-27-adivina-temporada-2",
+   "note": "No map place is left without its '¿Dónde está?' except the two edge places held for the owner's map-edge decision, so this slot got a quiz the day after the Dec 26 quiz (as on Dec 11). Replaced on Dec 21 in the same queued posts (only the video and cover swapped): the first version (video/auto/2026-12-27-adivina-temporada: Bananín bajo cero, Alegrín, Iridia Vayne) had Iridia Vayne as 'Capítulo 6, Temporada 3', which is Galactic Battle, what Epic calls 'Chapter 6 Mini Season 1', and the Dec 21 long video says Alegrín's season out loud."
   },
   {
    "date": "2026-12-21",
@@ -1279,6 +1279,26 @@
    "format": "LONG",
    "topic": "La tienda de la semana (21 dic): lo que llegó hoy (Padre de familia por primera vez: Peter Griffin clásico y Glenn Quagmire, 1500 cada uno, lote 3800 en vez de 7900 con Stewie y Brian Griffin, hasta el 3 ene; Lois Griffin después de 149 días; Krampus 2000, lote 2200 en vez de 4000; Ciudadano K y Bombón, lote 2100 en vez de 3200; Reina después de 356 días; Guarda navideño y Operación navideña después de 159 días; Futura y Eladia solo hoy), lo que llegó en la semana (La chica y Cate Michi campeona el 16; Tuff y Rudy, Doctor Doom y Cíclope el 18; Chani y Paul Atreides y Snow Miku el 19; Tfue y Seafue, Cervina y Elfina, Bananín bajo cero por primera vez, Parpadeo, Jonesy jovial y Pa-La-La-La-Palito de pez el 20), las 5 mejores ofertas nuevas por lo que te ahorras (Padre de familia 4100, Tfue 2300, Avengers: Doomsday 2200, Dune 1900, Krampus 1800), los 5 regresos más esperados (MrBeast y MrBeast6000 918 días, Alegrín 728, Loki 472, Ant-Man 451, White Widow y el Soldado del Invierno a pluma y tinta 446), lo que se va (14 hoy, 8 el 22, 7 el 23, 2 el 24) y lo que se queda (hasta el 26, 27 y 29 dic, el 1 y el 3 ene)",
    "folder": "video/long/2026-12-21-tienda-semana"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "13:00",
+   "format": "Noticia del juego",
+   "topic": "Abre cuatro regalos para Zampabotín (nueva en el feed es-419 del 21 dic, en español, citada tal cual): ¡es la temporada de Zampabotín! Abre cuatro regalos en la cabaña del Festival de invierno para desbloquear el atuendo Zampabotín",
+   "folder": "video/auto/2026-12-21-noticia-zampabotin"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Jonesy jovial (Cap. 2 T5), Supersónico (Cap. 1 T8), Jefe Kōji (Cap. 6 T1)",
+   "ids": [
+    "CID_981_Athena_Commando_M_JonesyHoliday",
+    "CID_385_Athena_Commando_M_PilotSkull",
+    "Character_SleekRivet"
+   ],
+   "folder": "video/auto/2026-12-28-adivina-temporada",
+   "note": "Every named map place already has its '¿Dónde está?' except the two edge places held for the owner's map-edge decision, so this slot got a quiz too (the third evening in a row, Dec 26-28)."
   }
  ]
 }
