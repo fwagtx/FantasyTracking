@@ -101,12 +101,19 @@ def main():
           f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     encode = lambda limit: run(["-i", silent, "-i", mixed, "-filter_complex", f"[1]{ln},aresample={SR},alimiter=limit={limit}:level=false[a]",
                                 "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", out])
-    encode(0.7)
     # AAC can still overshoot on a sharp effect (2026-11-14: a card flip under a voice peak reached -0.8 dBTP; the post limit is -1):
-    # measure the encoded true peak and, when it is close, encode again with the limiter lowered by the overshoot
-    tp = true_peak(out)
-    if tp > -1.5:
-        encode(round(0.7 * 10 ** ((-1.8 - tp) / 20), 3))
+    # measure the encoded true peak and, while it is close, encode again with the limiter lowered by the overshoot.
+    # 2026-12-21: one unmeasured retry was not enough: lowering the limiter from 0.7 to 0.668 moved a card flip's overshoot
+    # from -1.4 to -0.7 dBTP (AAC overshoot doesn't shrink with the limiter), so every encode is measured now
+    limit = 0.7
+    for _ in range(6):
+        encode(limit)
+        tp = true_peak(out)
+        if tp <= -1.5:
+            break
+        limit = round(limit * 10 ** ((-1.8 - tp) / 20), 3)
+    else:
+        sys.exit(f"mix: true peak still {tp} dBTP after 6 encodes (post limit -1 dBTP)")
 
 
 def true_peak(path):

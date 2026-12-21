@@ -77,7 +77,12 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        "MrBeast6000": "Míster Bist seis mil", "MrBeast": "Míster Bist",   # the longer name first
        "Avengers: Doomsday": "Avényers: Dúmsdei", "Doctor Doom": "Doctor Dum", "Paul Atreides": "Pol Atréides", "Dune": "Diun",
        "Tuff": "Taf", "Mjolnir": "Miólnir", "Hokkaido": "Jokáido",
-       "Tfue": "Tifiú"}                        # 2026-12-20: Lote de Tfue would have been "Te-fué"
+       "Tfue": "Tifiú",                        # 2026-12-20: Lote de Tfue would have been "Te-fué"
+       # 2026-12-21 (the week's shop video, checked with the phonemizer): left alone they came out as "Petér Gríffin", "Glenn Cuagmíre",
+       # "Lo-is", "Stéwie", "Bri-án", "Se-áfue", "Uíte Uidóu", "Kóji" (jota) and "Palalalapalito"
+       "Peter Griffin": "Píter Grífin", "Lois Griffin": "Lóis Grífin", "Glenn Quagmire": "Glen Cuágmair", "Stewie": "Stiúi",
+       "Brian": "Bráian", "Seafue": "Sifiú", "White Widow": "Uáit Uídou", "Kōji": "Kóyi",
+       "Pa-La-La-La-Palito de pez": "Pa la la la Palito de pez"}
 
 
 def say_names(s):
