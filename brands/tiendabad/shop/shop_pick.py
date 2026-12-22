@@ -193,11 +193,14 @@ def main():
         # the deal's own skins go last: they are on screen already (2026-11-15: the Mega Man bundle left the same day)
         last.sort(key=lambda o: (o in deal["outfits"], outfits[o]["rarityKey"] != top, -outfits[o]["price"], outfits[o]["name"]))
         last_recs = [outfits[o] for o in last]
+    # a skin whose Spanish name in Epic's data is a stray word, not a name, stays in the count but gets no tile
+    # (2026-12-22: Aniyah's es-419 name was "no", and frame 1 and the last-day grid showed "NO")
+    tiles = [o for o in last if any(c.isupper() or c.isdigit() for c in outfits[o]["name"])]
     P += [("ask", "¿Vas a comprar algo hoy?", None, 0.06),
           ("code", "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.", "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.", 0.25),
           ("thanks", "¡Gracias por ver! Síguenos para más contenido diario.", None, 0.3)]
 
-    need = set(deal["outfits"][:4]) | set(og) | set(last[:6])
+    need = set(deal["outfits"][:4]) | set(og) | set(tiles[:6])
     for oid in need:
         p = os.path.join(out, "img", oid + ".png")
         if not os.path.exists(p):
@@ -218,7 +221,7 @@ def main():
             "resetLabel": reset_mx.strftime("%-I %p").replace("PM", "PM").replace("AM", "AM"), "resetZone": "CDMX",
             "dealOutLabel": f"{deal_out.day} {MES3[deal_out.month - 1]}", "dealOutTime": deal_out.strftime("%-I %p"),
             "deal": {**deal, "saving": saving, "pct": pct, "outfits": [outfits[o] for o in deal["outfits"][:4]]}, "dealBest": deal_best,
-            "og": {"chapter": ch, "season": se, "gapDays": gap, "gapName": gap_name, "outfits": og_recs}, "last": {"count": len(last_recs), "outfits": last_recs[:6]},
+            "og": {"chapter": ch, "season": se, "gapDays": gap, "gapName": gap_name, "outfits": og_recs}, "last": {"count": len(last_recs), "outfits": [outfits[o] for o in tiles[:6]]},
             "roles": [r for r, _, _, _ in P], "phrases": [t for _, t, _, _ in P]}
     json.dump(plan, open(os.path.join(out, "plan.json"), "w"), indent=1, ensure_ascii=False)
     open(os.path.join(out, "plan.js"), "w").write("window.SHOP=" + json.dumps(plan, ensure_ascii=False) + ";\n")

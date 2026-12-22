@@ -120,7 +120,7 @@
     const g3 = mk(stage, `inset:0`);
     chip(g3, "3 · Último día", RED);
     const lastTiles = D.last.outfits.slice(0, 6).map((o, i) => add(g3, tile(o, 260, 330), `left:${80 + (i % 3) * 280}px;top:${350 + Math.floor(i / 3) * 350}px`));
-    const more = D.last.count > 6 ? mk(g3, `left:700px;top:1045px;padding:6px 20px 2px;background:#fff;border:5px solid ${INK};border-radius:30px;font-family:'Barlow Condensed';font-weight:900;font-size:54px;color:${INK}`, `+${D.last.count - 6} más`, `+${D.last.count - 6} MÁS`) : null;
+    const more = D.last.count > D.last.outfits.length ? mk(g3, `left:700px;top:1045px;padding:6px 20px 2px;background:#fff;border:5px solid ${INK};border-radius:30px;font-family:'Barlow Condensed';font-weight:900;font-size:54px;color:${INK}`, `+${D.last.count - D.last.outfits.length} más`, `+${D.last.count - D.last.outfits.length} MÁS`) : null;
     const resetNote = S.scrawl(g3, `se van el ${D.dateLabel.toLowerCase()}, ${D.resetLabel}`, 52, YEL, -5);   // a date, not "mañana": the post is seen on both sides of midnight
 
     const code = codeCardES(stage, 500);

@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-22",
+ "dateLabel": "22 DIC",
+ "dateLong": "22 de diciembre",
+ "resetLabel": "6 PM",
+ "resetZone": "CDMX",
+ "dealOutLabel": "24 DIC",
+ "dealOutTime": "6 PM",
+ "deal": {
+  "name": "Lote Casillero de HappyHappyGal",
+  "final": 2600,
+  "regular": 4700,
+  "out": "2026-12-24T23:59:59.999Z",
+  "in": "2026-12-22",
+  "outfits": [
+   {
+    "id": "Character_BunnyBR",
+    "name": "Penny señorita conejita",
+    "rarity": "Poco común",
+    "rarityKey": "uncommon",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_bunnybr/featured.png",
+    "price": 800,
+    "out": "2026-12-24"
+   }
+  ],
+  "saving": 2100,
+  "pct": 45
+ },
+ "dealBest": false,
+ "og": {
+  "chapter": 1,
+  "season": 1,
+  "gapDays": 732,
+  "gapName": null,
+  "outfits": [
+   {
+    "id": "CID_047_Athena_Commando_F_HolidayReindeer",
+    "name": "Saqueadora de nariz roja",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_047_athena_commando_f_holidayreindeer/featured.png",
+    "price": 1200,
+    "out": "2026-12-24",
+    "gapDays": 732
+   }
+  ]
+ },
+ "last": {
+  "count": 10,
+  "outfits": [
+   {
+    "id": "Character_MollyFNCS",
+    "name": "Cate Michi campeona",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_mollyfncs/featured.png",
+    "price": 1000,
+    "out": "2026-12-22"
+   },
+   {
+    "id": "Character_SleekRivet",
+    "name": "Jefe Kōji",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_sleekrivet/featured.png",
+    "price": 800,
+    "out": "2026-12-22"
+   },
+   {
+    "id": "Character_FuryFax",
+    "name": "Simone",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_furyfax/featured.png",
+    "price": 800,
+    "out": "2026-12-22"
+   },
+   {
+    "id": "Character_WhimsyDelve",
+    "name": "La chica",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_whimsydelve/featured.png",
+    "price": 1500,
+    "out": "2026-12-22"
+   },
+   {
+    "id": "CID_304_Athena_Commando_M_Gnome",
+    "name": "Alegrín",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_304_athena_commando_m_gnome/featured.png",
+    "price": 1200,
+    "out": "2026-12-22"
+   },
+   {
+    "id": "CID_968_Athena_Commando_M_TeriyakiFishElf",
+    "name": "Pa-La-La-La-Palito de pez",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_968_athena_commando_m_teriyakifishelf/featured.png",
+    "price": 1200,
+    "out": "2026-12-22"
+   }
+  ]
+ },
+ "roles": [
+  "intro",
+  "hook",
+  "deal_name",
+  "deal_price",
+  "saving",
+  "og_name",
+  "og_era",
+  "last",
+  "ask",
+  "code",
+  "thanks"
+ ],
+ "phrases": [
+  "Esta es la tienda de objetos de hoy, 22 de diciembre.",
+  "¡Tres cosas antes de gastar un solo pavo!",
+  "El Lote Casillero de HappyHappyGal:",
+  "2600 pavos, en vez de 4700.",
+  "¡Te ahorras 2100!",
+  "Saqueadora de nariz roja está en la tienda.",
+  "Es del Capítulo 1, Temporada 1, y no salía desde hace 732 días.",
+  "Y diez skins están en su último día, cuatro de ellas épicas.",
+  "¿Vas a comprar algo hoy?",
+  "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+  "¡Gracias por ver! Síguenos para más contenido diario."
+ ]
+}

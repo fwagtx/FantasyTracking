@@ -1,0 +1,109 @@
+{
+ "duration": 28.2,
+ "caption": "Tienda de objetos de Fortnite, 22 de diciembre: el Lote Casillero de HappyHappyGal cuesta 2600 V-Bucks en vez de 4700 (ahorras 2100), Saqueadora de nariz roja está en la tienda (Capítulo 1, Temporada 1, 732 días sin salir) y 10 skins se van el 22 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Casillero de HappyHappyGal: 2600 V-Bucks, regular 4700",
+   "source": "shop.json",
+   "match": [
+    "Lote Casillero de HappyHappyGal",
+    "\"finalPrice\": 2600",
+    "\"regularPrice\": 4700"
+   ]
+  },
+  {
+   "text": "Saqueadora de nariz roja: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Saqueadora de nariz roja",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "732 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 732"
+   ]
+  },
+  {
+   "text": "10 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 10"
+   ]
+  }
+ ],
+ "text": [
+  "PENNY SEÑORITA CONEJITA",
+  "SAQUEADORA DE NARIZ ROJA",
+  "CATE MICHI CAMPEONA",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 22 DIC",
+  "1 · OFERTA",
+  "2600",
+  "4700",
+  "LOTE CASILLERO DE HAPPYHAPPYGAL · SE VA EL 24 DIC",
+  "-45% / AHORRAS 2100",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 1",
+  "¡732 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "JEFE KŌJI",
+  "SIMONE",
+  "LA CHICA",
+  "ALEGRÍN",
+  "PA-LA-LA-LA-PALITO DE PEZ",
+  "+4 MÁS",
+  "SE VAN EL 22 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "22 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE",
+  "CASILLERO DE",
+  "HAPPYHAPPYGAL:",
+  "2600 PAVOS,",
+  "EN VEZ DE",
+  "4700.",
+  "¡TE AHORRAS",
+  "2100!",
+  "SAQUEADORA DE",
+  "NARIZ ROJA ESTÁ",
+  "EN LA TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 1,",
+  "Y NO SALÍA",
+  "DESDE HACE 732",
+  "DÍAS.",
+  "Y DIEZ SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "CUATRO DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
