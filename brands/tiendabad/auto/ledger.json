@@ -1299,6 +1299,26 @@
    ],
    "folder": "video/auto/2026-12-28-adivina-temporada",
    "note": "Every named map place already has its '¿Dónde está?' except the two edge places held for the owner's map-edge decision, so this slot got a quiz too (the third evening in a row, Dec 26-28)."
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "13:00",
+   "format": "Noticia del juego",
+   "topic": "Drop Day This Thursday (nueva en el feed es-419 del 22 dic, en inglés, traducida): el Drop Day llega el jueves 24 de diciembre a las 8 AM hora de México (9 AM ET) con variantes de espíritus congelados",
+   "folder": "video/auto/2026-12-22-noticia-drop-day"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Parada en boxes (Cap. 2 T4), Bombardera oscura (Cap. 1 T6), Santabrina (Cap. 7 T1)",
+   "ids": [
+    "CID_828_Athena_Commando_F_Valet",
+    "CID_229_Athena_Commando_F_DarkBomber",
+    "Character_FloraBrisk"
+   ],
+   "folder": "video/auto/2026-12-29-adivina-temporada",
+   "note": "Every named map place already has its '¿Dónde está?' except the two edge places held for the owner's map-edge decision, so this slot got a quiz (the fourth evening in a row, Dec 26-29)."
   }
  ]
 }

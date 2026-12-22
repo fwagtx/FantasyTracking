@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "CID_828_Athena_Commando_F_Valet.json",
+   "source": "Epic cosmetics data for Parada en boxes (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_828_Athena_Commando_F_Valet?language=es-419",
+   "fetched_utc": "2026-12-22T17:18:50Z"
+  },
+  {
+   "file": "CID_229_Athena_Commando_F_DarkBomber.json",
+   "source": "Epic cosmetics data for Bombardera oscura (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_229_Athena_Commando_F_DarkBomber?language=es-419",
+   "fetched_utc": "2026-12-22T17:18:50Z"
+  },
+  {
+   "file": "Character_FloraBrisk.json",
+   "source": "Epic cosmetics data for Santabrina (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_FloraBrisk?language=es-419",
+   "fetched_utc": "2026-12-22T17:18:50Z"
+  }
+ ]
+}
