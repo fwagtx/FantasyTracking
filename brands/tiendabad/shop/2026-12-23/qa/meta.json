@@ -1,0 +1,121 @@
+{
+ "duration": 29.1,
+ "caption": "Tienda de objetos de Fortnite, 23 de diciembre: el Lote Kim Kardashian cuesta 3000 V-Bucks en vez de 5900 (ahorras 2900), Artillera de jengibre y Merodeador navideño están en la tienda (Capítulo 1, Temporada 1, 157 días sin salir) y 10 skins se van el 23 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Kim Kardashian: 3000 V-Bucks, regular 5900",
+   "source": "shop.json",
+   "match": [
+    "Lote Kim Kardashian",
+    "\"finalPrice\": 3000",
+    "\"regularPrice\": 5900"
+   ]
+  },
+  {
+   "text": "Artillera de jengibre: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Artillera de jengibre",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "Merodeador navideño: Capítulo 1, Temporada 1",
+   "source": "history.json",
+   "match": [
+    "Merodeador navideño",
+    "\"chapter\": 1",
+    "\"season\": 1"
+   ]
+  },
+  {
+   "text": "157 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 157"
+   ]
+  },
+  {
+   "text": "10 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 10"
+   ]
+  }
+ ],
+ "text": [
+  "KIM KARDASHIAN ICÓNICA",
+  "MERODEADOR NAVIDEÑO",
+  "BOMBÓN",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 23 DIC",
+  "1 · OFERTA",
+  "KIM KARDASHIAN",
+  "3000",
+  "5900",
+  "LOTE KIM KARDASHIAN · SE VA EL 4 ENE",
+  "-49% / AHORRAS 2900",
+  "2 · REGRESO OG",
+  "ARTILLERA DE JENGIBRE",
+  "CAPÍTULO 1 · TEMPORADA 1",
+  "¡157 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "PSIÓN",
+  "REINA",
+  "KRAMPUS",
+  "CIUDADANO K",
+  "DIVA FIESTERA",
+  "+4 MÁS",
+  "SE VAN EL 23 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "23 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE KIM",
+  "KARDASHIAN:",
+  "3000 PAVOS,",
+  "EN VEZ DE",
+  "5900.",
+  "¡TE AHORRAS",
+  "2900!",
+  "ARTILLERA DE",
+  "JENGIBRE Y",
+  "MERODEADOR",
+  "NAVIDEÑO ESTÁN",
+  "EN LA TIENDA.",
+  "LAS DOS SON",
+  "DEL CAPÍTULO 1,",
+  "TEMPORADA 1,",
+  "Y NO SALÍAN",
+  "DESDE HACE 157",
+  "DÍAS.",
+  "Y DIEZ SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "TRES DE ELLAS",
+  "RARAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
