@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "CID_641_Athena_Commando_M_SweaterWeather.json",
+   "source": "Epic cosmetics data for Dolph (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_641_Athena_Commando_M_SweaterWeather?language=es-419",
+   "fetched_utc": "2026-12-23T17:17:37Z"
+  },
+  {
+   "file": "CID_311_Athena_Commando_M_Reindeer.json",
+   "source": "Epic cosmetics data for Guarda de nariz roja (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_311_Athena_Commando_M_Reindeer?language=es-419",
+   "fetched_utc": "2026-12-23T17:17:37Z"
+  },
+  {
+   "file": "Character_BunnyBR.json",
+   "source": "Epic cosmetics data for Penny señorita conejita (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_BunnyBR?language=es-419",
+   "fetched_utc": "2026-12-23T17:17:37Z"
+  }
+ ]
+}

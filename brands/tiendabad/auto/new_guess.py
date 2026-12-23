@@ -165,10 +165,14 @@ def main(folder, ids):
                        "match": [r["name"], f'"chapter": "{r["chapter"]}"', f'"season": "{r["season"]}"']} for r in rounds]}
     open(os.path.join(folder, "scene.js"), "w").write("/* LA TIENDITA BAD · Adivina la temporada. Facts: Epic's cosmetics data in sources/. */\n"
                                                       "window.SCENE = TPL.guess(" + json.dumps(cfg, indent=1, ensure_ascii=False) + ");\n")
-    phrases = [{"text": "¡Adivina la temporada! Solo los verdaderos OG aciertan las tres.", "pause": 0.25}]
+    # the intro, each name and each answer close their take (vo.py "take_end"), so the thinking time after a name and the
+    # pause after an answer are always real silence (2026-12-23: in one take '¡Capítulo 2, Temporada 1!' ran straight
+    # into 'Guarda de nariz roja.' with no pause, because a boundary the voice leaves no gap at gets no pause at all)
+    phrases = [{"text": "¡Adivina la temporada! Solo los verdaderos OG aciertan las tres.", "pause": 0.25, "take_end": True}]
     for r in rounds:
         # a name that ends in its own mark keeps it (2026-12-15: '¡Yija!' read '¡Yija!.' in the captions)
-        phrases += [{"text": r["name"] if r["name"][-1:] in ".!?" else f"{r['name']}.", "pause": 1.7}, {"text": f"¡Capítulo {r['chapter']}, Temporada {r['season']}!", "pause": 0.4}]
+        phrases += [{"text": r["name"] if r["name"][-1:] in ".!?" else f"{r['name']}.", "pause": 1.7, "take_end": True},
+                    {"text": f"¡Capítulo {r['chapter']}, Temporada {r['season']}!", "pause": 0.4, "take_end": True}]
     phrases += [{"text": "¿Cuántas acertaste? Dímelo en los comentarios.", "pause": 0.2},
                 {"text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.", "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal.", "pause": 0.25},
                 {"text": "¡Gracias por ver! Síguenos para más contenido diario.", "pause": 0.3}]
