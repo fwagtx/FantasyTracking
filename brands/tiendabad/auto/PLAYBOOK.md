@@ -232,6 +232,12 @@ Mon "La tienda de la semana" (from `shop/archive/`), Wed a map tour or "todos lo
 week's news and the Tienda Pirata guide while the season runs. 4–10 minutes, 1920x1080, YouTube only
 (`make_long.py`, once it is in this folder; until then skip and say so).
 
+**Quiz videos** (2026-12-23): the countdown is one phrase per number ("Cinco…" … "Uno…"), and the question, each
+number and the answer carry `"take_end": true` (vo.py). In one long take the voice ran "…uno" into "¡Es …!" and left
+3.5–4.7 s, not the five seconds the intro promised. On the build, check that every round leaves at least the time the
+script promises (question end → answer start). A recap of many places visits the regions one at a time: 15 rings
+on the whole-island view overlap into one red cluster.
+
 **Thumbnail, every long video** (owner, 2026-11-19: "very important for our channels growth and engagement"):
 - post.json carries the spec, `thumb` (rule 11). Start from the closest of the five in `video/long/*/post.json`:
   `ytmap` for map videos, `ytskins` with three in-game renders for the shop and the news. Two to four huge words

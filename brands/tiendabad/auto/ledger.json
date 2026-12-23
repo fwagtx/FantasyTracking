@@ -1319,6 +1319,13 @@
    ],
    "folder": "video/auto/2026-12-29-adivina-temporada",
    "note": "Every named map place already has its '¿Dónde está?' except the two edge places held for the owner's map-edge decision, so this slot got a quiz (the fourth evening in a row, Dec 26-29)."
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "15:00 (YouTube largo)",
+   "format": "LONG",
+   "topic": "Quiz del mapa nuevo (mapa oficial del 23 dic): los 15 lugares con nombre en el mapa sin nombres (con Cabaña de Cascadisparos) y 5 puntos de referencia con pista (Central de energía Solana, Reparaciones de Wally, Castillo de Carl, Mirador abandonado, Diana descomunal), cuenta regresiva de cinco segundos por ronda, escala de aciertos, repaso por regiones",
+   "folder": "video/long/2026-12-23-quiz-mapa-nuevo"
   }
  ]
 }

@@ -1,0 +1,247 @@
+{
+  "video": "latienditabad-2026-12-23-quiz-mapa-nuevo.mp4",
+  "checked_utc": "2026-12-23T12:29:21Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "38/38 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "44 puntos en el mapa oficial: 15 lugares con nombre y 29 puntos de referencia",
+          "result": "PASS",
+          "why": "matched in map.json; map.json lists 44 pois: 15 with ids Athena.Location.POI.Generic.01-15 and 29 with ids Athena.Location.UnNamedPOI.Landmark.01-29"
+        },
+        {
+          "claim": "Pista de la ronda 15: Cabaña de Cascadisparos está entre Aguas Afligidas y Rifted Relics",
+          "result": "PASS",
+          "why": "matched in map.json; map pixels: Aguas Afligidas (1053, 554), Cabaña de Cascadisparos (1107, 735), Rifted Relics (1160, 952); Cabaña is 6 px off the straight line between the two, 0.46 of the way, and they are its two nearest named places (188 and 224 px)"
+        },
+        {
+          "claim": "Cumbre Comunicada: en el norte de la isla, cerca de Aguas Afligidas",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (983, 269); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Aguas Afligidas (294 map px)"
+        },
+        {
+          "claim": "Cumbre Comunicada en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (983, 269); in the snow at the top of the island"
+        },
+        {
+          "claim": "Burdies: en el extremo sureste de la isla, cerca de Cráter Campocorto",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (1388, 1251); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Cráter Campocorto (278 map px)"
+        },
+        {
+          "claim": "Burdies en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (1388, 1251); next to a lake in the south-east"
+        },
+        {
+          "claim": "Marea Mordedura: en el noroeste de la isla, cerca de Arrecife arruinado",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (411, 534); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Arrecife arruinado (259 map px)"
+        },
+        {
+          "claim": "Marea Mordedura en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (411, 534); among turquoise lagoons"
+        },
+        {
+          "claim": "Mirador Mural: en el este de la isla, cerca de Rifted Relics",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (1483, 913); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Rifted Relics (325 map px)"
+        },
+        {
+          "claim": "Mirador Mural en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (1483, 913); on the east side"
+        },
+        {
+          "claim": "Apartamentos Apetitosos: en el suroeste de la isla, cerca de Campos Calcinados",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (696, 1174); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Campos Calcinados (372 map px)"
+        },
+        {
+          "claim": "Apartamentos Apetitosos en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (696, 1174); next to a river in the south-west"
+        },
+        {
+          "claim": "Estación de sorbo: en el noreste de la isla, cerca de Aguas Afligidas",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (1314, 512); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Aguas Afligidas (264 map px)"
+        },
+        {
+          "claim": "Estación de sorbo en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (1314, 512); east of Aguas Afligidas"
+        },
+        {
+          "claim": "Campos Calcinados: en el oeste de la isla, cerca de Arrecife arruinado",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (334, 1085); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Arrecife arruinado (297 map px)"
+        },
+        {
+          "claim": "Campos Calcinados en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (334, 1085); among orange and red fields in the west"
+        },
+        {
+          "claim": "Cráter Campocorto: en el sureste de la isla, cerca de Burdies",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (1115, 1302); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Burdies (278 map px)"
+        },
+        {
+          "claim": "Cráter Campocorto en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (1115, 1302); a green crater in the snow, west of Burdies"
+        },
+        {
+          "claim": "Costa Cristalina: en el noroeste de la isla, cerca de Marea Mordedura",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (688, 389); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Marea Mordedura (313 map px)"
+        },
+        {
+          "claim": "Costa Cristalina en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (688, 389); northeast of Marea Mordedura"
+        },
+        {
+          "claim": "Rifted Relics: en el este de la isla, cerca de Cabaña de Cascadisparos",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (1160, 952); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Cabaña de Cascadisparos (224 map px)"
+        },
+        {
+          "claim": "Rifted Relics en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (1160, 952); among yellow trees"
+        },
+        {
+          "claim": "Cuestas Campanilla: en el extremo sur de la isla, cerca de Apartamentos Apetitosos",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (696, 1579); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Apartamentos Apetitosos (406 map px)"
+        },
+        {
+          "claim": "Cuestas Campanilla en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (696, 1579); by the south coast"
+        },
+        {
+          "claim": "Aguas Afligidas: en el noreste de la isla, cerca de Cabaña de Cascadisparos",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (1053, 554); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Cabaña de Cascadisparos (188 map px)"
+        },
+        {
+          "claim": "Aguas Afligidas en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (1053, 554); among light-blue rivers"
+        },
+        {
+          "claim": "Arrecife arruinado: en el oeste de la isla, cerca de Marea Mordedura",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (367, 790); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Marea Mordedura (259 map px)"
+        },
+        {
+          "claim": "Arrecife arruinado en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (367, 790); in a turquoise bay on the west coast"
+        },
+        {
+          "claim": "Base de Bananín: en el noroeste de la isla, cerca de Cabaña de Cascadisparos",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (742, 763); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Cabaña de Cascadisparos (366 map px)"
+        },
+        {
+          "claim": "Base de Bananín en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (742, 763); among palm trees toward the centre"
+        },
+        {
+          "claim": "Cabaña de Cascadisparos: en el noreste de la isla, cerca de Aguas Afligidas",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (1107, 735); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Aguas Afligidas (188 map px)"
+        },
+        {
+          "claim": "Cabaña de Cascadisparos en el mapa",
+          "result": "PASS",
+          "why": "visual check against map-labels.png: map pixel (1107, 735); between Aguas Afligidas and Rifted Relics"
+        },
+        {
+          "claim": "Central de energía Solana (punto de referencia): en el norte de la isla, cerca de Costa Cristalina",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (842, 487); same direction rule; nearest named place Costa Cristalina (183 map px)"
+        },
+        {
+          "claim": "Reparaciones de Wally (punto de referencia): en el este de la isla, cerca de Mirador Mural",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (1450, 701); same direction rule; nearest named place Mirador Mural (215 map px)"
+        },
+        {
+          "claim": "Castillo de Carl (punto de referencia): en el extremo sur de la isla, cerca de Cráter Campocorto",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (1012, 1553); same direction rule; nearest named place Cráter Campocorto (271 map px)"
+        },
+        {
+          "claim": "Mirador abandonado (punto de referencia): en el extremo oeste de la isla, cerca de Arrecife arruinado",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (201, 829); same direction rule; nearest named place Arrecife arruinado (171 map px)"
+        },
+        {
+          "claim": "Diana descomunal (punto de referencia): cerca del centro de la isla, cerca de Base de Bananín",
+          "result": "PASS",
+          "why": "matched in map.json; map pixel (895, 916); same direction rule; nearest named place Base de Bananín (217 map px)"
+        },
+        {
+          "claim": "Contando los 44 puntos, Mirador abandonado es el más al oeste del mapa",
+          "result": "PASS",
+          "why": "matched in map.json; min x of all 44 points: Mirador abandonado 201; next: Campos Calcinados 334"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "101 distinct words checked; code written as BAD in all 3 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.2 LUFS, true peak -1.9 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1920x1080 h264 30 fps, aac 48000 Hz, 368.7s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the last word of the caption and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Wednesday map video: quiz of the new map, 6:09, 1920x1080, 56 segments, 5 YouTube chapters (Intro 0:00, Nivel 1 0:26, Nivel 2 4:03, Repaso 5:34, Final 5:57; the 6 s mid-roll 'Código BAD' card and the 6 s 'Resultados' card give way to the next chapter by design). 20 rounds: the 15 named places of today's official map (Cabaña de Cascadisparos included) and 5 landmarks with a hint. Every answer's direction and nearest named place come from map.json by new_where.py's rule (the '¿Dónde está?' rule), asserted by the generator; 38 claims. Checked on the final mp4: one frame of every segment (56), the last frame before each of the 20 answers (camera blur and 'UNO…' only, no name shown early), and round 1's five countdown numbers (CINCO… to UNO… over the question card). Red ring and '?' visible in every question; nothing under the name card or the captions; edge places (Cumbre Comunicada, Burdies, Cuestas Campanilla, Castillo de Carl, Mirador abandonado) frame inside the map; #EpicPartner on every frame; code card shows no price. Voice (ef_dora, voice.json settings): every round leaves 6.57 s from the end of the question to the answer (the intro promises five seconds); all 159 phrase boundaries fall in silence; sentence pace within 20% of the 16.0 letters/s median (countdown numbers excluded, each 0.41-0.55 s); Búrdis, Ríftid Rélics, Uáli and 'código bad,' as before. Earlier builds, not shipped: (1) the countdown was one phrase in a long take and the voice ran '…uno' into '¡Es …!', leaving 3.5-4.7 s: now one phrase per number, with question, numbers and answer each closing its take (vo.py 'take_end'); (2) the recap put 15 rings on the whole-island view and they overlapped into one red cluster: now a wide shot, then the camera visits the six regions and rings each place as it is named (no two rings overlap, checked by the generator). Dropped claim: 'the newest place' needed the Dec 16 map as a source, older than the checklist's 24 hours, so round 15's hint uses today's map instead (between Aguas Afligidas and Rifted Relics). Two of the checklist's visual notes were wrong on its first run and were corrected against the frames before shipping: Cráter Campocorto is a green crater in the snow west of Burdies (not 'in the orange forest'), Costa Cristalina is northeast of Marea Mordedura (not north). The notes are the checklist's record only; the scene never draws claims, so the render stands (segments, voice and timings unchanged).",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "¿Te sabes el mapa nuevo de Fortnite de memoria? 🗺️ Te enseño cada lugar en el mapa sin nombres y tú adivinas: los 15 lugares con nombre del mapa oficial y 5 puntos de referencia para expertos, con su ubicación.\n¿Cuántos sacaste de 20? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #MapaFortnite #FortniteEspañol #EpicPartner"
+}

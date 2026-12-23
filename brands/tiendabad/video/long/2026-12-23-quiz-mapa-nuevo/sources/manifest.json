@@ -1,0 +1,29 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's own data) for the official map (es-419) and the in-game news (es-419 feed), fetched live for this video. Map positions use the same pixel maths as the '¿Dónde está?' shorts (new_where.py).",
+ "files": [
+  {
+   "file": "map.json",
+   "source": "Official map and its named places and landmarks (fortnite-api.com mirror of Epic's data, es-419)",
+   "url": "https://fortnite-api.com/v1/map?language=es-419",
+   "fetched_utc": "2026-12-23T11:16:30Z"
+  },
+  {
+   "file": "map-blank.png",
+   "source": "Official map image without labels (the image the quiz shows)",
+   "url": "https://fortnite-api.com/images/map.png",
+   "fetched_utc": "2026-12-23T11:16:30Z"
+  },
+  {
+   "file": "map-labels.png",
+   "source": "Official map image with Spanish labels (to check each answer's position)",
+   "url": "https://fortnite-api.com/images/map_es-419.png",
+   "fetched_utc": "2026-12-23T11:16:31Z"
+  },
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-12-23T11:16:31Z"
+  }
+ ]
+}

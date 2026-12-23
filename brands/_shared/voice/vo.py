@@ -14,6 +14,9 @@ each phrase boundary is found in the audio at the quiet gap nearest where the ph
 then that gap is topped up or trimmed to the "pause" the script asks for. Word times inside a phrase are
 split in proportion to phoneme count, as before.
 mode "phrases": the old renderer, one model pass per phrase (kept for comparison).
+A phrase with "take_end": true (flow mode) closes its take, so the pause after it is always inserted as real silence.
+It must end a sentence. Use it for beats that must never run on (2026-12-23: in a quiz's 20 rounds the model ran
+"…uno" into "¡Es …!" five times, and a boundary it can't find in a pause gets no pause at all).
 """
 import json, os, re, sys
 import numpy as np, soundfile as sf
@@ -203,7 +206,7 @@ def render_flow(k, cfg, voice_arr):
     takes, cur, size = [], [], 0
     for i, ph in enumerate(P):
         n = len(k.tokenizer.phonemize(say_text(ph), lang))
-        if cur and size + n > TAKE_PHONEMES and P[cur[-1]]["text"].rstrip()[-1:] in SENTENCE_END:
+        if cur and (size + n > TAKE_PHONEMES or P[cur[-1]].get("take_end")) and P[cur[-1]]["text"].rstrip()[-1:] in SENTENCE_END:
             takes.append(cur)
             cur, size = [], 0
         cur.append(i)

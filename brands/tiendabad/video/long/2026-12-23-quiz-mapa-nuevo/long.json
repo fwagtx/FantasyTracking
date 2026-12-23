@@ -1,0 +1,1200 @@
+{
+ "title": "QUIZ: ¿Te sabes el mapa nuevo?",
+ "map": "blank",
+ "caption": "¿Te sabes el mapa nuevo de Fortnite de memoria? 🗺️ Te enseño cada lugar en el mapa sin nombres y tú adivinas: los 15 lugares con nombre del mapa oficial y 5 puntos de referencia para expertos, con su ubicación.\n¿Cuántos sacaste de 20? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #MapaFortnite #FortniteEspañol #EpicPartner",
+ "claims": [
+  {
+   "text": "44 puntos en el mapa oficial: 15 lugares con nombre y 29 puntos de referencia",
+   "source": "map.json",
+   "match": [
+    "Cuestas Campanilla",
+    "Burdies",
+    "Marea Mordedura",
+    "Arrecife arruinado",
+    "Cráter Campocorto",
+    "Costa Cristalina",
+    "Campos Calcinados",
+    "Cabaña de Cascadisparos",
+    "Mirador Mural",
+    "Apartamentos Apetitosos",
+    "Estación de sorbo",
+    "Base de Bananín",
+    "Cumbre Comunicada",
+    "Aguas Afligidas",
+    "Rifted Relics",
+    "Central de energía Solana",
+    "Reparaciones de Wally",
+    "Castillo de Carl",
+    "Mirador abandonado",
+    "Diana descomunal"
+   ],
+   "visual": "map.json lists 44 pois: 15 with ids Athena.Location.POI.Generic.01-15 and 29 with ids Athena.Location.UnNamedPOI.Landmark.01-29"
+  },
+  {
+   "text": "Pista de la ronda 15: Cabaña de Cascadisparos está entre Aguas Afligidas y Rifted Relics",
+   "source": "map.json",
+   "match": [
+    "Cabaña de Cascadisparos",
+    "Aguas Afligidas",
+    "Rifted Relics"
+   ],
+   "visual": "map pixels: Aguas Afligidas (1053, 554), Cabaña de Cascadisparos (1107, 735), Rifted Relics (1160, 952); Cabaña is 6 px off the straight line between the two, 0.46 of the way, and they are its two nearest named places (188 and 224 px)"
+  },
+  {
+   "text": "Cumbre Comunicada: en el norte de la isla, cerca de Aguas Afligidas",
+   "source": "map.json",
+   "match": [
+    "Cumbre Comunicada",
+    "Aguas Afligidas"
+   ],
+   "visual": "map pixel (983, 269); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Aguas Afligidas (294 map px)"
+  },
+  {
+   "text": "Cumbre Comunicada en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (983, 269); in the snow at the top of the island"
+  },
+  {
+   "text": "Burdies: en el extremo sureste de la isla, cerca de Cráter Campocorto",
+   "source": "map.json",
+   "match": [
+    "Burdies",
+    "Cráter Campocorto"
+   ],
+   "visual": "map pixel (1388, 1251); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Cráter Campocorto (278 map px)"
+  },
+  {
+   "text": "Burdies en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1388, 1251); next to a lake in the south-east"
+  },
+  {
+   "text": "Marea Mordedura: en el noroeste de la isla, cerca de Arrecife arruinado",
+   "source": "map.json",
+   "match": [
+    "Marea Mordedura",
+    "Arrecife arruinado"
+   ],
+   "visual": "map pixel (411, 534); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Arrecife arruinado (259 map px)"
+  },
+  {
+   "text": "Marea Mordedura en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (411, 534); among turquoise lagoons"
+  },
+  {
+   "text": "Mirador Mural: en el este de la isla, cerca de Rifted Relics",
+   "source": "map.json",
+   "match": [
+    "Mirador Mural",
+    "Rifted Relics"
+   ],
+   "visual": "map pixel (1483, 913); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Rifted Relics (325 map px)"
+  },
+  {
+   "text": "Mirador Mural en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1483, 913); on the east side"
+  },
+  {
+   "text": "Apartamentos Apetitosos: en el suroeste de la isla, cerca de Campos Calcinados",
+   "source": "map.json",
+   "match": [
+    "Apartamentos Apetitosos",
+    "Campos Calcinados"
+   ],
+   "visual": "map pixel (696, 1174); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Campos Calcinados (372 map px)"
+  },
+  {
+   "text": "Apartamentos Apetitosos en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (696, 1174); next to a river in the south-west"
+  },
+  {
+   "text": "Estación de sorbo: en el noreste de la isla, cerca de Aguas Afligidas",
+   "source": "map.json",
+   "match": [
+    "Estación de sorbo",
+    "Aguas Afligidas"
+   ],
+   "visual": "map pixel (1314, 512); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Aguas Afligidas (264 map px)"
+  },
+  {
+   "text": "Estación de sorbo en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1314, 512); east of Aguas Afligidas"
+  },
+  {
+   "text": "Campos Calcinados: en el oeste de la isla, cerca de Arrecife arruinado",
+   "source": "map.json",
+   "match": [
+    "Campos Calcinados",
+    "Arrecife arruinado"
+   ],
+   "visual": "map pixel (334, 1085); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Arrecife arruinado (297 map px)"
+  },
+  {
+   "text": "Campos Calcinados en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (334, 1085); among orange and red fields in the west"
+  },
+  {
+   "text": "Cráter Campocorto: en el sureste de la isla, cerca de Burdies",
+   "source": "map.json",
+   "match": [
+    "Cráter Campocorto",
+    "Burdies"
+   ],
+   "visual": "map pixel (1115, 1302); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Burdies (278 map px)"
+  },
+  {
+   "text": "Cráter Campocorto en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1115, 1302); a green crater in the snow, west of Burdies"
+  },
+  {
+   "text": "Costa Cristalina: en el noroeste de la isla, cerca de Marea Mordedura",
+   "source": "map.json",
+   "match": [
+    "Costa Cristalina",
+    "Marea Mordedura"
+   ],
+   "visual": "map pixel (688, 389); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Marea Mordedura (313 map px)"
+  },
+  {
+   "text": "Costa Cristalina en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (688, 389); northeast of Marea Mordedura"
+  },
+  {
+   "text": "Rifted Relics: en el este de la isla, cerca de Cabaña de Cascadisparos",
+   "source": "map.json",
+   "match": [
+    "Rifted Relics",
+    "Cabaña de Cascadisparos"
+   ],
+   "visual": "map pixel (1160, 952); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Cabaña de Cascadisparos (224 map px)"
+  },
+  {
+   "text": "Rifted Relics en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1160, 952); among yellow trees"
+  },
+  {
+   "text": "Cuestas Campanilla: en el extremo sur de la isla, cerca de Apartamentos Apetitosos",
+   "source": "map.json",
+   "match": [
+    "Cuestas Campanilla",
+    "Apartamentos Apetitosos"
+   ],
+   "visual": "map pixel (696, 1579); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Apartamentos Apetitosos (406 map px)"
+  },
+  {
+   "text": "Cuestas Campanilla en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (696, 1579); by the south coast"
+  },
+  {
+   "text": "Aguas Afligidas: en el noreste de la isla, cerca de Cabaña de Cascadisparos",
+   "source": "map.json",
+   "match": [
+    "Aguas Afligidas",
+    "Cabaña de Cascadisparos"
+   ],
+   "visual": "map pixel (1053, 554); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Cabaña de Cascadisparos (188 map px)"
+  },
+  {
+   "text": "Aguas Afligidas en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1053, 554); among light-blue rivers"
+  },
+  {
+   "text": "Arrecife arruinado: en el oeste de la isla, cerca de Marea Mordedura",
+   "source": "map.json",
+   "match": [
+    "Arrecife arruinado",
+    "Marea Mordedura"
+   ],
+   "visual": "map pixel (367, 790); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Marea Mordedura (259 map px)"
+  },
+  {
+   "text": "Arrecife arruinado en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (367, 790); in a turquoise bay on the west coast"
+  },
+  {
+   "text": "Base de Bananín: en el noroeste de la isla, cerca de Cabaña de Cascadisparos",
+   "source": "map.json",
+   "match": [
+    "Base de Bananín",
+    "Cabaña de Cascadisparos"
+   ],
+   "visual": "map pixel (742, 763); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Cabaña de Cascadisparos (366 map px)"
+  },
+  {
+   "text": "Base de Bananín en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (742, 763); among palm trees toward the centre"
+  },
+  {
+   "text": "Cabaña de Cascadisparos: en el noreste de la isla, cerca de Aguas Afligidas",
+   "source": "map.json",
+   "match": [
+    "Cabaña de Cascadisparos",
+    "Aguas Afligidas"
+   ],
+   "visual": "map pixel (1107, 735); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Aguas Afligidas (188 map px)"
+  },
+  {
+   "text": "Cabaña de Cascadisparos en el mapa",
+   "source": "map-labels.png",
+   "visual": "map pixel (1107, 735); between Aguas Afligidas and Rifted Relics"
+  },
+  {
+   "text": "Central de energía Solana (punto de referencia): en el norte de la isla, cerca de Costa Cristalina",
+   "source": "map.json",
+   "match": [
+    "Central de energía Solana",
+    "Costa Cristalina"
+   ],
+   "visual": "map pixel (842, 487); same direction rule; nearest named place Costa Cristalina (183 map px)"
+  },
+  {
+   "text": "Reparaciones de Wally (punto de referencia): en el este de la isla, cerca de Mirador Mural",
+   "source": "map.json",
+   "match": [
+    "Reparaciones de Wally",
+    "Mirador Mural"
+   ],
+   "visual": "map pixel (1450, 701); same direction rule; nearest named place Mirador Mural (215 map px)"
+  },
+  {
+   "text": "Castillo de Carl (punto de referencia): en el extremo sur de la isla, cerca de Cráter Campocorto",
+   "source": "map.json",
+   "match": [
+    "Castillo de Carl",
+    "Cráter Campocorto"
+   ],
+   "visual": "map pixel (1012, 1553); same direction rule; nearest named place Cráter Campocorto (271 map px)"
+  },
+  {
+   "text": "Mirador abandonado (punto de referencia): en el extremo oeste de la isla, cerca de Arrecife arruinado",
+   "source": "map.json",
+   "match": [
+    "Mirador abandonado",
+    "Arrecife arruinado"
+   ],
+   "visual": "map pixel (201, 829); same direction rule; nearest named place Arrecife arruinado (171 map px)"
+  },
+  {
+   "text": "Diana descomunal (punto de referencia): cerca del centro de la isla, cerca de Base de Bananín",
+   "source": "map.json",
+   "match": [
+    "Diana descomunal",
+    "Base de Bananín"
+   ],
+   "visual": "map pixel (895, 916); same direction rule; nearest named place Base de Bananín (217 map px)"
+  },
+  {
+   "text": "Contando los 44 puntos, Mirador abandonado es el más al oeste del mapa",
+   "source": "map.json",
+   "match": [
+    "Mirador abandonado"
+   ],
+   "visual": "min x of all 44 points: Mirador abandonado 201; next: Campos Calcinados 334"
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "kicker": "QUIZ DEL MAPA NUEVO",
+   "lines": [
+    "¿Te sabes",
+    "el mapa nuevo?"
+   ],
+   "p": 0
+  },
+  {
+   "type": "stat",
+   "big": "20",
+   "label": "rondas: 15 lugares y 5 puntos de referencia",
+   "p": 2
+  },
+  {
+   "type": "stat",
+   "big": "0 a 20",
+   "label": "cuenta tus aciertos",
+   "p": 4
+  },
+  {
+   "type": "title",
+   "chapter": "Nivel 1: lugares con nombre",
+   "kicker": "NIVEL 1",
+   "lines": [
+    "Lugares",
+    "con nombre"
+   ],
+   "p": 5
+  },
+  {
+   "type": "map",
+   "p": 6,
+   "x": 983.2,
+   "y": 445.8,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 1 de 20",
+   "pins": [
+    {
+     "x": 983.2,
+     "y": 269.1,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 12,
+   "x": 983.2,
+   "y": 295.0,
+   "z": 2.0,
+   "name": "Cumbre Comunicada",
+   "sub": "Norte · cerca de Aguas Afligidas",
+   "pins": [
+    {
+     "x": 983.2,
+     "y": 269.1,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 13,
+   "x": 1294.5,
+   "y": 1251.2,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 2 de 20",
+   "pins": [
+    {
+     "x": 1388.4,
+     "y": 1251.2,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 19,
+   "x": 1388.4,
+   "y": 1251.2,
+   "z": 2.0,
+   "name": "Burdies",
+   "sub": "Extremo sureste · cerca de Cráter Campocorto",
+   "pins": [
+    {
+     "x": 1388.4,
+     "y": 1251.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 20,
+   "x": 753.5,
+   "y": 534.5,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 3 de 20",
+   "pins": [
+    {
+     "x": 411.0,
+     "y": 534.5,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 26,
+   "x": 495.0,
+   "y": 534.5,
+   "z": 2.0,
+   "name": "Marea Mordedura",
+   "sub": "Noroeste · cerca de Arrecife arruinado",
+   "pins": [
+    {
+     "x": 411.0,
+     "y": 534.5,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 27,
+   "x": 1294.5,
+   "y": 913.3,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 4 de 20",
+   "pins": [
+    {
+     "x": 1482.7,
+     "y": 913.3,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 33,
+   "x": 1482.7,
+   "y": 913.3,
+   "z": 2.0,
+   "name": "Mirador Mural",
+   "sub": "Este · cerca de Rifted Relics",
+   "pins": [
+    {
+     "x": 1482.7,
+     "y": 913.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 34,
+   "x": 753.5,
+   "y": 1173.6,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 5 de 20",
+   "pins": [
+    {
+     "x": 695.8,
+     "y": 1173.6,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 40,
+   "x": 695.8,
+   "y": 1173.6,
+   "z": 2.0,
+   "name": "Apartamentos Apetitosos",
+   "sub": "Suroeste · cerca de Campos Calcinados",
+   "pins": [
+    {
+     "x": 695.8,
+     "y": 1173.6,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 41,
+   "x": 1294.5,
+   "y": 511.9,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 6 de 20",
+   "pins": [
+    {
+     "x": 1313.7,
+     "y": 511.9,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 47,
+   "x": 1313.7,
+   "y": 511.9,
+   "z": 2.0,
+   "name": "Estación de sorbo",
+   "sub": "Noreste · cerca de Aguas Afligidas",
+   "pins": [
+    {
+     "x": 1313.7,
+     "y": 511.9,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 48,
+   "x": 753.5,
+   "y": 1085.0,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 7 de 20",
+   "pins": [
+    {
+     "x": 334.4,
+     "y": 1085.0,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 54,
+   "x": 495.0,
+   "y": 1085.0,
+   "z": 2.0,
+   "name": "Campos Calcinados",
+   "sub": "Oeste · cerca de Arrecife arruinado",
+   "pins": [
+    {
+     "x": 334.4,
+     "y": 1085.0,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 55,
+   "x": 1115.1,
+   "y": 1302.1,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 8 de 20",
+   "pins": [
+    {
+     "x": 1115.1,
+     "y": 1302.1,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 61,
+   "x": 1115.1,
+   "y": 1302.1,
+   "z": 2.0,
+   "name": "Cráter Campocorto",
+   "sub": "Sureste · cerca de Burdies",
+   "pins": [
+    {
+     "x": 1115.1,
+     "y": 1302.1,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 62,
+   "x": 753.5,
+   "y": 445.8,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 9 de 20",
+   "pins": [
+    {
+     "x": 687.7,
+     "y": 388.9,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 68,
+   "x": 687.7,
+   "y": 388.9,
+   "z": 2.0,
+   "name": "Costa Cristalina",
+   "sub": "Noroeste · cerca de Marea Mordedura",
+   "pins": [
+    {
+     "x": 687.7,
+     "y": 388.9,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 69,
+   "x": 1159.7,
+   "y": 952.2,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 10 de 20",
+   "pins": [
+    {
+     "x": 1159.7,
+     "y": 952.2,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 75,
+   "x": 1159.7,
+   "y": 952.2,
+   "z": 2.0,
+   "name": "Rifted Relics",
+   "sub": "Este · cerca de Cabaña de Cascadisparos",
+   "pins": [
+    {
+     "x": 1159.7,
+     "y": 952.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 76,
+   "x": 753.5,
+   "y": 1579.3,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 11 de 20",
+   "pins": [
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 82,
+   "x": 696.4,
+   "y": 1579.3,
+   "z": 2.0,
+   "name": "Cuestas Campanilla",
+   "sub": "Extremo sur · cerca de Apartamentos Apetitosos",
+   "pins": [
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 83,
+   "x": 1053.0,
+   "y": 554.3,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 12 de 20",
+   "pins": [
+    {
+     "x": 1053.0,
+     "y": 554.3,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 89,
+   "x": 1053.0,
+   "y": 554.3,
+   "z": 2.0,
+   "name": "Aguas Afligidas",
+   "sub": "Noreste · cerca de Cabaña de Cascadisparos",
+   "pins": [
+    {
+     "x": 1053.0,
+     "y": 554.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 90,
+   "x": 753.5,
+   "y": 790.2,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 13 de 20",
+   "pins": [
+    {
+     "x": 367.0,
+     "y": 790.2,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 96,
+   "x": 495.0,
+   "y": 790.2,
+   "z": 2.0,
+   "name": "Arrecife arruinado",
+   "sub": "Oeste · cerca de Marea Mordedura",
+   "pins": [
+    {
+     "x": 367.0,
+     "y": 790.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 97,
+   "x": 753.5,
+   "y": 762.7,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 14 de 20",
+   "pins": [
+    {
+     "x": 741.9,
+     "y": 762.7,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 103,
+   "x": 741.9,
+   "y": 762.7,
+   "z": 2.0,
+   "name": "Base de Bananín",
+   "sub": "Noroeste · cerca de Cabaña de Cascadisparos",
+   "pins": [
+    {
+     "x": 741.9,
+     "y": 762.7,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 104,
+   "x": 1107.3,
+   "y": 734.7,
+   "z": 1.3,
+   "name": "¿Qué lugar es?",
+   "sub": "Ronda 15 de 20 · pista: entre Aguas Afligidas y Rifted Relics",
+   "pins": [
+    {
+     "x": 1107.3,
+     "y": 734.7,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 110,
+   "x": 1107.3,
+   "y": 734.7,
+   "z": 2.0,
+   "name": "Cabaña de Cascadisparos",
+   "sub": "Noreste · cerca de Aguas Afligidas",
+   "pins": [
+    {
+     "x": 1107.3,
+     "y": 734.7,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "chapter": "Código BAD",
+   "p": 111
+  },
+  {
+   "type": "title",
+   "chapter": "Nivel 2: puntos de referencia",
+   "kicker": "NIVEL 2",
+   "lines": [
+    "Puntos de",
+    "referencia"
+   ],
+   "p": 112
+  },
+  {
+   "type": "map",
+   "p": 114,
+   "x": 842.4,
+   "y": 487.4,
+   "z": 1.3,
+   "name": "¿Qué punto de referencia es?",
+   "sub": "Ronda 16 de 20 · pista: cerca de Costa Cristalina",
+   "pins": [
+    {
+     "x": 842.4,
+     "y": 487.4,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 120,
+   "x": 842.4,
+   "y": 487.4,
+   "z": 2.0,
+   "name": "Central de energía Solana",
+   "sub": "Norte · cerca de Costa Cristalina",
+   "pins": [
+    {
+     "x": 842.4,
+     "y": 487.4,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 121,
+   "x": 1294.5,
+   "y": 701.0,
+   "z": 1.3,
+   "name": "¿Qué punto de referencia es?",
+   "sub": "Ronda 17 de 20 · pista: cerca de Mirador Mural",
+   "pins": [
+    {
+     "x": 1450.1,
+     "y": 701.0,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 127,
+   "x": 1450.1,
+   "y": 701.0,
+   "z": 2.0,
+   "name": "Reparaciones de Wally",
+   "sub": "Este · cerca de Mirador Mural",
+   "pins": [
+    {
+     "x": 1450.1,
+     "y": 701.0,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 128,
+   "x": 1012.1,
+   "y": 1553.2,
+   "z": 1.3,
+   "name": "¿Qué punto de referencia es?",
+   "sub": "Ronda 18 de 20 · pista: cerca de Cráter Campocorto",
+   "pins": [
+    {
+     "x": 1012.1,
+     "y": 1553.2,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 134,
+   "x": 1012.1,
+   "y": 1553.2,
+   "z": 2.0,
+   "name": "Castillo de Carl",
+   "sub": "Extremo sur · cerca de Cráter Campocorto",
+   "pins": [
+    {
+     "x": 1012.1,
+     "y": 1553.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 135,
+   "x": 753.5,
+   "y": 829.1,
+   "z": 1.3,
+   "name": "¿Qué punto de referencia es?",
+   "sub": "Ronda 19 de 20 · pista: cerca de Arrecife arruinado",
+   "pins": [
+    {
+     "x": 200.8,
+     "y": 829.1,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 141,
+   "x": 495.0,
+   "y": 829.1,
+   "z": 2.0,
+   "name": "Mirador abandonado",
+   "sub": "Extremo oeste · el punto más al oeste del mapa",
+   "pins": [
+    {
+     "x": 200.8,
+     "y": 829.1,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 142,
+   "x": 894.6,
+   "y": 916.4,
+   "z": 1.3,
+   "name": "¿Qué punto de referencia es?",
+   "sub": "Ronda 20 de 20 · pista: cerca de Base de Bananín",
+   "pins": [
+    {
+     "x": 894.6,
+     "y": 916.4,
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 148,
+   "x": 894.6,
+   "y": 916.4,
+   "z": 2.0,
+   "name": "Diana descomunal",
+   "sub": "Centro · cerca de Base de Bananín",
+   "pins": [
+    {
+     "x": 894.6,
+     "y": 916.4,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "chapter": "Resultados",
+   "big": "¿?/20",
+   "label": "¿Cuántos sacaste?",
+   "p": 149
+  },
+  {
+   "type": "map",
+   "p": 150,
+   "x": 1024,
+   "y": 1024,
+   "z": 0.38,
+   "name": "Repaso",
+   "sub": "Los 15 lugares con nombre",
+   "chapter": "Repaso",
+   "pins": []
+  },
+  {
+   "type": "map",
+   "p": 151,
+   "x": 1135.8,
+   "y": 604.7,
+   "z": 1.07,
+   "name": "Norte y noreste",
+   "sub": "4 lugares",
+   "pins": [
+    {
+     "x": 983.2,
+     "y": 269.1,
+     "label": "",
+     "p": 151,
+     "dt": 1.09
+    },
+    {
+     "x": 1053.0,
+     "y": 554.3,
+     "label": "",
+     "p": 151,
+     "dt": 2.09
+    },
+    {
+     "x": 1313.7,
+     "y": 511.9,
+     "label": "",
+     "p": 151,
+     "dt": 2.96
+    },
+    {
+     "x": 1107.3,
+     "y": 734.7,
+     "label": "",
+     "p": 151,
+     "dt": 3.96
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 152,
+   "x": 1321.2,
+   "y": 1001.5,
+   "z": 1.6,
+   "name": "Este",
+   "sub": "2 lugares",
+   "pins": [
+    {
+     "x": 1482.7,
+     "y": 913.3,
+     "label": "",
+     "p": 152,
+     "dt": 0.4
+    },
+    {
+     "x": 1159.7,
+     "y": 952.2,
+     "label": "",
+     "p": 152,
+     "dt": 1.21
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 153,
+   "x": 1251.8,
+   "y": 1345.4,
+   "z": 1.6,
+   "name": "Sureste",
+   "sub": "2 lugares",
+   "pins": [
+    {
+     "x": 1388.4,
+     "y": 1251.2,
+     "label": "",
+     "p": 153,
+     "dt": 0.59
+    },
+    {
+     "x": 1115.1,
+     "y": 1302.1,
+     "label": "",
+     "p": 153,
+     "dt": 1.02
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 154,
+   "x": 795.5,
+   "y": 1465.9,
+   "z": 1.23,
+   "name": "Sur y suroeste",
+   "sub": "2 lugares",
+   "pins": [
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": "",
+     "p": 154,
+     "dt": 1.02
+    },
+    {
+     "x": 695.8,
+     "y": 1173.6,
+     "label": "",
+     "p": 154,
+     "dt": 2.15
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 155,
+   "x": 615.0,
+   "y": 1006.4,
+   "z": 1.6,
+   "name": "Oeste",
+   "sub": "2 lugares",
+   "pins": [
+    {
+     "x": 334.4,
+     "y": 1085.0,
+     "label": "",
+     "p": 155,
+     "dt": 0.46
+    },
+    {
+     "x": 367.0,
+     "y": 790.2,
+     "label": "",
+     "p": 155,
+     "dt": 1.52
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 156,
+   "x": 731.4,
+   "y": 657.9,
+   "z": 1.34,
+   "name": "Noroeste",
+   "sub": "3 lugares",
+   "pins": [
+    {
+     "x": 411.0,
+     "y": 534.5,
+     "label": "",
+     "p": 156,
+     "dt": 0.71
+    },
+    {
+     "x": 687.7,
+     "y": 388.9,
+     "label": "",
+     "p": 156,
+     "dt": 1.59
+    },
+    {
+     "x": 741.9,
+     "y": 762.7,
+     "label": "",
+     "p": 156,
+     "dt": 2.59
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "chapter": "Final",
+   "kicker": "TU TURNO",
+   "lines": [
+    "¿Cuántos",
+    "sacaste?"
+   ],
+   "wide": true,
+   "p": 157
+  },
+  {
+   "type": "code",
+   "p": 158
+  }
+ ]
+}
