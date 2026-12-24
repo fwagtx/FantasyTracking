@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "CID_980_Athena_Commando_F_Elf.json",
+   "source": "Epic cosmetics data for Campanilla de nieve (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_980_Athena_Commando_F_Elf?language=es-419",
+   "fetched_utc": "2026-12-24T17:14:49Z"
+  },
+  {
+   "file": "CID_425_Athena_Commando_F_CyberRunner.json",
+   "source": "Epic cosmetics data for Sinapsis (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_425_Athena_Commando_F_CyberRunner?language=es-419",
+   "fetched_utc": "2026-12-24T17:14:49Z"
+  },
+  {
+   "file": "Character_GoldenGuardAntler.json",
+   "source": "Epic cosmetics data for Jefe obsidiano (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_GoldenGuardAntler?language=es-419",
+   "fetched_utc": "2026-12-24T17:14:49Z"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "phrases": [
+  {
+   "text": "¡Noticia nueva en Fortnite! Salió en inglés, así que te la traduzco:",
+   "pause": 0.25
+  },
+  {
+   "text": "¡Prepárate para un Drop Day súper helado!",
+   "pause": 0.2,
+   "say": "¡Prepárate para un Drop Déi súper helado!",
+   "take_end": true
+  },
+  {
+   "text": "¡Ya llegaron las variantes de espíritus congelados!",
+   "pause": 0.15,
+   "take_end": true
+  },
+  {
+   "text": "Así que aterriza y búscalas antes de que se enfríe el rastro.",
+   "pause": 0.3,
+   "take_end": true
+  },
+  {
+   "text": "O sea: ya hay espíritus en versión congelada.",
+   "pause": 0.15,
+   "take_end": true
+  },
+  {
+   "text": "¡Entra a una partida y ve a buscarlos!",
+   "pause": 0.3,
+   "take_end": true
+  },
+  {
+   "text": "¿Ya encontraste uno? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}

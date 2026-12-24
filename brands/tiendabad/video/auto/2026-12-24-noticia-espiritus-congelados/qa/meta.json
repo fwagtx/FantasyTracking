@@ -1,0 +1,98 @@
+{
+ "duration": 25.5,
+ "caption": "Noticia nueva en Fortnite (salió en inglés): ya llegaron las variantes de espíritus congelados del Drop Day ❄️ Aterriza y búscalas antes de que se enfríe el rastro\n¿Ya encontraste uno? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «Find Frozen Sprite Variants» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Find Frozen Sprite Variants\"",
+    "\"body\": \"Get ready for a super chill Drop Day! Frozen Sprite variants have arrived, so drop in and track them down before the trail goes cold.\""
+   ]
+  },
+  {
+   "text": "Salió en inglés en el juego en español (la noticia está así en el feed es-419)",
+   "source": "manifest.json",
+   "match": [
+    "https://fortnite-api.com/v2/news/br?language=es-419"
+   ]
+  },
+  {
+   "text": "Prepárate para un Drop Day súper helado",
+   "source": "news.json",
+   "match": [
+    "Get ready for a super chill Drop Day!"
+   ],
+   "visual": "'super chill' = súper helado (chill is cold; the pun on relaxed is lost); 'Drop Day' is the event's own name, kept as Epic wrote it"
+  },
+  {
+   "text": "Ya llegaron las variantes de espíritus congelados (espíritus en versión congelada)",
+   "source": "news.json",
+   "match": [
+    "Frozen Sprite variants have arrived"
+   ],
+   "visual": "es-419 calls Sprites 'espíritus' (Dec 11, 18 and 22 shorts) and Frozen 'congelada' (Epic's es-419 shop data: rarity 'Serie congelada'); a variant is a version"
+  },
+  {
+   "text": "Aterriza (entra a una partida) y búscalas antes de que se enfríe el rastro",
+   "source": "news.json",
+   "match": [
+    "so drop in and track them down before the trail goes cold"
+   ],
+   "visual": "'drop in' = land on the island from the Battle Bus, i.e. play a match; 'before the trail goes cold' kept as the same idiom (se enfríe el rastro); the tile gives no end date, so none is said"
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / FIND FROZEN SPRITE VARIANTS",
+  "GET READY FOR A SUPER CHILL DROP DAY!",
+  "FROZEN SPRITE VARIANTS HAVE ARRIVED,",
+  "SO DROP IN AND TRACK THEM DOWN BEFORE THE TRAIL GOES COLD.",
+  "¡ESPÍRITUS / CONGELADOS!",
+  "QUÉ LLEGÓ / ESPÍRITUS EN VERSIÓN CONGELADA",
+  "QUÉ HACER / ATERRIZA Y BÚSCALOS",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¡NOTICIA NUEVA",
+  "EN FORTNITE!",
+  "SALIÓ EN INGLÉS,",
+  "ASÍ QUE TE",
+  "LA TRADUZCO:",
+  "¡PREPÁRATE PARA",
+  "UN DROP DAY",
+  "SÚPER HELADO!",
+  "¡YA LLEGARON LAS",
+  "VARIANTES DE",
+  "ESPÍRITUS",
+  "CONGELADOS!",
+  "ASÍ QUE ATERRIZA",
+  "Y BÚSCALAS ANTES",
+  "DE QUE SE",
+  "ENFRÍE EL",
+  "RASTRO.",
+  "O SEA: YA",
+  "HAY ESPÍRITUS EN",
+  "VERSIÓN",
+  "CONGELADA.",
+  "¡ENTRA A UNA",
+  "PARTIDA Y VE",
+  "A BUSCARLOS!",
+  "¿YA ENCONTRASTE",
+  "UNO?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
