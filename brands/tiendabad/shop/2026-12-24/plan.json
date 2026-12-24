@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-24",
+ "dateLabel": "24 DIC",
+ "dateLong": "24 de diciembre",
+ "resetLabel": "6 PM",
+ "resetZone": "CDMX",
+ "dealOutLabel": "28 DIC",
+ "dealOutTime": "6 PM",
+ "deal": {
+  "name": "LOTE CARRERA DEFINITIVA",
+  "final": 3500,
+  "regular": 7500,
+  "out": "2026-12-28T23:59:59.999Z",
+  "in": "2026-12-24",
+  "outfits": [
+   {
+    "id": "CID_938_Athena_Commando_M_Football20_B_I18W6",
+    "name": "Líder de la línea",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_938_athena_commando_m_football20_b_i18w6/featured.png",
+    "price": 1500,
+    "out": "2026-12-28"
+   },
+   {
+    "id": "CID_937_Athena_Commando_M_Football20_UIC2Q",
+    "name": "Asaltador agresivo",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_937_athena_commando_m_football20_uic2q/featured.png",
+    "price": 1500,
+    "out": "2026-12-28"
+   },
+   {
+    "id": "CID_939_Athena_Commando_M_Football20_C_9OP0F",
+    "name": "Dios del desmarque",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_939_athena_commando_m_football20_c_9op0f/featured.png",
+    "price": 1500,
+    "out": "2026-12-28"
+   },
+   {
+    "id": "CID_940_Athena_Commando_M_Football20_D_ZID7Q",
+    "name": "Zar de la zona roja",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_940_athena_commando_m_football20_d_zid7q/featured.png",
+    "price": 1500,
+    "out": "2026-12-28"
+   }
+  ],
+  "saving": 4000,
+  "pct": 53
+ },
+ "dealBest": false,
+ "og": {
+  "chapter": 1,
+  "season": 5,
+  "gapDays": 174,
+  "gapName": null,
+  "outfits": [
+   {
+    "id": "CID_191_Athena_Commando_M_SushiChef",
+    "name": "Maestro del sushi",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_191_athena_commando_m_sushichef/featured.png",
+    "price": 1200,
+    "out": "2026-12-24",
+    "gapDays": 174
+   }
+  ]
+ },
+ "last": {
+  "count": 11,
+  "outfits": [
+   {
+    "id": "CID_577_Athena_Commando_F_CODSquadPlaid",
+    "name": "Cuatrera",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_577_athena_commando_f_codsquadplaid/featured.png",
+    "price": 1200,
+    "out": "2026-12-24"
+   },
+   {
+    "id": "CID_641_Athena_Commando_M_SweaterWeather",
+    "name": "Dolph",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_641_athena_commando_m_sweaterweather/featured.png",
+    "price": 1200,
+    "out": "2026-12-24"
+   },
+   {
+    "id": "CID_191_Athena_Commando_M_SushiChef",
+    "name": "Maestro del sushi",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_191_athena_commando_m_sushichef/featured.png",
+    "price": 1200,
+    "out": "2026-12-24"
+   },
+   {
+    "id": "CID_047_Athena_Commando_F_HolidayReindeer",
+    "name": "Saqueadora de nariz roja",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_047_athena_commando_f_holidayreindeer/featured.png",
+    "price": 1200,
+    "out": "2026-12-24"
+   },
+   {
+    "id": "CID_576_Athena_Commando_M_CODSquadPlaid",
+    "name": "Vaquero",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_576_athena_commando_m_codsquadplaid/featured.png",
+    "price": 1200,
+    "out": "2026-12-24"
+   },
+   {
+    "id": "CID_867_Athena_Commando_M_Myth",
+    "name": "Morro",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_867_athena_commando_m_myth/featured.png",
+    "price": 1800,
+    "out": null
+   }
+  ]
+ },
+ "roles": [
+  "intro",
+  "hook",
+  "deal_name",
+  "deal_price",
+  "saving",
+  "og_name",
+  "og_era",
+  "last",
+  "ask",
+  "code",
+  "thanks"
+ ],
+ "phrases": [
+  "Esta es la tienda de objetos de hoy, 24 de diciembre.",
+  "¡Tres cosas antes de gastar un solo pavo!",
+  "El LOTE CARRERA DEFINITIVA:",
+  "3500 pavos, en vez de 7500.",
+  "¡Te ahorras 4000!",
+  "Maestro del sushi está en la tienda.",
+  "Es del Capítulo 1, Temporada 5, y no salía desde hace 174 días.",
+  "Y once skins están en su último día, cinco de ellas raras.",
+  "¿Vas a comprar algo hoy?",
+  "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+  "¡Gracias por ver! Síguenos para más contenido diario."
+ ]
+}

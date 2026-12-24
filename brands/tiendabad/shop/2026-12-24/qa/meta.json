@@ -1,0 +1,110 @@
+{
+ "duration": 27.9,
+ "caption": "Tienda de objetos de Fortnite, 24 de diciembre: el LOTE CARRERA DEFINITIVA cuesta 3500 V-Bucks en vez de 7500 (ahorras 4000), Maestro del sushi está en la tienda (Capítulo 1, Temporada 5, 174 días sin salir) y 11 skins se van el 24 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "LOTE CARRERA DEFINITIVA: 3500 V-Bucks, regular 7500",
+   "source": "shop.json",
+   "match": [
+    "LOTE CARRERA DEFINITIVA",
+    "\"finalPrice\": 3500",
+    "\"regularPrice\": 7500"
+   ]
+  },
+  {
+   "text": "Maestro del sushi: Capítulo 1, Temporada 5",
+   "source": "history.json",
+   "match": [
+    "Maestro del sushi",
+    "\"chapter\": 1",
+    "\"season\": 5"
+   ]
+  },
+  {
+   "text": "174 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 174"
+   ]
+  },
+  {
+   "text": "11 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 11"
+   ]
+  }
+ ],
+ "text": [
+  "LÍDER DE LA LÍNEA",
+  "MAESTRO DEL SUSHI",
+  "CUATRERA",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 24 DIC",
+  "1 · OFERTA",
+  "ASALTADOR AGRESIVO",
+  "DIOS DEL DESMARQUE",
+  "ZAR DE LA ZONA ROJA",
+  "3500",
+  "7500",
+  "LOTE CARRERA DEFINITIVA · SE VA EL 28 DIC",
+  "-53% / AHORRAS 4000",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 5",
+  "¡174 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "DOLPH",
+  "SAQUEADORA DE NARIZ ROJA",
+  "VAQUERO",
+  "MORRO",
+  "+5 MÁS",
+  "SE VAN EL 24 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "24 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE CARRERA",
+  "DEFINITIVA:",
+  "3500 PAVOS,",
+  "EN VEZ DE",
+  "7500.",
+  "¡TE AHORRAS",
+  "4000!",
+  "MAESTRO DEL",
+  "SUSHI ESTÁ EN",
+  "LA TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 5,",
+  "Y NO SALÍA",
+  "DESDE HACE 174",
+  "DÍAS.",
+  "Y ONCE SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "CINCO DE ELLAS",
+  "RARAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
