@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "CID_942_Athena_Commando_F_Football20_YQUPK.json",
+   "source": "Epic cosmetics data for Asaltante de la alineación (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_942_Athena_Commando_F_Football20_YQUPK?language=es-419",
+   "fetched_utc": "2026-12-25T17:13:49Z"
+  },
+  {
+   "file": "CID_203_Athena_Commando_M_CloakedStar.json",
+   "source": "Epic cosmetics data for Estrella oculta (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_203_Athena_Commando_M_CloakedStar?language=es-419",
+   "fetched_utc": "2026-12-25T17:13:49Z"
+  },
+  {
+   "file": "Character_CargoLying.json",
+   "source": "Epic cosmetics data for Nikki (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_CargoLying?language=es-419",
+   "fetched_utc": "2026-12-25T17:13:49Z"
+  }
+ ]
+}

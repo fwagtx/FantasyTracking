@@ -1,0 +1,65 @@
+{
+ "phrases": [
+  {
+   "text": "¡Noticia nueva en Fortnite! Esto dice el juego:",
+   "pause": 0.25
+  },
+  {
+   "text": "¡Consigue el doble de PE en Batalla campal, Batalla campal en primera persona y Fortnite: Recarga!",
+   "pause": 0.15,
+   "take_end": true,
+   "say": "¡Consigue el doble de pe e en Batalla campal, Batalla campal en primera persona y Fortnite: Recarga!"
+  },
+  {
+   "text": "Desde el sábado a las 8 de la mañana, hora de México, hasta el domingo a la misma hora.",
+   "pause": 0.2,
+   "take_end": true,
+   "say": "Desde el sábado a las ocho de la mañana, hora de México, hasta el domingo a la misma hora."
+  },
+  {
+   "text": "Luego, salta a las Horas infinitas en Batalla campal y en primera persona.",
+   "pause": 0.15,
+   "take_end": true
+  },
+  {
+   "text": "¡Con tres granadas de choque y más probabilidades de obtener variantes de espíritu infinito en todos los cofres!",
+   "pause": 0.15,
+   "take_end": true
+  },
+  {
+   "text": "Son de 1 a 3 de la tarde y de 8 a 10 de la noche, hora de México.",
+   "pause": 0.3,
+   "take_end": true,
+   "say": "Son de una a tres de la tarde y de ocho a diez de la noche, hora de México."
+  },
+  {
+   "text": "O sea: el sábado 26 a las 8 de la mañana empieza el doble de PE, y dura 24 horas.",
+   "pause": 0.15,
+   "take_end": true,
+   "say": "O sea: el sábado veintiséis a las ocho de la mañana empieza el doble de pe e, y dura veinticuatro horas."
+  },
+  {
+   "text": "Y en las Horas infinitas salen más variantes de espíritu infinito en los cofres.",
+   "pause": 0.3,
+   "take_end": true
+  },
+  {
+   "text": "¿Vas a jugar este fin de semana? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}

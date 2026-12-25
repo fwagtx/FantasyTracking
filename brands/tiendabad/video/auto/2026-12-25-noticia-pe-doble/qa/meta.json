@@ -1,0 +1,139 @@
+{
+ "duration": 45,
+ "caption": "Noticia nueva en Fortnite: doble de PE en Batalla campal, Batalla campal en primera persona y Recarga, del sábado 26 de diciembre a las 8 AM al domingo 27 a las 8 AM, hora de México ⏰ Luego, Horas infinitas en Batalla campal y en primera persona, de 1 a 3 PM y de 8 a 10 PM, con tres granadas de choque y más variantes de espíritu infinito en todos los cofres\n¿Vas a jugar este fin de semana? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «Doble de PE y Horas infinitas» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Doble de PE y Horas infinitas\"",
+    "\"body\": \"¡Consigue el doble de PE en Batalla campal, Batalla campal en primera persona y Fortnite: Recarga desde el sábado a las 11:00 AR y 8:00 MX hasta el domingo a la misma hora!Luego, salta a las Horas infinitas en Batalla campal y Batalla campal en primera persona con tres granadas de choque y probabilidades aumentadas de obtener variantes de espíritu infinito en todos los cofres, de 16:00 a 18:00 AR o 13:00 a 15:00 MX y de 22:00 a 1:00 AR o 20:00 a 22:00 MX.\""
+   ]
+  },
+  {
+   "text": "Salió en español en el juego (feed es-419)",
+   "source": "manifest.json",
+   "match": [
+    "https://fortnite-api.com/v2/news/br?language=es-419"
+   ]
+  },
+  {
+   "text": "Doble de PE en Batalla campal, Batalla campal en primera persona y Recarga",
+   "source": "news.json",
+   "match": [
+    "¡Consigue el doble de PE en Batalla campal, Batalla campal en primera persona y Fortnite: Recarga"
+   ],
+   "visual": "Epic's own es-419 names, quoted as the tile gives them ('Fortnite: Recarga' shortened to Recarga in the caption)"
+  },
+  {
+   "text": "Del sábado 26 de diciembre a las 8 AM al domingo 27 a las 8 AM, hora de México (24 horas)",
+   "source": "news.json",
+   "match": [
+    "desde el sábado a las 11:00 AR y 8:00 MX hasta el domingo a la misma hora!"
+   ],
+   "visual": "the tile is new in the Fri Dec 25, 2026 feed, so Saturday is Dec 26 and Sunday Dec 27; 8:00 MX to the same hour Sunday is 24 hours; 11:00 AR (UTC-3) = 8:00 MX (UTC-6), and the English feed's copy of the tile (fetched 17:11 UTC) says 9 AM ET Saturday to 9 AM ET Sunday, the same instant"
+  },
+  {
+   "text": "Luego, Horas infinitas en Batalla campal y en primera persona, con tres granadas de choque y más probabilidades de obtener variantes de espíritu infinito en todos los cofres",
+   "source": "news.json",
+   "match": [
+    "Luego, salta a las Horas infinitas en Batalla campal y Batalla campal en primera persona con tres granadas de choque y probabilidades aumentadas de obtener variantes de espíritu infinito en todos los cofres"
+   ],
+   "visual": "the day is left as the tile gives it ('Luego'), not stated; 'probabilidades aumentadas' = more of them in chests"
+  },
+  {
+   "text": "Horas infinitas de 1 a 3 PM y de 8 a 10 PM, hora de México",
+   "source": "news.json",
+   "match": [
+    "13:00 a 15:00 MX",
+    "20:00 a 22:00 MX"
+   ],
+   "visual": "only the Mexico times are used: the tile's Argentina time for the second window ('22:00 a 1:00 AR') is three hours long and does not match its own '20:00 a 22:00 MX' (that is 23:00-1:00 AR); the English feed's copy (2-4 PM ET and 9-11 PM ET) confirms 1-3 PM and 8-10 PM MX"
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / DOBLE DE PE Y HORAS INFINITAS",
+  "¡CONSIGUE EL DOBLE DE PE EN BATALLA CAMPAL, BATALLA CAMPAL EN PRIMERA PERSONA Y FORTNITE: RECARGA",
+  "DESDE EL SÁBADO A LAS 11:00 AR Y 8:00 MX HASTA EL DOMINGO A LA MISMA HORA!",
+  "LUEGO, SALTA A LAS HORAS INFINITAS EN BATALLA CAMPAL Y BATALLA CAMPAL EN PRIMERA PERSONA CON TRES GRANADAS DE CHOQUE Y PROBABILIDADES AUMENTADAS DE OBTENER VARIANTES DE ESPÍRITU INFINITO EN TODOS LOS COFRES",
+  "¡DOBLE DE PE / ESTE SÁBADO!",
+  "HORAS INFINITAS · HORA DE MÉXICO / 1 A 3 PM Y 8 A 10 PM",
+  "DOBLE DE PE · HORA DE MÉXICO / SÁB 26, 8 AM · 24 HORAS",
+  "EN TODOS LOS COFRES / MÁS VARIANTES DE ESPÍRITU INFINITO",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¡NOTICIA NUEVA",
+  "EN FORTNITE!",
+  "ESTO DICE EL",
+  "JUEGO:",
+  "¡CONSIGUE EL",
+  "DOBLE DE PE",
+  "EN BATALLA",
+  "CAMPAL,",
+  "BATALLA CAMPAL",
+  "EN PRIMERA",
+  "PERSONA Y",
+  "FORTNITE:",
+  "RECARGA!",
+  "DESDE EL SÁBADO",
+  "A LAS 8",
+  "DE LA MAÑANA,",
+  "HORA DE MÉXICO,",
+  "HASTA EL DOMINGO",
+  "A LA MISMA",
+  "HORA.",
+  "LUEGO,",
+  "SALTA A LAS",
+  "HORAS INFINITAS",
+  "CAMPAL Y EN",
+  "PRIMERA PERSONA.",
+  "¡CON TRES",
+  "GRANADAS DE",
+  "CHOQUE Y MÁS",
+  "PROBABILIDADES",
+  "DE OBTENER",
+  "VARIANTES DE",
+  "ESPÍRITU",
+  "INFINITO EN",
+  "TODOS LOS",
+  "COFRES!",
+  "SON DE 1",
+  "A 3 DE",
+  "LA TARDE Y",
+  "DE 8 A",
+  "10 DE LA",
+  "NOCHE,",
+  "HORA DE MÉXICO.",
+  "O SEA: EL",
+  "SÁBADO 26 A",
+  "LAS 8 DE",
+  "LA MAÑANA",
+  "EMPIEZA EL DOBLE",
+  "DE PE,",
+  "Y DURA 24",
+  "HORAS.",
+  "Y EN LAS",
+  "SALEN MÁS",
+  "INFINITO EN LOS",
+  "COFRES.",
+  "¿VAS A JUGAR",
+  "ESTE FIN DE",
+  "SEMANA?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

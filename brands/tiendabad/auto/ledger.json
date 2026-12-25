@@ -1360,6 +1360,27 @@
    ],
    "folder": "video/auto/2026-12-31-adivina-temporada",
    "note": "Every named map place already has its '¿Dónde está?' except the two edge places held for the owner's map-edge decision, so this slot got a quiz (the sixth evening in a row, Dec 26-31)."
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "13:00",
+   "format": "Noticia del juego",
+   "topic": "Doble de PE y Horas infinitas (nueva en el feed es-419 del 25 dic, en español): doble de PE en Batalla campal, Batalla campal en primera persona y Recarga del sábado 26 a las 8 AM al domingo 27 a las 8 AM, hora de México; luego Horas infinitas de 1 a 3 PM y de 8 a 10 PM con tres granadas de choque y más variantes de espíritu infinito en los cofres",
+   "folder": "video/auto/2026-12-25-noticia-pe-doble",
+   "note": "Same kind of weekend tile as the Dec 18 'XP doble' short (that was the Dec 19-20 weekend; this is Dec 26-27). It replaced 'Find Frozen Sprite Variants' (the Dec 24 topic, already published); no queued post used the removed tile. Only the Mexico times are used: the tile's second Argentina window does not match its own Mexico time; the English copy of the tile confirms the Mexico times."
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Asaltante de la alineación (Cap. 2 T4), Estrella oculta (Cap. 1 T5), Nikki (Cap. 7 T4)",
+   "ids": [
+    "CID_942_Athena_Commando_F_Football20_YQUPK",
+    "CID_203_Athena_Commando_M_CloakedStar",
+    "Character_CargoLying"
+   ],
+   "folder": "video/auto/2027-01-01-adivina-temporada",
+   "note": "Every named map place already has its '¿Dónde está?' except the two edge places held for the owner's map-edge decision, so this slot got a quiz (the seventh evening in a row, Dec 26 to Jan 1)."
   }
  ]
 }
