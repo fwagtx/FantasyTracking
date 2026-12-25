@@ -1,0 +1,108 @@
+{
+ "duration": 28.1,
+ "caption": "Tienda de objetos de Fortnite, 25 de diciembre: el Lote Jóvenes invernales cuesta 2800 V-Bucks en vez de 6600 (ahorras 3800), Wukong está en la tienda (Capítulo 1, Temporada 2, 273 días sin salir) y 6 skins se van el 25 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Jóvenes invernales: 2800 V-Bucks, regular 6600",
+   "source": "shop.json",
+   "match": [
+    "Lote Jóvenes invernales",
+    "\"finalPrice\": 2800",
+    "\"regularPrice\": 6600"
+   ]
+  },
+  {
+   "text": "Wukong: Capítulo 1, Temporada 2",
+   "source": "history.json",
+   "match": [
+    "Wukong",
+    "\"chapter\": 1",
+    "\"season\": 2"
+   ]
+  },
+  {
+   "text": "273 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 273"
+   ]
+  },
+  {
+   "text": "6 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 6"
+   ]
+  }
+ ],
+ "text": [
+  "STARFIRE CABAÑA INVERNAL",
+  "WUKONG",
+  "ARTILLERA DE JENGIBRE",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 25 DIC",
+  "1 · OFERTA",
+  "ROBIN SNOWBOARDER",
+  "CYBORG GLACIAL",
+  "2800",
+  "6600",
+  "LOTE JÓVENES INVERNALES · SE VA EL 7 ENE",
+  "-58% / AHORRAS 3800",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 2",
+  "¡273 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "ESTRELLA OCULTA",
+  "MERODEADOR NAVIDEÑO",
+  "JEFE OBSIDIANO",
+  "CAMPANILLA DE NIEVE",
+  "PIJAMA PEPPERONI",
+  "SE VAN EL 25 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "25 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE JÓVENES",
+  "INVERNALES:",
+  "2800 PAVOS,",
+  "EN VEZ DE",
+  "6600.",
+  "¡TE AHORRAS",
+  "3800!",
+  "WUKONG ESTÁ EN",
+  "LA TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 2,",
+  "Y NO SALÍA",
+  "DESDE HACE 273",
+  "DÍAS.",
+  "Y SEIS SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "CUATRO DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
