@@ -82,7 +82,11 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        # "Lo-is", "Stéwie", "Bri-án", "Se-áfue", "Uíte Uidóu", "Kóji" (jota) and "Palalalapalito"
        "Peter Griffin": "Píter Grífin", "Lois Griffin": "Lóis Grífin", "Glenn Quagmire": "Glen Cuágmair", "Stewie": "Stiúi",
        "Brian": "Bráian", "Seafue": "Sifiú", "White Widow": "Uáit Uídou", "Kōji": "Kóyi",
-       "Pa-La-La-La-Palito de pez": "Pa la la la Palito de pez"}
+       "Pa-La-La-La-Palito de pez": "Pa la la la Palito de pez",
+       # 2026-12-26 (the week's news video, checked with the phonemizer): left alone they came out as "Og-uárts" (silent h), "Ulk",
+       # "Te Pu-ni-sér", "eme jota", "Bru-se Ba-nér" and "Lá-pin"; Latin American fans say "Jógwarts" and "Jolk", as the dubs do
+       "Hogwarts": "Jógwarts", "Hulk": "Jolk", "The Punisher": "De Pánicher", "MJ": "Em Yei", "Bruce Banner": "Brus Báner",
+       "Lapin": "Lapín"}
 
 
 def say_names(s):

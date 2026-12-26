@@ -1,0 +1,33 @@
+{
+ "fetched": {
+  "news.json": "2026-12-26T11:14:46Z",
+  "news-en.json": "2026-12-26T11:14:46Z",
+  "cosmetics.json": "2026-12-26T11:17:07Z"
+ },
+ "ids": {
+  "MJ (Sin camino a casa)": "CID_A_317_Athena_Commando_F_Lateral_HIKN9",
+  "Spider-Man (Un nuevo día)": "Character_HerbalFist",
+  "The Punisher": "Character_FluidWedge",
+  "Hulk": "Character_BasilStrong",
+  "Soñador supremo": "Character_DroveRay",
+  "Aventurero atrevido": "Character_DroveRay_B",
+  "Rebelde radiante": "Character_DroveRay_C",
+  "Bromista brillante": "Character_DroveRay_D",
+  "Cazador de cuentos": "Character_DroveRay_E",
+  "Compañera confiable": "Character_ToadCycle",
+  "Vigilante valiente": "Character_ToadCycle_B",
+  "Custodia del conocimiento": "Character_ToadCycle_C",
+  "Fabricante de fechorías": "Character_ToadCycle_D",
+  "Cuidadora de criaturas": "Character_ToadCycle_E",
+  "Lapin": "Character_JadedHare",
+  "Renard": "Character_SewMesa",
+  "Cajina": "CID_740_Athena_Commando_F_CardboardCrew",
+  "Encajado": "CID_739_Athena_Commando_M_CardboardCrew",
+  "Disparo lejano": "CID_275_Athena_Commando_M_SniperHood",
+  "Po": "Character_GeoidTusk",
+  "Maestra tigresa": "Character_FilterSamba",
+  "Tai Lung": "Character_MatchHockey",
+  "Zampabotín": "Character_PatientBengal"
+ },
+ "also": "shop.json: the 28 offers of shop/2026-12-26/shop.json that hold an outfit shown here, copied verbatim; Zampabotín (not sold in the shop) found by name with the cosmetics search, es-419"
+}

@@ -1,0 +1,808 @@
+{
+ "title": "Noticias de la semana: 26 de diciembre",
+ "caption": "Las noticias de Fortnite de la semana ⚡ Doble de PE este fin de semana y las Horas infinitas (hora CDMX), Zampabotín y la tienda: la Celebración de Hogwarts, MJ, Spider-Man y The Punisher, Hulk, Lapin y Renard, Cajina y Encajado.\n¿Qué te gustó más? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #NoticiasFortnite #FortniteEspañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «Doble de PE y Horas infinitas», en el feed en español (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Doble de PE y Horas infinitas\"",
+    "¡Consigue el doble de PE en Batalla campal, Batalla campal en primera persona y Fortnite: Recarga desde el sábado a las 11:00 AR y 8:00 MX hasta el domingo a la misma hora!",
+    "Luego, salta a las Horas infinitas en Batalla campal y Batalla campal en primera persona con tres granadas de choque y probabilidades aumentadas de obtener variantes de espíritu infinito en todos los cofres",
+    "13:00 a 15:00 MX",
+    "20:00 a 22:00 MX"
+   ],
+   "visual": "es-419 tile id 4d076dcd6e23..., English copy baaddf1a5b89...; last week's English-only tile was abfe72d151bc... (Dec 19 feed), so this is a new tile in the Fri Dec 25 feed and this Saturday is Dec 26"
+  },
+  {
+   "text": "Doble de PE en Batalla campal, Batalla campal en primera persona y Recarga, del sábado 26 a las 8 AM al domingo 27 a la misma hora, hora de México",
+   "source": "news.json",
+   "match": [
+    "¡Consigue el doble de PE en Batalla campal, Batalla campal en primera persona y Fortnite: Recarga",
+    "desde el sábado a las 11:00 AR y 8:00 MX hasta el domingo a la misma hora!"
+   ],
+   "visual": "11:00 AR (UTC-3) = 8:00 MX (UTC-6); 8:00 MX to the same hour Sunday is 24 hours; the video goes live Sat Dec 26 at 3 PM CDMX, so 'empezó hoy' and 'hasta mañana, domingo 27'"
+  },
+  {
+   "text": "La copia en inglés de la noticia da las mismas horas: 9 AM ET = 8 AM hora de México; 2-4 PM ET y 9-11 PM ET = 1-3 PM y 8-10 PM hora de México",
+   "source": "news-en.json",
+   "match": [
+    "Double XP and Infinite Hours",
+    "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday!",
+    "2-4 PM ET and 9-11 PM ET"
+   ],
+   "visual": "ET is UTC-5 in December and Mexico City UTC-6"
+  },
+  {
+   "text": "Horas infinitas en Batalla campal y Batalla campal en primera persona, de 1 a 3 PM y de 8 a 10 PM hora de México (la noticia no dice el día), con tres granadas de choque y más probabilidades de variantes de espíritu infinito en todos los cofres",
+   "source": "news.json",
+   "match": [
+    "Luego, salta a las Horas infinitas en Batalla campal y Batalla campal en primera persona con tres granadas de choque y probabilidades aumentadas de obtener variantes de espíritu infinito en todos los cofres",
+    "13:00 a 15:00 MX",
+    "20:00 a 22:00 MX"
+   ],
+   "visual": "only the Mexico times are said or shown: the tile's second Argentina window, 22:00 a 1:00 AR, doesn't match its own 20:00 a 22:00 MX (= 23:00 a 1:00 AR); the quote card shows the tile up to 'cofres', before the times"
+  },
+  {
+   "text": "Qué es un infinito: ganas una partida, invades otra en curso con el mismo equipamiento, y cada victoria sube tu nivel de infinito",
+   "source": "news.json",
+   "match": [
+    "Gana para convertirte en un infinito",
+    "Consigue una victoria para convertirte en un infinito y luego invade una partida en curso con el mismo equipamiento y escudos ligeramente aumentados. Cada victoria aumenta tu nivel de infinito."
+   ]
+  },
+  {
+   "text": "Noticia del juego: «Abre cuatro regalos para Zampabotín» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Abre cuatro regalos para Zampabotín\"",
+    "¡Es la temporada de Zampabotín! Abre cuatro regalos en la cabaña del Festival de invierno para desbloquear el atuendo Zampabotín."
+   ]
+  },
+  {
+   "text": "La descripción de Zampabotín en el juego: Es la temporada... ¡del saqueo!",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Zampabotín\"",
+    "\"description\": \"Es la temporada... ¡del saqueo!\""
+   ]
+  },
+  {
+   "text": "Celebración de Hogwarts, su propia sección: diez atuendos a 1500 pavos cada uno, hasta el 29 de diciembre",
+   "source": "shop.json",
+   "match": [
+    "\"name\": \"Celebración de Hogwarts\", \"index\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Dynamic Dreamer for 1500 MtxCurrency\", \"offerId\": \"v2:/a971b50a75b68e103eca2185722047df8b4dfd54fc37a3c6c6371bd4b1d62e57\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Audacious Adventurer for 1500 MtxCurrency\", \"offerId\": \"v2:/2aaa9438eb985f9e452122b4c6b691be39caa685d55e8c2162498812fc9be376\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Radiant Rebel for 1500 MtxCurrency\", \"offerId\": \"v2:/a9e7d100ed0e63d1b99f830de1b1ac76e6ced1fd3482aa3103f4318e7a759186\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Prank Prodigy for 1500 MtxCurrency\", \"offerId\": \"v2:/9c2d296d53f7653064d5183424c67a632f48d05bcb343ae46420bbe9f9a4653a\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Story Seeker for 1500 MtxCurrency\", \"offerId\": \"v2:/0df1cfe631bb020e1efbc0f988e8618a26e58eb53f83c4137e21f4dfc668b6aa\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Fearless Friend for 1500 MtxCurrency\", \"offerId\": \"v2:/1f53c197af5cea901575b25eb493cd11cd4ceeae09516bac84cef170a2a9b6a8\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Hallway Hero for 1500 MtxCurrency\", \"offerId\": \"v2:/86b674c4740051a126833bc28dd7f96387de4c0b7976028b877ea70db9176a54\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Knowledge Keeper for 1500 MtxCurrency\", \"offerId\": \"v2:/bd89d93365dd2e639d18540c5ca0dd0f1f62aca83e844f93e86164a1b48a56f5\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Mischief Maker for 1500 MtxCurrency\", \"offerId\": \"v2:/3bb38549658d97f51a21443a460ade31f3df85e32cea2461437c2fcef61d6961\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Creature Caretaker for 1500 MtxCurrency\", \"offerId\": \"v2:/3b56be97b04a6f8e06862e84a4daf399d624584856e5cc85ae233cd41b596ee8\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\""
+   ],
+   "visual": "outDate 2026-12-29T23:59:59.999Z = Dec 29, 5:59 PM CDMX"
+  },
+  {
+   "text": "Los diez volvieron hoy y no estaban desde octubre (último día en la tienda: 23 de octubre)",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Soñador supremo\"",
+    "\"name\": \"Aventurero atrevido\"",
+    "\"name\": \"Rebelde radiante\"",
+    "\"name\": \"Bromista brillante\"",
+    "\"name\": \"Cazador de cuentos\"",
+    "\"name\": \"Compañera confiable\"",
+    "\"name\": \"Vigilante valiente\"",
+    "\"name\": \"Custodia del conocimiento\"",
+    "\"name\": \"Fabricante de fechorías\"",
+    "\"name\": \"Cuidadora de criaturas\"",
+    "2026-10-23T00:00:00Z",
+    "2026-12-26T00:00:00Z"
+   ],
+   "visual": "every one of the ten shopHistory lists: ... 2026-10-22, 2026-10-23, then 2026-12-26 (checked one by one)"
+  },
+  {
+   "text": "Lote Celebración de Hogwarts: los diez atuendos, la mochila Búho nival, el pico Saeta de Fuego y el gesto Sorpresón, 3200 en vez de 16 700",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 16700, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Dynamic Dreamer, 1 x Audacious Adventurer, 1 x Radiant Rebel, 1 x Prank Prodigy, 1 x Story Seeker, 1 x Fearless Friend, 1 x Hallway Hero, 1 x Knowledge Keeper, 1 x Mischief Maker, 1 x Creature Caretaker, 1 x Snowy Owl, 1 x Firebolt, 1 x Fiery Surprise for -1 MtxCurrency\", \"offerId\": \"v2:/7e516dc639e7e7dacd76fc4bd843156abd08ebd7ff6f2f3c427d0ee19d24e644\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"name\": \"Búho nival\"",
+    "\"name\": \"Saeta de Fuego\"",
+    "\"name\": \"Sorpresón\"",
+    "\"name\": \"Lote Celebración de Hogwarts\""
+   ],
+   "visual": "the bundle's brItems are the ten outfits, then Búho nival (Mochila retro), Saeta de Fuego (Pico) and Sorpresón (Gesto)"
+  },
+  {
+   "text": "Cuatro de sus descripciones en el juego",
+   "source": "cosmetics.json",
+   "match": [
+    "\"description\": \"Sueña a lo grande.\"",
+    "\"description\": \"Siempre tiene una broma bajo la manga.\"",
+    "\"description\": \"¿Qué tiene de malo hacer travesuras?\"",
+    "\"description\": \"Todas las criaturas son bienvenidas en su corazón de oro.\""
+   ]
+  },
+  {
+   "text": "MJ (Sin camino a casa) volvió hoy después de 666 días (desde febrero de 2025); su descripción",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"MJ (Sin camino a casa)\"",
+    "2025-02-28T00:00:00Z",
+    "\"description\": \"Hola, nerds.\""
+   ],
+   "visual": "MJ's shopHistory: ... 2025-02-27, 2025-02-28, then 2026-12-26; Feb 28, 2025 to Dec 26, 2026 is 666 days"
+  },
+  {
+   "text": "MJ en la sección de Marvel, 1500 pavos con su mochila, hasta el 1 de enero",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x MJ (No Way Home), 1 x MJ's Bookbag for -1 MtxCurrency\", \"offerId\": \"v2:/b794c9b91ff8072f871441adeae4e69494451a05be937ffc51ae6f8671ff0c11\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"name\": \"Mochila de MJ\"",
+    "\"name\": \"Marvel\", \"index\""
+   ],
+   "visual": "outDate 2027-01-01T23:59:59.999Z"
+  },
+  {
+   "text": "Spider-Man (Un nuevo día) y The Punisher volvieron después de 132 días; sus descripciones",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Spider-Man (Un nuevo día)\"",
+    "\"name\": \"The Punisher\"",
+    "2026-08-16T00:00:00Z",
+    "\"description\": \"Tu amigable y olvidado Spider-Man.\"",
+    "\"description\": \"Sin remordimiento.\""
+   ],
+   "visual": "both shopHistory lists: ... 2026-08-15, 2026-08-16, then 2026-12-26; Aug 16 to Dec 26 is 132 days"
+  },
+  {
+   "text": "Spider-Man y The Punisher: 1500 cada uno con su mochila; Lote Un nuevo día 2400 en vez de 4900, hasta el 1 de enero",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Spider-Man (Brand New Day), 1 x Arachno-Pack for -1 MtxCurrency\", \"offerId\": \"v2:/61d2592e0cbe53d56895569f750e232142189a7bd4a1976d5b66369446b8d024\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x The Punisher, 1 x Frank's Goodie Bag for -1 MtxCurrency\", \"offerId\": \"v2:/7aa0d68fbda4073d937796b5cc950ba0c7bcf354a60535af9d8f43bc038e407f\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 4900, \"finalPrice\": 2400, \"devName\": \"[VIRTUAL]1 x Spider-Man (Brand New Day), 1 x Arachno-Pack, 1 x The Punisher, 1 x Frank's Goodie Bag, 1 x Spider-Sense, 1 x Web Whip, 1 x Frank's Arsenal for -1 MtxCurrency\", \"offerId\": \"v2:/e4282271b12ee18f7a3587f655d9d6ff848295f097d00c9976391086a5b0832a\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"name\": \"Equipo arácnido\"",
+    "\"name\": \"Bolsa de sorpresas de Frank\""
+   ]
+  },
+  {
+   "text": "Hulk volvió después de 132 días; su descripción",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Hulk\"",
+    "2026-08-16T00:00:00Z",
+    "\"description\": \"El monstruoso alter ego del doctor Bruce Banner.\""
+   ],
+   "visual": "Hulk's shopHistory: ... 2026-08-15, 2026-08-16, then 2026-12-26"
+  },
+  {
+   "text": "Hulk 1500 con su mochila; Lote Hulk 1800 en vez de 2600, hasta el 1 de enero",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Hulk, 1 x Gamma Chamber for -1 MtxCurrency\", \"offerId\": \"v2:/c78bc20baa093d840047ac82b198cfde49cbb0c998398d09da82f280f75e82e8\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 2600, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Hulk, 1 x Gamma Chamber, 1 x Demolisher, 1 x HULK SMASH!, 1 x Warning: Gamma Rays for -1 MtxCurrency\", \"offerId\": \"v2:/46f4bb48ca470b32036722c7f4eb7a94470c666052f1727b7cb2a8036b072c92\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"name\": \"Cámara de rayos gamma\""
+   ]
+  },
+  {
+   "text": "Lapin y Renard, del Capítulo 6, Temporada 2, volvieron: Renard después de 212 días (desde mayo), Lapin después de 136 (desde agosto); sus descripciones",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Lapin\"",
+    "\"name\": \"Renard\"",
+    "2026-05-28T00:00:00Z",
+    "2026-08-12T00:00:00Z",
+    "\"text\": \"Introducido en Capítulo 6, Temporada 2.\"",
+    "\"description\": \"Sigue a la coneja blanca… si te atreves.\"",
+    "\"description\": \"Embauca con astucia y tiene un travieso sentido de la venganza.\""
+   ],
+   "visual": "Renard: ... 2026-05-27, 2026-05-28, then 2026-12-26 (212 days); Lapin: ... 2026-08-11, 2026-08-12, then 2026-12-26 (136 days)"
+  },
+  {
+   "text": "En el Look del día: Lapin y Renard 800 cada uno; Lote Fábulas 2000 en vez de 3800, hasta el 27 de diciembre",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Lapin for 800 MtxCurrency\", \"offerId\": \"v2:/caf251eff12f7aec68f6d3f943eeecda604d0717d6dcc9ff90f36caaa7beae11\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-27T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Renard for 800 MtxCurrency\", \"offerId\": \"v2:/e671d6786a2fcf46c62e8d083fc20b66354166cd5c36f420d44528d6ac97cbaf\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-27T23:59:59.999Z\"",
+    "\"regularPrice\": 3800, \"finalPrice\": 2000, \"devName\": \"[VIRTUAL]1 x Lapin, 1 x Renard, 1 x Lapin Stuffie, 1 x Renard Stuffie, 1 x Lucky Dagger, 1 x Trickster's Polearm, 1 x Shock Grip, 1 x Hunter's Folly for -1 MtxCurrency\", \"offerId\": \"v2:/b901d5321bf4d0002ce9ea207b7a708a7a6935d72241a0bb35b2c37942b1e197\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-27T23:59:59.999Z\"",
+    "\"name\": \"Look del día\", \"index\""
+   ],
+   "visual": "outDate 2026-12-27T23:59:59.999Z"
+  },
+  {
+   "text": "Cajina y Encajado volvieron; sus descripciones",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Cajina\"",
+    "\"name\": \"Encajado\"",
+    "\"description\": \"Envío a primera línea de combate.\"",
+    "\"description\": \"Siempre sabe cuál es el lado que va hacia arriba.\""
+   ]
+  },
+  {
+   "text": "En el Festival de invierno: Cajina y Encajado 800 cada uno; Lote Entrega especial 1800 en vez de 3500, hasta el 28 de diciembre",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Boxy for 800 MtxCurrency\", \"offerId\": \"v2:/08593112ccbe5b0cca2b56d81a6df3f27629711dfb0800b8d107000e20279b33\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Boxer for 800 MtxCurrency\", \"offerId\": \"v2:/0db7cf5f2efc0c19a605189f417c938bc4eb45751ab4e09196c472356f264816\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 3500, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Boxy, 1 x Boxer, 1 x Box Basher, 1 x Pop Dropper, 1 x Crafted Cardboard for -1 MtxCurrency\", \"offerId\": \"v2:/ccc4edd8b20e6e877a3f5cb0948285cd78f7a0fed4dff76d6730fe4265300465\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"name\": \"Festival de invierno \", \"index\""
+   ],
+   "visual": "outDate 2026-12-28T23:59:59.999Z"
+  },
+  {
+   "text": "Disparo lejano, del Capítulo 1, Temporada 6, volvió hoy después de 187 días",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Disparo lejano\"",
+    "2026-06-22T00:00:00Z",
+    "\"text\": \"Introducido en Capítulo 1, Temporada 6.\""
+   ],
+   "visual": "shopHistory: ... 2025-11-04, 2026-06-22, then 2026-12-26; Jun 22 to Dec 26 is 187 days"
+  },
+  {
+   "text": "Disparo lejano 1200 con su mochila, solo hoy",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Longshot, 1 x Scope Satchel for -1 MtxCurrency\", \"offerId\": \"v2:/f3640675a48b2b8e60a5a93436a7d660f247c41e9f7ffa718d9b2fd764ece54f\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"name\": \"Morral con mira\""
+   ],
+   "visual": "inDate and outDate both Dec 26"
+  },
+  {
+   "text": "Kung Fu Panda: Po, Maestra tigresa y Tai Lung 1600 cada uno; su lote 4000 en vez de 7700; hoy es su último día",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Po, 1 x Po's Dumplings, 1 x Sword of Heroes for -1 MtxCurrency\", \"offerId\": \"v2:/258f03a8ba34b455096ac61342b0b27db6a92af5630f06ae2c95f385f09ecea7\", \"inDate\": \"2026-12-13T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Master Tigress, 1 x Golden Spear, 1 x Golden Spear & Shield for -1 MtxCurrency\", \"offerId\": \"v2:/a7fb782d3bda763c18924e8a37aba6fcd506594840ecd52f1c2904d654e369ca\", \"inDate\": \"2026-12-13T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Tai Lung, 1 x Tortoise-Shell Restraint, 1 x Tai Lung's Sword for -1 MtxCurrency\", \"offerId\": \"v2:/d1a4629eaea5160092498d5329b47944294f1453c1115b516f3e1d69a7ee422b\", \"inDate\": \"2026-12-13T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 7700, \"finalPrice\": 4000, \"devName\": \"[VIRTUAL]1 x Po, 1 x Po's Dumplings, 1 x Sword of Heroes, 1 x Master Tigress, 1 x Golden Spear, 1 x Golden Spear & Shield, 1 x Tai Lung, 1 x Tortoise-Shell Restraint, 1 x Tai Lung's Sword, 1 x Master Shifu, 1 x Po Slippers, 1 x Stiltin', 1 x Po's Training for -1 MtxCurrency\", \"offerId\": \"v2:/d8bb0a839b8f1452bf11f34ac462d2ff8ea3fb46350b729111a72ac4c2991681\", \"inDate\": \"2026-12-13T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\""
+   ],
+   "visual": "outDate 2026-12-26T23:59:59.999Z"
+  },
+  {
+   "text": "Lo que se va hoy se va a las 6 PM hora de México",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-26T23:59:59.999Z\""
+   ],
+   "visual": "23:59:59 UTC is 5:59:59 PM in Mexico City (UTC-6)"
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "chapter": "Intro",
+   "kicker": "SÁBADO 26 DE DICIEMBRE",
+   "lines": [
+    "Noticias de",
+    "la semana"
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 1,
+   "big": "Doble de PE",
+   "label": "y luego, Horas infinitas"
+  },
+  {
+   "type": "items",
+   "p": 2,
+   "title": "Festival de invierno",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_PatientBengal.png",
+     "name": "Zampabotín",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 3,
+   "title": "Y al final: la tienda",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_DroveRay.png",
+     "name": "Soñador supremo",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/CID_A_317_Athena_Commando_F_Lateral_HIKN9.png",
+     "name": "MJ",
+     "rarity": "marvel"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_HerbalFist.png",
+     "name": "Spider-Man",
+     "rarity": "marvel"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_BasilStrong.png",
+     "name": "Hulk",
+     "rarity": "marvel"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 4,
+   "chapter": "Doble de PE y Horas infinitas",
+   "kicker": "NOTICIAS DEL JUEGO",
+   "title": "Doble de PE y Horas infinitas",
+   "lines": [
+    {
+     "p": 5,
+     "text": "¡Consigue el doble de PE en Batalla campal, Batalla campal en primera persona y Fortnite: Recarga"
+    },
+    {
+     "p": 6,
+     "text": "desde el sábado a las 11:00 AR y 8:00 MX hasta el domingo a la misma hora!"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 7,
+   "kicker": "NOTICIAS DEL JUEGO · SIGUE",
+   "title": "Doble de PE y Horas infinitas",
+   "lines": [
+    {
+     "p": 7,
+     "text": "Luego, salta a las Horas infinitas en Batalla campal y Batalla campal en primera persona"
+    },
+    {
+     "p": 8,
+     "text": "con tres granadas de choque y probabilidades aumentadas de obtener variantes de espíritu infinito en todos los cofres"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 9,
+   "big": "Doble de PE",
+   "label": "en 3 modos, también en Recarga"
+  },
+  {
+   "type": "stat",
+   "p": 10,
+   "big": "Hasta el domingo",
+   "label": "8 AM · hora CDMX"
+  },
+  {
+   "type": "stat",
+   "p": 11,
+   "big": "1-⁠3 PM y 8-⁠10 PM",
+   "label": "Horas infinitas · hora CDMX"
+  },
+  {
+   "type": "stat",
+   "p": 12,
+   "big": "3 granadas de choque",
+   "label": "y más variantes de espíritu infinito"
+  },
+  {
+   "type": "stat",
+   "p": 13,
+   "big": "Gana · invade · sube",
+   "label": "así funciona un infinito"
+  },
+  {
+   "type": "code",
+   "p": 14,
+   "chapter": "Código BAD"
+  },
+  {
+   "type": "quote",
+   "p": 15,
+   "chapter": "Zampabotín",
+   "kicker": "NOTICIAS DEL JUEGO",
+   "title": "Abre cuatro regalos para Zampabotín",
+   "lines": [
+    {
+     "p": 16,
+     "text": "¡Es la temporada de Zampabotín!"
+    },
+    {
+     "p": 17,
+     "text": "Abre cuatro regalos en la cabaña del Festival de invierno para desbloquear el atuendo Zampabotín."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 18,
+   "title": "Abre cuatro regalos",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_PatientBengal.png",
+     "name": "Zampabotín",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 19,
+   "kicker": "EN EL JUEGO · SU DESCRIPCIÓN",
+   "title": "Zampabotín",
+   "lines": [
+    {
+     "p": 19,
+     "text": "Es la temporada... ¡del saqueo!"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 20,
+   "chapter": "La tienda: Hogwarts",
+   "kicker": "LA TIENDA DE HOY",
+   "lines": [
+    "¿Qué hay",
+    "en la tienda?"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 21,
+   "title": "Celebración de Hogwarts",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_DroveRay.png",
+     "name": "Soñador supremo",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_DroveRay_B.png",
+     "name": "Aventurero atrevido",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_DroveRay_C.png",
+     "name": "Rebelde radiante",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_DroveRay_D.png",
+     "name": "Bromista brillante",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_DroveRay_E.png",
+     "name": "Cazador de cuentos",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 22,
+   "title": "Y los otros cinco",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_ToadCycle.png",
+     "name": "Compañera confiable",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_ToadCycle_B.png",
+     "name": "Vigilante valiente",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_ToadCycle_C.png",
+     "name": "Custodia del conocimiento",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_ToadCycle_D.png",
+     "name": "Fabricante de fechorías",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_ToadCycle_E.png",
+     "name": "Cuidadora de criaturas",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 23,
+   "big": "3200 pavos",
+   "label": "el lote, en vez de 16 700"
+  },
+  {
+   "type": "quote",
+   "p": 24,
+   "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
+   "title": "Celebración de Hogwarts",
+   "lines": [
+    {
+     "p": 25,
+     "text": "Soñador supremo: Sueña a lo grande."
+    },
+    {
+     "p": 26,
+     "text": "Bromista brillante: Siempre tiene una broma bajo la manga."
+    },
+    {
+     "p": 27,
+     "text": "Fabricante de fechorías: ¿Qué tiene de malo hacer travesuras?"
+    },
+    {
+     "p": 28,
+     "text": "Cuidadora de criaturas: Todas las criaturas son bienvenidas en su corazón de oro."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 29,
+   "chapter": "Marvel: MJ, Spider-Man y Hulk",
+   "title": "Marvel",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/CID_A_317_Athena_Commando_F_Lateral_HIKN9.png",
+     "name": "MJ",
+     "rarity": "marvel",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 30,
+   "big": "666 días",
+   "label": "MJ, desde febrero de 2025"
+  },
+  {
+   "type": "quote",
+   "p": 31,
+   "kicker": "EN EL JUEGO · SU DESCRIPCIÓN",
+   "title": "MJ (Sin camino a casa)",
+   "lines": [
+    {
+     "p": 31,
+     "text": "Hola, nerds."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 32,
+   "title": "Un nuevo día",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_HerbalFist.png",
+     "name": "Spider-Man",
+     "rarity": "marvel",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_FluidWedge.png",
+     "name": "The Punisher",
+     "rarity": "marvel",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 33,
+   "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
+   "title": "Un nuevo día",
+   "lines": [
+    {
+     "p": 34,
+     "text": "Spider-Man: Tu amigable y olvidado Spider-Man."
+    },
+    {
+     "p": 35,
+     "text": "The Punisher: Sin remordimiento."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 36,
+   "big": "2400 pavos",
+   "label": "Lote Un nuevo día, en vez de 4900"
+  },
+  {
+   "type": "items",
+   "p": 37,
+   "title": "Marvel",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_BasilStrong.png",
+     "name": "Hulk",
+     "rarity": "marvel",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 38,
+   "kicker": "EN EL JUEGO · SU DESCRIPCIÓN",
+   "title": "Hulk",
+   "lines": [
+    {
+     "p": 38,
+     "text": "El monstruoso alter ego del doctor Bruce Banner."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 39,
+   "big": "1800 pavos",
+   "label": "Lote Hulk, en vez de 2600"
+  },
+  {
+   "type": "items",
+   "p": 40,
+   "chapter": "Fábulas y Entrega especial",
+   "title": "Look del día",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_JadedHare.png",
+     "name": "Lapin",
+     "rarity": "epic",
+     "price": 800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_SewMesa.png",
+     "name": "Renard",
+     "rarity": "epic",
+     "price": 800
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 41,
+   "big": "212 días",
+   "label": "Renard, desde mayo"
+  },
+  {
+   "type": "quote",
+   "p": 42,
+   "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
+   "title": "Fábulas",
+   "lines": [
+    {
+     "p": 43,
+     "text": "Lapin: Sigue a la coneja blanca… si te atreves."
+    },
+    {
+     "p": 44,
+     "text": "Renard: Embauca con astucia y tiene un travieso sentido de la venganza."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 45,
+   "big": "2000 pavos",
+   "label": "Lote Fábulas, en vez de 3800"
+  },
+  {
+   "type": "items",
+   "p": 46,
+   "title": "Festival de invierno",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/CID_740_Athena_Commando_F_CardboardCrew.png",
+     "name": "Cajina",
+     "rarity": "uncommon",
+     "price": 800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/CID_739_Athena_Commando_M_CardboardCrew.png",
+     "name": "Encajado",
+     "rarity": "uncommon",
+     "price": 800
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 47,
+   "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
+   "title": "Entrega especial",
+   "lines": [
+    {
+     "p": 48,
+     "text": "Cajina: Envío a primera línea de combate."
+    },
+    {
+     "p": 49,
+     "text": "Encajado: Siempre sabe cuál es el lado que va hacia arriba."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 50,
+   "big": "1800 pavos",
+   "label": "Lote Entrega especial, en vez de 3500"
+  },
+  {
+   "type": "items",
+   "p": 51,
+   "chapter": "Último día",
+   "title": "Hoy es su último día",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/CID_275_Athena_Commando_M_SniperHood.png",
+     "name": "Disparo lejano",
+     "rarity": "rare",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 52,
+   "title": "Kung Fu Panda · último día",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_GeoidTusk.png",
+     "name": "Po",
+     "rarity": "epic",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_FilterSamba.png",
+     "name": "Maestra tigresa",
+     "rarity": "epic",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_MatchHockey.png",
+     "name": "Tai Lung",
+     "rarity": "epic",
+     "price": 1600
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 53,
+   "big": "Hoy, hasta las 6 PM",
+   "label": "hora de la Ciudad de México"
+  },
+  {
+   "type": "title",
+   "p": 54,
+   "chapter": "Final",
+   "kicker": "TU TURNO",
+   "lines": [
+    "¿Qué te gustó más",
+    "de la semana?"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 56
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's own data) for the in-game news in es-419 and in English, today's Item Shop (shop_daily.py's fetch; shop.json keeps only the offers this video uses, copied verbatim) and every outfit shown with its description, introduction, set and full shop history (responseFlags=4), which dates the returns.",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-12-26T11:14:46Z"
+  },
+  {
+   "file": "news-en.json",
+   "source": "In-game news feed, Battle Royale (English)",
+   "url": "https://fortnite-api.com/v2/news/br?language=en",
+   "fetched_utc": "2026-12-26T11:14:46Z"
+  },
+  {
+   "file": "shop.json",
+   "source": "Item Shop for 2026-12-26 (subset: the offers in this video)",
+   "url": "https://fortnite-api.com/v2/shop?language=es-419",
+   "fetched_utc": "2026-12-26T00:06:26Z"
+  },
+  {
+   "file": "cosmetics.json",
+   "source": "The outfits shown, with description, introduction, set and full shop history (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/<id>?language=es-419&responseFlags=4",
+   "fetched_utc": "2026-12-26T11:17:07Z"
+  }
+ ]
+}

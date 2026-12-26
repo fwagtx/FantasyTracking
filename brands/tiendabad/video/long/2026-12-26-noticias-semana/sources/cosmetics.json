@@ -1,0 +1,2310 @@
+{
+ "CID_A_317_Athena_Commando_F_Lateral_HIKN9": {
+  "id": "CID_A_317_Athena_Commando_F_Lateral_HIKN9",
+  "name": "MJ (Sin camino a casa)",
+  "description": "Hola, nerds.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "marvel",
+   "displayValue": "SERIE DE MARVEL",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "SERIE DE MARVEL",
+   "colors": [
+    "ed1c24ff",
+    "d60203ff",
+    "b30102ff",
+    "610709ff",
+    "280102ff"
+   ],
+   "backendValue": "MarvelSeries"
+  },
+  "set": {
+   "value": "Sin camino a casa",
+   "text": "Pieza del conjunto Sin camino a casa.",
+   "backendValue": "CreepStep"
+  },
+  "introduction": {
+   "chapter": "3",
+   "season": "1",
+   "text": "Introducido en Capítulo 3, Temporada 1.",
+   "backendValue": 19
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_317_athena_commando_f_lateral_hikn9/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_317_athena_commando_f_lateral_hikn9/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_317_athena_commando_f_lateral_hikn9/featured.png"
+  },
+  "showcaseVideo": "_urMEzorUck",
+  "added": "2021-12-16T14:25:26Z",
+  "shopHistory": [
+   "2021-12-17T00:00:00Z",
+   "2021-12-18T00:00:00Z",
+   "2021-12-19T00:00:00Z",
+   "2021-12-20T00:00:00Z",
+   "2021-12-21T00:00:00Z",
+   "2021-12-22T00:00:00Z",
+   "2021-12-23T00:00:00Z",
+   "2021-12-24T00:00:00Z",
+   "2021-12-25T00:00:00Z",
+   "2021-12-26T00:00:00Z",
+   "2021-12-27T00:00:00Z",
+   "2021-12-28T00:00:00Z",
+   "2021-12-29T00:00:00Z",
+   "2021-12-30T00:00:00Z",
+   "2022-03-06T00:00:00Z",
+   "2022-03-07T00:00:00Z",
+   "2022-03-08T00:00:00Z",
+   "2022-03-09T00:00:00Z",
+   "2022-03-10T00:00:00Z",
+   "2022-03-11T00:00:00Z",
+   "2022-03-12T00:00:00Z",
+   "2022-08-07T00:00:00Z",
+   "2022-08-08T00:00:00Z",
+   "2022-08-09T00:00:00Z",
+   "2022-08-10T00:00:00Z",
+   "2022-08-11T00:00:00Z",
+   "2022-08-12T00:00:00Z",
+   "2022-08-13T00:00:00Z",
+   "2022-12-10T00:00:00Z",
+   "2022-12-11T00:00:00Z",
+   "2024-12-25T00:00:00Z",
+   "2024-12-26T00:00:00Z",
+   "2024-12-27T00:00:00Z",
+   "2024-12-28T00:00:00Z",
+   "2024-12-29T00:00:00Z",
+   "2024-12-30T00:00:00Z",
+   "2024-12-31T00:00:00Z",
+   "2025-01-01T00:00:00Z",
+   "2025-02-24T00:00:00Z",
+   "2025-02-25T00:00:00Z",
+   "2025-02-26T00:00:00Z",
+   "2025-02-27T00:00:00Z",
+   "2025-02-28T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_HerbalFist": {
+  "id": "Character_HerbalFist",
+  "name": "Spider-Man (Un nuevo día)",
+  "description": "Tu amigable y olvidado Spider-Man.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "marvel",
+   "displayValue": "SERIE DE MARVEL",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "SERIE DE MARVEL",
+   "colors": [
+    "ed1c24ff",
+    "d60203ff",
+    "b30102ff",
+    "610709ff",
+    "280102ff"
+   ],
+   "backendValue": "MarvelSeries"
+  },
+  "set": {
+   "value": "Un nuevo día",
+   "text": "Pieza del conjunto Un nuevo día.",
+   "backendValue": "PolarDigger"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "3",
+   "text": "Introducido en Capítulo 7, Temporada 3.",
+   "backendValue": 41
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_herbalfist/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_herbalfist/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_herbalfist/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_herbalfist/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_herbalfist/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_herbalfist/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Máscara",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_herbalfist/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_herbalfist/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "RKaHfjbVYzI",
+  "added": "2026-07-30T13:11:09Z",
+  "shopHistory": [
+   "2026-07-31T00:00:00Z",
+   "2026-08-01T00:00:00Z",
+   "2026-08-02T00:00:00Z",
+   "2026-08-03T00:00:00Z",
+   "2026-08-04T00:00:00Z",
+   "2026-08-05T00:00:00Z",
+   "2026-08-06T00:00:00Z",
+   "2026-08-07T00:00:00Z",
+   "2026-08-08T00:00:00Z",
+   "2026-08-09T00:00:00Z",
+   "2026-08-10T00:00:00Z",
+   "2026-08-11T00:00:00Z",
+   "2026-08-12T00:00:00Z",
+   "2026-08-13T00:00:00Z",
+   "2026-08-14T00:00:00Z",
+   "2026-08-15T00:00:00Z",
+   "2026-08-16T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_FluidWedge": {
+  "id": "Character_FluidWedge",
+  "name": "The Punisher",
+  "description": "Sin remordimiento.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "marvel",
+   "displayValue": "SERIE DE MARVEL",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "SERIE DE MARVEL",
+   "colors": [
+    "ed1c24ff",
+    "d60203ff",
+    "b30102ff",
+    "610709ff",
+    "280102ff"
+   ],
+   "backendValue": "MarvelSeries"
+  },
+  "set": {
+   "value": "Un nuevo día",
+   "text": "Pieza del conjunto Un nuevo día.",
+   "backendValue": "PolarDigger"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "3",
+   "text": "Introducido en Capítulo 7, Temporada 3.",
+   "backendValue": 41
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_fluidwedge/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_fluidwedge/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_fluidwedge/featured.png"
+  },
+  "showcaseVideo": "hB925akTJSI",
+  "added": "2026-07-30T13:11:09Z",
+  "shopHistory": [
+   "2026-07-31T00:00:00Z",
+   "2026-08-01T00:00:00Z",
+   "2026-08-02T00:00:00Z",
+   "2026-08-03T00:00:00Z",
+   "2026-08-04T00:00:00Z",
+   "2026-08-05T00:00:00Z",
+   "2026-08-06T00:00:00Z",
+   "2026-08-07T00:00:00Z",
+   "2026-08-08T00:00:00Z",
+   "2026-08-09T00:00:00Z",
+   "2026-08-10T00:00:00Z",
+   "2026-08-11T00:00:00Z",
+   "2026-08-12T00:00:00Z",
+   "2026-08-13T00:00:00Z",
+   "2026-08-14T00:00:00Z",
+   "2026-08-15T00:00:00Z",
+   "2026-08-16T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_BasilStrong": {
+  "id": "Character_BasilStrong",
+  "name": "Hulk",
+  "description": "El monstruoso alter ego del doctor Bruce Banner.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "marvel",
+   "displayValue": "SERIE DE MARVEL",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "SERIE DE MARVEL",
+   "colors": [
+    "ed1c24ff",
+    "d60203ff",
+    "b30102ff",
+    "610709ff",
+    "280102ff"
+   ],
+   "backendValue": "MarvelSeries"
+  },
+  "set": {
+   "value": "Hulk",
+   "text": "Pieza del conjunto Hulk.",
+   "backendValue": "PriceDish"
+  },
+  "introduction": {
+   "chapter": "4",
+   "season": "1",
+   "text": "Introducido en Capítulo 4, Temporada 1.",
+   "backendValue": 23
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_basilstrong/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_basilstrong/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_basilstrong/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_basilstrong/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_basilstrong/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_basilstrong/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Hulk",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_basilstrong/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Hulk recluta",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_basilstrong/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "metaTags": [
+   "Cosmetics.MetaTags.Special.BodySwap.Full"
+  ],
+  "showcaseVideo": "a7WksIyDJQU",
+  "added": "2022-12-07T18:54:45Z",
+  "shopHistory": [
+   "2022-12-09T00:00:00Z",
+   "2022-12-10T00:00:00Z",
+   "2022-12-11T00:00:00Z",
+   "2022-12-12T00:00:00Z",
+   "2022-12-13T00:00:00Z",
+   "2022-12-14T00:00:00Z",
+   "2022-12-15T00:00:00Z",
+   "2022-12-16T00:00:00Z",
+   "2022-12-17T00:00:00Z",
+   "2022-12-18T00:00:00Z",
+   "2022-12-28T00:00:00Z",
+   "2022-12-29T00:00:00Z",
+   "2023-01-20T00:00:00Z",
+   "2023-01-21T00:00:00Z",
+   "2023-01-22T00:00:00Z",
+   "2023-01-23T00:00:00Z",
+   "2023-01-24T00:00:00Z",
+   "2023-01-25T00:00:00Z",
+   "2023-01-26T00:00:00Z",
+   "2023-03-05T00:00:00Z",
+   "2023-03-06T00:00:00Z",
+   "2023-03-07T00:00:00Z",
+   "2023-03-08T00:00:00Z",
+   "2023-03-09T00:00:00Z",
+   "2023-03-10T00:00:00Z",
+   "2023-03-11T00:00:00Z",
+   "2023-07-01T00:00:00Z",
+   "2023-07-02T00:00:00Z",
+   "2023-07-03T00:00:00Z",
+   "2023-07-04T00:00:00Z",
+   "2023-07-05T00:00:00Z",
+   "2023-08-19T00:00:00Z",
+   "2023-08-20T00:00:00Z",
+   "2023-08-21T00:00:00Z",
+   "2023-08-22T00:00:00Z",
+   "2023-08-23T00:00:00Z",
+   "2023-08-24T00:00:00Z",
+   "2023-08-25T00:00:00Z",
+   "2023-08-26T00:00:00Z",
+   "2023-08-27T00:00:00Z",
+   "2023-08-28T00:00:00Z",
+   "2023-08-29T00:00:00Z",
+   "2023-08-30T00:00:00Z",
+   "2023-08-31T00:00:00Z",
+   "2023-10-21T00:00:00Z",
+   "2023-10-22T00:00:00Z",
+   "2023-10-23T00:00:00Z",
+   "2024-01-19T00:00:00Z",
+   "2024-01-20T00:00:00Z",
+   "2024-01-21T00:00:00Z",
+   "2024-03-31T00:00:00Z",
+   "2024-04-01T00:00:00Z",
+   "2024-04-02T00:00:00Z",
+   "2024-04-03T00:00:00Z",
+   "2024-09-24T00:00:00Z",
+   "2024-09-25T00:00:00Z",
+   "2024-09-26T00:00:00Z",
+   "2025-05-05T00:00:00Z",
+   "2025-05-06T00:00:00Z",
+   "2025-05-07T00:00:00Z",
+   "2025-09-13T00:00:00Z",
+   "2025-09-14T00:00:00Z",
+   "2025-09-15T00:00:00Z",
+   "2026-04-13T00:00:00Z",
+   "2026-04-14T00:00:00Z",
+   "2026-04-15T00:00:00Z",
+   "2026-04-16T00:00:00Z",
+   "2026-07-31T00:00:00Z",
+   "2026-08-01T00:00:00Z",
+   "2026-08-02T00:00:00Z",
+   "2026-08-03T00:00:00Z",
+   "2026-08-04T00:00:00Z",
+   "2026-08-05T00:00:00Z",
+   "2026-08-06T00:00:00Z",
+   "2026-08-07T00:00:00Z",
+   "2026-08-08T00:00:00Z",
+   "2026-08-09T00:00:00Z",
+   "2026-08-10T00:00:00Z",
+   "2026-08-11T00:00:00Z",
+   "2026-08-12T00:00:00Z",
+   "2026-08-13T00:00:00Z",
+   "2026-08-14T00:00:00Z",
+   "2026-08-15T00:00:00Z",
+   "2026-08-16T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_DroveRay": {
+  "id": "Character_DroveRay",
+  "name": "Soñador supremo",
+  "description": "Sueña a lo grande.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_droveray/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_droveray/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_droveray/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_droveray/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_droveray/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_droveray/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "casa",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "gryffindor",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "slytherin",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "ravenclaw",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray/variants/material/mat3.png"
+     },
+     {
+      "tag": "Mat4",
+      "name": "hufflepuff",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray/variants/material/mat4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "abrigo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "bufanda",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray/variants/particle/particle2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "02If6emW55w",
+  "added": "2025-12-18T10:38:26Z",
+  "shopHistory": [
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2025-12-21T00:00:00Z",
+   "2025-12-22T00:00:00Z",
+   "2025-12-23T00:00:00Z",
+   "2025-12-24T00:00:00Z",
+   "2025-12-25T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2025-12-29T00:00:00Z",
+   "2025-12-30T00:00:00Z",
+   "2025-12-31T00:00:00Z",
+   "2026-01-01T00:00:00Z",
+   "2026-01-02T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_DroveRay_B": {
+  "id": "Character_DroveRay_B",
+  "name": "Aventurero atrevido",
+  "description": "Siempre toma la ruta menos transitada.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Celebración de Hogwarts",
+   "text": "Pieza del conjunto Celebración de Hogwarts.",
+   "backendValue": "EasyFlag"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_droveray_b/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_droveray_b/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_droveray_b/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_droveray_b/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_droveray_b/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_droveray_b/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "casa",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "gryffindor",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_b/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "slytherin",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_b/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "ravenclaw",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_b/variants/material/mat3.png"
+     },
+     {
+      "tag": "Mat4",
+      "name": "hufflepuff",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_b/variants/material/mat4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "abrigo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_b/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_b/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "bufanda",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_b/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_b/variants/particle/particle2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "sNY5mbIE2oA",
+  "added": "2025-12-18T10:38:26Z",
+  "shopHistory": [
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2025-12-21T00:00:00Z",
+   "2025-12-22T00:00:00Z",
+   "2025-12-23T00:00:00Z",
+   "2025-12-24T00:00:00Z",
+   "2025-12-25T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2025-12-29T00:00:00Z",
+   "2025-12-30T00:00:00Z",
+   "2025-12-31T00:00:00Z",
+   "2026-01-01T00:00:00Z",
+   "2026-01-02T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_DroveRay_C": {
+  "id": "Character_DroveRay_C",
+  "name": "Rebelde radiante",
+  "description": "Desafía el statu quo.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Celebración de Hogwarts",
+   "text": "Pieza del conjunto Celebración de Hogwarts.",
+   "backendValue": "EasyFlag"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_droveray_c/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_droveray_c/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_droveray_c/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_droveray_c/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_droveray_c/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_droveray_c/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "casa",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "gryffindor",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_c/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "slytherin",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_c/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "ravenclaw",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_c/variants/material/mat3.png"
+     },
+     {
+      "tag": "Mat4",
+      "name": "hufflepuff",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_c/variants/material/mat4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "abrigo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_c/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_c/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "bufanda",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_c/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_c/variants/particle/particle2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "HLXqGA29y9U",
+  "added": "2025-12-18T10:38:26Z",
+  "shopHistory": [
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2025-12-21T00:00:00Z",
+   "2025-12-22T00:00:00Z",
+   "2025-12-23T00:00:00Z",
+   "2025-12-24T00:00:00Z",
+   "2025-12-25T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2025-12-29T00:00:00Z",
+   "2025-12-30T00:00:00Z",
+   "2025-12-31T00:00:00Z",
+   "2026-01-01T00:00:00Z",
+   "2026-01-02T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_DroveRay_D": {
+  "id": "Character_DroveRay_D",
+  "name": "Bromista brillante",
+  "description": "Siempre tiene una broma bajo la manga.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Celebración de Hogwarts",
+   "text": "Pieza del conjunto Celebración de Hogwarts.",
+   "backendValue": "EasyFlag"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_droveray_d/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_droveray_d/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_droveray_d/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_droveray_d/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_droveray_d/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_droveray_d/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "casa",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "gryffindor",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_d/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "slytherin",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_d/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "ravenclaw",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_d/variants/material/mat3.png"
+     },
+     {
+      "tag": "Mat4",
+      "name": "hufflepuff",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_d/variants/material/mat4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "abrigo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_d/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_d/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "bufanda",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_d/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_d/variants/particle/particle2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "B844Re3UNG8",
+  "added": "2025-12-18T10:38:26Z",
+  "shopHistory": [
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2025-12-21T00:00:00Z",
+   "2025-12-22T00:00:00Z",
+   "2025-12-23T00:00:00Z",
+   "2025-12-24T00:00:00Z",
+   "2025-12-25T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2025-12-29T00:00:00Z",
+   "2025-12-30T00:00:00Z",
+   "2025-12-31T00:00:00Z",
+   "2026-01-01T00:00:00Z",
+   "2026-01-02T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_DroveRay_E": {
+  "id": "Character_DroveRay_E",
+  "name": "Cazador de cuentos",
+  "description": "Un gran cuentacuentos.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Celebración de Hogwarts",
+   "text": "Pieza del conjunto Celebración de Hogwarts.",
+   "backendValue": "EasyFlag"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_droveray_e/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_droveray_e/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_droveray_e/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_droveray_e/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_droveray_e/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_droveray_e/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "casa",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "gryffindor",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_e/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "slytherin",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_e/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "ravenclaw",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_e/variants/material/mat3.png"
+     },
+     {
+      "tag": "Mat4",
+      "name": "hufflepuff",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_e/variants/material/mat4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "abrigo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_e/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_e/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "bufanda",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_e/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_droveray_e/variants/particle/particle2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "_vf0xfbq5sA",
+  "added": "2025-12-18T10:38:26Z",
+  "shopHistory": [
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2025-12-21T00:00:00Z",
+   "2025-12-22T00:00:00Z",
+   "2025-12-23T00:00:00Z",
+   "2025-12-24T00:00:00Z",
+   "2025-12-25T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2025-12-29T00:00:00Z",
+   "2025-12-30T00:00:00Z",
+   "2025-12-31T00:00:00Z",
+   "2026-01-01T00:00:00Z",
+   "2026-01-02T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_ToadCycle": {
+  "id": "Character_ToadCycle",
+  "name": "Compañera confiable",
+  "description": "Siempre saca lo mejor de todos.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Celebración de Hogwarts",
+   "text": "Pieza del conjunto Celebración de Hogwarts.",
+   "backendValue": "EasyFlag"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "casa",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "gryffindor",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "slytherin",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "ravenclaw",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle/variants/material/mat3.png"
+     },
+     {
+      "tag": "Mat4",
+      "name": "hufflepuff",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle/variants/material/mat4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "Túnica",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "bufanda",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle/variants/particle/particle2.png"
+     }
+    ]
+   }
+  ],
+  "metaTags": [
+   "Cosmetics.MetaTags.Special.BigHeadHelm"
+  ],
+  "showcaseVideo": "08ou7DNIc5o",
+  "added": "2025-12-18T10:38:26Z",
+  "shopHistory": [
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2025-12-21T00:00:00Z",
+   "2025-12-22T00:00:00Z",
+   "2025-12-23T00:00:00Z",
+   "2025-12-24T00:00:00Z",
+   "2025-12-25T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2025-12-29T00:00:00Z",
+   "2025-12-30T00:00:00Z",
+   "2025-12-31T00:00:00Z",
+   "2026-01-01T00:00:00Z",
+   "2026-01-02T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_ToadCycle_B": {
+  "id": "Character_ToadCycle_B",
+  "name": "Vigilante valiente",
+  "description": "Alguien que nunca te falla.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Celebración de Hogwarts",
+   "text": "Pieza del conjunto Celebración de Hogwarts.",
+   "backendValue": "EasyFlag"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_b/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_b/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_b/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle_b/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle_b/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle_b/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "casa",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "gryffindor",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_b/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "slytherin",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_b/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "ravenclaw",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_b/variants/material/mat3.png"
+     },
+     {
+      "tag": "Mat4",
+      "name": "hufflepuff",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_b/variants/material/mat4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "Túnica",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_b/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_b/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "bufanda",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_b/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_b/variants/particle/particle2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "N_RhKfLUnYA",
+  "added": "2025-12-18T10:38:26Z",
+  "shopHistory": [
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2025-12-21T00:00:00Z",
+   "2025-12-22T00:00:00Z",
+   "2025-12-23T00:00:00Z",
+   "2025-12-24T00:00:00Z",
+   "2025-12-25T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2025-12-29T00:00:00Z",
+   "2025-12-30T00:00:00Z",
+   "2025-12-31T00:00:00Z",
+   "2026-01-01T00:00:00Z",
+   "2026-01-02T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_ToadCycle_C": {
+  "id": "Character_ToadCycle_C",
+  "name": "Custodia del conocimiento",
+  "description": "Detalles, detalles, detalles...",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Celebración de Hogwarts",
+   "text": "Pieza del conjunto Celebración de Hogwarts.",
+   "backendValue": "EasyFlag"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_c/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_c/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_c/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle_c/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle_c/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle_c/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "casa",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "gryffindor",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_c/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "slytherin",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_c/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "ravenclaw",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_c/variants/material/mat3.png"
+     },
+     {
+      "tag": "Mat4",
+      "name": "hufflepuff",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_c/variants/material/mat4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "Túnica",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_c/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_c/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "bufanda",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_c/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_c/variants/particle/particle2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "OWS4eOcS3JY",
+  "added": "2025-12-18T10:38:26Z",
+  "shopHistory": [
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2025-12-21T00:00:00Z",
+   "2025-12-22T00:00:00Z",
+   "2025-12-23T00:00:00Z",
+   "2025-12-24T00:00:00Z",
+   "2025-12-25T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2025-12-29T00:00:00Z",
+   "2025-12-30T00:00:00Z",
+   "2025-12-31T00:00:00Z",
+   "2026-01-01T00:00:00Z",
+   "2026-01-02T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_ToadCycle_D": {
+  "id": "Character_ToadCycle_D",
+  "name": "Fabricante de fechorías",
+  "description": "¿Qué tiene de malo hacer travesuras?",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Celebración de Hogwarts",
+   "text": "Pieza del conjunto Celebración de Hogwarts.",
+   "backendValue": "EasyFlag"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_d/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_d/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_d/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle_d/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle_d/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle_d/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "casa",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "gryffindor",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_d/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "slytherin",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_d/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "ravenclaw",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_d/variants/material/mat3.png"
+     },
+     {
+      "tag": "Mat4",
+      "name": "hufflepuff",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_d/variants/material/mat4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "Túnica",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_d/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_d/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "bufanda",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_d/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_d/variants/particle/particle2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "1FxuIoHT-fs",
+  "added": "2025-12-18T10:38:26Z",
+  "shopHistory": [
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2025-12-21T00:00:00Z",
+   "2025-12-22T00:00:00Z",
+   "2025-12-23T00:00:00Z",
+   "2025-12-24T00:00:00Z",
+   "2025-12-25T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2025-12-29T00:00:00Z",
+   "2025-12-30T00:00:00Z",
+   "2025-12-31T00:00:00Z",
+   "2026-01-01T00:00:00Z",
+   "2026-01-02T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_ToadCycle_E": {
+  "id": "Character_ToadCycle_E",
+  "name": "Cuidadora de criaturas",
+  "description": "Todas las criaturas son bienvenidas en su corazón de oro.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Celebración de Hogwarts",
+   "text": "Pieza del conjunto Celebración de Hogwarts.",
+   "backendValue": "EasyFlag"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_e/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_e/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_e/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle_e/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle_e/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_toadcycle_e/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "casa",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "gryffindor",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_e/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "slytherin",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_e/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "ravenclaw",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_e/variants/material/mat3.png"
+     },
+     {
+      "tag": "Mat4",
+      "name": "hufflepuff",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_e/variants/material/mat4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "Túnica",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_e/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_e/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "bufanda",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_e/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_toadcycle_e/variants/particle/particle2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "TutjOxE6Ffc",
+  "added": "2025-12-18T10:38:26Z",
+  "shopHistory": [
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2025-12-21T00:00:00Z",
+   "2025-12-22T00:00:00Z",
+   "2025-12-23T00:00:00Z",
+   "2025-12-24T00:00:00Z",
+   "2025-12-25T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2025-12-29T00:00:00Z",
+   "2025-12-30T00:00:00Z",
+   "2025-12-31T00:00:00Z",
+   "2026-01-01T00:00:00Z",
+   "2026-01-02T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_JadedHare": {
+  "id": "Character_JadedHare",
+  "name": "Lapin",
+  "description": "Sigue a la coneja blanca… si te atreves.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Fábulas",
+   "text": "Pieza del conjunto Fábulas.",
+   "backendValue": "DoubleChase"
+  },
+  "introduction": {
+   "chapter": "6",
+   "season": "2",
+   "text": "Introducido en Capítulo 6, Temporada 2.",
+   "backendValue": 34
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_jadedhare/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_jadedhare/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_jadedhare/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_jadedhare/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_jadedhare/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_jadedhare/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_jadedhare/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_jadedhare/large.png"
+   }
+  },
+  "showcaseVideo": "kyD5aNdI58c",
+  "added": "2025-04-22T15:52:48Z",
+  "shopHistory": [
+   "2025-04-29T00:00:00Z",
+   "2025-04-30T00:00:00Z",
+   "2025-05-01T00:00:00Z",
+   "2025-09-24T00:00:00Z",
+   "2025-09-25T00:00:00Z",
+   "2025-09-26T00:00:00Z",
+   "2025-10-04T00:00:00Z",
+   "2025-10-05T00:00:00Z",
+   "2025-10-06T00:00:00Z",
+   "2025-10-07T00:00:00Z",
+   "2025-10-08T00:00:00Z",
+   "2025-10-09T00:00:00Z",
+   "2025-10-10T00:00:00Z",
+   "2026-01-24T00:00:00Z",
+   "2026-01-25T00:00:00Z",
+   "2026-01-26T00:00:00Z",
+   "2026-01-28T00:00:00Z",
+   "2026-01-29T00:00:00Z",
+   "2026-01-30T00:00:00Z",
+   "2026-03-06T00:00:00Z",
+   "2026-03-07T00:00:00Z",
+   "2026-03-08T00:00:00Z",
+   "2026-03-09T00:00:00Z",
+   "2026-08-10T00:00:00Z",
+   "2026-08-11T00:00:00Z",
+   "2026-08-12T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_SewMesa": {
+  "id": "Character_SewMesa",
+  "name": "Renard",
+  "description": "Embauca con astucia y tiene un travieso sentido de la venganza.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Fábulas",
+   "text": "Pieza del conjunto Fábulas.",
+   "backendValue": "DoubleChase"
+  },
+  "introduction": {
+   "chapter": "6",
+   "season": "2",
+   "text": "Introducido en Capítulo 6, Temporada 2.",
+   "backendValue": 34
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_sewmesa/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_sewmesa/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_sewmesa/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_sewmesa/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_sewmesa/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_sewmesa/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_sewmesa/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_sewmesa/large.png"
+   }
+  },
+  "showcaseVideo": "E5Vy1vsqpb8",
+  "added": "2025-04-22T15:52:48Z",
+  "shopHistory": [
+   "2025-04-29T00:00:00Z",
+   "2025-04-30T00:00:00Z",
+   "2025-05-01T00:00:00Z",
+   "2025-09-03T00:00:00Z",
+   "2025-09-24T00:00:00Z",
+   "2025-09-25T00:00:00Z",
+   "2025-09-26T00:00:00Z",
+   "2026-01-24T00:00:00Z",
+   "2026-01-25T00:00:00Z",
+   "2026-01-26T00:00:00Z",
+   "2026-01-28T00:00:00Z",
+   "2026-01-29T00:00:00Z",
+   "2026-01-30T00:00:00Z",
+   "2026-05-25T00:00:00Z",
+   "2026-05-26T00:00:00Z",
+   "2026-05-27T00:00:00Z",
+   "2026-05-28T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "CID_740_Athena_Commando_F_CardboardCrew": {
+  "id": "CID_740_Athena_Commando_F_CardboardCrew",
+  "name": "Cajina",
+  "description": "Envío a primera línea de combate.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "uncommon",
+   "displayValue": "Poco común",
+   "backendValue": "EFortRarity::Uncommon"
+  },
+  "set": {
+   "value": "Entrega especial",
+   "text": "Pieza del conjunto Entrega especial.",
+   "backendValue": "DifferentShipment"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "2",
+   "text": "Introducido en Capítulo 2, Temporada 2.",
+   "backendValue": 12
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_740_athena_commando_f_cardboardcrew/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_740_athena_commando_f_cardboardcrew/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_740_athena_commando_f_cardboardcrew/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_740_athena_commando_f_cardboardcrew/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_740_athena_commando_f_cardboardcrew/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_740_athena_commando_f_cardboardcrew/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_cardboardcrewb/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_cardboardcrewb/large.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "ESTILO",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "PREDETERMINADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_740_athena_commando_f_cardboardcrew/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "Entrega espectral ",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_740_athena_commando_f_cardboardcrew/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "Entrega espectral (brillo)",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_740_athena_commando_f_cardboardcrew/variants/material/mat3.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "ootF54nBXFg",
+  "added": "2020-03-31T06:11:29Z",
+  "shopHistory": [
+   "2020-04-05T00:00:00Z",
+   "2020-04-06T00:00:00Z",
+   "2020-09-19T00:00:00Z",
+   "2020-10-28T00:00:00Z",
+   "2020-10-29T00:00:00Z",
+   "2021-01-06T00:00:00Z",
+   "2021-02-06T00:00:00Z",
+   "2021-03-24T00:00:00Z",
+   "2021-04-25T00:00:00Z",
+   "2021-06-06T00:00:00Z",
+   "2021-07-07T00:00:00Z",
+   "2021-08-25T00:00:00Z",
+   "2021-10-05T00:00:00Z",
+   "2021-11-20T00:00:00Z",
+   "2022-01-04T00:00:00Z",
+   "2022-02-05T00:00:00Z",
+   "2022-03-11T00:00:00Z",
+   "2022-04-26T00:00:00Z",
+   "2022-06-24T00:00:00Z",
+   "2022-08-15T00:00:00Z",
+   "2022-09-30T00:00:00Z",
+   "2022-10-01T00:00:00Z",
+   "2022-10-02T00:00:00Z",
+   "2022-10-03T00:00:00Z",
+   "2022-10-04T00:00:00Z",
+   "2022-10-05T00:00:00Z",
+   "2022-10-06T00:00:00Z",
+   "2022-10-30T00:00:00Z",
+   "2022-10-31T00:00:00Z",
+   "2022-11-01T00:00:00Z",
+   "2023-02-21T00:00:00Z",
+   "2023-04-15T00:00:00Z",
+   "2023-05-17T00:00:00Z",
+   "2023-07-18T00:00:00Z",
+   "2023-09-01T00:00:00Z",
+   "2023-10-29T00:00:00Z",
+   "2023-10-30T00:00:00Z",
+   "2023-10-31T00:00:00Z",
+   "2023-11-01T00:00:00Z",
+   "2023-11-02T00:00:00Z",
+   "2024-10-03T00:00:00Z",
+   "2024-10-04T00:00:00Z",
+   "2024-10-05T00:00:00Z",
+   "2025-01-30T00:00:00Z",
+   "2025-02-27T00:00:00Z",
+   "2025-06-27T00:00:00Z",
+   "2025-09-21T00:00:00Z",
+   "2025-09-22T00:00:00Z",
+   "2025-09-23T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2026-04-29T00:00:00Z",
+   "2026-04-30T00:00:00Z",
+   "2026-05-01T00:00:00Z",
+   "2026-06-01T00:00:00Z",
+   "2026-10-11T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "CID_739_Athena_Commando_M_CardboardCrew": {
+  "id": "CID_739_Athena_Commando_M_CardboardCrew",
+  "name": "Encajado",
+  "description": "Siempre sabe cuál es el lado que va hacia arriba.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "uncommon",
+   "displayValue": "Poco común",
+   "backendValue": "EFortRarity::Uncommon"
+  },
+  "set": {
+   "value": "Entrega especial",
+   "text": "Pieza del conjunto Entrega especial.",
+   "backendValue": "DifferentShipment"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "2",
+   "text": "Introducido en Capítulo 2, Temporada 2.",
+   "backendValue": 12
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_739_athena_commando_m_cardboardcrew/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_739_athena_commando_m_cardboardcrew/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_739_athena_commando_m_cardboardcrew/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_739_athena_commando_m_cardboardcrew/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_739_athena_commando_m_cardboardcrew/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_739_athena_commando_m_cardboardcrew/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_cardboardcrewa/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_cardboardcrewa/large.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "ESTILO",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "PREDETERMINADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_739_athena_commando_m_cardboardcrew/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "Paquete de... ¡Cuidado!",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_739_athena_commando_m_cardboardcrew/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "Paquete de... ¡Cuidado! (brillo)",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_739_athena_commando_m_cardboardcrew/variants/material/mat3.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "1uKWDe61kdY",
+  "added": "2020-03-31T06:11:29Z",
+  "shopHistory": [
+   "2020-04-05T00:00:00Z",
+   "2020-04-06T00:00:00Z",
+   "2020-09-19T00:00:00Z",
+   "2020-10-28T00:00:00Z",
+   "2020-10-29T00:00:00Z",
+   "2021-01-06T00:00:00Z",
+   "2021-02-06T00:00:00Z",
+   "2021-03-24T00:00:00Z",
+   "2021-04-25T00:00:00Z",
+   "2021-06-06T00:00:00Z",
+   "2021-07-07T00:00:00Z",
+   "2021-08-25T00:00:00Z",
+   "2021-10-05T00:00:00Z",
+   "2021-11-20T00:00:00Z",
+   "2022-01-04T00:00:00Z",
+   "2022-02-05T00:00:00Z",
+   "2022-03-11T00:00:00Z",
+   "2022-04-26T00:00:00Z",
+   "2022-06-24T00:00:00Z",
+   "2022-08-15T00:00:00Z",
+   "2022-09-30T00:00:00Z",
+   "2022-10-01T00:00:00Z",
+   "2022-10-02T00:00:00Z",
+   "2022-10-03T00:00:00Z",
+   "2022-10-04T00:00:00Z",
+   "2022-10-05T00:00:00Z",
+   "2022-10-06T00:00:00Z",
+   "2022-10-30T00:00:00Z",
+   "2022-10-31T00:00:00Z",
+   "2022-11-01T00:00:00Z",
+   "2023-02-21T00:00:00Z",
+   "2023-04-15T00:00:00Z",
+   "2023-05-17T00:00:00Z",
+   "2023-07-18T00:00:00Z",
+   "2023-09-01T00:00:00Z",
+   "2023-10-29T00:00:00Z",
+   "2023-10-30T00:00:00Z",
+   "2023-10-31T00:00:00Z",
+   "2023-11-01T00:00:00Z",
+   "2023-11-02T00:00:00Z",
+   "2024-10-03T00:00:00Z",
+   "2024-10-04T00:00:00Z",
+   "2024-10-05T00:00:00Z",
+   "2025-02-27T00:00:00Z",
+   "2025-06-06T00:00:00Z",
+   "2025-09-21T00:00:00Z",
+   "2025-09-22T00:00:00Z",
+   "2025-09-23T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2026-07-27T00:00:00Z",
+   "2026-08-24T00:00:00Z",
+   "2026-08-25T00:00:00Z",
+   "2026-08-26T00:00:00Z",
+   "2026-08-27T00:00:00Z",
+   "2026-08-28T00:00:00Z",
+   "2026-08-29T00:00:00Z",
+   "2026-08-30T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "CID_275_Athena_Commando_M_SniperHood": {
+  "id": "CID_275_Athena_Commando_M_SniperHood",
+  "name": "Disparo lejano",
+  "description": "Ningún objetivo está fuera de alcance.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "rare",
+   "displayValue": "Raro",
+   "backendValue": "EFortRarity::Rare"
+  },
+  "set": {
+   "value": "Reconocimiento a distancia",
+   "text": "Pieza del conjunto Reconocimiento a distancia.",
+   "backendValue": "SniperHood"
+  },
+  "introduction": {
+   "chapter": "1",
+   "season": "6",
+   "text": "Introducido en Capítulo 1, Temporada 6.",
+   "backendValue": 6
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_275_athena_commando_m_sniperhood/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_275_athena_commando_m_sniperhood/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_275_athena_commando_m_sniperhood/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/cid_275_athena_commando_m_sniperhood/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/cid_275_athena_commando_m_sniperhood/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_275_athena_commando_m_sniperhood/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "COLOR",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "PREDETERMINADO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_275_athena_commando_m_sniperhood/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "NEGRO",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_275_athena_commando_m_sniperhood/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "D2JT3gYQ1Z0",
+  "added": "2019-11-20T12:50:11Z",
+  "shopHistory": [
+   "2018-12-16T00:00:00Z",
+   "2018-12-17T00:00:00Z",
+   "2019-02-07T00:00:00Z",
+   "2019-03-18T00:00:00Z",
+   "2019-05-03T00:00:00Z",
+   "2019-05-16T00:00:00Z",
+   "2019-05-31T00:00:00Z",
+   "2020-01-16T00:00:00Z",
+   "2020-05-12T00:00:00Z",
+   "2020-06-14T00:00:00Z",
+   "2021-04-10T00:00:00Z",
+   "2021-05-17T00:00:00Z",
+   "2021-07-04T00:00:00Z",
+   "2021-08-10T00:00:00Z",
+   "2021-09-14T00:00:00Z",
+   "2022-06-23T00:00:00Z",
+   "2022-07-31T00:00:00Z",
+   "2022-09-12T00:00:00Z",
+   "2023-03-09T00:00:00Z",
+   "2023-06-28T00:00:00Z",
+   "2024-07-25T00:00:00Z",
+   "2025-02-14T00:00:00Z",
+   "2025-07-13T00:00:00Z",
+   "2025-11-04T00:00:00Z",
+   "2026-06-22T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_GeoidTusk": {
+  "id": "Character_GeoidTusk",
+  "name": "Po",
+  "description": "Skidush.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Kung Fu Panda",
+   "text": "Pieza del conjunto Kung Fu Panda.",
+   "backendValue": "LongTower"
+  },
+  "introduction": {
+   "chapter": "8",
+   "season": "1",
+   "text": "Introducido en Capítulo 8, Temporada 1.",
+   "backendValue": 44
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_geoidtusk/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_geoidtusk/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_geoidtusk/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_geoidtusk/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_geoidtusk/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_geoidtusk/wide.png"
+   }
+  },
+  "metaTags": [
+   "Cosmetics.MetaTags.Special.XLarge",
+   "Cosmetics.MetaTags.Special.BodySwap.Full"
+  ],
+  "showcaseVideo": "I9Pu2ihXK2M",
+  "added": "2026-12-10T15:00:18Z",
+  "shopHistory": [
+   "2026-12-13T00:00:00Z",
+   "2026-12-14T00:00:00Z",
+   "2026-12-15T00:00:00Z",
+   "2026-12-16T00:00:00Z",
+   "2026-12-17T00:00:00Z",
+   "2026-12-18T00:00:00Z",
+   "2026-12-19T00:00:00Z",
+   "2026-12-20T00:00:00Z",
+   "2026-12-21T00:00:00Z",
+   "2026-12-22T00:00:00Z",
+   "2026-12-23T00:00:00Z",
+   "2026-12-24T00:00:00Z",
+   "2026-12-25T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_FilterSamba": {
+  "id": "Character_FilterSamba",
+  "name": "Maestra tigresa",
+  "description": "Una maestra del kung fu con una fuerza impresionante.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Kung Fu Panda",
+   "text": "Pieza del conjunto Kung Fu Panda.",
+   "backendValue": "LongTower"
+  },
+  "introduction": {
+   "chapter": "8",
+   "season": "1",
+   "text": "Introducido en Capítulo 8, Temporada 1.",
+   "backendValue": 44
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_filtersamba/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_filtersamba/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_filtersamba/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_filtersamba/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_filtersamba/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_filtersamba/wide.png"
+   }
+  },
+  "showcaseVideo": "xTDGLviW4Ug",
+  "added": "2026-12-10T15:00:18Z",
+  "shopHistory": [
+   "2026-12-13T00:00:00Z",
+   "2026-12-14T00:00:00Z",
+   "2026-12-15T00:00:00Z",
+   "2026-12-16T00:00:00Z",
+   "2026-12-17T00:00:00Z",
+   "2026-12-18T00:00:00Z",
+   "2026-12-19T00:00:00Z",
+   "2026-12-20T00:00:00Z",
+   "2026-12-21T00:00:00Z",
+   "2026-12-22T00:00:00Z",
+   "2026-12-23T00:00:00Z",
+   "2026-12-24T00:00:00Z",
+   "2026-12-25T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_MatchHockey": {
+  "id": "Character_MatchHockey",
+  "name": "Tai Lung",
+  "description": "El antiguo discípulo favorito del maestro Shifu.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Kung Fu Panda",
+   "text": "Pieza del conjunto Kung Fu Panda.",
+   "backendValue": "LongTower"
+  },
+  "introduction": {
+   "chapter": "8",
+   "season": "1",
+   "text": "Introducido en Capítulo 8, Temporada 1.",
+   "backendValue": 44
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_matchhockey/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_matchhockey/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_matchhockey/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_matchhockey/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_matchhockey/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_matchhockey/wide.png"
+   }
+  },
+  "showcaseVideo": "bMV41mn5gz8",
+  "added": "2026-12-10T15:00:18Z",
+  "shopHistory": [
+   "2026-12-13T00:00:00Z",
+   "2026-12-14T00:00:00Z",
+   "2026-12-15T00:00:00Z",
+   "2026-12-16T00:00:00Z",
+   "2026-12-17T00:00:00Z",
+   "2026-12-18T00:00:00Z",
+   "2026-12-19T00:00:00Z",
+   "2026-12-20T00:00:00Z",
+   "2026-12-21T00:00:00Z",
+   "2026-12-22T00:00:00Z",
+   "2026-12-23T00:00:00Z",
+   "2026-12-24T00:00:00Z",
+   "2026-12-25T00:00:00Z",
+   "2026-12-26T00:00:00Z"
+  ]
+ },
+ "Character_PatientBengal": {
+  "id": "Character_PatientBengal",
+  "name": "Zampabotín",
+  "description": "Es la temporada... ¡del saqueo!",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Escuadrón del Festival de invierno",
+   "text": "Pieza del conjunto Escuadrón del Festival de invierno.",
+   "backendValue": "LateShadow"
+  },
+  "introduction": {
+   "chapter": "8",
+   "season": "1",
+   "text": "Introducido en Capítulo 8, Temporada 1.",
+   "backendValue": 44
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_patientbengal/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_patientbengal/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_patientbengal/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_patientbengal/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_patientbengal/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_patientbengal/wide.png"
+   }
+  },
+  "added": "2026-12-18T00:57:50Z"
+ }
+}
