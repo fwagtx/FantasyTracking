@@ -1,0 +1,72 @@
+{
+  "video": "latienditabad-2027-01-02-adivina-temporada.mp4",
+  "checked_utc": "2026-12-26T17:23:27Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "3/3 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Sirena: Capítulo 2, Temporada 2",
+          "result": "PASS",
+          "why": "matched in CID_748_Athena_Commando_F_Hitman.json"
+        },
+        {
+          "claim": "Espumipies: Capítulo 1, Temporada 7",
+          "result": "PASS",
+          "why": "matched in CID_316_Athena_Commando_F_WinterHoliday.json"
+        },
+        {
+          "claim": "Spider-Man (Un nuevo día): Capítulo 7, Temporada 3",
+          "result": "PASS",
+          "why": "matched in Character_HerbalFist.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "37 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.2 LUFS, true peak -2.2 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 27.0s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the last word of the caption and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "8:30 PM evergreen 'Adivina la temporada' quiz for Jan 2 (no unused map place is left: Cuestas Campanilla and Campos Calcinados are held for the owner's map-template decision). Facts, each from its own es-419 cosmetic file in sources/: Sirena 'Introducido en Capítulo 2, Temporada 2.', Espumipies 'Introducido en Capítulo 1, Temporada 7.', Spider-Man (Un nuevo día) 'Introducido en Capítulo 7, Temporada 3.'; the voice and the yellow answer tags say the same. Looked at the review sheet plus full-size crops of the intro cards and the third card, and frames at 19.0, 22.0 and 25.8 s: the intro shows the three hidden cards, each card shows its name in full (the long 'Spider-Man (Un nuevo día)' fits in a smaller size; it is small on the intro card but readable, and large on its own round), the answer tag comes in on its voice line, nothing overlaps or is cut off, #EpicPartner on every frame and on the code card; the code card dims the backdrop as in the other quizzes (template design); sign-off clean. Voice: every boundary in silence, each phrase starts and ends on speech, no pace flag. None of the three was an answer in the last two quizzes or a shop video's Regreso OG (new_guess auto); Spider-Man (Un nuevo día) is in today's shop and long video, which never say its season. 27.0 s.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "Adivina la temporada 👀 Solo los verdaderos OG aciertan las 3\n¿Cuántas acertaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #fortniteog #adivinalatemporada #EpicPartner"
+}

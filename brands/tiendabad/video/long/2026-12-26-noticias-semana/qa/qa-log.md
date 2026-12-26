@@ -1,15 +1,14 @@
 # Pre-post check: latienditabad-2026-12-26-noticias-semana.mp4
 
-Checked 2026-12-26T12:13:21Z · **READY TO POST**
+Checked 2026-12-26T18:00:29Z · **READY TO POST**
 
 ## 1. Facts: PASS
-25/25 claims verified against saved official data
-- Noticia del juego: «Doble de PE y Horas infinitas», en el feed en español (cita textual) · PASS · matched in news.json; es-419 tile id 4d076dcd6e23..., English copy baaddf1a5b89...; last week's English-only tile was abfe72d151bc... (Dec 19 feed), so this is a new tile in the Fri Dec 25 feed and this Saturday is Dec 26
-- Doble de PE en Batalla campal, Batalla campal en primera persona y Recarga, del sábado 26 a las 8 AM al domingo 27 a la misma hora, hora de México · PASS · matched in news.json; 11:00 AR (UTC-3) = 8:00 MX (UTC-6); 8:00 MX to the same hour Sunday is 24 hours; the video goes live Sat Dec 26 at 3 PM CDMX, so 'empezó hoy' and 'hasta mañana, domingo 27'
-- La copia en inglés de la noticia da las mismas horas: 9 AM ET = 8 AM hora de México; 2-4 PM ET y 9-11 PM ET = 1-3 PM y 8-10 PM hora de México · PASS · matched in news-en.json; ET is UTC-5 in December and Mexico City UTC-6
-- Horas infinitas en Batalla campal y Batalla campal en primera persona, de 1 a 3 PM y de 8 a 10 PM hora de México (la noticia no dice el día), con tres granadas de choque y más probabilidades de variantes de espíritu infinito en todos los cofres · PASS · matched in news.json; only the Mexico times are said or shown: the tile's second Argentina window, 22:00 a 1:00 AR, doesn't match its own 20:00 a 22:00 MX (= 23:00 a 1:00 AR); the quote card shows the tile up to 'cofres', before the times
-- Qué es un infinito: ganas una partida, invades otra en curso con el mismo equipamiento, y cada victoria sube tu nivel de infinito · PASS · matched in news.json
+24/24 claims verified against saved official data
 - Noticia del juego: «Abre cuatro regalos para Zampabotín» (cita textual) · PASS · matched in news.json
+- Noticia del juego: «Únete a Doctor Doom o a los Avengers» (cita textual): en Recarga eliges una facción, reclamas su botín y exploras Mansión X, Castillo de Doom y Ciudad Bigtown · PASS · matched in news.json; in both live feeds (es-419 and English), fetched 17:11 UTC; the feeds' own date is 2026-12-26T14:00:34Z
+- Noticia del juego: «Gana para convertirte en un infinito» (cita textual): ganas una partida, invades otra en curso con el mismo equipamiento, y cada victoria sube tu nivel de infinito · PASS · matched in news.json
+- Doctor Doom (Avengers: Doomsday) sigue en la sección de Marvel desde el 18 de diciembre: 1500 pavos con su libro de hechizos, hasta el 1 de enero · PASS · matched in shop.json; inDate 2026-12-18, outDate 2027-01-01T23:59:59.999Z
+- Los atuendos de Drake se van hoy: Drake 1800, The Boy y Drizzy 1500 cada uno, cada uno con su mochila; Lote Drake 2400 en vez de 3600 y Lote The Boy y Drizzy 2800 en vez de 5300 · PASS · matched in shop.json; all five outDate 2026-12-26T23:59:59.999Z (5:59 PM CDMX)
 - La descripción de Zampabotín en el juego: Es la temporada... ¡del saqueo! · PASS · matched in cosmetics.json
 - Celebración de Hogwarts, su propia sección: diez atuendos a 1500 pavos cada uno, hasta el 29 de diciembre · PASS · matched in shop.json; outDate 2026-12-29T23:59:59.999Z = Dec 29, 5:59 PM CDMX
 - Los diez volvieron hoy y no estaban desde octubre (último día en la tienda: 23 de octubre) · PASS · matched in cosmetics.json; every one of the ten shopHistory lists: ... 2026-10-22, 2026-10-23, then 2026-12-26 (checked one by one)
@@ -31,29 +30,29 @@ Checked 2026-12-26T12:13:21Z · **READY TO POST**
 - Lo que se va hoy se va a las 6 PM hora de México · PASS · matched in shop.json; 23:59:59 UTC is 5:59:59 PM in Mexico City (UTC-6)
 
 ## 2. Spelling and grammar: PASS
-97 distinct words checked; code written as BAD in all 3 mentions
+98 distinct words checked; code written as BAD in all 3 mentions
 
 ## 3. Frames: PASS
 No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png
 
 ## 4. Audio: PASS
-Integrated -14.1 LUFS, true peak -1.5 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.
+Integrated -14.1 LUFS, true peak -2.0 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.
 
 ## 5. Specs and safe zones: PASS
-1920x1080 h264 30 fps, aac 48000 Hz, 255.7s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.
+1920x1080 h264 30 fps, aac 48000 Hz, 260.0s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.
 
 ## 6. Disclosure and wording: PASS
 #EpicPartner is the last word of the caption and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.
 
 ## 7. Would a fan stop scrolling? Made by a person?: PASS
-Saturday week's-news video (26 dic), 4:16, 1920x1080 30 fps, 8 chapters (the mid-roll code card gives way, under 12 s), 41 segments, 58 voice phrases. Checked one frame of every segment, taken from the final mp4 itself (the 12-frame review sheet plus 65 frames in sheets of 12 at each segment start and at the end of every quote and items segment), on both renders, plus the closing frame and the Hogwarts card names full size (small but legible). First render: the MJ and Spider-Man cards used the full item names ('MJ (SIN CAMINO A CASA)', 'SPIDER-MAN (UN NUEVO DÍA)') and shrank too small; two stat labels wrapped badly ('LOTE CELEBRACIÓN DE HOGWARTS, EN' / 'VEZ DE 16 700' and 'DISPARO LEJANO Y KUNG FU PANDA ·' / 'HORA CDMX'); and the voice ran straight into the Zampabotín quote (the take had no pause there, so the phrase cut fell inside 'Dice así'). Fixed: card names 'MJ' and 'Spider-Man', labels 'el lote, en vez de 16 700' and 'hora de la Ciudad de México', the line before the quote is now 'Ahora, vamos con la otra noticia del juego.' and closes its take, and the Zampabotín quote title keeps 'para Zampabotín' together; re-rendered and every segment re-checked. Second render: every phrase boundary falls in silence and every phrase starts and ends on speech; speed even across the 58 phrases (median 17 characters per second; only '¡Cuéntame en los comentarios!' is slower, a natural exclamation). Names checked with the phonemizer and said as fans do: Jógwarts, Em Yei, Spáider Man, De Pánicher, Jolk, Brus Báner, Márvel, Lapín, Luk; added to auto/say.py for the shop videos. On screen matches the voice and the sources: the new es-419 Double XP tile quoted as written, Saturday 8:00 MX to Sunday at the same time, and Infinite Hours at 13:00-15:00 and 20:00-22:00 MX (only MX times used: the tile's second AR window is wrong), with no day named, as in the tile; the infinito recap kept to one line; the Zampabotín tile quoted (four presents in the Winterfest cabin) and its in-game description; Celebración de Hogwarts, 10 outfits at 1500 each, lote 3200 instead of 16 700, back for the first time since October, until 29 dic; MJ 1500 with her backpack after 666 days (since February 2025), until 1 ene, 'Hola, nerds.'; Spider-Man and The Punisher 1500 each, lote Un nuevo día 2400 instead of 4900; Hulk 1500 after 132 days, lote 1800 instead of 2600, 'El monstruoso alter ego del doctor Bruce Banner.'; Lapin and Renard 800 each (Look del día), Renard after 212 days (since May), lote Fábulas 2000 instead of 3800, until 27 dic; Cajina and Encajado 800 each, lote Entrega especial 1800 instead of 3500, until 28 dic; last day today until 6 PM CDMX for Disparo lejano (1200 with Morral con mira) and Kung Fu Panda (Po, Maestra tigresa and Tai Lung 1600 each, lote 4000 instead of 7700). 25 claims, all matched in the sources. Wording: 'en vez de', never discount or free; 'dos que se van hoy', not 'the only two'. Code BAD said twice (mid-roll and end), never next to a price on screen; #EpicPartner on screen in every frame. Thumbnail: ytskins (DOBLE DE PE, Hogwarts, Spider-Man, Hulk), reads at small size, the code is not next to a price.
+Saturday week's-news video (26 dic), remade in the Dec 26 DAY run: the first version led with the Double XP tile, which left both live feeds (es-419 and English) at 14:00 UTC, its announced start, so that post went back to draft and this version drops it. 4:20, 1920x1080 30 fps, 9 chapters (the mid-roll code card gives way, under 12 s), 40 segments, 58 voice phrases. Checked one frame of every segment, taken from the final mp4 itself (the 12-frame review sheet plus 65 frames in sheets of 12 at each segment start and at the end of every quote and items segment), plus the closing frame. First build of this version: the three lines that lead into a quoted tile ended in ':' and so did not close their take (vo.py only ends a take on a sentence end), and the voice ran 'dice así' straight into the Zampabotín quote; stopped before the render finished, the three lines now end in '.', rebuilt. This render: every phrase boundary falls in silence and every phrase starts and ends on speech; speed even (median 17.3 characters per second). Names said as fans do (Avényers, Doctor Dum, Mansión equis, Ciudad Bigtáun, Márvel, Dréik, De Bói, Drísi, plus this morning's Jógwarts, Em Yei, Spáider Man, De Pánicher, Jolk, Brus Báner, Lapín). On screen matches the voice and the sources (news fetched again 17:11 UTC; shop 00:06 UTC): the Zampabotín tile quoted (four presents in the Winterfest cabin) and its in-game description; the Reload tile 'Únete a Doctor Doom o a los Avengers' quoted word for word (choose a faction, claim faction loot, explore Mansión X, Castillo de Doom and Ciudad Bigtown); Doctor Doom (Avengers: Doomsday) still in the Marvel section, 1500 with his spellbook, until 1 ene; the 'Gana para convertirte en un infinito' tile quoted; the shop chapters as this morning (Celebración de Hogwarts, MJ after 666 days, Spider-Man and The Punisher, Hulk after 132 days, Lapin and Renard, Cajina and Encajado); last day today until 6 PM CDMX: Disparo lejano, Kung Fu Panda, and the Drake outfits (Drake 1800, The Boy and Drizzy 1500 each, each with its backpack; Lote Drake 2400 instead of 3600, Lote The Boy y Drizzy 2800 instead of 5300; out 5:59 PM CDMX). 24 claims, all matched in the sources. Wording: 'en vez de', never discount or free; 'lo que se va hoy'. Code BAD said twice (mid-roll and end), never next to a price on screen; #EpicPartner on screen in every frame. Thumbnail: ytskins (HOGWARTS Y MARVEL; Soñador supremo, Spider-Man, Hulk); checked after ship.
 
 ## 8. Owner approval: PASS
 Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.
 
 ## Caption
 ```
-Las noticias de Fortnite de la semana ⚡ Doble de PE este fin de semana y las Horas infinitas (hora CDMX), Zampabotín y la tienda: la Celebración de Hogwarts, MJ, Spider-Man y The Punisher, Hulk, Lapin y Renard, Cajina y Encajado.
+Las noticias de Fortnite de la semana ⚡ Zampabotín, los Avengers contra Doctor Doom en Recarga, qué es un infinito y la tienda: la Celebración de Hogwarts, MJ, Spider-Man y The Punisher, Hulk, Lapin y Renard, Cajina y Encajado, y lo que se va hoy.
 ¿Qué te gustó más? 👇
 Usa el código BAD en la tienda de objetos 💛
 #Fortnite #NoticiasFortnite #FortniteEspañol #EpicPartner

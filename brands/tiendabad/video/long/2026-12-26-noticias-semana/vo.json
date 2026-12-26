@@ -11,13 +11,9 @@
    "say": "¡Estas son las noticias de Fortnite de la semana! Hoy es sábado veintiséis de diciembre."
   },
   {
-   "text": "Este fin de semana hay doble de PE, y luego, Horas infinitas: te digo los horarios en hora de México.",
+   "text": "En las noticias del juego: cómo desbloquear a Zampabotín, y el enfrentamiento entre los Avengers y Doctor Doom en Recarga.",
    "pause": 0.4,
-   "say": "Este fin de semana hay doble de pe e, y luego, Horas infinitas: te digo los horarios en hora de México."
-  },
-  {
-   "text": "También te digo cómo desbloquear a Zampabotín en el Festival de invierno.",
-   "pause": 0.4
+   "say": "En las noticias del juego: cómo desbloquear a Zampabotín, y el enfrentamiento entre los Avényers y Doctor Dum en Recarga."
   },
   {
    "text": "Y al final, la tienda: la Celebración de Hogwarts, MJ después de 666 días, Spider-Man y Hulk.",
@@ -25,57 +21,7 @@
    "say": "Y al final, la tienda: la Celebración de Jógwarts, Em Yei después de seiscientos sesenta y seis días, Spáider Man y Jolk."
   },
   {
-   "text": "Empecemos con la noticia más importante. Dice así:",
-   "pause": 0.3
-  },
-  {
-   "text": "¡Consigue el doble de PE en Batalla campal, Batalla campal en primera persona y Fortnite: Recarga,",
-   "pause": 0.15,
-   "say": "¡Consigue el doble de pe e en Batalla campal, Batalla campal en primera persona y Fortnite: Recarga,"
-  },
-  {
-   "text": "desde el sábado a las 8 de la mañana, hora de México, hasta el domingo a la misma hora!",
-   "pause": 0.4,
-   "say": "desde el sábado a las ocho de la mañana, hora de México, hasta el domingo a la misma hora!"
-  },
-  {
-   "text": "Luego, salta a las Horas infinitas en Batalla campal y Batalla campal en primera persona,",
-   "pause": 0.15
-  },
-  {
-   "text": "con tres granadas de choque y probabilidades aumentadas de obtener variantes de espíritu infinito en todos los cofres.",
-   "pause": 0.5
-  },
-  {
-   "text": "O sea: el doble de PE cuenta en tres modos: Batalla campal, Batalla campal en primera persona y Recarga.",
-   "pause": 0.4,
-   "say": "O sea: el doble de pe e cuenta en tres modos: Batalla campal, Batalla campal en primera persona y Recarga."
-  },
-  {
-   "text": "Empezó hoy, sábado 26, a las 8 de la mañana, y sigue hasta mañana, domingo 27, a las 8 de la mañana, hora de la Ciudad de México.",
-   "pause": 0.4,
-   "say": "Empezó hoy, sábado veintiséis, a las ocho de la mañana, y sigue hasta mañana, domingo veintisiete, a las ocho de la mañana, hora de la Ciudad de México."
-  },
-  {
-   "text": "Y las Horas infinitas son dos rondas: de 1 a 3 de la tarde, y de 8 a 10 de la noche, también en hora de la Ciudad de México.",
-   "pause": 0.4,
-   "say": "Y las Horas infinitas son dos rondas: de una a tres de la tarde, y de ocho a diez de la noche, también en hora de la Ciudad de México."
-  },
-  {
-   "text": "En esas horas hay tres granadas de choque, y es más fácil encontrar variantes de espíritu infinito en todos los cofres.",
-   "pause": 0.5
-  },
-  {
-   "text": "¿Y qué es un infinito? Si eres nuevo: ganas una partida, invades otra que ya está en curso con el mismo equipamiento, y cada victoria sube tu nivel de infinito.",
-   "pause": 0.5
-  },
-  {
-   "text": "Si este resumen te sirve, usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
-   "pause": 0.5,
-   "say": "Si este resumen te sirve, usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
-  },
-  {
-   "text": "Ahora, vamos con la otra noticia del juego.",
+   "text": "Empecemos con las noticias del juego. La primera dice así.",
    "pause": 0.4,
    "take_end": true
   },
@@ -94,6 +40,54 @@
   {
    "text": "Y su descripción en el juego dice: Es la temporada... ¡del saqueo!",
    "pause": 0.5
+  },
+  {
+   "text": "La segunda noticia es de Fortnite: Recarga. Dice así.",
+   "pause": 0.4,
+   "say": "La segunda noticia es de Fortnite Recarga. Dice así.",
+   "take_end": true
+  },
+  {
+   "text": "¡El enfrentamiento entre los Avengers y Doctor Doom ya comenzó en Fortnite: Recarga!",
+   "pause": 0.25,
+   "say": "¡El enfrentamiento entre los Avényers y Doctor Dum ya comenzó en Fortnite Recarga!"
+  },
+  {
+   "text": "Elige una facción, reclama el botín de facción y explora Mansión X, Castillo de Doom y Ciudad Bigtown.",
+   "pause": 0.5,
+   "say": "Elige una facción, reclama el botín de facción y explora Mansión equis, Castillo de Dum y Ciudad Bigtáun."
+  },
+  {
+   "text": "O sea: en Recarga eliges un bando, los Avengers o Doctor Doom, reclamas el botín de tu facción, y exploras Mansión X, Castillo de Doom y Ciudad Bigtown.",
+   "pause": 0.4,
+   "say": "O sea: en Recarga eliges un bando, los Avényers o Doctor Dum, reclamas el botín de tu facción, y exploras Mansión equis, Castillo de Dum y Ciudad Bigtáun."
+  },
+  {
+   "text": "Y en la tienda, en la sección de Marvel, sigue Doctor Doom, de Avengers: Doomsday, por 1500 pavos, con su libro de hechizos, hasta el 1 de enero.",
+   "pause": 0.5,
+   "say": "Y en la tienda, en la sección de Márvel, sigue Doctor Dum, de Avényers: Dúmsdei, por mil quinientos pavos, con su libro de hechizos, hasta el primero de enero."
+  },
+  {
+   "text": "Y si eres nuevo, el juego también explica qué es un infinito.",
+   "pause": 0.4,
+   "take_end": true
+  },
+  {
+   "text": "Consigue una victoria para convertirte en un infinito y luego invade una partida en curso con el mismo equipamiento y escudos ligeramente aumentados.",
+   "pause": 0.25
+  },
+  {
+   "text": "Cada victoria aumenta tu nivel de infinito.",
+   "pause": 0.5
+  },
+  {
+   "text": "O sea: ganas una partida, invades otra que ya está en curso con el mismo equipamiento, y cada victoria sube tu nivel de infinito.",
+   "pause": 0.5
+  },
+  {
+   "text": "Si este resumen te sirve, usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.5,
+   "say": "Si este resumen te sirve, usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
   },
   {
    "text": "Y ahora, la tienda. Empecemos con la sección Celebración de Hogwarts.",
@@ -239,24 +233,34 @@
    "say": "El Lote Entrega especial cuesta mil ochocientos en vez de tres mil quinientos, y se queda hasta el veintiocho de diciembre."
   },
   {
-   "text": "Y antes de terminar, dos que se van hoy de la tienda. Primero, Disparo lejano, del Capítulo 1, Temporada 6: volvió hoy después de 187 días, y cuesta 1200 pavos, con su mochila.",
+   "text": "Y antes de terminar, lo que se va hoy de la tienda. Primero, Disparo lejano, del Capítulo 1, Temporada 6: volvió hoy después de 187 días, y cuesta 1200 pavos, con su mochila.",
    "pause": 0.4,
-   "say": "Y antes de terminar, dos que se van hoy de la tienda. Primero, Disparo lejano, del Capítulo uno, Temporada seis: volvió hoy después de ciento ochenta y siete días, y cuesta mil doscientos pavos, con su mochila."
+   "say": "Y antes de terminar, lo que se va hoy de la tienda. Primero, Disparo lejano, del Capítulo uno, Temporada seis: volvió hoy después de ciento ochenta y siete días, y cuesta mil doscientos pavos, con su mochila."
   },
   {
-   "text": "Y Kung Fu Panda: Po, Maestra tigresa y Tai Lung, por 1600 pavos cada uno, o su lote, 4000 en vez de 7700.",
+   "text": "Luego, Kung Fu Panda: Po, Maestra tigresa y Tai Lung, por 1600 pavos cada uno, o su lote, 4000 en vez de 7700.",
    "pause": 0.3,
-   "say": "Y Kung Fu Panda: Po, Maestra tigresa y Tai Lung, por mil seiscientos pavos cada uno, o su lote, cuatro mil en vez de siete mil setecientos."
+   "say": "Luego, Kung Fu Panda: Po, Maestra tigresa y Tai Lung, por mil seiscientos pavos cada uno, o su lote, cuatro mil en vez de siete mil setecientos."
   },
   {
-   "text": "Se van hoy a las 6 de la tarde, hora de México.",
+   "text": "Y los atuendos de Drake: Drake, por 1800 pavos, y The Boy y Drizzy, por 1500 cada uno, cada uno con su mochila.",
+   "pause": 0.3,
+   "say": "Y los atuendos de Dréik: Dréik, por mil ochocientos pavos, y De Bói y Drísi, por mil quinientos cada uno, cada uno con su mochila."
+  },
+  {
+   "text": "O sus lotes: el Lote Drake, 2400 en vez de 3600, y el Lote The Boy y Drizzy, 2800 en vez de 5300.",
+   "pause": 0.3,
+   "say": "O sus lotes: el Lote Dréik, dos mil cuatrocientos en vez de tres mil seiscientos, y el Lote De Bói y Drísi, dos mil ochocientos en vez de cinco mil trescientos."
+  },
+  {
+   "text": "Todo esto se va hoy a las 6 de la tarde, hora de México.",
    "pause": 0.5,
-   "say": "Se van hoy a las seis de la tarde, hora de México."
+   "say": "Todo esto se va hoy a las seis de la tarde, hora de México."
   },
   {
-   "text": "Y esas fueron las noticias de la semana. ¿Vas a aprovechar el doble de PE? ¿Qué te gustó más?",
+   "text": "Y esas fueron las noticias de la semana. ¿Qué te gustó más? ¿Y tú con quién vas: con los Avengers o con Doctor Doom?",
    "pause": 0.3,
-   "say": "Y esas fueron las noticias de la semana. ¿Vas a aprovechar el doble de pe e? ¿Qué te gustó más?"
+   "say": "Y esas fueron las noticias de la semana. ¿Qué te gustó más? ¿Y tú con quién vas: con los Avényers o con Doctor Dum?"
   },
   {
    "text": "¡Cuéntame en los comentarios!",

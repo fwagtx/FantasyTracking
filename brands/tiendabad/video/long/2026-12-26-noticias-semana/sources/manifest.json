@@ -5,13 +5,13 @@
    "file": "news.json",
    "source": "In-game news feed, Battle Royale (es-419)",
    "url": "https://fortnite-api.com/v2/news/br?language=es-419",
-   "fetched_utc": "2026-12-26T11:14:46Z"
+   "fetched_utc": "2026-12-26T17:11:24Z"
   },
   {
    "file": "news-en.json",
    "source": "In-game news feed, Battle Royale (English)",
    "url": "https://fortnite-api.com/v2/news/br?language=en",
-   "fetched_utc": "2026-12-26T11:14:46Z"
+   "fetched_utc": "2026-12-26T17:11:23Z"
   },
   {
    "file": "shop.json",

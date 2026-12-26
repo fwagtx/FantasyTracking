@@ -1,56 +1,7 @@
 {
  "title": "Noticias de la semana: 26 de diciembre",
- "caption": "Las noticias de Fortnite de la semana ⚡ Doble de PE este fin de semana y las Horas infinitas (hora CDMX), Zampabotín y la tienda: la Celebración de Hogwarts, MJ, Spider-Man y The Punisher, Hulk, Lapin y Renard, Cajina y Encajado.\n¿Qué te gustó más? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #NoticiasFortnite #FortniteEspañol #EpicPartner",
+ "caption": "Las noticias de Fortnite de la semana ⚡ Zampabotín, los Avengers contra Doctor Doom en Recarga, qué es un infinito y la tienda: la Celebración de Hogwarts, MJ, Spider-Man y The Punisher, Hulk, Lapin y Renard, Cajina y Encajado, y lo que se va hoy.\n¿Qué te gustó más? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #NoticiasFortnite #FortniteEspañol #EpicPartner",
  "claims": [
-  {
-   "text": "Noticia del juego: «Doble de PE y Horas infinitas», en el feed en español (cita textual)",
-   "source": "news.json",
-   "match": [
-    "\"title\": \"Doble de PE y Horas infinitas\"",
-    "¡Consigue el doble de PE en Batalla campal, Batalla campal en primera persona y Fortnite: Recarga desde el sábado a las 11:00 AR y 8:00 MX hasta el domingo a la misma hora!",
-    "Luego, salta a las Horas infinitas en Batalla campal y Batalla campal en primera persona con tres granadas de choque y probabilidades aumentadas de obtener variantes de espíritu infinito en todos los cofres",
-    "13:00 a 15:00 MX",
-    "20:00 a 22:00 MX"
-   ],
-   "visual": "es-419 tile id 4d076dcd6e23..., English copy baaddf1a5b89...; last week's English-only tile was abfe72d151bc... (Dec 19 feed), so this is a new tile in the Fri Dec 25 feed and this Saturday is Dec 26"
-  },
-  {
-   "text": "Doble de PE en Batalla campal, Batalla campal en primera persona y Recarga, del sábado 26 a las 8 AM al domingo 27 a la misma hora, hora de México",
-   "source": "news.json",
-   "match": [
-    "¡Consigue el doble de PE en Batalla campal, Batalla campal en primera persona y Fortnite: Recarga",
-    "desde el sábado a las 11:00 AR y 8:00 MX hasta el domingo a la misma hora!"
-   ],
-   "visual": "11:00 AR (UTC-3) = 8:00 MX (UTC-6); 8:00 MX to the same hour Sunday is 24 hours; the video goes live Sat Dec 26 at 3 PM CDMX, so 'empezó hoy' and 'hasta mañana, domingo 27'"
-  },
-  {
-   "text": "La copia en inglés de la noticia da las mismas horas: 9 AM ET = 8 AM hora de México; 2-4 PM ET y 9-11 PM ET = 1-3 PM y 8-10 PM hora de México",
-   "source": "news-en.json",
-   "match": [
-    "Double XP and Infinite Hours",
-    "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday!",
-    "2-4 PM ET and 9-11 PM ET"
-   ],
-   "visual": "ET is UTC-5 in December and Mexico City UTC-6"
-  },
-  {
-   "text": "Horas infinitas en Batalla campal y Batalla campal en primera persona, de 1 a 3 PM y de 8 a 10 PM hora de México (la noticia no dice el día), con tres granadas de choque y más probabilidades de variantes de espíritu infinito en todos los cofres",
-   "source": "news.json",
-   "match": [
-    "Luego, salta a las Horas infinitas en Batalla campal y Batalla campal en primera persona con tres granadas de choque y probabilidades aumentadas de obtener variantes de espíritu infinito en todos los cofres",
-    "13:00 a 15:00 MX",
-    "20:00 a 22:00 MX"
-   ],
-   "visual": "only the Mexico times are said or shown: the tile's second Argentina window, 22:00 a 1:00 AR, doesn't match its own 20:00 a 22:00 MX (= 23:00 a 1:00 AR); the quote card shows the tile up to 'cofres', before the times"
-  },
-  {
-   "text": "Qué es un infinito: ganas una partida, invades otra en curso con el mismo equipamiento, y cada victoria sube tu nivel de infinito",
-   "source": "news.json",
-   "match": [
-    "Gana para convertirte en un infinito",
-    "Consigue una victoria para convertirte en un infinito y luego invade una partida en curso con el mismo equipamiento y escudos ligeramente aumentados. Cada victoria aumenta tu nivel de infinito."
-   ]
-  },
   {
    "text": "Noticia del juego: «Abre cuatro regalos para Zampabotín» (cita textual)",
    "source": "news.json",
@@ -58,6 +9,47 @@
     "\"title\": \"Abre cuatro regalos para Zampabotín\"",
     "¡Es la temporada de Zampabotín! Abre cuatro regalos en la cabaña del Festival de invierno para desbloquear el atuendo Zampabotín."
    ]
+  },
+  {
+   "text": "Noticia del juego: «Únete a Doctor Doom o a los Avengers» (cita textual): en Recarga eliges una facción, reclamas su botín y exploras Mansión X, Castillo de Doom y Ciudad Bigtown",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Únete a Doctor Doom o a los Avengers\"",
+    "¡El enfrentamiento entre los Avengers y Doctor Doom ya comenzó en Fortnite: Recarga! Elige una facción, reclama el botín de facción y explora Mansión X, Castillo de Doom y Ciudad Bigtown."
+   ],
+   "visual": "in both live feeds (es-419 and English), fetched 17:11 UTC; the feeds' own date is 2026-12-26T14:00:34Z"
+  },
+  {
+   "text": "Noticia del juego: «Gana para convertirte en un infinito» (cita textual): ganas una partida, invades otra en curso con el mismo equipamiento, y cada victoria sube tu nivel de infinito",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Gana para convertirte en un infinito\"",
+    "Consigue una victoria para convertirte en un infinito y luego invade una partida en curso con el mismo equipamiento y escudos ligeramente aumentados. Cada victoria aumenta tu nivel de infinito."
+   ]
+  },
+  {
+   "text": "Doctor Doom (Avengers: Doomsday) sigue en la sección de Marvel desde el 18 de diciembre: 1500 pavos con su libro de hechizos, hasta el 1 de enero",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Doctor Doom (Avengers: Doomsday), 1 x Doctor Doom’s Book of Spells for -1 MtxCurrency\", \"offerId\": \"v2:/e33f7a709f7b87655bb2b5c75ccacb928682317ef92554b00b81571b7495ab8c\", \"inDate\": \"2026-12-18T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"name\": \"Libro de hechizos de Doctor Doom\""
+   ],
+   "visual": "inDate 2026-12-18, outDate 2027-01-01T23:59:59.999Z"
+  },
+  {
+   "text": "Los atuendos de Drake se van hoy: Drake 1800, The Boy y Drizzy 1500 cada uno, cada uno con su mochila; Lote Drake 2400 en vez de 3600 y Lote The Boy y Drizzy 2800 en vez de 5300",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Drake, 1 x Hotline Backbling for -1 MtxCurrency\", \"offerId\": \"v2:/cd0464a57396b4bb6fb55acd89d625ed76b42006deaaafe37448f2b45e927182\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x The Boy, 1 x SINODA for -1 MtxCurrency\", \"offerId\": \"v2:/05eb0fd70c8230d1ceb31b738a98083c5433734cb246653a56b9c92581c001a7\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Drizzy, 1 x Daddy GOAT for -1 MtxCurrency\", \"offerId\": \"v2:/a2f0e90fa8f888ddf16e181127b2ff4d93f7849056721d30794571ca5e9768c3\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 3600, \"finalPrice\": 2400, \"devName\": \"[VIRTUAL]1 x Drake, 1 x Hotline Backbling, 1 x Hotline Swing, 1 x Hotline Bling, 1 x TBD (SID_Placeholder_978) for -1 MtxCurrency\", \"offerId\": \"v2:/6d608465588ccc87adf1506fc6a0ad45cce7ed6bfcf9c20163706ba16fbd69b9\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"regularPrice\": 5300, \"finalPrice\": 2800, \"devName\": \"[VIRTUAL]1 x The Boy, 1 x SINODA, 1 x Drizzy, 1 x Daddy GOAT, 1 x Burning Bridges, 1 x Owl Chain, 1 x The 6, 1 x The 6, 1 x The 6, 1 x TBD (SID_Placeholder_979) for -1 MtxCurrency\", \"offerId\": \"v2:/07b1e649c96903c44f999c8c39e5881a8db62ae41b5fc896ed21a9d2e8999b86\", \"inDate\": \"2026-12-05T00:00:00Z\", \"outDate\": \"2026-12-26T23:59:59.999Z\"",
+    "\"name\": \"La llamada\"",
+    "\"name\": \"SINODA\"",
+    "\"name\": \"Daddy GOAT\""
+   ],
+   "visual": "all five outDate 2026-12-26T23:59:59.999Z (5:59 PM CDMX)"
   },
   {
    "text": "La descripción de Zampabotín en el juego: Es la temporada... ¡del saqueo!",
@@ -285,26 +277,25 @@
    ]
   },
   {
-   "type": "stat",
-   "p": 1,
-   "big": "Doble de PE",
-   "label": "y luego, Horas infinitas"
-  },
-  {
    "type": "items",
-   "p": 2,
-   "title": "Festival de invierno",
+   "p": 1,
+   "title": "Noticias del juego",
    "items": [
     {
      "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_PatientBengal.png",
      "name": "Zampabotín",
      "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_DashCrumpled.png",
+     "name": "Doctor Doom",
+     "rarity": "marvel"
     }
    ]
   },
   {
    "type": "items",
-   "p": 3,
+   "p": 2,
    "title": "Y al final: la tienda",
    "items": [
     {
@@ -331,92 +322,24 @@
   },
   {
    "type": "quote",
-   "p": 4,
-   "chapter": "Doble de PE y Horas infinitas",
-   "kicker": "NOTICIAS DEL JUEGO",
-   "title": "Doble de PE y Horas infinitas",
-   "lines": [
-    {
-     "p": 5,
-     "text": "¡Consigue el doble de PE en Batalla campal, Batalla campal en primera persona y Fortnite: Recarga"
-    },
-    {
-     "p": 6,
-     "text": "desde el sábado a las 11:00 AR y 8:00 MX hasta el domingo a la misma hora!"
-    }
-   ]
-  },
-  {
-   "type": "quote",
-   "p": 7,
-   "kicker": "NOTICIAS DEL JUEGO · SIGUE",
-   "title": "Doble de PE y Horas infinitas",
-   "lines": [
-    {
-     "p": 7,
-     "text": "Luego, salta a las Horas infinitas en Batalla campal y Batalla campal en primera persona"
-    },
-    {
-     "p": 8,
-     "text": "con tres granadas de choque y probabilidades aumentadas de obtener variantes de espíritu infinito en todos los cofres"
-    }
-   ]
-  },
-  {
-   "type": "stat",
-   "p": 9,
-   "big": "Doble de PE",
-   "label": "en 3 modos, también en Recarga"
-  },
-  {
-   "type": "stat",
-   "p": 10,
-   "big": "Hasta el domingo",
-   "label": "8 AM · hora CDMX"
-  },
-  {
-   "type": "stat",
-   "p": 11,
-   "big": "1-⁠3 PM y 8-⁠10 PM",
-   "label": "Horas infinitas · hora CDMX"
-  },
-  {
-   "type": "stat",
-   "p": 12,
-   "big": "3 granadas de choque",
-   "label": "y más variantes de espíritu infinito"
-  },
-  {
-   "type": "stat",
-   "p": 13,
-   "big": "Gana · invade · sube",
-   "label": "así funciona un infinito"
-  },
-  {
-   "type": "code",
-   "p": 14,
-   "chapter": "Código BAD"
-  },
-  {
-   "type": "quote",
-   "p": 15,
+   "p": 3,
    "chapter": "Zampabotín",
    "kicker": "NOTICIAS DEL JUEGO",
    "title": "Abre cuatro regalos para Zampabotín",
    "lines": [
     {
-     "p": 16,
+     "p": 4,
      "text": "¡Es la temporada de Zampabotín!"
     },
     {
-     "p": 17,
+     "p": 5,
      "text": "Abre cuatro regalos en la cabaña del Festival de invierno para desbloquear el atuendo Zampabotín."
     }
    ]
   },
   {
    "type": "items",
-   "p": 18,
+   "p": 6,
    "title": "Abre cuatro regalos",
    "items": [
     {
@@ -428,19 +351,83 @@
   },
   {
    "type": "quote",
-   "p": 19,
+   "p": 7,
    "kicker": "EN EL JUEGO · SU DESCRIPCIÓN",
    "title": "Zampabotín",
    "lines": [
     {
-     "p": 19,
+     "p": 7,
      "text": "Es la temporada... ¡del saqueo!"
     }
    ]
   },
   {
+   "type": "quote",
+   "p": 8,
+   "chapter": "Recarga: Avengers o Doctor Doom",
+   "kicker": "NOTICIAS DEL JUEGO",
+   "title": "Únete a Doctor Doom o a los Avengers",
+   "lines": [
+    {
+     "p": 9,
+     "text": "¡El enfrentamiento entre los Avengers y Doctor Doom ya comenzó en Fortnite: Recarga!"
+    },
+    {
+     "p": 10,
+     "text": "Elige una facción, reclama el botín de facción y explora Mansión X, Castillo de Doom y Ciudad Bigtown."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 11,
+   "big": "¿Avengers o Doom?",
+   "label": "elige tu facción en Recarga"
+  },
+  {
+   "type": "items",
+   "p": 12,
+   "title": "Marvel · en la tienda",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_DashCrumpled.png",
+     "name": "Doctor Doom",
+     "rarity": "marvel",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 13,
+   "chapter": "¿Qué es un infinito?",
+   "kicker": "NOTICIAS DEL JUEGO",
+   "title": "Gana para convertirte en un infinito",
+   "lines": [
+    {
+     "p": 14,
+     "text": "Consigue una victoria para convertirte en un infinito y luego invade una partida en curso con el mismo equipamiento y escudos ligeramente aumentados."
+    },
+    {
+     "p": 15,
+     "text": "Cada victoria aumenta tu nivel de infinito."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 16,
+   "big": "Gana · invade · sube",
+   "label": "así funciona un infinito"
+  },
+  {
+   "type": "code",
+   "p": 17,
+   "chapter": "Código BAD"
+  },
+  {
    "type": "title",
-   "p": 20,
+   "p": 18,
    "chapter": "La tienda: Hogwarts",
    "kicker": "LA TIENDA DE HOY",
    "lines": [
@@ -450,7 +437,7 @@
   },
   {
    "type": "items",
-   "p": 21,
+   "p": 19,
    "title": "Celebración de Hogwarts",
    "items": [
     {
@@ -487,7 +474,7 @@
   },
   {
    "type": "items",
-   "p": 22,
+   "p": 20,
    "title": "Y los otros cinco",
    "items": [
     {
@@ -524,37 +511,37 @@
   },
   {
    "type": "stat",
-   "p": 23,
+   "p": 21,
    "big": "3200 pavos",
    "label": "el lote, en vez de 16 700"
   },
   {
    "type": "quote",
-   "p": 24,
+   "p": 22,
    "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
    "title": "Celebración de Hogwarts",
    "lines": [
     {
-     "p": 25,
+     "p": 23,
      "text": "Soñador supremo: Sueña a lo grande."
     },
     {
-     "p": 26,
+     "p": 24,
      "text": "Bromista brillante: Siempre tiene una broma bajo la manga."
     },
     {
-     "p": 27,
+     "p": 25,
      "text": "Fabricante de fechorías: ¿Qué tiene de malo hacer travesuras?"
     },
     {
-     "p": 28,
+     "p": 26,
      "text": "Cuidadora de criaturas: Todas las criaturas son bienvenidas en su corazón de oro."
     }
    ]
   },
   {
    "type": "items",
-   "p": 29,
+   "p": 27,
    "chapter": "Marvel: MJ, Spider-Man y Hulk",
    "title": "Marvel",
    "items": [
@@ -568,25 +555,25 @@
   },
   {
    "type": "stat",
-   "p": 30,
+   "p": 28,
    "big": "666 días",
    "label": "MJ, desde febrero de 2025"
   },
   {
    "type": "quote",
-   "p": 31,
+   "p": 29,
    "kicker": "EN EL JUEGO · SU DESCRIPCIÓN",
    "title": "MJ (Sin camino a casa)",
    "lines": [
     {
-     "p": 31,
+     "p": 29,
      "text": "Hola, nerds."
     }
    ]
   },
   {
    "type": "items",
-   "p": 32,
+   "p": 30,
    "title": "Un nuevo día",
    "items": [
     {
@@ -605,29 +592,29 @@
   },
   {
    "type": "quote",
-   "p": 33,
+   "p": 31,
    "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
    "title": "Un nuevo día",
    "lines": [
     {
-     "p": 34,
+     "p": 32,
      "text": "Spider-Man: Tu amigable y olvidado Spider-Man."
     },
     {
-     "p": 35,
+     "p": 33,
      "text": "The Punisher: Sin remordimiento."
     }
    ]
   },
   {
    "type": "stat",
-   "p": 36,
+   "p": 34,
    "big": "2400 pavos",
    "label": "Lote Un nuevo día, en vez de 4900"
   },
   {
    "type": "items",
-   "p": 37,
+   "p": 35,
    "title": "Marvel",
    "items": [
     {
@@ -640,25 +627,25 @@
   },
   {
    "type": "quote",
-   "p": 38,
+   "p": 36,
    "kicker": "EN EL JUEGO · SU DESCRIPCIÓN",
    "title": "Hulk",
    "lines": [
     {
-     "p": 38,
+     "p": 36,
      "text": "El monstruoso alter ego del doctor Bruce Banner."
     }
    ]
   },
   {
    "type": "stat",
-   "p": 39,
+   "p": 37,
    "big": "1800 pavos",
    "label": "Lote Hulk, en vez de 2600"
   },
   {
    "type": "items",
-   "p": 40,
+   "p": 38,
    "chapter": "Fábulas y Entrega especial",
    "title": "Look del día",
    "items": [
@@ -678,35 +665,35 @@
   },
   {
    "type": "stat",
-   "p": 41,
+   "p": 39,
    "big": "212 días",
    "label": "Renard, desde mayo"
   },
   {
    "type": "quote",
-   "p": 42,
+   "p": 40,
    "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
    "title": "Fábulas",
    "lines": [
     {
-     "p": 43,
+     "p": 41,
      "text": "Lapin: Sigue a la coneja blanca… si te atreves."
     },
     {
-     "p": 44,
+     "p": 42,
      "text": "Renard: Embauca con astucia y tiene un travieso sentido de la venganza."
     }
    ]
   },
   {
    "type": "stat",
-   "p": 45,
+   "p": 43,
    "big": "2000 pavos",
    "label": "Lote Fábulas, en vez de 3800"
   },
   {
    "type": "items",
-   "p": 46,
+   "p": 44,
    "title": "Festival de invierno",
    "items": [
     {
@@ -725,29 +712,29 @@
   },
   {
    "type": "quote",
-   "p": 47,
+   "p": 45,
    "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
    "title": "Entrega especial",
    "lines": [
     {
-     "p": 48,
+     "p": 46,
      "text": "Cajina: Envío a primera línea de combate."
     },
     {
-     "p": 49,
+     "p": 47,
      "text": "Encajado: Siempre sabe cuál es el lado que va hacia arriba."
     }
    ]
   },
   {
    "type": "stat",
-   "p": 50,
+   "p": 48,
    "big": "1800 pavos",
    "label": "Lote Entrega especial, en vez de 3500"
   },
   {
    "type": "items",
-   "p": 51,
+   "p": 49,
    "chapter": "Último día",
    "title": "Hoy es su último día",
    "items": [
@@ -761,7 +748,7 @@
   },
   {
    "type": "items",
-   "p": 52,
+   "p": 50,
    "title": "Kung Fu Panda · último día",
    "items": [
     {
@@ -783,6 +770,37 @@
      "price": 1600
     }
    ]
+  },
+  {
+   "type": "items",
+   "p": 51,
+   "title": "Drake · último día",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_MowerSeemRide.png",
+     "name": "Drake",
+     "rarity": "icon",
+     "price": 1800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_MowerSeemSoot.png",
+     "name": "The Boy",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-26-noticias-semana/img/Character_MowerSeemTile.png",
+     "name": "Drizzy",
+     "rarity": "icon",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 52,
+   "big": "2400 · 2800 pavos",
+   "label": "Lote Drake · Lote The Boy y Drizzy"
   },
   {
    "type": "stat",

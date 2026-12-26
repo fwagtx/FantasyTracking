@@ -1,7 +1,7 @@
 {
  "fetched": {
-  "news.json": "2026-12-26T11:14:46Z",
-  "news-en.json": "2026-12-26T11:14:46Z",
+  "news.json": "2026-12-26T17:11:24Z",
+  "news-en.json": "2026-12-26T17:11:23Z",
   "cosmetics.json": "2026-12-26T11:17:07Z"
  },
  "ids": {
@@ -29,5 +29,5 @@
   "Tai Lung": "Character_MatchHockey",
   "Zampabotín": "Character_PatientBengal"
  },
- "also": "shop.json: the 28 offers of shop/2026-12-26/shop.json that hold an outfit shown here, copied verbatim; Zampabotín (not sold in the shop) found by name with the cosmetics search, es-419"
+ "also": "shop.json: the offers of shop/2026-12-26/shop.json that hold an outfit shown here, copied verbatim (28, plus Doctor Doom and the five Drake offers added in the Dec 26 DAY run; their renders are the Dec 19 long video's); Zampabotín (not sold in the shop) found by name with the cosmetics search, es-419. news.json and news-en.json fetched again at 17:11 UTC after the Double XP tile left both feeds at 14:00 UTC"
 }
