@@ -1,0 +1,111 @@
+{
+ "duration": 28.4,
+ "caption": "Tienda de objetos de Fortnite, 26 de diciembre: el Lote Celebración de Hogwarts cuesta 3200 V-Bucks en vez de 16 700 (ahorras 13 500), Disparo lejano está en la tienda (Capítulo 1, Temporada 6, 187 días sin salir) y 14 skins se van el 26 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Celebración de Hogwarts: 3200 V-Bucks, regular 16700",
+   "source": "shop.json",
+   "match": [
+    "Lote Celebración de Hogwarts",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 16700"
+   ]
+  },
+  {
+   "text": "Disparo lejano: Capítulo 1, Temporada 6",
+   "source": "history.json",
+   "match": [
+    "Disparo lejano",
+    "\"chapter\": 1",
+    "\"season\": 6"
+   ]
+  },
+  {
+   "text": "187 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 187"
+   ]
+  },
+  {
+   "text": "14 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 14"
+   ]
+  }
+ ],
+ "text": [
+  "SOÑADOR SUPREMO",
+  "DISPARO LEJANO",
+  "MAESTRA TIGRESA",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 26 DIC",
+  "1 · MEJOR OFERTA",
+  "AVENTURERO ATREVIDO",
+  "REBELDE RADIANTE",
+  "BROMISTA BRILLANTE",
+  "3200",
+  "16 700",
+  "LOTE CELEBRACIÓN DE HOGWARTS · SE VA EL 29 DIC",
+  "-81% / AHORRAS 13 500",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 6",
+  "¡187 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "PO",
+  "TAI LUNG",
+  "CERVINA",
+  "ELFINA",
+  "BANDIDO DEL FESTIVAL DE INVIERNO",
+  "+8 MÁS",
+  "SE VAN EL 26 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "26 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE",
+  "CELEBRACIÓN DE",
+  "HOGWARTS:",
+  "3200 PAVOS,",
+  "EN VEZ DE",
+  "16 700.",
+  "¡TE AHORRAS 13",
+  "500!",
+  "ESTÁ EN LA",
+  "TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 6,",
+  "Y NO SALÍA",
+  "DESDE HACE 187",
+  "DÍAS.",
+  "Y 14 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "SEIS DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
