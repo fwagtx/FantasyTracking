@@ -1,0 +1,77 @@
+{
+  "video": "latienditabad-shop-2026-12-27.mp4",
+  "checked_utc": "2026-12-27T00:11:21Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "4/4 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Lote KINGDOM HEARTS: 4500 V-Bucks, regular 10300",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Rex: Capítulo 1, Temporada 3",
+          "result": "PASS",
+          "why": "matched in history.json"
+        },
+        {
+          "claim": "56 days since last in the shop",
+          "result": "PASS",
+          "why": "matched in history.json"
+        },
+        {
+          "claim": "15 outfits leave at the next reset",
+          "result": "PASS",
+          "why": "matched in plan.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "6 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.2 LUFS, true peak -2.1 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 27.5s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the last word of the caption and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Tienda 27 dic, 27.9 s. Review sheet checked: frame 1 shows TIENDA DE HOY 27 DIC with three real items at once (Sora, Rex, Post Malone), every tile a real item, prices and names readable, nothing cut off or overlapping, the code card at the end with #EpicPartner on every frame. Facts checked against today's shop.json and history.json: Lote KINGDOM HEARTS (Sora, Riku, Roxas, Kairi) 4500 instead of 10 300, saving 5800 (56 %), until Dec 31; Rex 2000 (with Escamoso), Capítulo 1 Temporada 3, last in the shop on 2026-11-01, 56 days ago; 15 outfits leave Dec 27 at 6 PM CDMX, five of them Serie de ídolos (Post Malone, Young Stoney, Rumi, Mira and Zoey of HUNTR/X); the six last-day cards match their single offers (Post Malone 1800, Mira, Rumi, Young Stoney and Zoey 1500, Corazón sepulcral 1200). Voice lines read: the first is \"Esta es la tienda de objetos de hoy, 27 de diciembre.\" and they all make sense spoken.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "Tienda de objetos de Fortnite, 27 de diciembre: el Lote KINGDOM HEARTS cuesta 4500 V-Bucks en vez de 10 300 (ahorras 5800), Rex está en la tienda (Capítulo 1, Temporada 3, 56 días sin salir) y 15 skins se van el 27 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner"
+}

@@ -1,0 +1,111 @@
+{
+ "duration": 27.9,
+ "caption": "Tienda de objetos de Fortnite, 27 de diciembre: el Lote KINGDOM HEARTS cuesta 4500 V-Bucks en vez de 10 300 (ahorras 5800), Rex está en la tienda (Capítulo 1, Temporada 3, 56 días sin salir) y 15 skins se van el 27 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote KINGDOM HEARTS: 4500 V-Bucks, regular 10300",
+   "source": "shop.json",
+   "match": [
+    "Lote KINGDOM HEARTS",
+    "\"finalPrice\": 4500",
+    "\"regularPrice\": 10300"
+   ]
+  },
+  {
+   "text": "Rex: Capítulo 1, Temporada 3",
+   "source": "history.json",
+   "match": [
+    "Rex",
+    "\"chapter\": 1",
+    "\"season\": 3"
+   ]
+  },
+  {
+   "text": "56 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 56"
+   ]
+  },
+  {
+   "text": "15 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 15"
+   ]
+  }
+ ],
+ "text": [
+  "SORA",
+  "REX",
+  "POST MALONE",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 27 DIC",
+  "1 · OFERTA",
+  "RIKU",
+  "ROXAS",
+  "KAIRI",
+  "4500",
+  "10 300",
+  "LOTE KINGDOM HEARTS · SE VA EL 31 DIC",
+  "-56% / AHORRAS 5800",
+  "2 · REGRESO OG",
+  "CAPÍTULO 1 · TEMPORADA 3",
+  "¡56 DÍAS SIN SALIR!",
+  "3 · ÚLTIMO DÍA",
+  "MIRA (HUNTR/X)",
+  "RUMI (HUNTR/X)",
+  "YOUNG STONEY",
+  "ZOEY (HUNTR/X)",
+  "CORAZÓN SEPULCRAL",
+  "+9 MÁS",
+  "SE VAN EL 27 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "27 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE KINGDOM",
+  "HEARTS:",
+  "4500 PAVOS,",
+  "EN VEZ DE",
+  "10 300.",
+  "¡TE AHORRAS",
+  "5800!",
+  "REX ESTÁ EN",
+  "LA TIENDA.",
+  "ES DEL CAPÍTULO",
+  "1,",
+  "TEMPORADA 3,",
+  "Y NO SALÍA",
+  "DESDE HACE 56",
+  "DÍAS.",
+  "Y 15 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "CINCO DE ELLAS",
+  "DE SERIE DE",
+  "ÍDOLOS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

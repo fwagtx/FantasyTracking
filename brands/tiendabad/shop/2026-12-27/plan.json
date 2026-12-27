@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-27",
+ "dateLabel": "27 DIC",
+ "dateLong": "27 de diciembre",
+ "resetLabel": "6 PM",
+ "resetZone": "CDMX",
+ "dealOutLabel": "31 DIC",
+ "dealOutTime": "6 PM",
+ "deal": {
+  "name": "Lote KINGDOM HEARTS",
+  "final": 4500,
+  "regular": 10300,
+  "out": "2026-12-31T23:59:59.999Z",
+  "in": "2026-12-27",
+  "outfits": [
+   {
+    "id": "Character_SpireTend",
+    "name": "Sora",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_spiretend/featured.png",
+    "price": null,
+    "out": null
+   },
+   {
+    "id": "Character_VealCadet",
+    "name": "Riku",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_vealcadet/featured.png",
+    "price": null,
+    "out": null
+   },
+   {
+    "id": "Character_FaunaPike",
+    "name": "Roxas",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_faunapike/featured.png",
+    "price": null,
+    "out": null
+   },
+   {
+    "id": "Character_WaningCacti",
+    "name": "Kairi",
+    "rarity": "Leyendas de videojuegos",
+    "rarityKey": "gaminglegends",
+    "series": "Leyendas de videojuegos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_waningcacti/featured.png",
+    "price": null,
+    "out": null
+   }
+  ],
+  "saving": 5800,
+  "pct": 56
+ },
+ "dealBest": false,
+ "og": {
+  "chapter": 1,
+  "season": 3,
+  "gapDays": 56,
+  "gapName": null,
+  "outfits": [
+   {
+    "id": "CID_093_Athena_Commando_M_Dinosaur",
+    "name": "Rex",
+    "rarity": "Legendario",
+    "rarityKey": "legendary",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_093_athena_commando_m_dinosaur/featured.png",
+    "price": 2000,
+    "out": "2026-12-31",
+    "gapDays": 56
+   }
+  ]
+ },
+ "last": {
+  "count": 15,
+  "outfits": [
+   {
+    "id": "Character_HotRanchPit",
+    "name": "Post Malone",
+    "rarity": "Serie de ídolos",
+    "rarityKey": "icon",
+    "series": "Serie de ídolos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_hotranchpit/featured.png",
+    "price": 1800,
+    "out": "2026-12-27"
+   },
+   {
+    "id": "Character_QuailWink",
+    "name": "Mira (HUNTR/X)",
+    "rarity": "Serie de ídolos",
+    "rarityKey": "icon",
+    "series": "Serie de ídolos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_quailwink/featured.png",
+    "price": 1500,
+    "out": "2026-12-27"
+   },
+   {
+    "id": "Character_LoanFloat",
+    "name": "Rumi (HUNTR/X)",
+    "rarity": "Serie de ídolos",
+    "rarityKey": "icon",
+    "series": "Serie de ídolos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_loanfloat/featured.png",
+    "price": 1500,
+    "out": "2026-12-27"
+   },
+   {
+    "id": "Character_HotRanchTilt",
+    "name": "Young Stoney",
+    "rarity": "Serie de ídolos",
+    "rarityKey": "icon",
+    "series": "Serie de ídolos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_hotranchtilt/featured.png",
+    "price": 1500,
+    "out": null
+   },
+   {
+    "id": "Character_EvokeFind",
+    "name": "Zoey (HUNTR/X)",
+    "rarity": "Serie de ídolos",
+    "rarityKey": "icon",
+    "series": "Serie de ídolos",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_evokefind/featured.png",
+    "price": 1500,
+    "out": "2026-12-27"
+   },
+   {
+    "id": "Character_Virtuous",
+    "name": "Corazón sepulcral",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_virtuous/featured.png",
+    "price": 1200,
+    "out": "2026-12-27"
+   }
+  ]
+ },
+ "roles": [
+  "intro",
+  "hook",
+  "deal_name",
+  "deal_price",
+  "saving",
+  "og_name",
+  "og_era",
+  "last",
+  "ask",
+  "code",
+  "thanks"
+ ],
+ "phrases": [
+  "Esta es la tienda de objetos de hoy, 27 de diciembre.",
+  "¡Tres cosas antes de gastar un solo pavo!",
+  "El Lote KINGDOM HEARTS:",
+  "4500 pavos, en vez de 10 300.",
+  "¡Te ahorras 5800!",
+  "Rex está en la tienda.",
+  "Es del Capítulo 1, Temporada 3, y no salía desde hace 56 días.",
+  "Y 15 skins están en su último día, cinco de ellas de Serie de ídolos.",
+  "¿Vas a comprar algo hoy?",
+  "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+  "¡Gracias por ver! Síguenos para más contenido diario."
+ ]
+}

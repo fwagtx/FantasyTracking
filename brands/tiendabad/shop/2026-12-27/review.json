@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "Tienda 27 dic, 27.9 s. Review sheet checked: frame 1 shows TIENDA DE HOY 27 DIC with three real items at once (Sora, Rex, Post Malone), every tile a real item, prices and names readable, nothing cut off or overlapping, the code card at the end with #EpicPartner on every frame. Facts checked against today's shop.json and history.json: Lote KINGDOM HEARTS (Sora, Riku, Roxas, Kairi) 4500 instead of 10 300, saving 5800 (56 %), until Dec 31; Rex 2000 (with Escamoso), Capítulo 1 Temporada 3, last in the shop on 2026-11-01, 56 days ago; 15 outfits leave Dec 27 at 6 PM CDMX, five of them Serie de ídolos (Post Malone, Young Stoney, Rumi, Mira and Zoey of HUNTR/X); the six last-day cards match their single offers (Post Malone 1800, Mira, Rumi, Young Stoney and Zoey 1500, Corazón sepulcral 1200). Voice lines read: the first is \"Esta es la tienda de objetos de hoy, 27 de diciembre.\" and they all make sense spoken."
+}
