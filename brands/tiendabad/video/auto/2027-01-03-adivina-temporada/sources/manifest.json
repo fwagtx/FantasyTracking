@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "CID_A_317_Athena_Commando_F_Lateral_HIKN9.json",
+   "source": "Epic cosmetics data for MJ (Sin camino a casa) (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_A_317_Athena_Commando_F_Lateral_HIKN9?language=es-419",
+   "fetched_utc": "2026-12-27T17:11:13Z"
+  },
+  {
+   "file": "CID_431_Athena_Commando_F_StormPilot.json",
+   "source": "Epic cosmetics data for Rayo (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_431_Athena_Commando_F_StormPilot?language=es-419",
+   "fetched_utc": "2026-12-27T17:11:13Z"
+  },
+  {
+   "file": "Character_ToadCycle_E.json",
+   "source": "Epic cosmetics data for Cuidadora de criaturas (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_ToadCycle_E?language=es-419",
+   "fetched_utc": "2026-12-27T17:11:13Z"
+  }
+ ]
+}
