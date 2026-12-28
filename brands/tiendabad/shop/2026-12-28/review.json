@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "Review sheet checked: TIENDA DE HOY 28 DIC (Gandalf el Gris, Señorita Torsiones, Asaltador agresivo), Lote El señor de los anillos 4500 / 10 300, -56%, AHORRAS 5800, se va el 10 ene; SKINS OG Señor Flexible and Señorita Torsiones 1200 each, CAPÍTULO 1 · TEMPORADA 7; ÚLTIMO DÍA six cards at 1500 (Parco with its back bling), SE VAN EL 28 DIC, 6 PM, +17 más; code card. Every claim matches shop.json: bundle 4500/10300 out 2027-01-10T23:59Z, OG pair Chapter 1 Season 7, 23 last-day outfits, 13 epic. Voice lines make sense ('Las dos' = las dos skins, the standard line since Nov 11); pace even (median 16.8); the only flagged join, after 'El Lote El señor de los anillos:', has a 60 ms gap (6.525-6.585 s, -58 to -74 dB) at the colon before the price, as on Dec 25 and Dec 27. 27.7 s."
+}

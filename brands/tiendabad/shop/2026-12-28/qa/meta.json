@@ -1,0 +1,119 @@
+{
+ "duration": 28.1,
+ "caption": "Tienda de objetos de Fortnite, 28 de diciembre: el Lote El señor de los anillos cuesta 4500 V-Bucks en vez de 10 300 (ahorras 5800), Señor Flexible y Señorita Torsiones están en la tienda (Capítulo 1, Temporada 7) y 23 skins se van el 28 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote El señor de los anillos: 4500 V-Bucks, regular 10300",
+   "source": "shop.json",
+   "match": [
+    "Lote El señor de los anillos",
+    "\"finalPrice\": 4500",
+    "\"regularPrice\": 10300"
+   ]
+  },
+  {
+   "text": "Señor Flexible: Capítulo 1, Temporada 7",
+   "source": "history.json",
+   "match": [
+    "Señor Flexible",
+    "\"chapter\": 1",
+    "\"season\": 7"
+   ]
+  },
+  {
+   "text": "Señorita Torsiones: Capítulo 1, Temporada 7",
+   "source": "history.json",
+   "match": [
+    "Señorita Torsiones",
+    "\"chapter\": 1",
+    "\"season\": 7"
+   ]
+  },
+  {
+   "text": "1 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 1"
+   ]
+  },
+  {
+   "text": "23 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 23"
+   ]
+  }
+ ],
+ "text": [
+  "GANDALF EL GRIS",
+  "SEÑORITA TORSIONES",
+  "ASALTADOR AGRESIVO",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 28 DIC",
+  "1 · OFERTA",
+  "SAURON",
+  "ARAGORN",
+  "LEGOLAS",
+  "4500",
+  "10 300",
+  "LOTE EL SEÑOR DE LOS ANILLOS · SE VA EL 10 ENE",
+  "-56% / AHORRAS 5800",
+  "2 · SKINS OG",
+  "SEÑOR FLEXIBLE",
+  "CAPÍTULO 1 · TEMPORADA 7",
+  "3 · ÚLTIMO DÍA",
+  "ASALTANTE DE LA ALINEACIÓN",
+  "BANDOLERA DE LA BANDA",
+  "DIOS DEL DESMARQUE",
+  "LÍDER DE LA LÍNEA",
+  "PARCO",
+  "+17 MÁS",
+  "SE VAN EL 28 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "28 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE EL",
+  "SEÑOR DE LOS",
+  "ANILLOS:",
+  "4500 PAVOS,",
+  "EN VEZ DE",
+  "10 300.",
+  "¡TE AHORRAS",
+  "5800!",
+  "SEÑOR FLEXIBLE Y",
+  "SEÑORITA",
+  "TORSIONES ESTÁN",
+  "EN LA TIENDA.",
+  "LAS DOS SON",
+  "DEL CAPÍTULO 1,",
+  "TEMPORADA 7.",
+  "Y 23 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "13 DE ELLAS",
+  "ÉPICAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
