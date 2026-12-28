@@ -1,0 +1,101 @@
+{
+ "duration": 27.2,
+ "caption": "Noticia nueva en Fortnite: ¡doble polvo de espíritus y PE, además de más cofres de espíritus! 👻 Así tienes más posibilidades de conseguir botín\n¿Vas a jugar hoy? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «Más polvo de espíritus y PE» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Más polvo de espíritus y PE\"",
+    "\"body\": \"¡Incrementa tus posibilidades de obtener botín con el doble de polvo de espíritus y PE, además de más cofres de espíritus!\""
+   ]
+  },
+  {
+   "text": "Salió en español en el juego (feed es-419)",
+   "source": "manifest.json",
+   "match": [
+    "https://fortnite-api.com/v2/news/br?language=es-419"
+   ]
+  },
+  {
+   "text": "Noticia nueva hoy: el feed del 28 de diciembre (no estaba en el del 27)",
+   "source": "news.json",
+   "match": [
+    "\"date\": \"2026-12-28T14:00:09Z\""
+   ],
+   "visual": "fetch_sources.py lists the tile under news_added against the Dec 27 feed; a different tile (another id and text) with the same title ran on Nov 16"
+  },
+  {
+   "text": "Doble polvo de espíritus y PE",
+   "source": "news.json",
+   "match": [
+    "con el doble de polvo de espíritus y PE"
+   ],
+   "visual": "'el doble' = you earn twice as much, as the Nov 16 short put it"
+  },
+  {
+   "text": "Más cofres de espíritus",
+   "source": "news.json",
+   "match": [
+    "además de más cofres de espíritus"
+   ]
+  },
+  {
+   "text": "Más posibilidades de conseguir botín",
+   "source": "news.json",
+   "match": [
+    "¡Incrementa tus posibilidades de obtener botín"
+   ]
+  }
+ ],
+ "text": [
+  "NOTICIAS DEL JUEGO / MÁS POLVO DE ESPÍRITUS Y PE",
+  "¡INCREMENTA TUS POSIBILIDADES DE OBTENER BOTÍN CON EL DOBLE DE POLVO DE ESPÍRITUS Y PE, ADEMÁS DE MÁS COFRES DE ESPÍRITUS!",
+  "¡DOBLE PE Y / MÁS COFRES!",
+  "DOBLE / POLVO DE ESPÍRITUS Y PE",
+  "MÁS / COFRES DE ESPÍRITUS",
+  "MÁS POSIBILIDADES / DE CONSEGUIR BOTÍN",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "¡NOTICIA NUEVA",
+  "EN FORTNITE!",
+  "ESTO DICE EL",
+  "JUEGO.",
+  "¡INCREMENTA TUS",
+  "POSIBILIDADES DE",
+  "OBTENER BOTÍN",
+  "CON EL DOBLE",
+  "DE POLVO DE",
+  "ESPÍRITUS Y PE,",
+  "ADEMÁS DE MÁS",
+  "COFRES DE",
+  "ESPÍRITUS!",
+  "O SEA: EN",
+  "TUS PARTIDAS",
+  "GANAS EL DOBLE",
+  "ESPÍRITUS Y EL",
+  "DOBLE DE PE.",
+  "Y HAY MÁS",
+  "ESPÍRITUS.",
+  "ASÍ TIENES MÁS",
+  "CONSEGUIR BOTÍN.",
+  "¿VAS A JUGAR",
+  "HOY?",
+  "¡CUÉNTAME EN LOS",
+  "COMENTARIOS!",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

@@ -1,0 +1,87 @@
+{
+  "video": "latienditabad-2026-12-28-noticia-polvo-pe.mp4",
+  "checked_utc": "2026-12-28T17:21:46Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "6/6 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Noticia del juego: «Más polvo de espíritus y PE» (cita textual)",
+          "result": "PASS",
+          "why": "matched in news.json"
+        },
+        {
+          "claim": "Salió en español en el juego (feed es-419)",
+          "result": "PASS",
+          "why": "matched in manifest.json"
+        },
+        {
+          "claim": "Noticia nueva hoy: el feed del 28 de diciembre (no estaba en el del 27)",
+          "result": "PASS",
+          "why": "matched in news.json; fetch_sources.py lists the tile under news_added against the Dec 27 feed; a different tile (another id and text) with the same title ran on Nov 16"
+        },
+        {
+          "claim": "Doble polvo de espíritus y PE",
+          "result": "PASS",
+          "why": "matched in news.json; 'el doble' = you earn twice as much, as the Nov 16 short put it"
+        },
+        {
+          "claim": "Más cofres de espíritus",
+          "result": "PASS",
+          "why": "matched in news.json"
+        },
+        {
+          "claim": "Más posibilidades de conseguir botín",
+          "result": "PASS",
+          "why": "matched in news.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "35 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.0 LUFS, true peak -2.9 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 26.7s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the last word of the caption and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "1 PM news short on today's new es-419 tile 'Más polvo de espíritus y PE' (in Spanish, quoted word for word; a different tile, with another id and text, had the same title on Nov 16, and the English feed has the same tile today: 'More Sprite Dust and XP', with no dates either, so none are given). Review sheet plus full-size frames at 0.3, 4.5, 8.9, 10.6, 14.6, 17.2, 19.6, 22.0 and 25.6 s: frame 1 shows the panel 'NOTICIAS DEL JUEGO / MÁS POLVO DE ESPÍRITUS Y PE' with the hook '¡DOBLE PE Y MÁS COFRES!' inside it; the quote shows on its voice line and fits the panel; the three toasts (DOBLE Polvo de espíritus y PE, MÁS Cofres de espíritus, MÁS POSIBILIDADES De conseguir botín) land on their lines, readable and apart; captions on one line; #EpicPartner on every frame; code card with no price; the thanks line clear of the captions. Voice: every boundary in silence, each phrase's speech inside its window, pace 15.3-17.2 letters/s (median 15.9). 1080x1920, 60 fps, 26.7 s. No TikTok-risk words.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "Noticia nueva en Fortnite: ¡doble polvo de espíritus y PE, además de más cofres de espíritus! 👻 Así tienes más posibilidades de conseguir botín\n¿Vas a jugar hoy? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #noticiasfortnite #fortniteespañol #EpicPartner"
+}

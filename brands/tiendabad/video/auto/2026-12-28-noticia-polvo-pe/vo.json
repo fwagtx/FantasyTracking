@@ -1,0 +1,49 @@
+{
+ "phrases": [
+  {
+   "text": "¡Noticia nueva en Fortnite! Esto dice el juego.",
+   "pause": 0.25,
+   "take_end": true
+  },
+  {
+   "text": "¡Incrementa tus posibilidades de obtener botín con el doble de polvo de espíritus y PE, además de más cofres de espíritus!",
+   "pause": 0.3,
+   "take_end": true,
+   "say": "¡Incrementa tus posibilidades de obtener botín con el doble de polvo de espíritus y pe e, además de más cofres de espíritus!"
+  },
+  {
+   "text": "O sea: en tus partidas ganas el doble de polvo de espíritus y el doble de PE.",
+   "pause": 0.15,
+   "take_end": true,
+   "say": "O sea: en tus partidas ganas el doble de polvo de espíritus y el doble de pe e."
+  },
+  {
+   "text": "Y hay más cofres de espíritus.",
+   "pause": 0.15,
+   "take_end": true
+  },
+  {
+   "text": "Así tienes más posibilidades de conseguir botín.",
+   "pause": 0.3,
+   "take_end": true
+  },
+  {
+   "text": "¿Vas a jugar hoy? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}
