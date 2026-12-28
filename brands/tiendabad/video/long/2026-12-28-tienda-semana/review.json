@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "Review sheet and one frame of every one of the 47 segments from the final mp4 checked: #EpicPartner pill in every frame, chapter bar on each chapter, every tile price matches its offer in today's shop, no price near the code cards, titles fit. Voice: all 47 phrase boundaries in real silence, every phrase's speech inside its window, pace 15.5-18.7 l/s (median 16.4). New names respelled in say.py and checked with the phonemizer. 42 claims asserted by gen.py against today's shop and the week's cosmetics data."
+}

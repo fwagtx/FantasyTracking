@@ -86,7 +86,19 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        # 2026-12-26 (the week's news video, checked with the phonemizer): left alone they came out as "Og-uárts" (silent h), "Ulk",
        # "Te Pu-ni-sér", "eme jota", "Bru-se Ba-nér" and "Lá-pin"; Latin American fans say "Jógwarts" and "Jolk", as the dubs do
        "Hogwarts": "Jógwarts", "Hulk": "Jolk", "The Punisher": "De Pánicher", "MJ": "Em Yei", "Bruce Banner": "Brus Báner",
-       "Lapin": "Lapín"}
+       "Lapin": "Lapín",
+       # 2026-12-28 (the week's shop video, checked with the phonemizer): left alone they came out as "Stre-ét Fig-tér", "Skye" with
+       # a y, "Gí-le", "Cám-mi", "Kim Ka", "Kar-dá-sian", "A-yan", "Chár-li-e", "Smí-ling Fri-énds", "Mur-dér Dró-nes", "Star-fí-re",
+       # "Si-bórg", "Rá-ben", "Snow-bo-ar-dér", "Kíngdom E-árts", "Ma-dí-som Be-ér", "Má-ke Yow Mí-ne", "Aker-mánn", "Lé-vi",
+       # "Ka-mí-ye", "Gó-yum", "Tow-chdówn" and "Señor punto"
+       "Street Fighter": "Strít Fáiter", "Skye": "Skái", "Guile": "Gáil", "Cammy": "Cámi",
+       "Kim K festiva": "Kim Kéi festiva", "Kim Kardashian": "Kim Kardáshhian",
+       "Allan": "Álan", "Charlie": "Chárli", "Smiling Friends": "Smáiling Frends", "Murder Drones": "Mérder Dróuns",
+       "Starfire": "Stárfaier", "Cyborg": "Sáiborg", "Raven": "Réiven", "snowboarder": "snóubórder",
+       "KINGDOM HEARTS": "Kíngdom Járts", "Kingdom Hearts": "Kíngdom Járts",
+       "Madison Beer": "Mádison Bir", "Make You Mine": "Méik Yu Máin", "Madison": "Mádison",   # the longer names first
+       "Ackermann": "Ákerman", "Capitán Levi": "Capitán Lívai", "Mikasa y Levi": "Mikasa y Lívai",   # "Levi" alone could match "Levitar"
+       "Camille": "Kamíl", "Gollum": "Gólum", "touchdown": "táchdaun", "Sr. Elegantementa": "Señor Elegantementa"}
 
 
 def say_names(s):

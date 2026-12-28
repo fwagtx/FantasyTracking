@@ -1,0 +1,1485 @@
+{
+ "title": "La tienda de la semana: 28 de diciembre",
+ "caption": "La tienda de Fortnite de la semana (28 de diciembre) 🛒 Lo que llegó, las 5 mejores ofertas nuevas, los regresos más esperados y lo que se va pronto.\n¿Qué te llevarías? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #TiendaFortnite #FortniteEspañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Gandalf el Gris, Sauron, Aragorn y Legolas (set El señor de los anillos) llegaron a la tienda por primera vez el 28 dic",
+   "source": "cosmetics.json",
+   "match": [
+    "\"shopHistory\": [\"2026-12-28T00:00:00Z\"",
+    "\"shopHistory\": [\"2026-12-28T00:00:00Z\"",
+    "\"shopHistory\": [\"2026-12-28T00:00:00Z\"",
+    "\"shopHistory\": [\"2026-12-28T00:00:00Z\"",
+    "\"name\": \"Gandalf el Gris\", \"description\": \"No es un mago con trucos baratos.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"El señor de los anillos\", \"text\": \"Pieza del conjunto El señor de los anillos.\", \"backendValue\": \"PinkBagpipe\"}",
+    "\"name\": \"Sauron\", \"description\": \"Señor oscuro y amante de la joyería.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"El señor de los anillos\", \"text\": \"Pieza del conjunto El señor de los anillos.\", \"backendValue\": \"PinkBagpipe\"}",
+    "\"name\": \"Aragorn\", \"description\": \"Montaraz. Trancos. Rey.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"El señor de los anillos\", \"text\": \"Pieza del conjunto El señor de los anillos.\", \"backendValue\": \"PinkBagpipe\"}",
+    "\"name\": \"Legolas\", \"description\": \"Camina con suavidad y lleva un arco largo.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"El señor de los anillos\", \"text\": \"Pieza del conjunto El señor de los anillos.\", \"backendValue\": \"PinkBagpipe\"}"
+   ],
+   "visual": "each shopHistory is only 2026-12-28"
+  },
+  {
+   "text": "Gandalf el Gris 1800; Sauron, Aragorn y Legolas 1500 cada uno; Lote El señor de los anillos (los cuatro, con Gollum de compañero) 4500 en vez de 10300 (ahorras 5800), hasta el 10 ene",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Gandalf the Grey, 1 x Glamdring and Staff, 1 x Gandalf's Cloak, 1 x You Shall Not Pass! for -1 MtxCurrency\", \"offerId\": \"v2:/8bc08d2e884572b709b82eb65271e8bb3e3b84544d7b14a195bfec9b62fb4732\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2027-01-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Sauron, 1 x Sauron's Mace for -1 MtxCurrency\", \"offerId\": \"v2:/2744842111e6334b78312b840c042ca1dc8c00448e3a5219b956b712763fb1b8\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2027-01-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Aragorn, 1 x Anduril, 1 x Aragorn's Cloak for 1500 MtxCurrency\", \"offerId\": \"v2:/d1b8e4fec23819815b4a6556427d194de83377a03e3e91e7dcfa875852ca64a6\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2027-01-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Legolas, 1 x Elven Knives, 1 x Legolas' Quiver, 1 x Legolas' Cloak for -1 MtxCurrency\", \"offerId\": \"v2:/c6906f0a5348e6697ef35167f635d5fb5a6767a467955398794bdc8d2fb8ae56\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2027-01-10T23:59:59.999Z\"",
+    "\"regularPrice\": 10300, \"finalPrice\": 4500, \"devName\": \"[VIRTUAL]1 x Gandalf the Grey, 1 x Glamdring and Staff, 1 x Gandalf's Cloak, 1 x You Shall Not Pass!, 1 x Sauron, 1 x Sauron's Mace, 1 x Aragorn, 1 x Anduril, 1 x Aragorn's Cloak, 1 x Evenstar, 1 x Legolas, 1 x Elven Knives, 1 x Legolas' Quiver, 1 x Legolas' Cloak, 1 x Gollum, 1 x Gwaihir the Windlord, 1 x Eye of Sauron, 1 x Eye of Sauron, 1 x Gandalf's Fireworks for -1 MtxCurrency\", \"offerId\": \"v2:/e2ceb08318ed81b73d580f927bb99343ce1789a10ed432452320b72430adfb11\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2027-01-10T23:59:59.999Z\"",
+    "\"name\": \"Gollum\", \"description\": \"Sméagol les muestra el camino secreto...\", \"type\": {\"value\": \"sidekick\", \"displayValue\": \"Compañero\", \"backendValue\": \"CosmeticCompanion\"}"
+   ],
+   "visual": "10300 - 4500 = 5800; outDate 2027-01-10T23:59:59.999Z is the 6 PM CDMX reset of Jan 10"
+  },
+  {
+   "text": "Ryu, Chun-Li, Cammy, Guile, Sakura y Blanka (Street Fighter) volvieron el 28 dic después de 124 días",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-08-26T00:00:00Z\", \"2026-12-28T00:00:00Z\"",
+    "\"2026-08-26T00:00:00Z\", \"2026-12-28T00:00:00Z\"",
+    "\"2026-08-26T00:00:00Z\", \"2026-12-28T00:00:00Z\"",
+    "\"2026-08-26T00:00:00Z\", \"2026-12-28T00:00:00Z\"",
+    "\"2026-08-26T00:00:00Z\", \"2026-12-28T00:00:00Z\"",
+    "\"2026-08-26T00:00:00Z\", \"2026-12-28T00:00:00Z\"",
+    "\"name\": \"Ryu\", \"description\": \"Decidido a viajar por el mundo para poner a prueba sus habilidades y convertirse en el mejor.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"gaminglegends\", \"displayValue\": \"Leyendas de videojuegos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Leyendas de videojuegos\", \"colors\": [\"8078ffff\", \"5328d6ff\", \"3e1398ff\", \"28085fff\", \"0d0027ff\"], \"backendValue\": \"PlatformSeries\"}, \"set\": {\"value\": \"Street Fighter\", \"text\": \"Pieza del conjunto Street Fighter.\", \"backendValue\": \"BikeCatch\"}",
+    "\"name\": \"Chun-Li\", \"description\": \"Agente de la Interpol con un fuerte sentido de la justicia y una patada giratoria aún más fuerte.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"gaminglegends\", \"displayValue\": \"Leyendas de videojuegos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Leyendas de videojuegos\", \"colors\": [\"8078ffff\", \"5328d6ff\", \"3e1398ff\", \"28085fff\", \"0d0027ff\"], \"backendValue\": \"PlatformSeries\"}, \"set\": {\"value\": \"Street Fighter\", \"text\": \"Pieza del conjunto Street Fighter.\", \"backendValue\": \"BikeCatch\"}",
+    "\"name\": \"Cammy\", \"description\": \"Para proteger a los míos... ¡lucharé contra ti!\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"gaminglegends\", \"displayValue\": \"Leyendas de videojuegos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Leyendas de videojuegos\", \"colors\": [\"8078ffff\", \"5328d6ff\", \"3e1398ff\", \"28085fff\", \"0d0027ff\"], \"backendValue\": \"PlatformSeries\"}, \"set\": {\"value\": \"Street Fighter\", \"text\": \"Pieza del conjunto Street Fighter.\", \"backendValue\": \"BikeCatch\"}",
+    "\"name\": \"Guile\", \"description\": \"Las palabras sobran. ¡Hagámoslo!\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"gaminglegends\", \"displayValue\": \"Leyendas de videojuegos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Leyendas de videojuegos\", \"colors\": [\"8078ffff\", \"5328d6ff\", \"3e1398ff\", \"28085fff\", \"0d0027ff\"], \"backendValue\": \"PlatformSeries\"}, \"set\": {\"value\": \"Street Fighter\", \"text\": \"Pieza del conjunto Street Fighter.\", \"backendValue\": \"BikeCatch\"}",
+    "\"name\": \"Sakura\", \"description\": \"¡Ahora ya sabes que la justicia siempre gana!\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"gaminglegends\", \"displayValue\": \"Leyendas de videojuegos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Leyendas de videojuegos\", \"colors\": [\"8078ffff\", \"5328d6ff\", \"3e1398ff\", \"28085fff\", \"0d0027ff\"], \"backendValue\": \"PlatformSeries\"}, \"set\": {\"value\": \"Street Fighter\", \"text\": \"Pieza del conjunto Street Fighter.\", \"backendValue\": \"BikeCatch\"}",
+    "\"name\": \"Blanka\", \"description\": \"¡Verte en acción parece un chiste!\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"gaminglegends\", \"displayValue\": \"Leyendas de videojuegos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Leyendas de videojuegos\", \"colors\": [\"8078ffff\", \"5328d6ff\", \"3e1398ff\", \"28085fff\", \"0d0027ff\"], \"backendValue\": \"PlatformSeries\"}, \"set\": {\"value\": \"Street Fighter\", \"text\": \"Pieza del conjunto Street Fighter.\", \"backendValue\": \"BikeCatch\"}"
+   ],
+   "visual": "Aug 26 to Dec 28, 2026 is 124 days"
+  },
+  {
+   "text": "Los seis de Street Fighter 1600 cada uno; Lote Ryu y Chun-Li, Lote Cammy y Guile y Lote Sakura y Blanka 2200 en vez de 3200 cada uno; hasta el 31 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Ryu, 1 x Training Bag for -1 MtxCurrency\", \"offerId\": \"v2:/74f69c04997c2e122a6f668baa9f53a492b01868bdccf48116452bbfb710974c\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Chun-Li, 1 x Super Cab-Masher for -1 MtxCurrency\", \"offerId\": \"v2:/00eb7e599876669268552e63d4f4fe2859cb4746cc92f3f76098f9762686e1b5\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Cammy, 1 x Borealis Backer for -1 MtxCurrency\", \"offerId\": \"v2:/0b06a8139212eec6a7e03a4c0278d51ed4a1f232ae1ba328c56f622e7fbbc4d0\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Guile, 1 x K.O. for -1 MtxCurrency\", \"offerId\": \"v2:/0a0431006dce9872cb2327c11ab210fd98ecb935fd963584b1b35375428637ac\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Sakura, 1 x Hanakaze Claw for -1 MtxCurrency\", \"offerId\": \"v2:/cdd512164131d740dc91f2b054ab7733d8410fc537959a99b488ca91da62fa04\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Blanka, 1 x Blanka-Chan for -1 MtxCurrency\", \"offerId\": \"v2:/966d94bafa3e450b8ad99b66d0c5255716f05dff6ea740bbc20475c608e6122a\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 3200, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x Ryu, 1 x Training Bag, 1 x Chun-Li, 1 x Super Cab-Masher, 1 x Player Select! for -1 MtxCurrency\", \"offerId\": \"v2:/739021bf5150e7069f1673790a9eec21cb43719a77029e2e63c60f2e13b7c29c\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 3200, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x Cammy, 1 x Borealis Backer, 1 x Guile, 1 x K.O., 1 x Round Two for -1 MtxCurrency\", \"offerId\": \"v2:/da88e2ce6be23e64b931d030f7cc17720383d23d5f1b0b480a7527f7a8d6906e\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 3200, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x Sakura, 1 x Hanakaze Claw, 1 x Blanka, 1 x Blanka-Chan, 1 x Bonus Stage for -1 MtxCurrency\", \"offerId\": \"v2:/bd7977f8df15e544d4d5c5e605b4c831354e9d3b7f034f4a75de10809f915ca2\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\""
+   ],
+   "visual": "3200 - 2200 = 1000 for each pair"
+  },
+  {
+   "text": "Golpeadora gélida volvió el 28 dic después de 377 días y Skye invernal después de 356",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2025-12-16T00:00:00Z\", \"2026-12-28T00:00:00Z\"",
+    "\"2026-01-06T00:00:00Z\", \"2026-12-28T00:00:00Z\""
+   ],
+   "visual": "Dec 16, 2025 to Dec 28, 2026 is 377 days; Jan 6 to Dec 28, 2026 is 356"
+  },
+  {
+   "text": "Golpeadora gélida y Skye invernal 1200 cada una, hasta el 31 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Holly Striker, 1 x Holly Jolly Hatchet for -1 MtxCurrency\", \"offerId\": \"v2:/cbf8201b81b807487c0711dd9639a948a69e1409df8ee64b3e82f698d0c1a4eb\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Winter Wonder Skye, 1 x Winter's Wings for -1 MtxCurrency\", \"offerId\": \"v2:/1776378ccdc178416665ad1c40863e7f7407d4f237416ad04d55e549da929acc\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Celeste volvió el 28 dic después de 223 días",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-05-19T00:00:00Z\", \"2026-12-28T00:00:00Z\""
+   ],
+   "visual": "May 19 to Dec 28, 2026 is 223 days"
+  },
+  {
+   "text": "Celeste 1200; Lote Escaramuza estelar 1600 en vez de 2500; hasta el 29 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Celeste, 1 x Spectral Star for -1 MtxCurrency\", \"offerId\": \"v2:/bcf1139fb054acb00beabdbf42401eccc881aa26890d1f1c6e9f5a1fd07c257f\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 2500, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Celeste, 1 x Spectral Star, 1 x Prismablade, 1 x Happy Stars for -1 MtxCurrency\", \"offerId\": \"v2:/0fe9752abcb78cf6d5be72bff32e10a7307ca09722c7aa2d89f06ec74612ae0f\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Viajera corrupta volvió el 28 dic después de 170 días y Raptoriano el Intrépido después de 53",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-07-11T00:00:00Z\", \"2026-12-28T00:00:00Z\"",
+    "\"2026-11-05T00:00:00Z\", \"2026-12-28T00:00:00Z\""
+   ],
+   "visual": "Jul 11 to Dec 28, 2026 is 170 days; Nov 5 to Dec 28 is 53"
+  },
+  {
+   "text": "Viajera corrupta 1500 y Raptoriano el Intrépido 1200; los dos se van el 28 dic a las 6 PM CDMX",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Corrupted Voyager, 1 x Xenopod for -1 MtxCurrency\", \"offerId\": \"v2:/66c17aecd064ff8572423ddcb6b893dfed33ae6739cadc55988fd7451cf05d43\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Raptorian The Brave, 1 x Raptor's Way for -1 MtxCurrency\", \"offerId\": \"v2:/7f58ab8b3ef0e18def07a6edddbf8e03265e864eb7ba411e170c4fc5d97b5d77\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\""
+   ],
+   "visual": "each offer's inDate is 2026-12-28 and outDate 2026-12-28T23:59:59.999Z (5:59:59 PM CDMX)"
+  },
+  {
+   "text": "Kim K festiva llegó a la tienda por primera vez el 22 dic",
+   "source": "cosmetics.json",
+   "match": [
+    "\"shopHistory\": [\"2026-12-22T00:00:00Z\""
+   ]
+  },
+  {
+   "text": "Kim K festiva 1800; Lote Kim K festiva 2200 en vez de 3500; hasta el 4 ene",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Holiday Kim K for 1800 MtxCurrency\", \"offerId\": \"v2:/fb7c080b2ce48cc5b89cee59fd4480c4c886a3ed7bd6b978d96c5a31f570daef\", \"inDate\": \"2026-12-22T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 3500, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x Holiday Kim K, 1 x Snowflake, 1 x Kim's Cozy Tote, 1 x Selfie Control for -1 MtxCurrency\", \"offerId\": \"v2:/79a3b1ae2dbc605df696b6ab794a96b8aa3f7268ae59264d144c1a98cfe7eb2a\", \"inDate\": \"2026-12-22T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Kim Kardashian y Kim Kardashian icónica volvieron el 23 dic",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-11-24T00:00:00Z\", \"2026-12-23T00:00:00Z\"",
+    "\"2026-11-24T00:00:00Z\", \"2026-12-23T00:00:00Z\""
+   ]
+  },
+  {
+   "text": "Kim Kardashian 1500 y Kim Kardashian icónica 1800; Lote Kim Kardashian 3000 en vez de 5900; las dos y Kim K festiva hasta el 4 ene",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Kim Kardashian, 1 x Kim's Kit for -1 MtxCurrency\", \"offerId\": \"v2:/2eabf862d4a3698efc65d79c7279ac0af60c22fd3dc612c389242818e39ee364\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Iconic Kim Kardashian, 1 x Ring Light To Go for -1 MtxCurrency\", \"offerId\": \"v2:/43884f83fe93b6ef19389d38beaad1087c7d48919cda36fb75377b4d48ea0e71\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 5900, \"finalPrice\": 3000, \"devName\": \"[VIRTUAL]1 x Iconic Kim Kardashian, 1 x Ring Light To Go, 1 x Kim Kardashian, 1 x Kim's Kit, 1 x Full Beat Brush, 1 x Bag Basher, 1 x Slurp the Internet, 1 x Diamond Drop, 1 x Private Jet for -1 MtxCurrency\", \"offerId\": \"v2:/157b1df898f498ad48f6607a8bc65afddd16f382b9f890e7b281a6cb80438dca\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Allan y Charlie (Smiling Friends) llegaron a la tienda por primera vez el 23 dic",
+   "source": "cosmetics.json",
+   "match": [
+    "\"shopHistory\": [\"2026-12-23T00:00:00Z\"",
+    "\"shopHistory\": [\"2026-12-23T00:00:00Z\"",
+    "\"name\": \"Allan\", \"description\": \"¡Yo solo quería mi quesoooooo!\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Smiling Friends\", \"text\": \"Pieza del conjunto Smiling Friends.\", \"backendValue\": \"LostEagle\"}",
+    "\"name\": \"Charlie\", \"description\": \"¿Qué tal si minimizamos las pérdidas y nos vamos de aquí?\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Smiling Friends\", \"text\": \"Pieza del conjunto Smiling Friends.\", \"backendValue\": \"LostEagle\"}"
+   ]
+  },
+  {
+   "text": "Allan y Charlie 1500 cada uno; Lote Smiling Friends 3200 en vez de 5800, hasta el 1 ene",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Allan Red, 1 x Glep for -1 MtxCurrency\", \"offerId\": \"v2:/37af97f99e71a1633ef4144bfad3686a3487d85c9ba28e991516ae706d1e249f\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Charlie Dompler, 1 x Smiling Friend for -1 MtxCurrency\", \"offerId\": \"v2:/3d512172339daa2cd03a424d1f89766c54d9b63f97e1b167951f433327fc9988\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 5800, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Allan Red, 1 x Glep, 1 x Clippy Smasher, 1 x Mr. Boss Dance, 1 x Charlie Dompler, 1 x Smiling Friend, 1 x Hero's Sword, 1 x Pim for -1 MtxCurrency\", \"offerId\": \"v2:/69ae987bd2334535817c1b54e5417380abfd38b83f92a7513ff9240909b0a553\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Designación serial N y Uzi llegaron a la tienda por primera vez el 24 dic",
+   "source": "cosmetics.json",
+   "match": [
+    "\"shopHistory\": [\"2026-12-24T00:00:00Z\"",
+    "\"shopHistory\": [\"2026-12-24T00:00:00Z\""
+   ]
+  },
+  {
+   "text": "Designación serial N 1600 y Uzi 1500 (Lote Murder Drones), hasta el 2 ene",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Serial Designation N, 1 x Disassembly Claws, 1 x Murder Drone Wings for -1 MtxCurrency\", \"offerId\": \"v2:/7f2e5d676b6ba3f975211926ba1de4d06297695f5887682e47f182bd0c45cfa3\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Uzi, 1 x Solver Wings for -1 MtxCurrency\", \"offerId\": \"v2:/a86e48beae16d198b75e49da753e1fbbdd82576cc7069430df9357058fa8e56e\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 6800, \"finalPrice\": 3000, \"devName\": \"[VIRTUAL]1 x Serial Designation N, 1 x Disassembly Claws, 1 x Murder Drone Wings, 1 x Sneaky Drones, 1 x Solver Slide, 1 x Uzi, 1 x Solver Wings, 1 x Solver Pickaxe, 1 x Drone Special, 1 x TBD (SID_Placeholder_1013), 1 x TBD (SID_Placeholder_1012) for -1 MtxCurrency\", \"offerId\": \"v2:/23b622be27264e647a482c0f072c511f12a61bdddd2589fd286f0e3292ab1e3c\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Starfire cabaña invernal, Robin snowboarder, Cyborg glacial, Raven chic invernal y Chico Bestia musculoso (Jóvenes invernales) llegaron por primera vez el 25 dic",
+   "source": "cosmetics.json",
+   "match": [
+    "\"shopHistory\": [\"2026-12-25T00:00:00Z\"",
+    "\"shopHistory\": [\"2026-12-25T00:00:00Z\"",
+    "\"shopHistory\": [\"2026-12-25T00:00:00Z\"",
+    "\"shopHistory\": [\"2026-12-25T00:00:00Z\"",
+    "\"shopHistory\": [\"2026-12-25T00:00:00Z\"",
+    "\"name\": \"Starfire cabaña invernal\", \"description\": \"La princesa de gran corazón de Tamaran.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"dc\", \"displayValue\": \"SERIE DE DC\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"SERIE DE DC\", \"image\": \"https://fortnite-api.com/images/cosmetics/series/dcuseries.png\", \"colors\": [\"007af1ff\", \"0053a9ff\", \"003f82ff\", \"003169ff\", \"001f47ff\"], \"backendValue\": \"DCUSeries\"}, \"set\": {\"value\": \"Jóvenes invernales\", \"text\": \"Pieza del conjunto Jóvenes invernales.\", \"backendValue\": \"RedCarpenter\"}",
+    "\"name\": \"Robin snowboarder\", \"description\": \"Déjate asombrar por los mejores trucos de Gotham.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"dc\", \"displayValue\": \"SERIE DE DC\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"SERIE DE DC\", \"image\": \"https://fortnite-api.com/images/cosmetics/series/dcuseries.png\", \"colors\": [\"007af1ff\", \"0053a9ff\", \"003f82ff\", \"003169ff\", \"001f47ff\"], \"backendValue\": \"DCUSeries\"}, \"set\": {\"value\": \"Jóvenes invernales\", \"text\": \"Pieza del conjunto Jóvenes invernales.\", \"backendValue\": \"RedCarpenter\"}",
+    "\"name\": \"Cyborg glacial\", \"description\": \"Sus componentes cibernéticos están diseñados para el frío extremo.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"dc\", \"displayValue\": \"SERIE DE DC\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"SERIE DE DC\", \"image\": \"https://fortnite-api.com/images/cosmetics/series/dcuseries.png\", \"colors\": [\"007af1ff\", \"0053a9ff\", \"003f82ff\", \"003169ff\", \"001f47ff\"], \"backendValue\": \"DCUSeries\"}, \"set\": {\"value\": \"Jóvenes invernales\", \"text\": \"Pieza del conjunto Jóvenes invernales.\", \"backendValue\": \"RedCarpenter\"}",
+    "\"name\": \"Raven chic invernal\", \"description\": \"La mejor mezcla de humano y demonio de Azarath.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"dc\", \"displayValue\": \"SERIE DE DC\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"SERIE DE DC\", \"image\": \"https://fortnite-api.com/images/cosmetics/series/dcuseries.png\", \"colors\": [\"007af1ff\", \"0053a9ff\", \"003f82ff\", \"003169ff\", \"001f47ff\"], \"backendValue\": \"DCUSeries\"}, \"set\": {\"value\": \"Jóvenes invernales\", \"text\": \"Pieza del conjunto Jóvenes invernales.\", \"backendValue\": \"RedCarpenter\"}",
+    "\"name\": \"Chico Bestia musculoso\", \"description\": \"Una transformación acogedora.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"dc\", \"displayValue\": \"SERIE DE DC\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"SERIE DE DC\", \"image\": \"https://fortnite-api.com/images/cosmetics/series/dcuseries.png\", \"colors\": [\"007af1ff\", \"0053a9ff\", \"003f82ff\", \"003169ff\", \"001f47ff\"], \"backendValue\": \"DCUSeries\"}, \"set\": {\"value\": \"Jóvenes invernales\", \"text\": \"Pieza del conjunto Jóvenes invernales.\", \"backendValue\": \"RedCarpenter\"}"
+   ]
+  },
+  {
+   "text": "Starfire cabaña invernal, Robin snowboarder, Cyborg glacial y Raven chic invernal 1500 cada uno, Chico Bestia musculoso 1800; hasta el 7 ene",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Cabin Cozy Starfire, 1 x Snuggly Silkie for -1 MtxCurrency\", \"offerId\": \"v2:/2540e6c05e8c9b2dc9bd124dcd45ec59a0272ba1eaba7227fd9edc8aa4d792d2\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2027-01-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Boarder Robin, 1 x Robin's Snowboard for -1 MtxCurrency\", \"offerId\": \"v2:/6f19b44330e05701766e38a334b68ade485746e6b5ea9d2ab80b35821fe03347\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2027-01-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Chill Cyborg, 1 x Cyborg's Stocking for -1 MtxCurrency\", \"offerId\": \"v2:/9458a4653a7b21e472079303342ead40c377e1348b881ffe2fedacf9dc0c10a6\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2027-01-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Winter Chic Raven, 1 x Raven's Snow Globe for -1 MtxCurrency\", \"offerId\": \"v2:/5ca09797deba2d9c9d42a483d55a26f803addbd1f7db0d43d1d1a999af5500dc\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2027-01-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Rugged Beast Boy, 1 x Bear Boy's Gauntlets for 1800 MtxCurrency\", \"offerId\": \"v2:/2a8c73e682037b5aca777c21f9e683681d39c0bcdeffe56a47f3d840698b47c6\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2027-01-07T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Las diez skins del Lote Celebración de Hogwarts volvieron el 26 dic después de 64 días",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-10-23T00:00:00Z\", \"2026-12-26T00:00:00Z\"",
+    "\"2026-10-23T00:00:00Z\", \"2026-12-26T00:00:00Z\"",
+    "\"2026-10-23T00:00:00Z\", \"2026-12-26T00:00:00Z\"",
+    "\"2026-10-23T00:00:00Z\", \"2026-12-26T00:00:00Z\"",
+    "\"2026-10-23T00:00:00Z\", \"2026-12-26T00:00:00Z\"",
+    "\"2026-10-23T00:00:00Z\", \"2026-12-26T00:00:00Z\"",
+    "\"2026-10-23T00:00:00Z\", \"2026-12-26T00:00:00Z\"",
+    "\"2026-10-23T00:00:00Z\", \"2026-12-26T00:00:00Z\"",
+    "\"2026-10-23T00:00:00Z\", \"2026-12-26T00:00:00Z\"",
+    "\"2026-10-23T00:00:00Z\", \"2026-12-26T00:00:00Z\""
+   ],
+   "visual": "Oct 23 to Dec 26, 2026 is 64 days"
+  },
+  {
+   "text": "Las diez skins del Lote Celebración de Hogwarts 1500 cada una, hasta el 29 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Dynamic Dreamer for 1500 MtxCurrency\", \"offerId\": \"v2:/a971b50a75b68e103eca2185722047df8b4dfd54fc37a3c6c6371bd4b1d62e57\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Audacious Adventurer for 1500 MtxCurrency\", \"offerId\": \"v2:/2aaa9438eb985f9e452122b4c6b691be39caa685d55e8c2162498812fc9be376\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Radiant Rebel for 1500 MtxCurrency\", \"offerId\": \"v2:/a9e7d100ed0e63d1b99f830de1b1ac76e6ced1fd3482aa3103f4318e7a759186\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Prank Prodigy for 1500 MtxCurrency\", \"offerId\": \"v2:/9c2d296d53f7653064d5183424c67a632f48d05bcb343ae46420bbe9f9a4653a\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Story Seeker for 1500 MtxCurrency\", \"offerId\": \"v2:/0df1cfe631bb020e1efbc0f988e8618a26e58eb53f83c4137e21f4dfc668b6aa\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Fearless Friend for 1500 MtxCurrency\", \"offerId\": \"v2:/1f53c197af5cea901575b25eb493cd11cd4ceeae09516bac84cef170a2a9b6a8\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Hallway Hero for 1500 MtxCurrency\", \"offerId\": \"v2:/86b674c4740051a126833bc28dd7f96387de4c0b7976028b877ea70db9176a54\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Knowledge Keeper for 1500 MtxCurrency\", \"offerId\": \"v2:/bd89d93365dd2e639d18540c5ca0dd0f1f62aca83e844f93e86164a1b48a56f5\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Mischief Maker for 1500 MtxCurrency\", \"offerId\": \"v2:/3bb38549658d97f51a21443a460ade31f3df85e32cea2461437c2fcef61d6961\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Creature Caretaker for 1500 MtxCurrency\", \"offerId\": \"v2:/3b56be97b04a6f8e06862e84a4daf399d624584856e5cc85ae233cd41b596ee8\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 16700, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Dynamic Dreamer, 1 x Audacious Adventurer, 1 x Radiant Rebel, 1 x Prank Prodigy, 1 x Story Seeker, 1 x Fearless Friend, 1 x Hallway Hero, 1 x Knowledge Keeper, 1 x Mischief Maker, 1 x Creature Caretaker, 1 x Snowy Owl, 1 x Firebolt, 1 x Fiery Surprise for -1 MtxCurrency\", \"offerId\": \"v2:/7e516dc639e7e7dacd76fc4bd843156abd08ebd7ff6f2f3c427d0ee19d24e644\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"name\": \"Soñador supremo\", \"description\": \"Sueña a lo grande.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Aventurero atrevido\", \"description\": \"Siempre toma la ruta menos transitada.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Rebelde radiante\", \"description\": \"Desafía el statu quo.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Bromista brillante\", \"description\": \"Siempre tiene una broma bajo la manga.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Cazador de cuentos\", \"description\": \"Un gran cuentacuentos.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Compañera confiable\", \"description\": \"Siempre saca lo mejor de todos.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Vigilante valiente\", \"description\": \"Alguien que nunca te falla.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Custodia del conocimiento\", \"description\": \"Detalles, detalles, detalles...\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Fabricante de fechorías\", \"description\": \"¿Qué tiene de malo hacer travesuras?\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Cuidadora de criaturas\", \"description\": \"Todas las criaturas son bienvenidas en su corazón de oro.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}"
+   ],
+   "visual": "the bundle's 10 outfits, each also sold alone"
+  },
+  {
+   "text": "Hulk, Spider-Man (Un nuevo día) y The Punisher volvieron el 26 dic después de 132 días",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-08-16T00:00:00Z\", \"2026-12-26T00:00:00Z\"",
+    "\"2026-08-16T00:00:00Z\", \"2026-12-26T00:00:00Z\"",
+    "\"2026-08-16T00:00:00Z\", \"2026-12-26T00:00:00Z\""
+   ],
+   "visual": "Aug 16 to Dec 26, 2026 is 132 days"
+  },
+  {
+   "text": "Hulk, Spider-Man (Un nuevo día) y The Punisher 1500 cada uno; Lote Un nuevo día (Spider-Man y The Punisher) 2400 en vez de 4900; hasta el 1 ene",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Hulk, 1 x Gamma Chamber for -1 MtxCurrency\", \"offerId\": \"v2:/c78bc20baa093d840047ac82b198cfde49cbb0c998398d09da82f280f75e82e8\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Spider-Man (Brand New Day), 1 x Arachno-Pack for -1 MtxCurrency\", \"offerId\": \"v2:/61d2592e0cbe53d56895569f750e232142189a7bd4a1976d5b66369446b8d024\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x The Punisher, 1 x Frank's Goodie Bag for -1 MtxCurrency\", \"offerId\": \"v2:/7aa0d68fbda4073d937796b5cc950ba0c7bcf354a60535af9d8f43bc038e407f\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 4900, \"finalPrice\": 2400, \"devName\": \"[VIRTUAL]1 x Spider-Man (Brand New Day), 1 x Arachno-Pack, 1 x The Punisher, 1 x Frank's Goodie Bag, 1 x Spider-Sense, 1 x Web Whip, 1 x Frank's Arsenal for -1 MtxCurrency\", \"offerId\": \"v2:/e4282271b12ee18f7a3587f655d9d6ff848295f097d00c9976391086a5b0832a\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Sora, Riku, Roxas y Kairi (Kingdom Hearts) volvieron el 27 dic después de 87 días",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-10-01T00:00:00Z\", \"2026-12-27T00:00:00Z\"",
+    "\"2026-10-01T00:00:00Z\", \"2026-12-27T00:00:00Z\"",
+    "\"2026-10-01T00:00:00Z\", \"2026-12-27T00:00:00Z\"",
+    "\"2026-10-01T00:00:00Z\", \"2026-12-27T00:00:00Z\"",
+    "\"name\": \"Sora\", \"description\": \"El héroe de la llave espada que usa el poder de la amistad para pelear.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"gaminglegends\", \"displayValue\": \"Leyendas de videojuegos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Leyendas de videojuegos\", \"colors\": [\"8078ffff\", \"5328d6ff\", \"3e1398ff\", \"28085fff\", \"0d0027ff\"], \"backendValue\": \"PlatformSeries\"}, \"set\": {\"value\": \"Kingdom Hearts\", \"text\": \"Pieza del conjunto Kingdom Hearts.\", \"backendValue\": \"ModuleLog\"}",
+    "\"name\": \"Riku\", \"description\": \"Un chico que, a pesar de ser atormentado por la oscuridad en su interior, siempre está para sus amigos.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"gaminglegends\", \"displayValue\": \"Leyendas de videojuegos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Leyendas de videojuegos\", \"colors\": [\"8078ffff\", \"5328d6ff\", \"3e1398ff\", \"28085fff\", \"0d0027ff\"], \"backendValue\": \"PlatformSeries\"}, \"set\": {\"value\": \"Kingdom Hearts\", \"text\": \"Pieza del conjunto Kingdom Hearts.\", \"backendValue\": \"ModuleLog\"}",
+    "\"name\": \"Roxas\", \"description\": \"El incorpóreo de Sora y miembro de la Organización XIII.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"gaminglegends\", \"displayValue\": \"Leyendas de videojuegos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Leyendas de videojuegos\", \"colors\": [\"8078ffff\", \"5328d6ff\", \"3e1398ff\", \"28085fff\", \"0d0027ff\"], \"backendValue\": \"PlatformSeries\"}, \"set\": {\"value\": \"Kingdom Hearts\", \"text\": \"Pieza del conjunto Kingdom Hearts.\", \"backendValue\": \"ModuleLog\"}",
+    "\"name\": \"Kairi\", \"description\": \"Amiga de la infancia de Sora y Riku. Una chica con un corazón radiante.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"gaminglegends\", \"displayValue\": \"Leyendas de videojuegos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Leyendas de videojuegos\", \"colors\": [\"8078ffff\", \"5328d6ff\", \"3e1398ff\", \"28085fff\", \"0d0027ff\"], \"backendValue\": \"PlatformSeries\"}, \"set\": {\"value\": \"Kingdom Hearts\", \"text\": \"Pieza del conjunto Kingdom Hearts.\", \"backendValue\": \"ModuleLog\"}"
+   ],
+   "visual": "Oct 1 to Dec 27, 2026 is 87 days"
+  },
+  {
+   "text": "Sora 1800; Riku, Roxas y Kairi 1600 cada uno; hasta el 31 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Sora, 1 x Keyblade, 1 x Keyblade, 1 x Keyblade Flourish for -1 MtxCurrency\", \"offerId\": \"v2:/21a8d17d8601f05e0ec42827292d214892da30e9befef19cb9fc5a069c069c97\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Riku, 1 x Soul Eater, 1 x Soul Eater for -1 MtxCurrency\", \"offerId\": \"v2:/2c86449cf109734f382026e4706910da65712fcd74155be353f1120cf16897cc\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Roxas, 1 x Oathkeeper & Oblivion, 1 x Oathkeeper & Oblivion for -1 MtxCurrency\", \"offerId\": \"v2:/d4c52d5f168f6e4b8efc445d561fa33fb27a2e63c4c782e3fffaa5f4ad208d2a\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Kairi, 1 x Destiny's Embrace, 1 x Destiny's Embrace for -1 MtxCurrency\", \"offerId\": \"v2:/9726928ac9ffc7a56ed88b7cdcdd477d1029a3688d9599b2284fc60475187c22\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Madison Make You Mine y Madison angelical (Madison Beer) volvieron el 27 dic; Soldado derretido volvió el 27 dic después de 368 días",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-11-21T00:00:00Z\", \"2026-12-27T00:00:00Z\"",
+    "\"2026-11-21T00:00:00Z\", \"2026-12-27T00:00:00Z\"",
+    "\"name\": \"Madison Make You Mine\", \"description\": \"Tu corazón le pertenece.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"icon\", \"displayValue\": \"Serie de ídolos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Serie de ídolos\", \"image\": \"https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png\", \"colors\": [\"5cf2f3ff\", \"2bc9caff\", \"004c71ff\", \"025253ff\", \"000f2bff\"], \"backendValue\": \"CreatorCollabSeries\"}, \"set\": {\"value\": \"Madison Beer\", \"text\": \"Pieza del conjunto Madison Beer.\", \"backendValue\": \"FirstCaravan\"}",
+    "\"name\": \"Madison angelical\", \"description\": \"Caída del cielo.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"icon\", \"displayValue\": \"Serie de ídolos\", \"backendValue\": \"EFortRarity::Epic\"}, \"series\": {\"value\": \"Serie de ídolos\", \"image\": \"https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png\", \"colors\": [\"5cf2f3ff\", \"2bc9caff\", \"004c71ff\", \"025253ff\", \"000f2bff\"], \"backendValue\": \"CreatorCollabSeries\"}, \"set\": {\"value\": \"Madison Beer\", \"text\": \"Pieza del conjunto Madison Beer.\", \"backendValue\": \"FirstCaravan\"}",
+    "\"2025-12-24T00:00:00Z\", \"2026-12-27T00:00:00Z\""
+   ],
+   "visual": "Dec 24, 2025 to Dec 27, 2026 is 368 days"
+  },
+  {
+   "text": "Madison Make You Mine y Madison angelical 1500 cada una; Soldado derretido 1500",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Make You Mine Madison, 1 x Madison's OG Pickaxe for -1 MtxCurrency\", \"offerId\": \"v2:/77f3d1c7d750534e11f9cae773c9d8afde1b7a909a178802fa4686d226437100\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Satin Angel Madison, 1 x Madison's Angel Wings for -1 MtxCurrency\", \"offerId\": \"v2:/4d1766c9453d5cde45e889f56c163295f052489a4e3d236e928abe03136824b1\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Slushy Soldier, 1 x Slushy Jr. for -1 MtxCurrency\", \"offerId\": \"v2:/0c06a45b457f44aa45e62f75c136122f11c2b3f3a259e8090246ea493d8e0b98\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Las 5 mejores ofertas nuevas (lotes que llegaron del 22 al 28 dic), por ahorro: 1. Celebración de Hogwarts 13500; 2. KINGDOM HEARTS y El señor de los anillos 5800; 3. Carrera definitiva y Punto extra 4000; 4. Murder Drones y Jóvenes invernales 3800; 5. Madison Beer 3400",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 16700, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Dynamic Dreamer, 1 x Audacious Adventurer, 1 x Radiant Rebel, 1 x Prank Prodigy, 1 x Story Seeker, 1 x Fearless Friend, 1 x Hallway Hero, 1 x Knowledge Keeper, 1 x Mischief Maker, 1 x Creature Caretaker, 1 x Snowy Owl, 1 x Firebolt, 1 x Fiery Surprise for -1 MtxCurrency\", \"offerId\": \"v2:/7e516dc639e7e7dacd76fc4bd843156abd08ebd7ff6f2f3c427d0ee19d24e644\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 10300, \"finalPrice\": 4500, \"devName\": \"[VIRTUAL]1 x Gandalf the Grey, 1 x Glamdring and Staff, 1 x Gandalf's Cloak, 1 x You Shall Not Pass!, 1 x Sauron, 1 x Sauron's Mace, 1 x Aragorn, 1 x Anduril, 1 x Aragorn's Cloak, 1 x Evenstar, 1 x Legolas, 1 x Elven Knives, 1 x Legolas' Quiver, 1 x Legolas' Cloak, 1 x Gollum, 1 x Gwaihir the Windlord, 1 x Eye of Sauron, 1 x Eye of Sauron, 1 x Gandalf's Fireworks for -1 MtxCurrency\", \"offerId\": \"v2:/e2ceb08318ed81b73d580f927bb99343ce1789a10ed432452320b72430adfb11\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2027-01-10T23:59:59.999Z\"",
+    "\"regularPrice\": 10300, \"finalPrice\": 4500, \"devName\": \"[VIRTUAL]1 x Sora, 1 x Keyblade, 1 x Keyblade, 1 x Keyblade Flourish, 1 x Riku, 1 x Soul Eater, 1 x Soul Eater, 1 x Roxas, 1 x Oathkeeper & Oblivion, 1 x Oathkeeper & Oblivion, 1 x Kairi, 1 x Destiny's Embrace, 1 x Destiny's Embrace, 1 x Lil' Gummi Ship, 1 x Shadow Steppers, 1 x Sea-Salt Ice Cream, 1 x Arpeggio, 1 x Arpeggio, 1 x Arpeggio, 1 x TBD (SID_Placeholder_904), 1 x TBD (SID_Placeholder_905), 1 x The Heart of All Worlds for -1 MtxCurrency\", \"offerId\": \"v2:/61e52ba8ed7f1ed95e38550997a152a7035544318dde09bdf4b753d65b4c0a75\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 7500, \"finalPrice\": 3500, \"devName\": \"[VIRTUAL]1 x Scrimmage Scrapper, 1 x Pass Rush Ranger, 1 x Blitz Brigade, 1 x Red Zone Renegade, 1 x TD Titan for -1 MtxCurrency\", \"offerId\": \"v2:/39623f3ae48ee338f7e23a0545908d3ad6f0818f6978cc83a53a943ab41285a0\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 7500, \"finalPrice\": 3500, \"devName\": \"[VIRTUAL]1 x Crossbar Crusher, 1 x Trench Runner, 1 x Formation Fighter, 1 x Snap Squad, 1 x Punt Paragon for -1 MtxCurrency\", \"offerId\": \"v2:/350c82337fee47189635c0a9f4c5d321e93eed0d050f9bf1c094eba559fa88fb\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 6600, \"finalPrice\": 2800, \"devName\": \"[VIRTUAL]1 x Cabin Cozy Starfire, 1 x Snuggly Silkie, 1 x Boarder Robin, 1 x Robin's Snowboard, 1 x Chill Cyborg, 1 x Cyborg's Stocking, 1 x Starfire's Snowflake Orbs, 1 x Robin's Order, 1 x Cybernetic Ice Climbers, 1 x Snowbird for -1 MtxCurrency\", \"offerId\": \"v2:/f31f403e9c179ac1ef97e07fe0ed3ce8dd4952cfd0215c9c9b7350c06dc2b4e3\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2027-01-07T23:59:59.999Z\"",
+    "\"regularPrice\": 6800, \"finalPrice\": 3000, \"devName\": \"[VIRTUAL]1 x Serial Designation N, 1 x Disassembly Claws, 1 x Murder Drone Wings, 1 x Sneaky Drones, 1 x Solver Slide, 1 x Uzi, 1 x Solver Wings, 1 x Solver Pickaxe, 1 x Drone Special, 1 x TBD (SID_Placeholder_1013), 1 x TBD (SID_Placeholder_1012) for -1 MtxCurrency\", \"offerId\": \"v2:/23b622be27264e647a482c0f072c511f12a61bdddd2589fd286f0e3292ab1e3c\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 6800, \"finalPrice\": 3400, \"devName\": \"[VIRTUAL]1 x Make You Mine Madison, 1 x Madison's OG Pickaxe, 1 x Satin Angel Madison, 1 x Madison's Angel Wings, 1 x Mookie & Maple Plushies, 1 x Bittersweet, 1 x Yes Baby, 1 x Madison's Mic, 1 x Madison's Mic, 1 x Madison's Mic, 1 x Madison's Glam Wrap, 1 x Rooftop Madison, 1 x TBD (SID_Placeholder_906), 1 x TBD (SID_Placeholder_907) for -1 MtxCurrency\", \"offerId\": \"v2:/0a7c4d1c71dc4b42b1aa534145f48a8ba26c98a8943e4f3eccf7d5276edd3ce0\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\""
+   ],
+   "visual": "ranked by regularPrice - finalPrice over every bundle in the full Dec 28 shop file with inDate Dec 22-28 (41 bundles); ties share a place; the next one saves 3100. Madison Beer 6800 - 3400; Murder Drones 6800 - 3000; Jóvenes invernales 6600 - 2800"
+  },
+  {
+   "text": "Lote Carrera definitiva y Lote Punto extra (Tripulación touchdown): cinco skins cada uno, 3500 en vez de 7500 (ahorras 4000); se van el 28 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 7500, \"finalPrice\": 3500, \"devName\": \"[VIRTUAL]1 x Scrimmage Scrapper, 1 x Pass Rush Ranger, 1 x Blitz Brigade, 1 x Red Zone Renegade, 1 x TD Titan for -1 MtxCurrency\", \"offerId\": \"v2:/39623f3ae48ee338f7e23a0545908d3ad6f0818f6978cc83a53a943ab41285a0\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 7500, \"finalPrice\": 3500, \"devName\": \"[VIRTUAL]1 x Crossbar Crusher, 1 x Trench Runner, 1 x Formation Fighter, 1 x Snap Squad, 1 x Punt Paragon for -1 MtxCurrency\", \"offerId\": \"v2:/350c82337fee47189635c0a9f4c5d321e93eed0d050f9bf1c094eba559fa88fb\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"name\": \"Líder de la línea\", \"description\": \"No puedes detenerme si no me atrapas.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Asaltador agresivo\", \"description\": \"Manos, no me fallen ahora.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Dios del desmarque\", \"description\": \"Sin barreras.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Zar de la zona roja\", \"description\": \"Supera tus límites.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Titán del touchdown\", \"description\": \"Muéstrales quién es el mejor.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Protectora de la portería\", \"description\": \"¿Crees que esto es solo un juego?\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Bandolera de la banda\", \"description\": \"La línea de defensa no tiene ninguna posibilidad.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Asaltante de la alineación\", \"description\": \"La maestra del campo.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Plantilla de pase\", \"description\": \"Ponla a prueba.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}",
+    "\"name\": \"Pateadora prodigiosa\", \"description\": \"Dentro de la portería.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}"
+   ],
+   "visual": "7500 - 3500 = 4000; each bundle holds 5 outfits and nothing else"
+  },
+  {
+   "text": "Las diez skins de los dos lotes son de la Tripulación touchdown",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Líder de la línea\", \"description\": \"No puedes detenerme si no me atrapas.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Tripulación touchdown\", \"text\": \"Pieza del conjunto Tripulación touchdown.\", \"backendValue\": \"FieldPals\"}",
+    "\"name\": \"Asaltador agresivo\", \"description\": \"Manos, no me fallen ahora.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Tripulación touchdown\", \"text\": \"Pieza del conjunto Tripulación touchdown.\", \"backendValue\": \"FieldPals\"}",
+    "\"name\": \"Dios del desmarque\", \"description\": \"Sin barreras.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Tripulación touchdown\", \"text\": \"Pieza del conjunto Tripulación touchdown.\", \"backendValue\": \"FieldPals\"}",
+    "\"name\": \"Zar de la zona roja\", \"description\": \"Supera tus límites.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Tripulación touchdown\", \"text\": \"Pieza del conjunto Tripulación touchdown.\", \"backendValue\": \"FieldPals\"}",
+    "\"name\": \"Titán del touchdown\", \"description\": \"Muéstrales quién es el mejor.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Tripulación touchdown\", \"text\": \"Pieza del conjunto Tripulación touchdown.\", \"backendValue\": \"FieldPals\"}",
+    "\"name\": \"Protectora de la portería\", \"description\": \"¿Crees que esto es solo un juego?\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Tripulación touchdown\", \"text\": \"Pieza del conjunto Tripulación touchdown.\", \"backendValue\": \"FieldPals\"}",
+    "\"name\": \"Bandolera de la banda\", \"description\": \"La línea de defensa no tiene ninguna posibilidad.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Tripulación touchdown\", \"text\": \"Pieza del conjunto Tripulación touchdown.\", \"backendValue\": \"FieldPals\"}",
+    "\"name\": \"Asaltante de la alineación\", \"description\": \"La maestra del campo.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Tripulación touchdown\", \"text\": \"Pieza del conjunto Tripulación touchdown.\", \"backendValue\": \"FieldPals\"}",
+    "\"name\": \"Plantilla de pase\", \"description\": \"Ponla a prueba.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Tripulación touchdown\", \"text\": \"Pieza del conjunto Tripulación touchdown.\", \"backendValue\": \"FieldPals\"}",
+    "\"name\": \"Pateadora prodigiosa\", \"description\": \"Dentro de la portería.\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Tripulación touchdown\", \"text\": \"Pieza del conjunto Tripulación touchdown.\", \"backendValue\": \"FieldPals\"}"
+   ]
+  },
+  {
+   "text": "Lote KINGDOM HEARTS y Lote El señor de los anillos: 4500 en vez de 10300 (ahorras 5800)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 10300, \"finalPrice\": 4500, \"devName\": \"[VIRTUAL]1 x Sora, 1 x Keyblade, 1 x Keyblade, 1 x Keyblade Flourish, 1 x Riku, 1 x Soul Eater, 1 x Soul Eater, 1 x Roxas, 1 x Oathkeeper & Oblivion, 1 x Oathkeeper & Oblivion, 1 x Kairi, 1 x Destiny's Embrace, 1 x Destiny's Embrace, 1 x Lil' Gummi Ship, 1 x Shadow Steppers, 1 x Sea-Salt Ice Cream, 1 x Arpeggio, 1 x Arpeggio, 1 x Arpeggio, 1 x TBD (SID_Placeholder_904), 1 x TBD (SID_Placeholder_905), 1 x The Heart of All Worlds for -1 MtxCurrency\", \"offerId\": \"v2:/61e52ba8ed7f1ed95e38550997a152a7035544318dde09bdf4b753d65b4c0a75\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 10300, \"finalPrice\": 4500, \"devName\": \"[VIRTUAL]1 x Gandalf the Grey, 1 x Glamdring and Staff, 1 x Gandalf's Cloak, 1 x You Shall Not Pass!, 1 x Sauron, 1 x Sauron's Mace, 1 x Aragorn, 1 x Anduril, 1 x Aragorn's Cloak, 1 x Evenstar, 1 x Legolas, 1 x Elven Knives, 1 x Legolas' Quiver, 1 x Legolas' Cloak, 1 x Gollum, 1 x Gwaihir the Windlord, 1 x Eye of Sauron, 1 x Eye of Sauron, 1 x Gandalf's Fireworks for -1 MtxCurrency\", \"offerId\": \"v2:/e2ceb08318ed81b73d580f927bb99343ce1789a10ed432452320b72430adfb11\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2027-01-10T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Lote Celebración de Hogwarts: las diez skins con Búho nival (mochila retro), Saeta de Fuego (pico) y Sorpresón (gesto), 3200 en vez de 16700 (ahorras 13500), la mejor oferta de toda la tienda; se va el 29 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 16700, \"finalPrice\": 3200, \"devName\": \"[VIRTUAL]1 x Dynamic Dreamer, 1 x Audacious Adventurer, 1 x Radiant Rebel, 1 x Prank Prodigy, 1 x Story Seeker, 1 x Fearless Friend, 1 x Hallway Hero, 1 x Knowledge Keeper, 1 x Mischief Maker, 1 x Creature Caretaker, 1 x Snowy Owl, 1 x Firebolt, 1 x Fiery Surprise for -1 MtxCurrency\", \"offerId\": \"v2:/7e516dc639e7e7dacd76fc4bd843156abd08ebd7ff6f2f3c427d0ee19d24e644\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"name\": \"Búho nival\", \"description\": \"Más rápido que el correo muggle.\", \"type\": {\"value\": \"backpack\", \"displayValue\": \"Mochila retro\", \"backendValue\": \"AthenaBackpack\"}",
+    "\"name\": \"Saeta de Fuego\", \"description\": \"La escoba más rápida de su época.\", \"type\": {\"value\": \"pickaxe\", \"displayValue\": \"Pico\", \"backendValue\": \"AthenaPickaxe\"}",
+    "\"name\": \"Sorpresón\", \"description\": \"Prepárate para una sorpresa intensa.\", \"type\": {\"value\": \"emote\", \"displayValue\": \"Gesto\", \"backendValue\": \"AthenaDance\"}"
+   ],
+   "visual": "16700 - 3200 = 13500, the largest regularPrice - finalPrice of all 471 offers in the full Dec 28 shop file; the next is 5800"
+  },
+  {
+   "text": "Los 5 regresos más esperados del 22 al 28 dic: Mikasa Ackermann y Capitán Levi 1341 días, Sr. Elegantementa 1079, Espumipies 733, Saqueadora de nariz roja, Guarda de nariz roja y Dolph 732, MJ (Sin camino a casa) 666",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2023-04-24T00:00:00Z\", \"2026-12-25T00:00:00Z\"",
+    "\"2023-04-24T00:00:00Z\", \"2026-12-25T00:00:00Z\"",
+    "\"2024-01-10T00:00:00Z\", \"2026-12-24T00:00:00Z\"",
+    "\"2024-12-21T00:00:00Z\", \"2026-12-24T00:00:00Z\"",
+    "\"2024-12-20T00:00:00Z\", \"2026-12-22T00:00:00Z\"",
+    "\"2024-12-20T00:00:00Z\", \"2026-12-22T00:00:00Z\"",
+    "\"2024-12-20T00:00:00Z\", \"2026-12-22T00:00:00Z\"",
+    "\"2025-02-28T00:00:00Z\", \"2026-12-26T00:00:00Z\""
+   ],
+   "visual": "longest gap before a shop date of Dec 22-28 over the shop history of all 149 outfits in the Dec 22-28 shops (fetched the same morning); ties share a place; the next is Caída mortal, 389 days. Apr 24, 2023 to Dec 25, 2026 is 1341 days; Jan 10, 2024 to Dec 24, 2026 is 1079; Dec 21, 2024 to Dec 24, 2026 is 733; Dec 20, 2024 to Dec 22, 2026 is 732; Feb 28, 2025 to Dec 26, 2026 is 666"
+  },
+  {
+   "text": "Saqueadora de nariz roja, Guarda de nariz roja y Dolph estuvieron del 22 al 24 dic; Espumipies y Sr. Elegantementa del 24 al 26 dic",
+   "source": "cosmetics.json",
+   "match": [
+    "\"2026-12-22T00:00:00Z\", \"2026-12-23T00:00:00Z\", \"2026-12-24T00:00:00Z\"]",
+    "\"2026-12-22T00:00:00Z\", \"2026-12-23T00:00:00Z\", \"2026-12-24T00:00:00Z\"]",
+    "\"2026-12-22T00:00:00Z\", \"2026-12-23T00:00:00Z\", \"2026-12-24T00:00:00Z\"]",
+    "\"2026-12-24T00:00:00Z\", \"2026-12-25T00:00:00Z\", \"2026-12-26T00:00:00Z\"]",
+    "\"2026-12-24T00:00:00Z\", \"2026-12-25T00:00:00Z\", \"2026-12-26T00:00:00Z\"]"
+   ],
+   "visual": "each shopHistory ends with those three days; none of the five has an offer in the Dec 28 shop"
+  },
+  {
+   "text": "MJ (Sin camino a casa) 1500, hasta el 1 ene; Mikasa Ackermann y Capitán Levi 1500 cada uno; Lote Mikasa y Levi 2200 en vez de 3000; hasta el 31 dic",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x MJ (No Way Home), 1 x MJ's Bookbag for -1 MtxCurrency\", \"offerId\": \"v2:/b794c9b91ff8072f871441adeae4e69494451a05be937ffc51ae6f8671ff0c11\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Mikasa Ackermann, 1 x Ore Light for -1 MtxCurrency\", \"offerId\": \"v2:/582c2e334799efe80c3e6ff29be8243f60cf18130c24244c5af1788c5e914da6\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Captain Levi, 1 x Transformation Serum for -1 MtxCurrency\", \"offerId\": \"v2:/f67c56bafd4080bb89a0c375f06825800981c90031e488e109cfd93cfffc013c\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 3000, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x Mikasa Ackermann, 1 x Ore Light, 1 x Captain Levi, 1 x Transformation Serum, 1 x Citadel Scouts for -1 MtxCurrency\", \"offerId\": \"v2:/81b403dd974694c39e6c735c7e108447414e3452d461008eabc8f8e799fdc707\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "23 skins se van el 28 dic a las 6 PM CDMX (00:00 UTC)",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 23"
+   ]
+  },
+  {
+   "text": "Se van el 28 dic: las diez de la Tripulación touchdown, Señor Flexible, Señorita Torsiones, Cajina, Encajado, Sirena, Sinapsis, Parada en boxes y Caída mortal",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Scrimmage Scrapper for 1500 MtxCurrency\", \"offerId\": \"v2:/87acb6b79e4a0a128fbfde1544281da2362c2db7fb4d19464aded87e3061d7f0\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Pass Rush Ranger for 1500 MtxCurrency\", \"offerId\": \"v2:/bfab3bf2292a336f8e331cf6126aeee1dcd0e7f3adc6db5fcfbad751bddebd8b\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Blitz Brigade for 1500 MtxCurrency\", \"offerId\": \"v2:/50b544d56514106de73fa3284d7af74ebe174cbcc630282ad0a52ccf6d222e01\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Red Zone Renegade for 1500 MtxCurrency\", \"offerId\": \"v2:/3c541cd03cc8c18fbaab005d02c30d0278dd753a4c8fe8a24b079e0949e26b9f\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x TD Titan for 1500 MtxCurrency\", \"offerId\": \"v2:/84e5f57d2d16755e0553674c2894c8bac946e94cc2dde49330cbe2615f5767d4\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Crossbar Crusher for 1500 MtxCurrency\", \"offerId\": \"v2:/be53a2f5d9a628f08da9c06bfa8eecafffb892e85d1f0782a20849b27265a708\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Trench Runner for 1500 MtxCurrency\", \"offerId\": \"v2:/4e3773bd67fd3068cb88123fa30f3bfb8827288a6706fa3488bab2945d0cdef6\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Formation Fighter for 1500 MtxCurrency\", \"offerId\": \"v2:/8b37156850f0326759dc73044a498166376406bd0dc138858c4cccc0a5db7f5f\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Snap Squad for 1500 MtxCurrency\", \"offerId\": \"v2:/5ccf76b94a6dc302522fb8b8a91865fcda8e2b368a0c3f8feeafbba384bfe0d6\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Punt Paragon for 1500 MtxCurrency\", \"offerId\": \"v2:/deb49d9e1c74121f5664148f5cc7496c6fe28aa0f5f7f8dbc3a8a5b38753d337\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Bendie, 1 x Bendie Inflator for -1 MtxCurrency\", \"offerId\": \"v2:/f3c2e7bf87db53751e1faf52a3a89cccb170eee0110ca8a3f04bdbf673292bdb\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Twistie, 1 x Twistie Inflator for -1 MtxCurrency\", \"offerId\": \"v2:/b0bd4f17779735675c647c356082cce9120bdc3e9bd35a448a0b8ad6ef682f9b\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Boxy for 800 MtxCurrency\", \"offerId\": \"v2:/08593112ccbe5b0cca2b56d81a6df3f27629711dfb0800b8d107000e20279b33\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Boxer for 800 MtxCurrency\", \"offerId\": \"v2:/0db7cf5f2efc0c19a605189f417c938bc4eb45751ab4e09196c472356f264816\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Siren, 1 x Last Kiss for -1 MtxCurrency\", \"offerId\": \"v2:/e4016cc01b273e0b3747ca347d9bce3f5f09f8bdffe5995bbaaf3f3225f1ba1a\", \"inDate\": \"2026-12-22T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Synapse, 1 x Holo-pack for -1 MtxCurrency\", \"offerId\": \"v2:/3e627cc8161ac2bcd046945facd37ef0a56461e6b71032e051d406e97e18317f\", \"inDate\": \"2026-12-22T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Pitstop for 1200 MtxCurrency\", \"offerId\": \"v2:/7e05701cfc34d4c1ce81f928ad72bcc3c36148874c3463e7992366d1c7d4dccd\", \"inDate\": \"2026-12-22T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Deadfall for 800 MtxCurrency\", \"offerId\": \"v2:/e7d0d87d707b253ba9f7bb3b7152ca15f1634e5da65a5c4d2239a8bd84e392db\", \"inDate\": \"2026-12-22T00:00:00Z\", \"outDate\": \"2026-12-28T23:59:59.999Z\""
+   ],
+   "visual": "every one's last outDate is 2026-12-28T23:59:59.999Z"
+  },
+  {
+   "text": "Se van el 29 dic: las diez skins de Hogwarts, Celeste, Nikki, Soldado derretido, Tfue y Seafue",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Dynamic Dreamer for 1500 MtxCurrency\", \"offerId\": \"v2:/a971b50a75b68e103eca2185722047df8b4dfd54fc37a3c6c6371bd4b1d62e57\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Audacious Adventurer for 1500 MtxCurrency\", \"offerId\": \"v2:/2aaa9438eb985f9e452122b4c6b691be39caa685d55e8c2162498812fc9be376\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Radiant Rebel for 1500 MtxCurrency\", \"offerId\": \"v2:/a9e7d100ed0e63d1b99f830de1b1ac76e6ced1fd3482aa3103f4318e7a759186\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Prank Prodigy for 1500 MtxCurrency\", \"offerId\": \"v2:/9c2d296d53f7653064d5183424c67a632f48d05bcb343ae46420bbe9f9a4653a\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Story Seeker for 1500 MtxCurrency\", \"offerId\": \"v2:/0df1cfe631bb020e1efbc0f988e8618a26e58eb53f83c4137e21f4dfc668b6aa\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Fearless Friend for 1500 MtxCurrency\", \"offerId\": \"v2:/1f53c197af5cea901575b25eb493cd11cd4ceeae09516bac84cef170a2a9b6a8\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Hallway Hero for 1500 MtxCurrency\", \"offerId\": \"v2:/86b674c4740051a126833bc28dd7f96387de4c0b7976028b877ea70db9176a54\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Knowledge Keeper for 1500 MtxCurrency\", \"offerId\": \"v2:/bd89d93365dd2e639d18540c5ca0dd0f1f62aca83e844f93e86164a1b48a56f5\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Mischief Maker for 1500 MtxCurrency\", \"offerId\": \"v2:/3bb38549658d97f51a21443a460ade31f3df85e32cea2461437c2fcef61d6961\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Creature Caretaker for 1500 MtxCurrency\", \"offerId\": \"v2:/3b56be97b04a6f8e06862e84a4daf399d624584856e5cc85ae233cd41b596ee8\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Celeste, 1 x Spectral Star for -1 MtxCurrency\", \"offerId\": \"v2:/bcf1139fb054acb00beabdbf42401eccc881aa26890d1f1c6e9f5a1fd07c257f\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Nikki for 1500 MtxCurrency\", \"offerId\": \"v2:/62bb3d7ab2a68572164c064e349413c924750a37fba9f9bf80608cca6d0dfa4e\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Slushy Soldier, 1 x Slushy Jr. for -1 MtxCurrency\", \"offerId\": \"v2:/0c06a45b457f44aa45e62f75c136122f11c2b3f3a259e8090246ea493d8e0b98\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Tfue, 1 x Neon Tfue for -1 MtxCurrency\", \"offerId\": \"v2:/742bebf193275ac1b96c8f91657ae4425498e8fdcade4a4c43f8170d0f4f468d\", \"inDate\": \"2026-12-20T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Seafue, 1 x Seafue Skimboard for -1 MtxCurrency\", \"offerId\": \"v2:/6f78a0b8c5b2e2b5aa71c1385b52aff3db12d759dffdcd8abd3c6a88abee0ff0\", \"inDate\": \"2026-12-20T00:00:00Z\", \"outDate\": \"2026-12-29T23:59:59.999Z\""
+   ],
+   "visual": "the 15 outfits whose last offer ends 2026-12-29"
+  },
+  {
+   "text": "Se van el 31 dic: Street Fighter (6), Kingdom Hearts (4), Madison Beer (2), Mikasa Ackermann, Capitán Levi, Rex, Camille, Golpeadora gélida y Skye invernal",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Ryu, 1 x Training Bag for -1 MtxCurrency\", \"offerId\": \"v2:/74f69c04997c2e122a6f668baa9f53a492b01868bdccf48116452bbfb710974c\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Chun-Li, 1 x Super Cab-Masher for -1 MtxCurrency\", \"offerId\": \"v2:/00eb7e599876669268552e63d4f4fe2859cb4746cc92f3f76098f9762686e1b5\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Cammy, 1 x Borealis Backer for -1 MtxCurrency\", \"offerId\": \"v2:/0b06a8139212eec6a7e03a4c0278d51ed4a1f232ae1ba328c56f622e7fbbc4d0\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Guile, 1 x K.O. for -1 MtxCurrency\", \"offerId\": \"v2:/0a0431006dce9872cb2327c11ab210fd98ecb935fd963584b1b35375428637ac\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Sakura, 1 x Hanakaze Claw for -1 MtxCurrency\", \"offerId\": \"v2:/cdd512164131d740dc91f2b054ab7733d8410fc537959a99b488ca91da62fa04\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Blanka, 1 x Blanka-Chan for -1 MtxCurrency\", \"offerId\": \"v2:/966d94bafa3e450b8ad99b66d0c5255716f05dff6ea740bbc20475c608e6122a\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Sora, 1 x Keyblade, 1 x Keyblade, 1 x Keyblade Flourish for -1 MtxCurrency\", \"offerId\": \"v2:/21a8d17d8601f05e0ec42827292d214892da30e9befef19cb9fc5a069c069c97\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Riku, 1 x Soul Eater, 1 x Soul Eater for -1 MtxCurrency\", \"offerId\": \"v2:/2c86449cf109734f382026e4706910da65712fcd74155be353f1120cf16897cc\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Roxas, 1 x Oathkeeper & Oblivion, 1 x Oathkeeper & Oblivion for -1 MtxCurrency\", \"offerId\": \"v2:/d4c52d5f168f6e4b8efc445d561fa33fb27a2e63c4c782e3fffaa5f4ad208d2a\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Kairi, 1 x Destiny's Embrace, 1 x Destiny's Embrace for -1 MtxCurrency\", \"offerId\": \"v2:/9726928ac9ffc7a56ed88b7cdcdd477d1029a3688d9599b2284fc60475187c22\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Make You Mine Madison, 1 x Madison's OG Pickaxe for -1 MtxCurrency\", \"offerId\": \"v2:/77f3d1c7d750534e11f9cae773c9d8afde1b7a909a178802fa4686d226437100\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Satin Angel Madison, 1 x Madison's Angel Wings for -1 MtxCurrency\", \"offerId\": \"v2:/4d1766c9453d5cde45e889f56c163295f052489a4e3d236e928abe03136824b1\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Mikasa Ackermann, 1 x Ore Light for -1 MtxCurrency\", \"offerId\": \"v2:/582c2e334799efe80c3e6ff29be8243f60cf18130c24244c5af1788c5e914da6\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Captain Levi, 1 x Transformation Serum for -1 MtxCurrency\", \"offerId\": \"v2:/f67c56bafd4080bb89a0c375f06825800981c90031e488e109cfd93cfffc013c\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 2000, \"finalPrice\": 2000, \"devName\": \"[VIRTUAL]1 x Rex, 1 x Scaly for -1 MtxCurrency\", \"offerId\": \"v2:/9aae8abde9fd89075066384f891f7a8f985ad9cbe7d0d00382cba671f13bb593\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Camille, 1 x Heartzattak for -1 MtxCurrency\", \"offerId\": \"v2:/61819753f70205af0190d486eaa2578dbc5d220ed8ff18c4545ea91f3a885269\", \"inDate\": \"2026-12-27T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Holly Striker, 1 x Holly Jolly Hatchet for -1 MtxCurrency\", \"offerId\": \"v2:/cbf8201b81b807487c0711dd9639a948a69e1409df8ee64b3e82f698d0c1a4eb\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\"",
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Winter Wonder Skye, 1 x Winter's Wings for -1 MtxCurrency\", \"offerId\": \"v2:/1776378ccdc178416665ad1c40863e7f7407d4f237416ad04d55e549da929acc\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2026-12-31T23:59:59.999Z\""
+   ],
+   "visual": "the 18 outfits whose last offer ends 2026-12-31"
+  },
+  {
+   "text": "Se quedan: Hulk, Spider-Man, The Punisher, MJ, Allan, Charlie, Doctor Doom, Cíclope, Chani y Paul Atreides hasta el 1 ene; Designación serial N y Uzi hasta el 2; Padre de familia (Peter Griffin clásico, Glenn Quagmire, Lois Griffin) hasta el 3; Kim K festiva, Kim Kardashian y Kim Kardashian icónica hasta el 4; los Jóvenes invernales hasta el 7; El señor de los anillos hasta el 10 ene",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Hulk, 1 x Gamma Chamber for -1 MtxCurrency\", \"offerId\": \"v2:/c78bc20baa093d840047ac82b198cfde49cbb0c998398d09da82f280f75e82e8\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Spider-Man (Brand New Day), 1 x Arachno-Pack for -1 MtxCurrency\", \"offerId\": \"v2:/61d2592e0cbe53d56895569f750e232142189a7bd4a1976d5b66369446b8d024\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x The Punisher, 1 x Frank's Goodie Bag for -1 MtxCurrency\", \"offerId\": \"v2:/7aa0d68fbda4073d937796b5cc950ba0c7bcf354a60535af9d8f43bc038e407f\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x MJ (No Way Home), 1 x MJ's Bookbag for -1 MtxCurrency\", \"offerId\": \"v2:/b794c9b91ff8072f871441adeae4e69494451a05be937ffc51ae6f8671ff0c11\", \"inDate\": \"2026-12-26T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Allan Red, 1 x Glep for -1 MtxCurrency\", \"offerId\": \"v2:/37af97f99e71a1633ef4144bfad3686a3487d85c9ba28e991516ae706d1e249f\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Charlie Dompler, 1 x Smiling Friend for -1 MtxCurrency\", \"offerId\": \"v2:/3d512172339daa2cd03a424d1f89766c54d9b63f97e1b167951f433327fc9988\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Doctor Doom (Avengers: Doomsday), 1 x Doctor Doom's Book of Spells for -1 MtxCurrency\", \"offerId\": \"v2:/e33f7a709f7b87655bb2b5c75ccacb928682317ef92554b00b81571b7495ab8c\", \"inDate\": \"2026-12-18T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Cyclops (Avengers: Doomsday), 1 x Scorched Sentinel Head for -1 MtxCurrency\", \"offerId\": \"v2:/79775a3a3584aafd75f43efe3d67231f05196a7b87a7f5d73024fe11e087cf6c\", \"inDate\": \"2026-12-18T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Chani (Dune 3), 1 x Chani's Crysknife for -1 MtxCurrency\", \"offerId\": \"v2:/e20414a3b13bd040ee4419d64ef66461460cd397b247e06475ba60eecc85c52c\", \"inDate\": \"2026-12-19T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Paul Atreides (Cloaked), 1 x Imperial Guard Sword for -1 MtxCurrency\", \"offerId\": \"v2:/e945638a39d58037b75209fb17dbd94323d02307a4ac1f66b743b87c823d6d9d\", \"inDate\": \"2026-12-19T00:00:00Z\", \"outDate\": \"2027-01-01T23:59:59.999Z\"",
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Serial Designation N, 1 x Disassembly Claws, 1 x Murder Drone Wings for -1 MtxCurrency\", \"offerId\": \"v2:/7f2e5d676b6ba3f975211926ba1de4d06297695f5887682e47f182bd0c45cfa3\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Uzi, 1 x Solver Wings for -1 MtxCurrency\", \"offerId\": \"v2:/a86e48beae16d198b75e49da753e1fbbdd82576cc7069430df9357058fa8e56e\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Classic Peter Griffin, 1 x Chip Griffin for -1 MtxCurrency\", \"offerId\": \"v2:/07cb82ec65c527accffe8b15d55fc2ef35a90e6a0e502c1b766d5e90ff44d16c\", \"inDate\": \"2026-12-21T00:00:00Z\", \"outDate\": \"2027-01-03T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Glenn Quagmire, 1 x Principessa Plushie for -1 MtxCurrency\", \"offerId\": \"v2:/e67547d33a39b2d3c777a6f7f5528882651aca49aba13889f290e5d073269304\", \"inDate\": \"2026-12-21T00:00:00Z\", \"outDate\": \"2027-01-03T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Lois Griffin, 1 x Lois' Groceries for -1 MtxCurrency\", \"offerId\": \"v2:/9e551bb1dd4b8376cdc2a6a94bc6b1fb33eb09eecd33ce38b2213e161497f869\", \"inDate\": \"2026-12-21T00:00:00Z\", \"outDate\": \"2027-01-03T23:59:59.999Z\"",
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Holiday Kim K for 1800 MtxCurrency\", \"offerId\": \"v2:/fb7c080b2ce48cc5b89cee59fd4480c4c886a3ed7bd6b978d96c5a31f570daef\", \"inDate\": \"2026-12-22T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Kim Kardashian, 1 x Kim's Kit for -1 MtxCurrency\", \"offerId\": \"v2:/2eabf862d4a3698efc65d79c7279ac0af60c22fd3dc612c389242818e39ee364\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Iconic Kim Kardashian, 1 x Ring Light To Go for -1 MtxCurrency\", \"offerId\": \"v2:/43884f83fe93b6ef19389d38beaad1087c7d48919cda36fb75377b4d48ea0e71\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Cabin Cozy Starfire, 1 x Snuggly Silkie for -1 MtxCurrency\", \"offerId\": \"v2:/2540e6c05e8c9b2dc9bd124dcd45ec59a0272ba1eaba7227fd9edc8aa4d792d2\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2027-01-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Boarder Robin, 1 x Robin's Snowboard for -1 MtxCurrency\", \"offerId\": \"v2:/6f19b44330e05701766e38a334b68ade485746e6b5ea9d2ab80b35821fe03347\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2027-01-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Chill Cyborg, 1 x Cyborg's Stocking for -1 MtxCurrency\", \"offerId\": \"v2:/9458a4653a7b21e472079303342ead40c377e1348b881ffe2fedacf9dc0c10a6\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2027-01-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Winter Chic Raven, 1 x Raven's Snow Globe for -1 MtxCurrency\", \"offerId\": \"v2:/5ca09797deba2d9c9d42a483d55a26f803addbd1f7db0d43d1d1a999af5500dc\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2027-01-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Rugged Beast Boy, 1 x Bear Boy's Gauntlets for 1800 MtxCurrency\", \"offerId\": \"v2:/2a8c73e682037b5aca777c21f9e683681d39c0bcdeffe56a47f3d840698b47c6\", \"inDate\": \"2026-12-25T00:00:00Z\", \"outDate\": \"2027-01-07T23:59:59.999Z\"",
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Gandalf the Grey, 1 x Glamdring and Staff, 1 x Gandalf's Cloak, 1 x You Shall Not Pass! for -1 MtxCurrency\", \"offerId\": \"v2:/8bc08d2e884572b709b82eb65271e8bb3e3b84544d7b14a195bfec9b62fb4732\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2027-01-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Sauron, 1 x Sauron's Mace for -1 MtxCurrency\", \"offerId\": \"v2:/2744842111e6334b78312b840c042ca1dc8c00448e3a5219b956b712763fb1b8\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2027-01-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Aragorn, 1 x Anduril, 1 x Aragorn's Cloak for 1500 MtxCurrency\", \"offerId\": \"v2:/d1b8e4fec23819815b4a6556427d194de83377a03e3e91e7dcfa875852ca64a6\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2027-01-10T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Legolas, 1 x Elven Knives, 1 x Legolas' Quiver, 1 x Legolas' Cloak for -1 MtxCurrency\", \"offerId\": \"v2:/c6906f0a5348e6697ef35167f635d5fb5a6767a467955398794bdc8d2fb8ae56\", \"inDate\": \"2026-12-28T00:00:00Z\", \"outDate\": \"2027-01-10T23:59:59.999Z\""
+   ]
+  },
+  {
+   "text": "Peter Griffin clásico, Glenn Quagmire y Lois Griffin son del set Padre de familia",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Peter Griffin clásico\", \"description\": \"Jejejejejejejeje...\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Padre de familia\", \"text\": \"Pieza del conjunto Padre de familia.\", \"backendValue\": \"ShoutCause\"}",
+    "\"name\": \"Glenn Quagmire\", \"description\": \"¡Gígiri!\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Padre de familia\", \"text\": \"Pieza del conjunto Padre de familia.\", \"backendValue\": \"ShoutCause\"}",
+    "\"name\": \"Lois Griffin\", \"description\": \"¿Quién quiere caldo de almeja?\", \"type\": {\"value\": \"outfit\", \"displayValue\": \"Atuendo\", \"backendValue\": \"AthenaCharacter\"}, \"rarity\": {\"value\": \"epic\", \"displayValue\": \"Épico\", \"backendValue\": \"EFortRarity::Epic\"}, \"set\": {\"value\": \"Padre de familia\", \"text\": \"Pieza del conjunto Padre de familia.\", \"backendValue\": \"ShoutCause\"}"
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "chapter": "Intro",
+   "kicker": "TIENDA DE FORTNITE",
+   "lines": [
+    "La tienda",
+    "de la semana"
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 1,
+   "big": "En este video",
+   "label": "lo que llegó, las ofertas, los regresos y lo que se va"
+  },
+  {
+   "type": "items",
+   "p": 2,
+   "title": "Y al final: lo que se queda hasta enero",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_PsychicAioli.png",
+     "name": "Gandalf el Gris",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_BlinksOuter.png",
+     "name": "Starfire",
+     "rarity": "dc"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_HaikuHeron.png",
+     "name": "Kim K festiva",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 3,
+   "chapter": "Llegó el 28 de diciembre",
+   "title": "28 dic: El señor de los anillos · por primera vez",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_PsychicAioli.png",
+     "name": "Gandalf el Gris",
+     "rarity": "epic",
+     "price": 1800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_RazorCurate.png",
+     "name": "Sauron",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_OuchBonus.png",
+     "name": "Aragorn",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_ZoneOlive.png",
+     "name": "Legolas",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 4,
+   "big": "Ahorras 5800",
+   "label": "Lote El señor de los anillos: 4500 en vez de 10300 · hasta el 10 ene"
+  },
+  {
+   "type": "items",
+   "p": 5,
+   "title": "Street Fighter · 124 días",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_A_023_Athena_Commando_M_Skirmish_W1N7H.png",
+     "name": "Ryu",
+     "rarity": "gaminglegends",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_A_024_Athena_Commando_F_Skirmish_QW2BQ.png",
+     "name": "Chun-Li",
+     "rarity": "gaminglegends",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_A_162_Athena_Commando_F_Quarrel_E5D63.png",
+     "name": "Cammy",
+     "rarity": "gaminglegends",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_A_161_Athena_Commando_M_Quarrel_SLXQG.png",
+     "name": "Guile",
+     "rarity": "gaminglegends",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_A_385_Athena_Commando_F_Rumble.png",
+     "name": "Sakura",
+     "rarity": "gaminglegends",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_A_384_Athena_Commando_M_Rumble.png",
+     "name": "Blanka",
+     "rarity": "gaminglegends",
+     "price": 1600
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 6,
+   "big": "Ahorras 1000",
+   "label": "Cada pareja: 2200 en vez de 3200 · hasta el 31 dic"
+  },
+  {
+   "type": "items",
+   "p": 7,
+   "title": "Regresaron: 377 y 356 días después",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_974_Athena_Commando_F_StreetFashionHoliday.png",
+     "name": "Golpeadora gélida",
+     "rarity": "rare",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_Photographer_Holiday.png",
+     "name": "Skye invernal",
+     "rarity": "rare",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 8,
+   "title": "Celeste · 223 días",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_A_117_Athena_Commando_F_Rockstar.png",
+     "name": "Celeste",
+     "rarity": "rare",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 9,
+   "title": "Volvieron hoy y se van hoy",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_499_Athena_Commando_F_AstronautEvil.png",
+     "name": "Viajera corrupta",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_A_079_Athena_Commando_M_RaptorKnight.png",
+     "name": "Raptoriano el Intrépido",
+     "rarity": "rare",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 10,
+   "chapter": "Llegó esta semana",
+   "kicker": "ESTA SEMANA",
+   "lines": [
+    "Llegó esta",
+    "semana"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 11,
+   "title": "22 dic: por primera vez en la tienda",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_HaikuHeron.png",
+     "name": "Kim K festiva",
+     "rarity": "icon",
+     "price": 1800
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 12,
+   "title": "23 dic: volvieron",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_QuicheLorraineCrisp.png",
+     "name": "Kim Kardashian",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_QuicheLorraineLime.png",
+     "name": "Kim Kardashian icónica",
+     "rarity": "icon",
+     "price": 1800
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 13,
+   "title": "23 dic: Smiling Friends · por primera vez",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_CrayonGush.png",
+     "name": "Allan",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_RepsSlate.png",
+     "name": "Charlie",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 14,
+   "title": "24 dic: Murder Drones · por primera vez",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_SandedFerry.png",
+     "name": "Designación serial N",
+     "rarity": "epic",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_ShorterShrubs.png",
+     "name": "Uzi",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 15,
+   "title": "25 dic: Jóvenes invernales · por primera vez",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_BlinksOuter.png",
+     "name": "Starfire",
+     "rarity": "dc",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_TrapsOven.png",
+     "name": "Robin",
+     "rarity": "dc",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_BleachPolo.png",
+     "name": "Cyborg",
+     "rarity": "dc",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_UnmixedMocha.png",
+     "name": "Raven",
+     "rarity": "dc",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_AptlyGoose.png",
+     "name": "Chico Bestia",
+     "rarity": "dc",
+     "price": 1800
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 16,
+   "title": "26 dic: Celebración de Hogwarts · 64 días",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_DroveRay.png",
+     "name": "Soñador supremo",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_DroveRay_B.png",
+     "name": "Aventurero atrevido",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_DroveRay_C.png",
+     "name": "Rebelde radiante",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_DroveRay_D.png",
+     "name": "Bromista brillante",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_DroveRay_E.png",
+     "name": "Cazador de cuentos",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 17,
+   "title": "26 dic: volvieron después de 132 días",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_BasilStrong.png",
+     "name": "Hulk",
+     "rarity": "marvel",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_HerbalFist.png",
+     "name": "Spider-Man",
+     "rarity": "marvel",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_FluidWedge.png",
+     "name": "The Punisher",
+     "rarity": "marvel",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 18,
+   "title": "27 dic: Kingdom Hearts · 87 días",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_SpireTend.png",
+     "name": "Sora",
+     "rarity": "gaminglegends",
+     "price": 1800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_VealCadet.png",
+     "name": "Riku",
+     "rarity": "gaminglegends",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_FaunaPike.png",
+     "name": "Roxas",
+     "rarity": "gaminglegends",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_WaningCacti.png",
+     "name": "Kairi",
+     "rarity": "gaminglegends",
+     "price": 1600
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "27 dic: también volvieron",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_MistTycoonHike.png",
+     "name": "Madison Make You Mine",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_MistTycoonLife.png",
+     "name": "Madison angelical",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_280_Athena_Commando_M_Snowman.png",
+     "name": "Soldado derretido",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 20,
+   "chapter": "Las 5 mejores ofertas nuevas",
+   "kicker": "TOP 5",
+   "lines": [
+    "Las mejores",
+    "ofertas nuevas"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 21,
+   "title": "#5 · Lote Madison Beer: ahorras 3400",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_MistTycoonHike.png",
+     "name": "Madison Make You Mine",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_MistTycoonLife.png",
+     "name": "Madison angelical",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 22,
+   "title": "#4 · empate: ahorras 3800",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_SandedFerry.png",
+     "name": "Designación serial N",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_ShorterShrubs.png",
+     "name": "Uzi",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_BlinksOuter.png",
+     "name": "Starfire",
+     "rarity": "dc"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_TrapsOven.png",
+     "name": "Robin",
+     "rarity": "dc"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_BleachPolo.png",
+     "name": "Cyborg",
+     "rarity": "dc"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 23,
+   "title": "#3 · Tripulación touchdown: ahorras 4000",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_938_Athena_Commando_M_Football20_B_I18W6.png",
+     "name": "Líder de la línea",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_937_Athena_Commando_M_Football20_UIC2Q.png",
+     "name": "Asaltador agresivo",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_944_Athena_Commando_F_Football20_C_FO6IY.png",
+     "name": "Protectora de la portería",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_946_Athena_Commando_F_Football20_E_EFKP3.png",
+     "name": "Bandolera de la banda",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 24,
+   "title": "#2 · empate: ahorras 5800",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_SpireTend.png",
+     "name": "Sora",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_VealCadet.png",
+     "name": "Riku",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_OuchBonus.png",
+     "name": "Aragorn",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_ZoneOlive.png",
+     "name": "Legolas",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 25,
+   "big": "#1",
+   "label": "La mejor oferta nueva"
+  },
+  {
+   "type": "items",
+   "p": 26,
+   "title": "#1 · Lote Celebración de Hogwarts",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_ToadCycle.png",
+     "name": "Compañera confiable",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_ToadCycle_B.png",
+     "name": "Vigilante valiente",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_ToadCycle_C.png",
+     "name": "Custodia del conocimiento",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_ToadCycle_D.png",
+     "name": "Fabricante de fechorías",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_ToadCycle_E.png",
+     "name": "Cuidadora de criaturas",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 27,
+   "big": "Ahorras 13500",
+   "label": "3200 en vez de 16700 · se va el 29 dic"
+  },
+  {
+   "type": "code",
+   "p": 28,
+   "chapter": "Código BAD",
+   "wide": true
+  },
+  {
+   "type": "title",
+   "p": 29,
+   "chapter": "Los regresos más esperados",
+   "kicker": "REGRESOS",
+   "lines": [
+    "Los regresos",
+    "más esperados"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 30,
+   "title": "#5 · 666 días",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_A_317_Athena_Commando_F_Lateral_HIKN9.png",
+     "name": "MJ",
+     "rarity": "marvel",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 31,
+   "title": "#4 · 732 días · ya no están",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_047_Athena_Commando_F_HolidayReindeer.png",
+     "name": "Saqueadora de nariz roja",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_311_Athena_Commando_M_Reindeer.png",
+     "name": "Guarda de nariz roja",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_641_Athena_Commando_M_SweaterWeather.png",
+     "name": "Dolph",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 32,
+   "title": "#3 · 733 días · ya no está",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_316_Athena_Commando_F_WinterHoliday.png",
+     "name": "Espumipies",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 33,
+   "title": "#2 · 1079 días · ya no está",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_978_Athena_Commando_M_FancyCandy.png",
+     "name": "Sr. Elegantementa",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 34,
+   "big": "#1",
+   "label": "El regreso más esperado"
+  },
+  {
+   "type": "items",
+   "p": 35,
+   "title": "#1 · 1341 días",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_SplitDiamond.png",
+     "name": "Mikasa Ackermann",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_NightHawk.png",
+     "name": "Capitán Levi",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 36,
+   "big": "Hasta el 31 dic",
+   "label": "1500 cada uno · lote: 2200 en vez de 3000"
+  },
+  {
+   "type": "stat",
+   "p": 37,
+   "chapter": "Se van pronto",
+   "big": "23 skins",
+   "label": "Se van el 28 dic a las 6 PM (CDMX)"
+  },
+  {
+   "type": "items",
+   "p": 38,
+   "title": "Se van hoy, 28 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_325_Athena_Commando_M_WavyMan.png",
+     "name": "Señor Flexible",
+     "rarity": "rare",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_326_Athena_Commando_F_WavyMan.png",
+     "name": "Señorita Torsiones",
+     "rarity": "rare",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_740_Athena_Commando_F_CardboardCrew.png",
+     "name": "Cajina",
+     "rarity": "uncommon",
+     "price": 800
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_748_Athena_Commando_F_Hitman.png",
+     "name": "Sirena",
+     "rarity": "rare",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_425_Athena_Commando_F_CyberRunner.png",
+     "name": "Sinapsis",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_550_Athena_Commando_M_YellowCamoC.png",
+     "name": "Caída mortal",
+     "rarity": "uncommon",
+     "price": 800
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 39,
+   "title": "Se van el 29 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_DroveRay.png",
+     "name": "Soñador supremo",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_A_117_Athena_Commando_F_Rockstar.png",
+     "name": "Celeste",
+     "rarity": "rare",
+     "price": 1200
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_CargoLying.png",
+     "name": "Nikki",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_280_Athena_Commando_M_Snowman.png",
+     "name": "Soldado derretido",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_BreachCastleAward.png",
+     "name": "Tfue",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_BreachCastleAct.png",
+     "name": "Seafue",
+     "rarity": "icon",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 40,
+   "title": "Se van el 31 dic",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_A_024_Athena_Commando_F_Skirmish_QW2BQ.png",
+     "name": "Chun-Li",
+     "rarity": "gaminglegends",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_WaningCacti.png",
+     "name": "Kairi",
+     "rarity": "gaminglegends",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_MistTycoonLife.png",
+     "name": "Madison angelical",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_NightHawk.png",
+     "name": "Capitán Levi",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_093_Athena_Commando_M_Dinosaur.png",
+     "name": "Rex",
+     "rarity": "legendary",
+     "price": 2000
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_Mouse.png",
+     "name": "Camille",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 41,
+   "chapter": "Lo que se queda",
+   "kicker": "SE QUEDAN",
+   "lines": [
+    "Lo que",
+    "se queda"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 42,
+   "title": "Hasta el 1 ene",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_FluidWedge.png",
+     "name": "The Punisher",
+     "rarity": "marvel"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/CID_A_317_Athena_Commando_F_Lateral_HIKN9.png",
+     "name": "MJ",
+     "rarity": "marvel"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_RepsSlate.png",
+     "name": "Charlie",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_DashCrumpled.png",
+     "name": "Doctor Doom",
+     "rarity": "marvel"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_YachtApricot.png",
+     "name": "Cíclope",
+     "rarity": "marvel"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_GearRecent.png",
+     "name": "Paul Atreides",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 43,
+   "title": "Hasta el 2, el 3 y el 4 ene",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_SandedFerry.png",
+     "name": "Designación serial N",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_IslandDepth.png",
+     "name": "Peter Griffin clásico",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_StairGummy.png",
+     "name": "Lois Griffin",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_QuicheLorraineCrisp.png",
+     "name": "Kim Kardashian",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_QuicheLorraineLime.png",
+     "name": "Kim Kardashian icónica",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 44,
+   "title": "Hasta el 7 y el 10 ene",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_UnmixedMocha.png",
+     "name": "Raven",
+     "rarity": "dc"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_AptlyGoose.png",
+     "name": "Chico Bestia",
+     "rarity": "dc"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_PsychicAioli.png",
+     "name": "Gandalf el Gris",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2026-12-28-tienda-semana/img/Character_RazorCurate.png",
+     "name": "Sauron",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 45,
+   "chapter": "Final",
+   "kicker": "TU TURNO",
+   "lines": [
+    "¿Qué te",
+    "llevarías?"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 46
+  }
+ ]
+}
