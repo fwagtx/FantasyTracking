@@ -1443,6 +1443,19 @@
    ],
    "folder": "video/auto/2027-01-04-adivina-temporada",
    "note": "Still no unused named map place except the two edge places held for the owner's map-edge decision, so this slot got a quiz (the tenth evening in a row, Dec 26 to Jan 4). Hulk and Kairi are in the Dec 28 weekly shop long video, which never says a season."
+  },
+  {
+   "date": "2027-01-05",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Jill Valentine (Cap. 2 T8), Arpegio de poder (Cap. 1 T3), The Punisher (Cap. 7 T3)",
+   "ids": [
+    "CID_A_222_Athena_Commando_F_Relish_G6S5T",
+    "CID_097_Athena_Commando_F_RockerPunk",
+    "Character_FluidWedge"
+   ],
+   "folder": "video/auto/2027-01-05-adivina-temporada",
+   "note": "Still no unused named map place except the two edge places held for the owner's map-edge decision, so this slot got a quiz (the eleventh evening in a row, Dec 26 to Jan 5). The Punisher is in the Dec 26 and Dec 28 long videos, which never say his season. 'Jill Valentine' added to say.py as 'Yil Válentain' (the voice read it with a jota and ll)."
   }
  ]
 }

@@ -98,7 +98,8 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        "KINGDOM HEARTS": "Kíngdom Járts", "Kingdom Hearts": "Kíngdom Járts",
        "Madison Beer": "Mádison Bir", "Make You Mine": "Méik Yu Máin", "Madison": "Mádison",   # the longer names first
        "Ackermann": "Ákerman", "Capitán Levi": "Capitán Lívai", "Mikasa y Levi": "Mikasa y Lívai",   # "Levi" alone could match "Levitar"
-       "Camille": "Kamíl", "Gollum": "Gólum", "touchdown": "táchdaun", "Sr. Elegantementa": "Señor Elegantementa"}
+       "Camille": "Kamíl", "Gollum": "Gólum", "touchdown": "táchdaun", "Sr. Elegantementa": "Señor Elegantementa",
+       "Jill Valentine": "Yil Válentain"}     # 2026-12-29: read "Jiy Balentine" (jota, ll) in the Jan 5 quiz
 
 
 def say_names(s):
