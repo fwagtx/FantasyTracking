@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-30",
+ "dateLabel": "30 DIC",
+ "dateLong": "30 de diciembre",
+ "resetLabel": "6 PM",
+ "resetZone": "CDMX",
+ "dealOutLabel": "2 ENE",
+ "dealOutTime": "6 PM",
+ "deal": {
+  "name": "Lote Batman del futuro",
+  "final": 2800,
+  "regular": 6200,
+  "out": "2027-01-02T23:59:59.999Z",
+  "in": "2026-12-30",
+  "outfits": [
+   {
+    "id": "Character_GuideQuiz",
+    "name": "Batman del futuro",
+    "rarity": "SERIE DE DC",
+    "rarityKey": "dc",
+    "series": "SERIE DE DC",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_guidequiz/featured.png",
+    "price": null,
+    "out": null
+   },
+   {
+    "id": "Character_FinchVisit",
+    "name": "Guasón (futuro)",
+    "rarity": "SERIE DE DC",
+    "rarityKey": "dc",
+    "series": "SERIE DE DC",
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_finchvisit/featured.png",
+    "price": null,
+    "out": null
+   }
+  ],
+  "saving": 3400,
+  "pct": 55
+ },
+ "dealBest": false,
+ "og": {
+  "chapter": 1,
+  "season": 6,
+  "gapDays": 1,
+  "gapName": null,
+  "outfits": [
+   {
+    "id": "CID_262_Athena_Commando_M_MadCommander",
+    "name": "Alboroto",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_262_athena_commando_m_madcommander/featured.png",
+    "price": 1200,
+    "out": "2026-12-30",
+    "gapDays": 1
+   },
+   {
+    "id": "CID_263_Athena_Commando_F_MadCommander",
+    "name": "Caótica",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_263_athena_commando_f_madcommander/featured.png",
+    "price": 1200,
+    "out": "2026-12-30",
+    "gapDays": 1
+   }
+  ]
+ },
+ "last": {
+  "count": 4,
+  "outfits": [
+   {
+    "id": "CID_262_Athena_Commando_M_MadCommander",
+    "name": "Alboroto",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_262_athena_commando_m_madcommander/featured.png",
+    "price": 1200,
+    "out": "2026-12-30"
+   },
+   {
+    "id": "CID_263_Athena_Commando_F_MadCommander",
+    "name": "Caótica",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_263_athena_commando_f_madcommander/featured.png",
+    "price": 1200,
+    "out": "2026-12-30"
+   },
+   {
+    "id": "CID_A_396_Athena_Commando_F_Raspberry",
+    "name": "Zuri",
+    "rarity": "Raro",
+    "rarityKey": "rare",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_a_396_athena_commando_f_raspberry/featured.png",
+    "price": 1200,
+    "out": null
+   },
+   {
+    "id": "Character_RetroPhotographer",
+    "name": "Lavendra",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_retrophotographer/featured.png",
+    "price": 1200,
+    "out": null
+   }
+  ]
+ },
+ "roles": [
+  "intro",
+  "hook",
+  "deal_name",
+  "deal_price",
+  "saving",
+  "og_name",
+  "og_era",
+  "last",
+  "ask",
+  "code",
+  "thanks"
+ ],
+ "phrases": [
+  "Esta es la tienda de objetos de hoy, 30 de diciembre.",
+  "¡Tres cosas antes de gastar un solo pavo!",
+  "El Lote Batman del futuro:",
+  "2800 pavos, en vez de 6200.",
+  "¡Te ahorras 3400!",
+  "Alboroto y Caótica están en la tienda.",
+  "Las dos son del Capítulo 1, Temporada 6.",
+  "Y cuatro skins están en su último día, tres de ellas raras.",
+  "¿Vas a comprar algo hoy?",
+  "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+  "¡Gracias por ver! Síguenos para más contenido diario."
+ ]
+}

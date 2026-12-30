@@ -1,0 +1,110 @@
+{
+ "duration": 26.7,
+ "caption": "Tienda de objetos de Fortnite, 30 de diciembre: el Lote Batman del futuro cuesta 2800 V-Bucks en vez de 6200 (ahorras 3400), Alboroto y Caótica están en la tienda (Capítulo 1, Temporada 6) y 4 skins se van el 30 de diciembre a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Batman del futuro: 2800 V-Bucks, regular 6200",
+   "source": "shop.json",
+   "match": [
+    "Lote Batman del futuro",
+    "\"finalPrice\": 2800",
+    "\"regularPrice\": 6200"
+   ]
+  },
+  {
+   "text": "Alboroto: Capítulo 1, Temporada 6",
+   "source": "history.json",
+   "match": [
+    "Alboroto",
+    "\"chapter\": 1",
+    "\"season\": 6"
+   ]
+  },
+  {
+   "text": "Caótica: Capítulo 1, Temporada 6",
+   "source": "history.json",
+   "match": [
+    "Caótica",
+    "\"chapter\": 1",
+    "\"season\": 6"
+   ]
+  },
+  {
+   "text": "1 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 1"
+   ]
+  },
+  {
+   "text": "4 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 4"
+   ]
+  }
+ ],
+ "text": [
+  "BATMAN DEL FUTURO",
+  "CAÓTICA",
+  "ALBOROTO",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 30 DIC",
+  "1 · OFERTA",
+  "GUASÓN (FUTURO)",
+  "2800",
+  "6200",
+  "LOTE BATMAN DEL FUTURO · SE VA EL 2 ENE",
+  "-55% / AHORRAS 3400",
+  "2 · SKINS OG",
+  "CAPÍTULO 1 · TEMPORADA 6",
+  "3 · ÚLTIMO DÍA",
+  "ZURI",
+  "LAVENDRA",
+  "SE VAN EL 30 DIC, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "30 DE DICIEMBRE.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE BATMAN",
+  "DEL FUTURO:",
+  "2800 PAVOS,",
+  "EN VEZ DE",
+  "6200.",
+  "¡TE AHORRAS",
+  "3400!",
+  "ALBOROTO Y",
+  "CAÓTICA ESTÁN EN",
+  "LA TIENDA.",
+  "LAS DOS SON",
+  "DEL CAPÍTULO 1,",
+  "TEMPORADA 6.",
+  "Y CUATRO SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "TRES DE ELLAS",
+  "RARAS.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}
