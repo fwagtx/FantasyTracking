@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "CID_A_396_Athena_Commando_F_Raspberry.json",
+   "source": "Epic cosmetics data for Zuri (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_A_396_Athena_Commando_F_Raspberry?language=es-419",
+   "fetched_utc": "2026-12-30T17:12:04Z"
+  },
+  {
+   "file": "CID_303_Athena_Commando_F_SnowFairy.json",
+   "source": "Epic cosmetics data for Caramelo (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_303_Athena_Commando_F_SnowFairy?language=es-419",
+   "fetched_utc": "2026-12-30T17:12:04Z"
+  },
+  {
+   "file": "Character_NotchGnarl.json",
+   "source": "Epic cosmetics data for Pato Lucas (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_NotchGnarl?language=es-419",
+   "fetched_utc": "2026-12-30T17:12:04Z"
+  }
+ ]
+}
