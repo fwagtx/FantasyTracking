@@ -1,0 +1,71 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's own data) for the official map in es-419 and in English (data and images) and the in-game news (es-419 and English feeds), and Epic's cosmetics data for the Peely and Crackshot outfits (es-419), fetched live for this video. Map positions use the same pixel maths as the '¿Dónde está?' shorts (new_where.py).",
+ "files": [
+  {
+   "file": "map.json",
+   "source": "Official map and its named places and landmarks (fortnite-api.com mirror of Epic's data, es-419)",
+   "url": "https://fortnite-api.com/v1/map?language=es-419",
+   "fetched_utc": "2026-12-30T11:15:07Z"
+  },
+  {
+   "file": "map_en.json",
+   "source": "Official map and its named places and landmarks (fortnite-api.com mirror of Epic's data, English)",
+   "url": "https://fortnite-api.com/v1/map?language=en",
+   "fetched_utc": "2026-12-30T11:15:07Z"
+  },
+  {
+   "file": "map-blank.png",
+   "source": "Official map image without labels (the image the video shows)",
+   "url": "https://fortnite-api.com/images/map.png",
+   "fetched_utc": "2026-12-30T11:15:07Z"
+  },
+  {
+   "file": "map-labels.png",
+   "source": "Official map image with Spanish labels (to check each place's position)",
+   "url": "https://fortnite-api.com/images/map_es-419.png",
+   "fetched_utc": "2026-12-30T11:15:08Z"
+  },
+  {
+   "file": "map-labels-en.png",
+   "source": "Official map image with English labels (to check each English name's position)",
+   "url": "https://fortnite-api.com/images/map_en.png",
+   "fetched_utc": "2026-12-30T11:15:08Z"
+  },
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2026-12-30T11:15:08Z"
+  },
+  {
+   "file": "news_en.json",
+   "source": "In-game news feed, Battle Royale (English)",
+   "url": "https://fortnite-api.com/v2/news/br?language=en",
+   "fetched_utc": "2026-12-30T11:15:08Z"
+  },
+  {
+   "file": "outfit-peely.json",
+   "source": "Epic's cosmetics data for the outfit called 'Peely' in English, with its es-419 name and description (fortnite-api.com mirror)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?name=Peely&matchMethod=full&searchLanguage=en&language=es-419&type=outfit",
+   "fetched_utc": "2026-12-30T11:18:22Z"
+  },
+  {
+   "file": "outfit-crackshot.json",
+   "source": "Epic's cosmetics data for the outfit called 'Crackshot' in English, with its es-419 name and description (fortnite-api.com mirror)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?name=Crackshot&matchMethod=full&searchLanguage=en&language=es-419&type=outfit",
+   "fetched_utc": "2026-12-30T11:18:22Z"
+  },
+  {
+   "file": "outfit-peely-en.json",
+   "source": "Epic's cosmetics data for the outfit called 'Peely' in English (English record, same id as the es-419 one)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?name=Peely&matchMethod=full&searchLanguage=en&language=en&type=outfit",
+   "fetched_utc": "2026-12-30T11:26:19Z"
+  },
+  {
+   "file": "outfit-crackshot-en.json",
+   "source": "Epic's cosmetics data for the outfit called 'Crackshot' in English (English record, same id as the es-419 one)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?name=Crackshot&matchMethod=full&searchLanguage=en&language=en&type=outfit",
+   "fetched_utc": "2026-12-30T11:26:19Z"
+  }
+ ]
+}

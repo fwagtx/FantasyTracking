@@ -1,0 +1,1797 @@
+{
+ "title": "El mapa nuevo en inglés",
+ "map": "blank",
+ "caption": "El mapa nuevo de Fortnite en inglés 🗺️ Los 15 lugares con su nombre oficial en inglés: dónde está cada uno, qué significa y cómo se dice (Costa Cristalina = Ripe Retreat, Base de Bananín = Peely's Point, Cumbre Comunicada = Signal Summit…), los puntos de referencia en inglés y un repaso.\n¿Cuántos te sabías? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #MapaFortnite #FortniteEspañol #EpicPartner",
+ "claims": [
+  {
+   "text": "44 puntos en el mapa oficial: 15 lugares con nombre y 29 puntos de referencia (8 Ruinas infinitas, 7 Bóvedas infinitas y 14 con nombre propio)",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.02\", \"name\": \"Cuestas Campanilla\"",
+    "\"id\": \"Athena.Location.POI.Generic.03\", \"name\": \"Burdies\"",
+    "\"id\": \"Athena.Location.POI.Generic.05\", \"name\": \"Marea Mordedura\"",
+    "\"id\": \"Athena.Location.POI.Generic.11\", \"name\": \"Arrecife arruinado\"",
+    "\"id\": \"Athena.Location.POI.Generic.04\", \"name\": \"Cráter Campocorto\"",
+    "\"id\": \"Athena.Location.POI.Generic.14\", \"name\": \"Costa Cristalina\"",
+    "\"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Campos Calcinados\"",
+    "\"id\": \"Athena.Location.POI.Generic.15\", \"name\": \"Cabaña de Cascadisparos\"",
+    "\"id\": \"Athena.Location.POI.Generic.01\", \"name\": \"Mirador Mural\"",
+    "\"id\": \"Athena.Location.POI.Generic.13\", \"name\": \"Apartamentos Apetitosos\"",
+    "\"id\": \"Athena.Location.POI.Generic.08\", \"name\": \"Estación de sorbo\"",
+    "\"id\": \"Athena.Location.POI.Generic.06\", \"name\": \"Base de Bananín\"",
+    "\"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Cumbre Comunicada\"",
+    "\"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Aguas Afligidas\"",
+    "\"id\": \"Athena.Location.POI.Generic.12\", \"name\": \"Rifted Relics\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.16\", \"name\": \"Playa potásica\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.09\", \"name\": \"Morada invernal\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.13\", \"name\": \"Central de energía Solana\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.10\", \"name\": \"Casa elevada\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.12\", \"name\": \"Reparaciones de Wally\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.17\", \"name\": \"Mirador abandonado\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.21\", \"name\": \"Diana descomunal\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.15\", \"name\": \"Terra-Bull Tractors\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.11\", \"name\": \"Camino equivocado\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.20\", \"name\": \"El escondite\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.18\", \"name\": \"Establo Enmantequillado\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.19\", \"name\": \"Pequeñines\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.14\", \"name\": \"Castillo de Carl\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.22\", \"name\": \"Campamento Campanilla\""
+   ],
+   "count": {
+    "Ruinas infinitas": 8,
+    "Bóveda infinita": 7
+   },
+   "visual": "map.json lists 44 pois: Athena.Location.POI.Generic.01-15 (the named places) and Athena.Location.UnNamedPOI.Landmark.01-29 (01-08 'Ruinas infinitas', 23-29 'Bóveda infinita', the other 14 each a different name)"
+  },
+  {
+   "text": "En inglés (los mismos 44 puntos): 8 Infinite Ruins y 7 Infinity Vault",
+   "source": "map_en.json",
+   "match": [
+    "Infinite Ruins",
+    "Infinity Vault"
+   ],
+   "count": {
+    "Infinite Ruins": 8,
+    "Infinity Vault": 7
+   },
+   "visual": "the same ids as the Ruinas infinitas (Landmark.01-08) and Bóvedas infinitas (Landmark.23-29) in map.json"
+  },
+  {
+   "text": "Cuestas Campanilla se llama Bluebell Bluffs en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.02\", \"name\": \"Bluebell Bluffs\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.02\", \"name\": \"Cuestas Campanilla\""
+  },
+  {
+   "text": "Burdies se llama Burdies en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.03\", \"name\": \"Burdies\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.03\", \"name\": \"Burdies\""
+  },
+  {
+   "text": "Marea Mordedura se llama Biters Bay en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.05\", \"name\": \"Biters Bay\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.05\", \"name\": \"Marea Mordedura\""
+  },
+  {
+   "text": "Arrecife arruinado se llama Ruins Reef en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.11\", \"name\": \"Ruins Reef\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.11\", \"name\": \"Arrecife arruinado\""
+  },
+  {
+   "text": "Cráter Campocorto se llama Pitcher's Pit en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.04\", \"name\": \"Pitcher's Pit\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.04\", \"name\": \"Cráter Campocorto\""
+  },
+  {
+   "text": "Costa Cristalina se llama Ripe Retreat en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.14\", \"name\": \"Ripe Retreat\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.14\", \"name\": \"Costa Cristalina\""
+  },
+  {
+   "text": "Campos Calcinados se llama Flaming Fields en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Flaming Fields\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Campos Calcinados\""
+  },
+  {
+   "text": "Cabaña de Cascadisparos se llama Crackshot's Cabin en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.15\", \"name\": \"Crackshot's Cabin\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.15\", \"name\": \"Cabaña de Cascadisparos\""
+  },
+  {
+   "text": "Mirador Mural se llama Wallside Watch en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.01\", \"name\": \"Wallside Watch\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.01\", \"name\": \"Mirador Mural\""
+  },
+  {
+   "text": "Apartamentos Apetitosos se llama Hungry Heights en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.13\", \"name\": \"Hungry Heights\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.13\", \"name\": \"Apartamentos Apetitosos\""
+  },
+  {
+   "text": "Estación de sorbo se llama Slurp Station en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.08\", \"name\": \"Slurp Station\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.08\", \"name\": \"Estación de sorbo\""
+  },
+  {
+   "text": "Base de Bananín se llama Peely's Point en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.06\", \"name\": \"Peely's Point\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.06\", \"name\": \"Base de Bananín\""
+  },
+  {
+   "text": "Cumbre Comunicada se llama Signal Summit en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Signal Summit\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Cumbre Comunicada\""
+  },
+  {
+   "text": "Aguas Afligidas se llama Weeping Waters en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Weeping Waters\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Aguas Afligidas\""
+  },
+  {
+   "text": "Rifted Relics se llama Rifted Relics en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.12\", \"name\": \"Rifted Relics\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.POI.Generic.12\", \"name\": \"Rifted Relics\""
+  },
+  {
+   "text": "Cumbre Comunicada: en el norte de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Cumbre Comunicada\"",
+    "Aguas Afligidas"
+   ],
+   "visual": "map pixel (983, 269); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Aguas Afligidas (294 map px)"
+  },
+  {
+   "text": "Aguas Afligidas: en el noreste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Aguas Afligidas\"",
+    "Cabaña de Cascadisparos"
+   ],
+   "visual": "map pixel (1053, 554); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Cabaña de Cascadisparos (188 map px)"
+  },
+  {
+   "text": "Estación de sorbo: en el noreste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.08\", \"name\": \"Estación de sorbo\"",
+    "Aguas Afligidas"
+   ],
+   "visual": "map pixel (1314, 512); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Aguas Afligidas (264 map px)"
+  },
+  {
+   "text": "Cabaña de Cascadisparos: en el noreste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.15\", \"name\": \"Cabaña de Cascadisparos\"",
+    "Aguas Afligidas"
+   ],
+   "visual": "map pixel (1107, 735); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Aguas Afligidas (188 map px)"
+  },
+  {
+   "text": "Mirador Mural: en el este de la isla, vecino más cercano Rifted Relics",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.01\", \"name\": \"Mirador Mural\"",
+    "Rifted Relics"
+   ],
+   "visual": "map pixel (1483, 913); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Rifted Relics (325 map px)"
+  },
+  {
+   "text": "Rifted Relics: en el este de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.12\", \"name\": \"Rifted Relics\"",
+    "Cabaña de Cascadisparos"
+   ],
+   "visual": "map pixel (1160, 952); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Cabaña de Cascadisparos (224 map px)"
+  },
+  {
+   "text": "Burdies: en el extremo sureste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.03\", \"name\": \"Burdies\"",
+    "Cráter Campocorto"
+   ],
+   "visual": "map pixel (1388, 1251); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Cráter Campocorto (278 map px)"
+  },
+  {
+   "text": "Cráter Campocorto: en el sureste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.04\", \"name\": \"Cráter Campocorto\"",
+    "Burdies"
+   ],
+   "visual": "map pixel (1115, 1302); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Burdies (278 map px)"
+  },
+  {
+   "text": "Cuestas Campanilla: en el extremo sur de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.02\", \"name\": \"Cuestas Campanilla\"",
+    "Apartamentos Apetitosos"
+   ],
+   "visual": "map pixel (696, 1579); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Apartamentos Apetitosos (406 map px)"
+  },
+  {
+   "text": "Apartamentos Apetitosos: en el suroeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.13\", \"name\": \"Apartamentos Apetitosos\"",
+    "Campos Calcinados"
+   ],
+   "visual": "map pixel (696, 1174); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Campos Calcinados (372 map px)"
+  },
+  {
+   "text": "Campos Calcinados: en el oeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Campos Calcinados\"",
+    "Arrecife arruinado"
+   ],
+   "visual": "map pixel (334, 1085); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Arrecife arruinado (297 map px)"
+  },
+  {
+   "text": "Arrecife arruinado: en el oeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.11\", \"name\": \"Arrecife arruinado\"",
+    "Marea Mordedura"
+   ],
+   "visual": "map pixel (367, 790); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Marea Mordedura (259 map px)"
+  },
+  {
+   "text": "Marea Mordedura: en el noroeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.05\", \"name\": \"Marea Mordedura\"",
+    "Arrecife arruinado"
+   ],
+   "visual": "map pixel (411, 534); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Arrecife arruinado (259 map px)"
+  },
+  {
+   "text": "Costa Cristalina: en el noroeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.14\", \"name\": \"Costa Cristalina\"",
+    "Marea Mordedura"
+   ],
+   "visual": "map pixel (688, 389); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Marea Mordedura (313 map px)"
+  },
+  {
+   "text": "Base de Bananín: en el noroeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.06\", \"name\": \"Base de Bananín\"",
+    "Cabaña de Cascadisparos"
+   ],
+   "visual": "map pixel (742, 763); direction by the same rule as new_where.py (centroid of the 15 named places (902, 854)); nearest named place by coordinates: Cabaña de Cascadisparos (366 map px)"
+  },
+  {
+   "text": "Se llaman igual en inglés y en español: Rifted Relics, Burdies y el punto de referencia Terra-Bull Tractors",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.12\", \"name\": \"Rifted Relics\"",
+    "\"id\": \"Athena.Location.POI.Generic.03\", \"name\": \"Burdies\"",
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.15\", \"name\": \"Terra-Bull Tractors\""
+   ],
+   "visual": "map.json (es-419) carries the same names on the same ids"
+  },
+  {
+   "text": "Cabaña de Cascadisparos está entre Aguas Afligidas y Rifted Relics",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.15\", \"name\": \"Cabaña de Cascadisparos\"",
+    "Aguas Afligidas",
+    "Rifted Relics"
+   ],
+   "visual": "map pixels: Aguas Afligidas (1053, 554), Cabaña de Cascadisparos (1107, 735), Rifted Relics (1160, 952); Cabaña is 6 px off the straight line between the two, 0.46 of the way, and they are its two nearest named places"
+  },
+  {
+   "text": "Base de Bananín, el último del noroeste, está más hacia el centro (es el lugar con nombre más cercano al centro)",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.06\", \"name\": \"Base de Bananín\""
+   ],
+   "visual": "distance to the centroid of the 15 named places: Base de Bananín 184 px, the next 237 px"
+  },
+  {
+   "text": "Peely es el nombre en inglés de Bananín",
+   "source": "outfit-peely-en.json",
+   "match": [
+    "\"name\": \"Peely\"",
+    "CID_349_Athena_Commando_M_Banana"
+   ],
+   "visual": "the same id in outfit-peely.json (es-419) is named Bananín; and map_en.json's Peely's Point is map.json's Base de Bananín (Athena.Location.POI.Generic.06)"
+  },
+  {
+   "text": "Bananín (es-419)",
+   "source": "outfit-peely.json",
+   "match": [
+    "\"name\": \"Bananín\"",
+    "CID_349_Athena_Commando_M_Banana"
+   ]
+  },
+  {
+   "text": "Crackshot es el nombre en inglés de Cascadisparos",
+   "source": "outfit-crackshot-en.json",
+   "match": [
+    "\"name\": \"Crackshot\"",
+    "CID_050_Athena_Commando_M_HolidayNutcracker",
+    "Introduced in Chapter 1, Season 1."
+   ],
+   "visual": "the same id in outfit-crackshot.json (es-419) is named Cascadisparos; map_en.json's Crackshot's Cabin is map.json's Cabaña de Cascadisparos (Athena.Location.POI.Generic.15)"
+  },
+  {
+   "text": "Cascadisparos, el cascanueces de Fortnite: de los primeros atuendos del juego, salió en el Capítulo 1, Temporada 1",
+   "source": "outfit-crackshot.json",
+   "match": [
+    "\"name\": \"Cascadisparos\"",
+    "CID_050_Athena_Commando_M_HolidayNutcracker",
+    "Sal y rompe algunas nueces.",
+    "Introducido en Capítulo 1, Temporada 1."
+   ],
+   "visual": "its id says HolidayNutcracker and its description 'Sal y rompe algunas nueces.'; Chapter 1, Season 1 is the game's first season"
+  },
+  {
+   "text": "En inglés, los 14 nombres de dos palabras repiten la primera letra (Signal Summit, Weeping Waters, Flaming Fields, Pitcher's Pit…)",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.02\", \"name\": \"Bluebell Bluffs\"",
+    "\"id\": \"Athena.Location.POI.Generic.05\", \"name\": \"Biters Bay\"",
+    "\"id\": \"Athena.Location.POI.Generic.11\", \"name\": \"Ruins Reef\"",
+    "\"id\": \"Athena.Location.POI.Generic.04\", \"name\": \"Pitcher's Pit\"",
+    "\"id\": \"Athena.Location.POI.Generic.14\", \"name\": \"Ripe Retreat\"",
+    "\"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Flaming Fields\"",
+    "\"id\": \"Athena.Location.POI.Generic.15\", \"name\": \"Crackshot's Cabin\"",
+    "\"id\": \"Athena.Location.POI.Generic.01\", \"name\": \"Wallside Watch\"",
+    "\"id\": \"Athena.Location.POI.Generic.13\", \"name\": \"Hungry Heights\"",
+    "\"id\": \"Athena.Location.POI.Generic.08\", \"name\": \"Slurp Station\"",
+    "\"id\": \"Athena.Location.POI.Generic.06\", \"name\": \"Peely's Point\"",
+    "\"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Signal Summit\"",
+    "\"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Weeping Waters\"",
+    "\"id\": \"Athena.Location.POI.Generic.12\", \"name\": \"Rifted Relics\""
+   ],
+   "visual": "Bluebell Bluffs; Biters Bay; Ruins Reef; Pitcher's Pit; Ripe Retreat; Flaming Fields; Crackshot's Cabin; Wallside Watch; Hungry Heights; Slurp Station; Peely's Point; Signal Summit; Weeping Waters; Rifted Relics"
+  },
+  {
+   "text": "En español casi todos repiten la primera letra (Cumbre Comunicada, Aguas Afligidas, Campos Calcinados…); el único que no: Estación de sorbo",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.02\", \"name\": \"Cuestas Campanilla\"",
+    "\"id\": \"Athena.Location.POI.Generic.05\", \"name\": \"Marea Mordedura\"",
+    "\"id\": \"Athena.Location.POI.Generic.11\", \"name\": \"Arrecife arruinado\"",
+    "\"id\": \"Athena.Location.POI.Generic.04\", \"name\": \"Cráter Campocorto\"",
+    "\"id\": \"Athena.Location.POI.Generic.14\", \"name\": \"Costa Cristalina\"",
+    "\"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Campos Calcinados\"",
+    "\"id\": \"Athena.Location.POI.Generic.15\", \"name\": \"Cabaña de Cascadisparos\"",
+    "\"id\": \"Athena.Location.POI.Generic.01\", \"name\": \"Mirador Mural\"",
+    "\"id\": \"Athena.Location.POI.Generic.13\", \"name\": \"Apartamentos Apetitosos\"",
+    "\"id\": \"Athena.Location.POI.Generic.08\", \"name\": \"Estación de sorbo\"",
+    "\"id\": \"Athena.Location.POI.Generic.06\", \"name\": \"Base de Bananín\"",
+    "\"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Cumbre Comunicada\"",
+    "\"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Aguas Afligidas\"",
+    "\"id\": \"Athena.Location.POI.Generic.12\", \"name\": \"Rifted Relics\""
+   ],
+   "visual": "14 names of two or more words (not counting 'de'); every one repeats its first letter except Estación de sorbo (E, s)"
+  },
+  {
+   "text": "Región norte: 4 lugares (Cumbre Comunicada, Aguas Afligidas, Estación de sorbo, Cabaña de Cascadisparos)",
+   "source": "map.json",
+   "match": [
+    "Cumbre Comunicada",
+    "Aguas Afligidas",
+    "Estación de sorbo",
+    "Cabaña de Cascadisparos"
+   ],
+   "visual": "Cumbre Comunicada en el norte de la isla; Aguas Afligidas en el noreste de la isla; Estación de sorbo en el noreste de la isla; Cabaña de Cascadisparos en el noreste de la isla"
+  },
+  {
+   "text": "Región este: 2 lugares (Mirador Mural, Rifted Relics)",
+   "source": "map.json",
+   "match": [
+    "Mirador Mural",
+    "Rifted Relics"
+   ],
+   "visual": "Mirador Mural en el este de la isla; Rifted Relics en el este de la isla"
+  },
+  {
+   "text": "Región sur: 4 lugares (Burdies, Cráter Campocorto, Cuestas Campanilla, Apartamentos Apetitosos)",
+   "source": "map.json",
+   "match": [
+    "Burdies",
+    "Cráter Campocorto",
+    "Cuestas Campanilla",
+    "Apartamentos Apetitosos"
+   ],
+   "visual": "Burdies en el extremo sureste de la isla; Cráter Campocorto en el sureste de la isla; Cuestas Campanilla en el extremo sur de la isla; Apartamentos Apetitosos en el suroeste de la isla"
+  },
+  {
+   "text": "Región oeste: 2 lugares (Campos Calcinados, Arrecife arruinado)",
+   "source": "map.json",
+   "match": [
+    "Campos Calcinados",
+    "Arrecife arruinado"
+   ],
+   "visual": "Campos Calcinados en el oeste de la isla; Arrecife arruinado en el oeste de la isla"
+  },
+  {
+   "text": "Región noroeste: 3 lugares (Marea Mordedura, Costa Cristalina, Base de Bananín)",
+   "source": "map.json",
+   "match": [
+    "Marea Mordedura",
+    "Costa Cristalina",
+    "Base de Bananín"
+   ],
+   "visual": "Marea Mordedura en el noroeste de la isla; Costa Cristalina en el noroeste de la isla; Base de Bananín en el noroeste de la isla"
+  },
+  {
+   "text": "Playa potásica se llama Banana Sands en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.16\", \"name\": \"Banana Sands\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.16\", \"name\": \"Playa potásica\""
+  },
+  {
+   "text": "Playa potásica: en el extremo noroeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.16\", \"name\": \"Playa potásica\""
+   ],
+   "visual": "map pixel (459, 324); same direction rule; nearest named place Marea Mordedura (215 map px)"
+  },
+  {
+   "text": "Morada invernal se llama Snow Abode en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.09\", \"name\": \"Snow Abode\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.09\", \"name\": \"Morada invernal\""
+  },
+  {
+   "text": "Morada invernal: en el noreste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.09\", \"name\": \"Morada invernal\""
+   ],
+   "visual": "map pixel (1166, 372); same direction rule; nearest named place Estación de sorbo (203 map px)"
+  },
+  {
+   "text": "Central de energía Solana se llama Sunsoak Power Facility en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.13\", \"name\": \"Sunsoak Power Facility\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.13\", \"name\": \"Central de energía Solana\""
+  },
+  {
+   "text": "Central de energía Solana: en el norte de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.13\", \"name\": \"Central de energía Solana\""
+   ],
+   "visual": "map pixel (842, 487); same direction rule; nearest named place Costa Cristalina (183 map px)"
+  },
+  {
+   "text": "Casa elevada se llama Immobile Home en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.10\", \"name\": \"Immobile Home\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.10\", \"name\": \"Casa elevada\""
+  },
+  {
+   "text": "Casa elevada: en el noreste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.10\", \"name\": \"Casa elevada\""
+   ],
+   "visual": "map pixel (1299, 685); same direction rule; nearest named place Estación de sorbo (173 map px)"
+  },
+  {
+   "text": "Reparaciones de Wally se llama Wally's Repairs en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.12\", \"name\": \"Wally's Repairs\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.12\", \"name\": \"Reparaciones de Wally\""
+  },
+  {
+   "text": "Reparaciones de Wally: en el este de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.12\", \"name\": \"Reparaciones de Wally\""
+   ],
+   "visual": "map pixel (1450, 701); same direction rule; nearest named place Mirador Mural (215 map px)"
+  },
+  {
+   "text": "Mirador abandonado se llama Last Point en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.17\", \"name\": \"Last Point\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.17\", \"name\": \"Mirador abandonado\""
+  },
+  {
+   "text": "Mirador abandonado: en el extremo oeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.17\", \"name\": \"Mirador abandonado\""
+   ],
+   "visual": "map pixel (201, 829); same direction rule; nearest named place Arrecife arruinado (171 map px)"
+  },
+  {
+   "text": "Diana descomunal se llama Big Bullseye en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.21\", \"name\": \"Big Bullseye\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.21\", \"name\": \"Diana descomunal\""
+  },
+  {
+   "text": "Diana descomunal: cerca del centro de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.21\", \"name\": \"Diana descomunal\""
+   ],
+   "visual": "map pixel (895, 916); same direction rule; nearest named place Base de Bananín (217 map px)"
+  },
+  {
+   "text": "Terra-Bull Tractors se llama Terra-Bull Tractors en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.15\", \"name\": \"Terra-Bull Tractors\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.15\", \"name\": \"Terra-Bull Tractors\""
+  },
+  {
+   "text": "Terra-Bull Tractors: en el oeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.15\", \"name\": \"Terra-Bull Tractors\""
+   ],
+   "visual": "map pixel (619, 944); same direction rule; nearest named place Base de Bananín (219 map px)"
+  },
+  {
+   "text": "Camino equivocado se llama The Bad Turn en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.11\", \"name\": \"The Bad Turn\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.11\", \"name\": \"Camino equivocado\""
+  },
+  {
+   "text": "Camino equivocado: en el sureste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.11\", \"name\": \"Camino equivocado\""
+   ],
+   "visual": "map pixel (1387, 1113); same direction rule; nearest named place Burdies (138 map px)"
+  },
+  {
+   "text": "El escondite se llama The Hideaway en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.20\", \"name\": \"The Hideaway\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.20\", \"name\": \"El escondite\""
+  },
+  {
+   "text": "El escondite: en el sur de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.20\", \"name\": \"El escondite\""
+   ],
+   "visual": "map pixel (822, 1140); same direction rule; nearest named place Apartamentos Apetitosos (130 map px)"
+  },
+  {
+   "text": "Establo Enmantequillado se llama Butter Barn en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.18\", \"name\": \"Butter Barn\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.18\", \"name\": \"Establo Enmantequillado\""
+  },
+  {
+   "text": "Establo Enmantequillado: en el suroeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.18\", \"name\": \"Establo Enmantequillado\""
+   ],
+   "visual": "map pixel (509, 1163); same direction rule; nearest named place Apartamentos Apetitosos (187 map px)"
+  },
+  {
+   "text": "Pequeñines se llama Smol Beans en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.19\", \"name\": \"Smol Beans\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.19\", \"name\": \"Pequeñines\""
+  },
+  {
+   "text": "Pequeñines: en el sur de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.19\", \"name\": \"Pequeñines\""
+   ],
+   "visual": "map pixel (923, 1217); same direction rule; nearest named place Cráter Campocorto (211 map px)"
+  },
+  {
+   "text": "Castillo de Carl se llama Carl's Castle en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.14\", \"name\": \"Carl's Castle\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.14\", \"name\": \"Castillo de Carl\""
+  },
+  {
+   "text": "Castillo de Carl: en el extremo sur de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.14\", \"name\": \"Castillo de Carl\""
+   ],
+   "visual": "map pixel (1012, 1553); same direction rule; nearest named place Cráter Campocorto (271 map px)"
+  },
+  {
+   "text": "Campamento Campanilla se llama Bluebell Cape en inglés",
+   "source": "map_en.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.22\", \"name\": \"Bluebell Cape\""
+   ],
+   "visual": "same id in map.json (es-419): \"id\": \"Athena.Location.UnNamedPOI.Landmark.22\", \"name\": \"Campamento Campanilla\""
+  },
+  {
+   "text": "Campamento Campanilla: en el extremo suroeste de la isla",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.UnNamedPOI.Landmark.22\", \"name\": \"Campamento Campanilla\""
+   ],
+   "visual": "map pixel (468, 1590); same direction rule; nearest named place Cuestas Campanilla (229 map px)"
+  },
+  {
+   "text": "Playa potásica (Banana Sands) está en una isla con forma de banana",
+   "source": "map-blank.png",
+   "visual": "the official map image (same as the video's map): at map pixel (459, 324) a long, thin island curved like a crescent, with yellow buildings; checked on the close-up frame"
+  },
+  {
+   "text": "Cumbre Comunicada está arriba de todo: es el punto más al norte del mapa",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Cumbre Comunicada\""
+   ],
+   "visual": "min y of all 44 points: Cumbre Comunicada 269 (next 324)"
+  },
+  {
+   "text": "Aguas Afligidas está más abajo (al sur) que Cumbre Comunicada",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Aguas Afligidas\"",
+    "\"id\": \"Athena.Location.POI.Generic.10\", \"name\": \"Cumbre Comunicada\""
+   ],
+   "visual": "map pixels: Aguas Afligidas (1053, 554), Cumbre Comunicada (983, 269)"
+  },
+  {
+   "text": "Estación de sorbo está más al este que Aguas Afligidas",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.08\", \"name\": \"Estación de sorbo\"",
+    "\"id\": \"Athena.Location.POI.Generic.09\", \"name\": \"Aguas Afligidas\""
+   ],
+   "visual": "map pixels: Estación de sorbo (1314, 512), Aguas Afligidas (1053, 554)"
+  },
+  {
+   "text": "Arrecife arruinado está más al norte que Campos Calcinados",
+   "source": "map.json",
+   "match": [
+    "\"id\": \"Athena.Location.POI.Generic.11\", \"name\": \"Arrecife arruinado\"",
+    "\"id\": \"Athena.Location.POI.Generic.07\", \"name\": \"Campos Calcinados\""
+   ],
+   "visual": "map pixels: Arrecife arruinado (367, 790), Campos Calcinados (334, 1085)"
+  },
+  {
+   "text": "Contando los 44 puntos: el más al oeste es Mirador abandonado (Last Point) y el más al sur Campamento Campanilla (Bluebell Cape)",
+   "source": "map.json",
+   "match": [
+    "Mirador abandonado",
+    "Campamento Campanilla"
+   ],
+   "visual": "min x of all 44: Mirador abandonado 201 (next 334); max y of all 44: Campamento Campanilla 1590 (next 1579)"
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "kicker": "MAPA NUEVO",
+   "lines": [
+    "El mapa nuevo",
+    "en inglés"
+   ],
+   "p": 0
+  },
+  {
+   "type": "stat",
+   "big": "15 lugares",
+   "label": "con su nombre oficial en inglés",
+   "p": 1
+  },
+  {
+   "type": "stat",
+   "big": "Oficiales",
+   "label": "los nombres del juego en inglés",
+   "p": 2
+  },
+  {
+   "type": "stat",
+   "big": "¡Quédate!",
+   "label": "puntos de referencia y repaso",
+   "p": 4
+  },
+  {
+   "type": "stat",
+   "chapter": "Los que se llaman igual",
+   "big": "2 iguales",
+   "label": "en inglés y en español",
+   "p": 5
+  },
+  {
+   "type": "map",
+   "p": 6,
+   "x": 1274.1,
+   "y": 1170.5,
+   "z": 1.6,
+   "name": "Se llaman igual",
+   "sub": "en inglés y en español",
+   "pins": [
+    {
+     "x": 1159.7,
+     "y": 952.2,
+     "label": "Rifted Relics",
+     "lx": 50,
+     "ly": 60,
+     "p": 6,
+     "dt": 0.2
+    },
+    {
+     "x": 1388.4,
+     "y": 1251.2,
+     "label": "Burdies",
+     "lx": 50,
+     "ly": 60,
+     "p": 6,
+     "dt": 1.8
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Rifted Relics",
+   "label": "= reliquias agrietadas",
+   "p": 7
+  },
+  {
+   "type": "stat",
+   "big": "Burdies",
+   "label": "suena igual que «birdies»",
+   "p": 8
+  },
+  {
+   "type": "map",
+   "p": 9,
+   "x": 1135.8,
+   "y": 604.7,
+   "z": 1.07,
+   "name": "El norte",
+   "sub": "4 lugares",
+   "pins": [
+    {
+     "x": 983.2,
+     "y": 269.1,
+     "label": "",
+     "p": 9,
+     "dt": 0.3
+    },
+    {
+     "x": 1053.0,
+     "y": 554.3,
+     "label": "",
+     "p": 9,
+     "dt": 0.75
+    },
+    {
+     "x": 1313.7,
+     "y": 511.9,
+     "label": "",
+     "p": 9,
+     "dt": 1.2
+    },
+    {
+     "x": 1107.3,
+     "y": 734.7,
+     "label": "",
+     "p": 9,
+     "dt": 1.65
+    }
+   ],
+   "chapter": "El norte"
+  },
+  {
+   "type": "map",
+   "p": 10,
+   "x": 983.2,
+   "y": 295.0,
+   "z": 2.0,
+   "name": "Cumbre Comunicada",
+   "sub": "En inglés: Signal Summit",
+   "pins": [
+    {
+     "x": 983.2,
+     "y": 269.1,
+     "label": "Signal Summit",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Signal Summit",
+   "label": "= cumbre de la señal",
+   "p": 11
+  },
+  {
+   "type": "map",
+   "p": 12,
+   "x": 1053.0,
+   "y": 554.3,
+   "z": 2.0,
+   "name": "Aguas Afligidas",
+   "sub": "En inglés: Weeping Waters",
+   "pins": [
+    {
+     "x": 1053.0,
+     "y": 554.3,
+     "label": "Weeping Waters",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Weeping Waters",
+   "label": "= aguas que lloran",
+   "p": 13
+  },
+  {
+   "type": "map",
+   "p": 14,
+   "x": 1313.7,
+   "y": 511.9,
+   "z": 2.0,
+   "name": "Estación de sorbo",
+   "sub": "En inglés: Slurp Station",
+   "pins": [
+    {
+     "x": 1313.7,
+     "y": 511.9,
+     "label": "Slurp Station",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Slurp Station",
+   "label": "= estación de sorbo",
+   "p": 15
+  },
+  {
+   "type": "map",
+   "p": 16,
+   "x": 1107.3,
+   "y": 734.7,
+   "z": 2.0,
+   "name": "Cabaña de Cascadisparos",
+   "sub": "En inglés: Crackshot's Cabin",
+   "pins": [
+    {
+     "x": 1107.3,
+     "y": 734.7,
+     "label": "Crackshot's Cabin",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Crackshot's Cabin",
+   "label": "= cabaña de Cascadisparos",
+   "p": 17
+  },
+  {
+   "type": "stat",
+   "big": "Cascadisparos",
+   "label": "Capítulo 1, Temporada 1",
+   "p": 18
+  },
+  {
+   "type": "stat",
+   "big": "crack shot",
+   "label": "= tirador de primera",
+   "p": 19
+  },
+  {
+   "type": "map",
+   "p": 20,
+   "x": 1482.7,
+   "y": 913.3,
+   "z": 2.0,
+   "name": "Mirador Mural",
+   "sub": "En inglés: Wallside Watch",
+   "pins": [
+    {
+     "x": 1482.7,
+     "y": 913.3,
+     "label": "Wallside Watch",
+     "lx": 50,
+     "ly": 60
+    }
+   ],
+   "chapter": "El este"
+  },
+  {
+   "type": "stat",
+   "big": "Wallside Watch",
+   "label": "= vigilancia junto al muro",
+   "p": 21
+  },
+  {
+   "type": "map",
+   "p": 22,
+   "x": 1321.2,
+   "y": 1006.1,
+   "z": 1.5,
+   "name": "Vecinos en el este",
+   "sub": "Wallside Watch y Rifted Relics",
+   "pins": [
+    {
+     "x": 1482.7,
+     "y": 913.3,
+     "label": "Wallside Watch",
+     "lx": 50,
+     "ly": 60
+    },
+    {
+     "x": 1159.7,
+     "y": 952.2,
+     "label": "Rifted Relics",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 23,
+   "x": 1042.1,
+   "y": 1465.9,
+   "z": 1.23,
+   "name": "El sur",
+   "sub": "4 lugares",
+   "pins": [
+    {
+     "x": 1388.4,
+     "y": 1251.2,
+     "label": "",
+     "p": 23,
+     "dt": 0.3
+    },
+    {
+     "x": 1115.1,
+     "y": 1302.1,
+     "label": "",
+     "p": 23,
+     "dt": 0.75
+    },
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": "",
+     "p": 23,
+     "dt": 1.2
+    },
+    {
+     "x": 695.8,
+     "y": 1173.6,
+     "label": "",
+     "p": 23,
+     "dt": 1.65
+    }
+   ],
+   "chapter": "El sur"
+  },
+  {
+   "type": "map",
+   "p": 24,
+   "x": 1115.1,
+   "y": 1302.1,
+   "z": 2.0,
+   "name": "Cráter Campocorto",
+   "sub": "En inglés: Pitcher's Pit",
+   "pins": [
+    {
+     "x": 1115.1,
+     "y": 1302.1,
+     "label": "Pitcher's Pit",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Pitcher's Pit",
+   "label": "= el hoyo del lanzador",
+   "p": 25
+  },
+  {
+   "type": "stat",
+   "big": "Campocorto",
+   "label": "otra posición del béisbol",
+   "p": 26
+  },
+  {
+   "type": "map",
+   "p": 27,
+   "x": 696.4,
+   "y": 1579.3,
+   "z": 2.0,
+   "name": "Cuestas Campanilla",
+   "sub": "En inglés: Bluebell Bluffs",
+   "pins": [
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": "Bluebell Bluffs",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Bluebell Bluffs",
+   "label": "= acantilados de campanillas",
+   "p": 28
+  },
+  {
+   "type": "map",
+   "p": 29,
+   "x": 695.8,
+   "y": 1173.6,
+   "z": 2.0,
+   "name": "Apartamentos Apetitosos",
+   "sub": "En inglés: Hungry Heights",
+   "pins": [
+    {
+     "x": 695.8,
+     "y": 1173.6,
+     "label": "Hungry Heights",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Hungry Heights",
+   "label": "= alturas hambrientas",
+   "p": 30
+  },
+  {
+   "type": "map",
+   "p": 31,
+   "x": 655.0,
+   "y": 1010.9,
+   "z": 1.5,
+   "name": "El oeste",
+   "sub": "2 lugares",
+   "pins": [
+    {
+     "x": 334.4,
+     "y": 1085.0,
+     "label": "",
+     "p": 31,
+     "dt": 0.3
+    },
+    {
+     "x": 367.0,
+     "y": 790.2,
+     "label": "",
+     "p": 31,
+     "dt": 0.9
+    }
+   ],
+   "chapter": "El oeste"
+  },
+  {
+   "type": "map",
+   "p": 32,
+   "x": 495.0,
+   "y": 1085.0,
+   "z": 2.0,
+   "name": "Campos Calcinados",
+   "sub": "En inglés: Flaming Fields",
+   "pins": [
+    {
+     "x": 334.4,
+     "y": 1085.0,
+     "label": "Flaming Fields",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Flaming Fields",
+   "label": "= campos en llamas",
+   "p": 33
+  },
+  {
+   "type": "map",
+   "p": 34,
+   "x": 495.0,
+   "y": 790.2,
+   "z": 2.0,
+   "name": "Arrecife arruinado",
+   "sub": "En inglés: Ruins Reef",
+   "pins": [
+    {
+     "x": 367.0,
+     "y": 790.2,
+     "label": "Ruins Reef",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Ruins Reef",
+   "label": "= arrecife de las ruinas",
+   "p": 35
+  },
+  {
+   "type": "map",
+   "p": 36,
+   "x": 731.4,
+   "y": 657.9,
+   "z": 1.34,
+   "name": "El noroeste",
+   "sub": "3 lugares",
+   "pins": [
+    {
+     "x": 411.0,
+     "y": 534.5,
+     "label": "",
+     "p": 36,
+     "dt": 0.3
+    },
+    {
+     "x": 687.7,
+     "y": 388.9,
+     "label": "",
+     "p": 36,
+     "dt": 0.75
+    },
+    {
+     "x": 741.9,
+     "y": 762.7,
+     "label": "",
+     "p": 36,
+     "dt": 1.2
+    }
+   ],
+   "chapter": "El noroeste"
+  },
+  {
+   "type": "map",
+   "p": 37,
+   "x": 495.0,
+   "y": 534.5,
+   "z": 2.0,
+   "name": "Marea Mordedura",
+   "sub": "En inglés: Biters Bay",
+   "pins": [
+    {
+     "x": 411.0,
+     "y": 534.5,
+     "label": "Biters Bay",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Biters Bay",
+   "label": "= bahía de los que muerden",
+   "p": 38
+  },
+  {
+   "type": "map",
+   "p": 39,
+   "x": 687.7,
+   "y": 388.9,
+   "z": 2.0,
+   "name": "Costa Cristalina",
+   "sub": "En inglés: Ripe Retreat",
+   "pins": [
+    {
+     "x": 687.7,
+     "y": 388.9,
+     "label": "Ripe Retreat",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Ripe Retreat",
+   "label": "ripe = maduro · retreat = refugio",
+   "p": 40
+  },
+  {
+   "type": "map",
+   "p": 42,
+   "x": 741.9,
+   "y": 762.7,
+   "z": 2.0,
+   "name": "Base de Bananín",
+   "sub": "En inglés: Peely's Point",
+   "pins": [
+    {
+     "x": 741.9,
+     "y": 762.7,
+     "label": "Peely's Point",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Peely's Point",
+   "label": "= el punto de Bananín",
+   "p": 43
+  },
+  {
+   "type": "stat",
+   "chapter": "Dato curioso",
+   "big": "Misma letra",
+   "label": "Signal Summit · Weeping Waters",
+   "p": 44
+  },
+  {
+   "type": "stat",
+   "big": "Casi todos",
+   "label": "también en español",
+   "p": 46
+  },
+  {
+   "type": "stat",
+   "big": "¡Menos uno!",
+   "label": "Estación de sorbo",
+   "p": 47
+  },
+  {
+   "type": "code",
+   "chapter": "Código BAD",
+   "p": 48
+  },
+  {
+   "type": "title",
+   "chapter": "Puntos de referencia",
+   "kicker": "EN INGLÉS",
+   "lines": [
+    "Puntos de",
+    "referencia"
+   ],
+   "p": 49
+  },
+  {
+   "type": "map",
+   "p": 51,
+   "x": 495.0,
+   "y": 324.4,
+   "z": 2.0,
+   "name": "Playa potásica",
+   "sub": "En inglés: Banana Sands",
+   "pins": [
+    {
+     "x": 458.8,
+     "y": 324.4,
+     "label": "Banana Sands",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 53,
+   "x": 1166.3,
+   "y": 372.4,
+   "z": 2.0,
+   "name": "Morada invernal",
+   "sub": "En inglés: Snow Abode",
+   "pins": [
+    {
+     "x": 1166.3,
+     "y": 372.4,
+     "label": "Snow Abode",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 55,
+   "x": 842.4,
+   "y": 487.4,
+   "z": 2.0,
+   "name": "Central de energía Solana",
+   "sub": "En inglés: Sunsoak Power Facility",
+   "pins": [
+    {
+     "x": 842.4,
+     "y": 487.4,
+     "label": "Sunsoak Power Facility",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 57,
+   "x": 1298.6,
+   "y": 684.6,
+   "z": 2.0,
+   "name": "Casa elevada",
+   "sub": "En inglés: Immobile Home",
+   "pins": [
+    {
+     "x": 1298.6,
+     "y": 684.6,
+     "label": "Immobile Home",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 59,
+   "x": 1450.1,
+   "y": 701.0,
+   "z": 2.0,
+   "name": "Reparaciones de Wally",
+   "sub": "En inglés: Wally's Repairs",
+   "pins": [
+    {
+     "x": 1450.1,
+     "y": 701.0,
+     "label": "Wally's Repairs",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 60,
+   "x": 495.0,
+   "y": 829.1,
+   "z": 2.0,
+   "name": "Mirador abandonado",
+   "sub": "En inglés: Last Point",
+   "pins": [
+    {
+     "x": 200.8,
+     "y": 829.1,
+     "label": "Last Point",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 62,
+   "x": 894.6,
+   "y": 916.4,
+   "z": 2.0,
+   "name": "Diana descomunal",
+   "sub": "En inglés: Big Bullseye",
+   "pins": [
+    {
+     "x": 894.6,
+     "y": 916.4,
+     "label": "Big Bullseye",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 64,
+   "x": 618.9,
+   "y": 944.1,
+   "z": 2.0,
+   "name": "Terra-Bull Tractors",
+   "sub": "Igual en inglés",
+   "pins": [
+    {
+     "x": 618.9,
+     "y": 944.1,
+     "label": "Terra-Bull Tractors",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 65,
+   "x": 1387.1,
+   "y": 1113.3,
+   "z": 2.0,
+   "name": "Camino equivocado",
+   "sub": "En inglés: The Bad Turn",
+   "pins": [
+    {
+     "x": 1387.1,
+     "y": 1113.3,
+     "label": "The Bad Turn",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 66,
+   "x": 821.7,
+   "y": 1140.3,
+   "z": 2.0,
+   "name": "El escondite",
+   "sub": "En inglés: The Hideaway",
+   "pins": [
+    {
+     "x": 821.7,
+     "y": 1140.3,
+     "label": "The Hideaway",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 67,
+   "x": 509.0,
+   "y": 1163.3,
+   "z": 2.0,
+   "name": "Establo Enmantequillado",
+   "sub": "En inglés: Butter Barn",
+   "pins": [
+    {
+     "x": 509.0,
+     "y": 1163.3,
+     "label": "Butter Barn",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 69,
+   "x": 922.7,
+   "y": 1216.6,
+   "z": 2.0,
+   "name": "Pequeñines",
+   "sub": "En inglés: Smol Beans",
+   "pins": [
+    {
+     "x": 922.7,
+     "y": 1216.6,
+     "label": "Smol Beans",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 71,
+   "x": 1012.1,
+   "y": 1553.2,
+   "z": 2.0,
+   "name": "Castillo de Carl",
+   "sub": "En inglés: Carl's Castle",
+   "pins": [
+    {
+     "x": 1012.1,
+     "y": 1553.2,
+     "label": "Carl's Castle",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 72,
+   "x": 495.0,
+   "y": 1589.9,
+   "z": 2.0,
+   "name": "Campamento Campanilla",
+   "sub": "En inglés: Bluebell Cape",
+   "pins": [
+    {
+     "x": 467.8,
+     "y": 1589.9,
+     "label": "Bluebell Cape",
+     "lx": 50,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "Infinite Ruins",
+   "label": "= las 8 Ruinas infinitas",
+   "p": 75
+  },
+  {
+   "type": "stat",
+   "big": "Infinity Vault",
+   "label": "= las 7 Bóvedas infinitas",
+   "p": 76
+  },
+  {
+   "type": "title",
+   "chapter": "Repaso",
+   "kicker": "REPASO",
+   "lines": [
+    "¿Cómo se dice",
+    "en inglés?"
+   ],
+   "p": 77
+  },
+  {
+   "type": "stat",
+   "big": "Cumbre Comunicada",
+   "label": "¿en inglés?",
+   "p": 78
+  },
+  {
+   "type": "stat",
+   "big": "Signal Summit",
+   "label": "«sígnal sámit»",
+   "p": 79
+  },
+  {
+   "type": "stat",
+   "big": "Aguas Afligidas",
+   "label": "¿en inglés?",
+   "p": 80
+  },
+  {
+   "type": "stat",
+   "big": "Weeping Waters",
+   "label": "«uíping uóters»",
+   "p": 81
+  },
+  {
+   "type": "stat",
+   "big": "Estación de sorbo",
+   "label": "¿en inglés?",
+   "p": 82
+  },
+  {
+   "type": "stat",
+   "big": "Slurp Station",
+   "label": "«slérp stéi-shon»",
+   "p": 83
+  },
+  {
+   "type": "stat",
+   "big": "Cabaña de Cascadisparos",
+   "label": "¿en inglés?",
+   "p": 84
+  },
+  {
+   "type": "stat",
+   "big": "Crackshot's Cabin",
+   "label": "«krák-shots kábin»",
+   "p": 85
+  },
+  {
+   "type": "stat",
+   "big": "Mirador Mural",
+   "label": "¿en inglés?",
+   "p": 86
+  },
+  {
+   "type": "stat",
+   "big": "Wallside Watch",
+   "label": "«uólsaid uách»",
+   "p": 87
+  },
+  {
+   "type": "stat",
+   "big": "Cráter Campocorto",
+   "label": "¿en inglés?",
+   "p": 88
+  },
+  {
+   "type": "stat",
+   "big": "Pitcher's Pit",
+   "label": "«píchers pit»",
+   "p": 89
+  },
+  {
+   "type": "stat",
+   "big": "Cuestas Campanilla",
+   "label": "¿en inglés?",
+   "p": 90
+  },
+  {
+   "type": "stat",
+   "big": "Bluebell Bluffs",
+   "label": "«blúbel bláfs»",
+   "p": 91
+  },
+  {
+   "type": "stat",
+   "big": "Apartamentos Apetitosos",
+   "label": "¿en inglés?",
+   "p": 92
+  },
+  {
+   "type": "stat",
+   "big": "Hungry Heights",
+   "label": "«jángri jáits»",
+   "p": 93
+  },
+  {
+   "type": "stat",
+   "big": "Campos Calcinados",
+   "label": "¿en inglés?",
+   "p": 94
+  },
+  {
+   "type": "stat",
+   "big": "Flaming Fields",
+   "label": "«fléiming fílds»",
+   "p": 95
+  },
+  {
+   "type": "stat",
+   "big": "Arrecife arruinado",
+   "label": "¿en inglés?",
+   "p": 96
+  },
+  {
+   "type": "stat",
+   "big": "Ruins Reef",
+   "label": "«rúins ríf»",
+   "p": 97
+  },
+  {
+   "type": "stat",
+   "big": "Marea Mordedura",
+   "label": "¿en inglés?",
+   "p": 98
+  },
+  {
+   "type": "stat",
+   "big": "Biters Bay",
+   "label": "«báiters béi»",
+   "p": 99
+  },
+  {
+   "type": "stat",
+   "big": "Base de Bananín",
+   "label": "¿en inglés?",
+   "p": 100
+  },
+  {
+   "type": "stat",
+   "big": "Peely's Point",
+   "label": "«pílis póint»",
+   "p": 101
+  },
+  {
+   "type": "stat",
+   "big": "Costa Cristalina",
+   "label": "¿en inglés?",
+   "p": 102
+  },
+  {
+   "type": "stat",
+   "big": "Ripe Retreat",
+   "label": "«ráip ritrít»",
+   "p": 103
+  },
+  {
+   "type": "title",
+   "chapter": "Final",
+   "kicker": "TU TURNO",
+   "lines": [
+    "¿Cuántos",
+    "te sabías?"
+   ],
+   "p": 104
+  },
+  {
+   "type": "code",
+   "p": 106
+  }
+ ]
+}
