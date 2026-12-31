@@ -1,0 +1,57 @@
+{
+ "phrases": [
+  {
+   "text": "¡Noticia nueva en Fortnite! Esto dice el juego.",
+   "pause": 0.25,
+   "take_end": true
+  },
+  {
+   "text": "¡Nadie se interpondrá en el camino de Doom! El atuendo Doctor Doom regresó a la tienda de objetos.",
+   "pause": 0.3,
+   "take_end": true,
+   "say": "¡Nadie se interpondrá en el camino de Dum! El atuendo Doctor Dum regresó a la tienda de objetos."
+  },
+  {
+   "text": "O sea: Doctor Doom está otra vez en la tienda.",
+   "pause": 0.15,
+   "take_end": true,
+   "say": "O sea: Doctor Dum está otra vez en la tienda."
+  },
+  {
+   "text": "Y hoy hay dos: Doom, del Capítulo 5, Temporada 4, y Doctor Doom, de Avengers: Doomsday.",
+   "pause": 0.15,
+   "take_end": true,
+   "say": "Y hoy hay dos: Dum, del Capítulo cinco, Temporada cuatro, y Doctor Dum, de Avényers: Dúmsdei."
+  },
+  {
+   "text": "Cada uno cuesta 1500 pavos.",
+   "pause": 0.15,
+   "take_end": true,
+   "say": "Cada uno cuesta mil quinientos pavos."
+  },
+  {
+   "text": "Y los dos se van el 1 de enero, a las 6 de la tarde, hora de la Ciudad de México.",
+   "pause": 0.3,
+   "take_end": true,
+   "say": "Y los dos se van el uno de enero, a las seis de la tarde, hora de la Ciudad de México."
+  },
+  {
+   "text": "¿Cuál te gusta más? ¡Cuéntame en los comentarios!",
+   "pause": 0.2
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.2,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.1
+  }
+ ],
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow"
+}

@@ -1477,6 +1477,27 @@
    ],
    "folder": "video/auto/2027-01-06-adivina-temporada",
    "note": "Still no unused named map place except the two edge places held for the owner's map-edge decision, so this slot got a quiz (the twelfth evening in a row, Dec 26 to Jan 6). None of the three appears anywhere else in the ledger."
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "13:00",
+   "format": "Noticia del juego",
+   "topic": "Atuendo Doctor Doom (nueva en el feed es-419 del 31 dic, en español, citada tal cual): ¡Nadie se interpondrá en el camino de Doom! El atuendo Doctor Doom regresó a la tienda de objetos.",
+   "folder": "video/auto/2026-12-31-noticia-doctor-doom",
+   "note": "Explained with today's shop (sources/shop-doom.json): two Doom outfits, Doom (Capítulo 5, Temporada 4) and Doctor Doom (Avengers: Doomsday) (Capítulo 8, Temporada 1), 1500 pavos each, both leave Jan 1 at the 6 PM CDMX reset. Earlier Doom topics (Dec 14, Dec 17, the long videos) were the Doomsday event and factions, not the outfit. Metricool 496569248 (TikTok), 496569288, 496569331, 496569393, 496569461."
+  },
+  {
+   "date": "2027-01-07",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Camille (Cap. 3 T4), Foco (Cap. 1 T9), Riku (Cap. 7 T4)",
+   "ids": [
+    "Character_Mouse",
+    "CID_452_Athena_Commando_F_CyberFu",
+    "Character_VealCadet"
+   ],
+   "folder": "video/auto/2027-01-07-adivina-temporada",
+   "note": "Still no unused named map place except the two edge places held for the owner's map-edge decision, so the evergreen stays a quiz. Metricool 496562968, 496563006, 496563037, 496563081."
   }
  ]
 }

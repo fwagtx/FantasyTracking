@@ -1,0 +1,1827 @@
+{
+ "status": 200,
+ "data": {
+  "hash": "f94f11320fe82e1a",
+  "date": "2026-12-31T00:00:00Z",
+  "entries": [
+   {
+    "regularPrice": 300,
+    "finalPrice": 300,
+    "devName": "[VIRTUAL]1 x Doom's Cloak for 300 MtxCurrency",
+    "offerId": "v2:/868ba8a52543d298fe1ba41e91431748778dfa59cfc66e64fb6682c399e7aead",
+    "inDate": "2026-12-29T00:00:00Z",
+    "outDate": "2027-01-01T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "marvel122926.95",
+    "layout": {
+     "id": "marvel122926",
+     "name": "Marvel",
+     "index": 3,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "013e25ff",
+     "color2": "020f05ff",
+     "color3": "0e3c16ff",
+     "textBackgroundColor": "16553dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_CornerGradient",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_backpack_anglepatch_lodge_cape",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_backpack_anglepatch_lodge_cape",
+    "newDisplayAsset": {
+     "id": "DAv2_Backpack_AnglePatch_Lodge_Cape",
+     "cosmeticId": "Backpack_AnglePatch_Lodge_Cape",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__d3f9a5c52dcbae6f_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d3f9a5c52dcbae6f/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Backpack_AnglePatch_Lodge_Cape",
+      "name": "Capa de Doom",
+      "description": "El manto de la realeza de Latveria.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Progressive",
+        "type": "estilo",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Capa de Doom",
+          "image": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/variants/progressive/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "Pandora",
+          "image": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/variants/progressive/stage2.png"
+         }
+        ]
+       }
+      ],
+      "added": "2024-08-17T06:38:59Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 1500,
+    "finalPrice": 1500,
+    "devName": "[VIRTUAL]1 x Doom, 1 x Doom's Cloak for -1 MtxCurrency",
+    "offerId": "v2:/38e035c58e392cbb9a86ead91b3ca4143a157d934ff2416319e0f481d2065189",
+    "inDate": "2026-12-29T00:00:00Z",
+    "outDate": "2027-01-01T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -2,
+    "layoutId": "marvel122926.96",
+    "layout": {
+     "id": "marvel122926",
+     "name": "Marvel",
+     "index": 3,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "013e25ff",
+     "color2": "020f05ff",
+     "color3": "0e3c16ff",
+     "textBackgroundColor": "16553dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_CornerGradient",
+    "tileSize": "Size_1_x_1",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_Character_anglepatch_lodge",
+    "newDisplayAsset": {
+     "id": "DAv2_Character_AnglePatch_Lodge",
+     "cosmeticId": "Character_AnglePatch_Lodge",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__70a3ff43e16f3fd0_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/70a3ff43e16f3fd0/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__70a3ff43e16f3fd0_5aff8d0c456b1e98.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/70a3ff43e16f3fd0/renderimage_1.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_AnglePatch_Lodge",
+      "name": "Doom",
+      "description": "¡Doom es imparable!",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_anglepatch_lodge/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_anglepatch_lodge/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_anglepatch_lodge/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_anglepatch_lodge/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_anglepatch_lodge/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_anglepatch_lodge/wide.png"
+       }
+      },
+      "variants": [
+       {
+        "channel": "Progressive",
+        "type": "estilo",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Doom",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_anglepatch_lodge/variants/progressive/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "Doom con armadura de Pandora",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_anglepatch_lodge/variants/progressive/stage2.png"
+         }
+        ]
+       }
+      ],
+      "builtInEmoteIds": [
+       "EID_HightowerDate"
+      ],
+      "metaTags": [
+       "Cosmetics.MetaTags.Special.BodySwap.Medium"
+      ],
+      "added": "2024-08-17T06:38:59Z"
+     },
+     {
+      "id": "Backpack_AnglePatch_Lodge_Cape",
+      "name": "Capa de Doom",
+      "description": "El manto de la realeza de Latveria.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Progressive",
+        "type": "estilo",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Capa de Doom",
+          "image": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/variants/progressive/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "Pandora",
+          "image": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/variants/progressive/stage2.png"
+         }
+        ]
+       }
+      ],
+      "added": "2024-08-17T06:38:59Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 300,
+    "finalPrice": 300,
+    "devName": "[VIRTUAL]1 x Doom's Domain for 300 MtxCurrency",
+    "offerId": "v2:/d23c4e7f9f6480f75f50a0772492c39bf44d3b5672e4facb440b818a8f17ee0a",
+    "inDate": "2026-12-29T00:00:00Z",
+    "outDate": "2027-01-01T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -3,
+    "layoutId": "marvel122926.95",
+    "layout": {
+     "id": "marvel122926",
+     "name": "Marvel",
+     "index": 3,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "013e25ff",
+     "color2": "020f05ff",
+     "color3": "0e3c16ff",
+     "textBackgroundColor": "16553dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_CornerGradient",
+    "tileSize": "Size_1_x_1",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_eid_anglepatch",
+    "newDisplayAsset": {
+     "id": "DAv2_EID_AnglePatch",
+     "cosmeticId": "EID_AnglePatch",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__55c29a28345990ec_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/55c29a28345990ec/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "EID_AnglePatch",
+      "name": "Dominio de Doctor Doom",
+      "description": "No te conformes con menos que la perfección.",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_anglepatch/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_anglepatch/icon.png"
+      },
+      "showcaseVideo": "run2c1b9h8E",
+      "added": "2024-09-04T14:57:46Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 800,
+    "finalPrice": 800,
+    "devName": "[VIRTUAL]1 x Fist of Doom for 800 MtxCurrency",
+    "offerId": "v2:/2a67226485e528e611b7b9ea80af3081c6782655375f135ef885489769f988c8",
+    "inDate": "2026-12-29T00:00:00Z",
+    "outDate": "2027-01-01T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -2,
+    "layoutId": "marvel122926.95",
+    "layout": {
+     "id": "marvel122926",
+     "name": "Marvel",
+     "index": 3,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "013e25ff",
+     "color2": "020f05ff",
+     "color3": "0e3c16ff",
+     "textBackgroundColor": "16553dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_CornerGradient",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_glider_anglepatch",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_glider_anglepatch",
+    "newDisplayAsset": {
+     "id": "DAv2_Glider_AnglePatch",
+     "cosmeticId": "Glider_AnglePatch",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__b752378772deeedb_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b752378772deeedb/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Glider_AnglePatch",
+      "name": "Puño de Doom",
+      "description": "Descarga la perdición sobre tus enemigos.",
+      "type": {
+       "value": "glider",
+       "displayValue": "Planeador",
+       "backendValue": "AthenaGlider"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_anglepatch/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/glider_anglepatch/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/glider_anglepatch/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Particle",
+        "type": "Estilo",
+        "options": [
+         {
+          "tag": "Particle1",
+          "name": "Puño de Doom",
+          "image": "https://fortnite-api.com/images/cosmetics/br/glider_anglepatch/variants/particle/particle1.png"
+         },
+         {
+          "tag": "Particle2",
+          "name": "Pandora",
+          "image": "https://fortnite-api.com/images/cosmetics/br/glider_anglepatch/variants/particle/particle2.png"
+         }
+        ]
+       }
+      ],
+      "added": "2024-09-04T14:57:46Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 1500,
+    "finalPrice": 1500,
+    "devName": "[VIRTUAL]1 x Doctor Doom (Avengers: Doomsday), 1 x Doctor Doom’s Book of Spells for -1 MtxCurrency",
+    "offerId": "v2:/e33f7a709f7b87655bb2b5c75ccacb928682317ef92554b00b81571b7495ab8c",
+    "inDate": "2026-12-18T00:00:00Z",
+    "outDate": "2027-01-01T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -2,
+    "layoutId": "marvel122926.98",
+    "layout": {
+     "id": "marvel122926",
+     "name": "Marvel",
+     "index": 3,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "013e25ff",
+     "color2": "020f05ff",
+     "color3": "0e3c16ff",
+     "textBackgroundColor": "16553dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_CornerGradient",
+    "tileSize": "Size_2_x_1",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_Character_dashcrumpled",
+    "newDisplayAsset": {
+     "id": "DAv2_Character_DashCrumpled",
+     "cosmeticId": "Character_DashCrumpled",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__0bff90628dfebf4e_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0bff90628dfebf4e/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__0bff90628dfebf4e_5aff8d0c456b1e98.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0bff90628dfebf4e/renderimage_1.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_DashCrumpled",
+      "name": "Doctor Doom (Avengers: Doomsday)",
+      "description": "Todos los caminos llevan a Doom.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_dashcrumpled/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_dashcrumpled/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_dashcrumpled/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_dashcrumpled/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_dashcrumpled/large.png"
+       }
+      },
+      "dynamicPakId": "1045",
+      "added": "2026-12-18T00:00:00Z"
+     },
+     {
+      "id": "Backpack_DashCrumpled",
+      "name": "Libro de hechizos de Doctor Doom",
+      "description": "Lleno de hechizos prohibidos.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_dashcrumpled/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_dashcrumpled/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_dashcrumpled/featured.png"
+      },
+      "dynamicPakId": "1017",
+      "added": "2026-12-18T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 3900,
+    "finalPrice": 2400,
+    "devName": "[VIRTUAL]1 x Doom, 1 x Doom's Cloak, 1 x The Doomblade, 1 x Fist of Doom, 1 x Doom's Domain, 1 x Glory to Latveria, 1 x Doom, 1 x Pandora's Armor Doom for -1 MtxCurrency",
+    "offerId": "v2:/4ffd5075ac0516bd1804a3577a87ac5d44dd07956ac6aefa5f22f20641a97f06",
+    "inDate": "2026-12-29T00:00:00Z",
+    "outDate": "2027-01-01T23:59:59.999Z",
+    "bundle": {
+     "name": "Lote Doom",
+     "info": "Bundle",
+     "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4e008aba74d074a3/renderimage_0.png"
+    },
+    "banner": {
+     "value": "1500 monedas V de descuento",
+     "intensity": "Low",
+     "backendValue": "AmountOff"
+    },
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "marvel122926.96",
+    "layout": {
+     "id": "marvel122926",
+     "name": "Marvel",
+     "index": 3,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "013e25ff",
+     "color2": "020f05ff",
+     "color3": "0e3c16ff",
+     "textBackgroundColor": "16553dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_CornerGradient",
+    "tileSize": "Size_2_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Anglepatch_Bundle",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_Bundle_Featured_Anglepatch",
+    "newDisplayAsset": {
+     "id": "DAv2_Bundle_Featured_AnglePatch",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__4e008aba74d074a3_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4e008aba74d074a3/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__4e008aba74d074a3_5aff8d0c456b1e98.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4e008aba74d074a3/renderimage_1.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_AnglePatch_Lodge",
+      "name": "Doom",
+      "description": "¡Doom es imparable!",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_anglepatch_lodge/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_anglepatch_lodge/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_anglepatch_lodge/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_anglepatch_lodge/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_anglepatch_lodge/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_anglepatch_lodge/wide.png"
+       }
+      },
+      "variants": [
+       {
+        "channel": "Progressive",
+        "type": "estilo",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Doom",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_anglepatch_lodge/variants/progressive/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "Doom con armadura de Pandora",
+          "image": "https://fortnite-api.com/images/cosmetics/br/character_anglepatch_lodge/variants/progressive/stage2.png"
+         }
+        ]
+       }
+      ],
+      "builtInEmoteIds": [
+       "EID_HightowerDate"
+      ],
+      "metaTags": [
+       "Cosmetics.MetaTags.Special.BodySwap.Medium"
+      ],
+      "added": "2024-08-17T06:38:59Z"
+     },
+     {
+      "id": "Backpack_AnglePatch_Lodge_Cape",
+      "name": "Capa de Doom",
+      "description": "El manto de la realeza de Latveria.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Progressive",
+        "type": "estilo",
+        "options": [
+         {
+          "tag": "Stage1",
+          "name": "Capa de Doom",
+          "image": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/variants/progressive/stage1.png"
+         },
+         {
+          "tag": "Stage2",
+          "name": "Pandora",
+          "image": "https://fortnite-api.com/images/cosmetics/br/backpack_anglepatch_lodge_cape/variants/progressive/stage2.png"
+         }
+        ]
+       }
+      ],
+      "added": "2024-08-17T06:38:59Z"
+     },
+     {
+      "id": "Pickaxe_AnglePatch",
+      "name": "Filo de Doom",
+      "description": "Forjado para canalizar las artes místicas de Doom.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_anglepatch/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_anglepatch/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_anglepatch/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Particle",
+        "type": "Estilo",
+        "options": [
+         {
+          "tag": "Particle1",
+          "name": "Filo de Doom",
+          "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_anglepatch/variants/particle/particle1.png"
+         },
+         {
+          "tag": "Particle2",
+          "name": "Pandora",
+          "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_anglepatch/variants/particle/particle2.png"
+         }
+        ]
+       }
+      ],
+      "added": "2024-09-04T14:57:46Z"
+     },
+     {
+      "id": "Glider_AnglePatch",
+      "name": "Puño de Doom",
+      "description": "Descarga la perdición sobre tus enemigos.",
+      "type": {
+       "value": "glider",
+       "displayValue": "Planeador",
+       "backendValue": "AthenaGlider"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_anglepatch/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/glider_anglepatch/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/glider_anglepatch/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Particle",
+        "type": "Estilo",
+        "options": [
+         {
+          "tag": "Particle1",
+          "name": "Puño de Doom",
+          "image": "https://fortnite-api.com/images/cosmetics/br/glider_anglepatch/variants/particle/particle1.png"
+         },
+         {
+          "tag": "Particle2",
+          "name": "Pandora",
+          "image": "https://fortnite-api.com/images/cosmetics/br/glider_anglepatch/variants/particle/particle2.png"
+         }
+        ]
+       }
+      ],
+      "added": "2024-09-04T14:57:46Z"
+     },
+     {
+      "id": "EID_AnglePatch",
+      "name": "Dominio de Doctor Doom",
+      "description": "No te conformes con menos que la perfección.",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_anglepatch/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_anglepatch/icon.png"
+      },
+      "showcaseVideo": "run2c1b9h8E",
+      "added": "2024-09-04T14:57:46Z"
+     },
+     {
+      "id": "Wrap_AnglePatch",
+      "name": "Gloria a Latveria",
+      "description": "Muestra tu estilo.",
+      "type": {
+       "value": "wrap",
+       "displayValue": "Papel",
+       "backendValue": "AthenaItemWrap"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/wrap_anglepatch/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/wrap_anglepatch/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/wrap_anglepatch/featured.png"
+      },
+      "added": "2024-09-04T14:57:46Z"
+     },
+     {
+      "id": "LoadingScreen_AnglePatch2",
+      "name": "Doom",
+      "description": "Al fin conseguiré lo que Latveria merece: paz, poder y perfección. \n\nIlustración de John Romita Jr., Mike Norton y Allen Passalaqua.",
+      "type": {
+       "value": "loadingscreen",
+       "displayValue": "Pantalla de carga",
+       "backendValue": "AthenaLoadingScreen"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_anglepatch2/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_anglepatch2/icon.png",
+       "other": {
+        "background": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_anglepatch2/background.png"
+       }
+      },
+      "added": "2024-09-04T14:57:46Z"
+     },
+     {
+      "id": "LoadingScreen_AnglePatch3",
+      "name": "Doom con armadura de Pandora",
+      "description": "¡Gloria a Latveria!",
+      "type": {
+       "value": "loadingscreen",
+       "displayValue": "Pantalla de carga",
+       "backendValue": "AthenaLoadingScreen"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_anglepatch3/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_anglepatch3/icon.png",
+       "other": {
+        "background": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_anglepatch3/background.png"
+       }
+      },
+      "added": "2024-09-04T14:57:46Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 4600,
+    "finalPrice": 2400,
+    "devName": "[VIRTUAL]1 x Doctor Doom (Avengers: Doomsday), 1 x Doctor Doom’s Book of Spells, 1 x Cyclops (Avengers: Doomsday), 1 x Scorched Sentinel Head, 1 x Latverian Magic, 1 x Sliced Sentinel Arm, 1 x Stormbreaker Block for -1 MtxCurrency",
+    "offerId": "v2:/3a733ad18d548364aa687c0054b089cde04e7143c6169e5cda8900893a87df92",
+    "inDate": "2026-12-18T00:00:00Z",
+    "outDate": "2027-01-01T23:59:59.999Z",
+    "bundle": {
+     "name": "Lote Avengers: Doomsday",
+     "info": "Bundle",
+     "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0c5df76384f88002/renderimage_0.png"
+    },
+    "banner": {
+     "value": "2200 monedas V de descuento",
+     "intensity": "Low",
+     "backendValue": "AmountOff"
+    },
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -2,
+    "layoutId": "marvel122926.99",
+    "layout": {
+     "id": "marvel122926",
+     "name": "Marvel",
+     "index": 3,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "billboard",
+     "textureMetadata": [
+      {
+       "key": "background",
+       "value": "https://cdn2.unrealengine.com/sk-SpaceClouds_SectionBG-01e04ffb.png"
+      },
+      {
+       "key": "foreground",
+       "value": "https://cdn2.unrealengine.com/sk-sk-HT_SwaggerAttire_Character-dd8c8cdf-104ce763.png"
+      },
+      {
+       "key": "foreground_juno",
+       "value": "https://cdn2.unrealengine.com/sk-HT_SwaggerAttire_Figure-85f2d799.png"
+      },
+      {
+       "key": "titleImage",
+       "value": "https://cdn2.unrealengine.com/sk-HT_SwaggerAttire_Logo-6f6e6d78.png"
+      }
+     ],
+     "stringMetadata": [
+      {
+       "key": "alignment",
+       "value": "left"
+      },
+      {
+       "key": "highlightEnabled",
+       "value": "true"
+      },
+      {
+       "key": "parallaxEnabled",
+       "value": "true"
+      },
+      {
+       "key": "backgroundMaterial",
+       "value": "ShopTile_StormVortex"
+      },
+      {
+       "key": "displayMode",
+       "value": "hero"
+      },
+      {
+       "key": "heroMaterial",
+       "value": "AnimatedExample_Hero"
+      }
+     ],
+     "textMetadata": [
+      {
+       "key": "cta",
+       "value": "Ver oferta"
+      },
+      {
+       "key": "subtitle",
+       "value": "Lote de 7 objetos"
+      }
+     ]
+    },
+    "colors": {
+     "color1": "000000ff",
+     "color2": "006602ff",
+     "color3": "008d41ff",
+     "textBackgroundColor": "16543bff"
+    },
+    "tileBackgroundMaterial": "ShopTile_StormVortex",
+    "tileSize": "Size_4_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_Swaggerattire_Bundle",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_Bundle_Featured_Swaggerattire",
+    "newDisplayAsset": {
+     "id": "DAv2_Bundle_Featured_SwaggerAttire",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__0c5df76384f88002_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0c5df76384f88002/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__0c5df76384f88002_d2e71b6320aa32c2.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0c5df76384f88002/renderimage_1.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__0c5df76384f88002_71e578208f570b02.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0c5df76384f88002/renderimage_2.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__0c5df76384f88002_c87b2239ea7b1fc6.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0c5df76384f88002/renderimage_3.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_DashCrumpled",
+      "name": "Doctor Doom (Avengers: Doomsday)",
+      "description": "Todos los caminos llevan a Doom.",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_dashcrumpled/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_dashcrumpled/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_dashcrumpled/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_dashcrumpled/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_dashcrumpled/large.png"
+       }
+      },
+      "dynamicPakId": "1045",
+      "added": "2026-12-18T00:00:00Z"
+     },
+     {
+      "id": "Backpack_DashCrumpled",
+      "name": "Libro de hechizos de Doctor Doom",
+      "description": "Lleno de hechizos prohibidos.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_dashcrumpled/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_dashcrumpled/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_dashcrumpled/featured.png"
+      },
+      "dynamicPakId": "1017",
+      "added": "2026-12-18T00:00:00Z"
+     },
+     {
+      "id": "Character_YachtApricot",
+      "name": "Cíclope (Avengers: Doomsday)",
+      "description": "¡A mí, mis X-Men!",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_yachtapricot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_yachtapricot/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_yachtapricot/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_yachtapricot/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_yachtapricot/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_yachtapricot/wide.png"
+       }
+      },
+      "dynamicPakId": "1017",
+      "added": "2026-12-18T00:00:00Z"
+     },
+     {
+      "id": "Backpack_YachtApricot",
+      "name": "Cabeza de centinela chamuscada",
+      "description": "Alguien enfadó a Scott.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_yachtapricot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_yachtapricot/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_yachtapricot/featured.png"
+      },
+      "dynamicPakId": "1017",
+      "added": "2026-12-18T00:00:00Z"
+     },
+     {
+      "id": "Pickaxe_DashCrumpled",
+      "name": "Magia de Latveria",
+      "description": "Hechicería... Ciencia... ¡Doom lo domina todo!",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_dashcrumpled/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_dashcrumpled/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_dashcrumpled/featured.png"
+      },
+      "dynamicPakId": "1017",
+      "added": "2026-12-18T00:00:00Z"
+     },
+     {
+      "id": "Pickaxe_YachtApricot",
+      "name": "Brazo de centinela cortado",
+      "description": "Un arma improvisada adecuada para mutantes.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "rare",
+       "displayValue": "Raro",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_yachtapricot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_yachtapricot/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_yachtapricot/featured.png"
+      },
+      "dynamicPakId": "1017",
+      "added": "2026-12-18T00:00:00Z"
+     },
+     {
+      "id": "EID_DashCrumpled",
+      "name": "Rompertormentas implacable",
+      "description": "Tus poderes asgardianos no sirven de nada aquí.",
+      "type": {
+       "value": "emote",
+       "displayValue": "Gesto",
+       "backendValue": "AthenaDance"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Uncommon"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_dashcrumpled/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/eid_dashcrumpled/icon.png"
+      },
+      "showcaseVideo": "uQ9N1upaw0o",
+      "dynamicPakId": "1045",
+      "added": "2026-12-18T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 800,
+    "finalPrice": 800,
+    "devName": "[VIRTUAL]1 x The Doomblade for 800 MtxCurrency",
+    "offerId": "v2:/f769295605b7e6358e9c9fcd7808ab3eb49c467e01e112571cb1f2f31e6bc2bf",
+    "inDate": "2026-12-29T00:00:00Z",
+    "outDate": "2027-01-01T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -3,
+    "layoutId": "marvel122926.96",
+    "layout": {
+     "id": "marvel122926",
+     "name": "Marvel",
+     "index": 3,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "013e25ff",
+     "color2": "020f05ff",
+     "color3": "0e3c16ff",
+     "textBackgroundColor": "16553dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_CornerGradient",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_pickaxe_anglepatch",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_pickaxe_anglepatch",
+    "newDisplayAsset": {
+     "id": "DAv2_Pickaxe_AnglePatch",
+     "cosmeticId": "Pickaxe_AnglePatch",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__0adfe8f80c88fcee_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0adfe8f80c88fcee/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Pickaxe_AnglePatch",
+      "name": "Filo de Doom",
+      "description": "Forjado para canalizar las artes místicas de Doom.",
+      "type": {
+       "value": "pickaxe",
+       "displayValue": "Pico",
+       "backendValue": "AthenaPickaxe"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "set": {
+       "value": "Doom de Latveria",
+       "text": "Pieza del conjunto Doom de Latveria.",
+       "backendValue": "WarmPopulation"
+      },
+      "introduction": {
+       "chapter": "5",
+       "season": "4",
+       "text": "Introducido en Capítulo 5, Temporada 4.",
+       "backendValue": 31
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_anglepatch/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_anglepatch/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_anglepatch/featured.png"
+      },
+      "variants": [
+       {
+        "channel": "Particle",
+        "type": "Estilo",
+        "options": [
+         {
+          "tag": "Particle1",
+          "name": "Filo de Doom",
+          "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_anglepatch/variants/particle/particle1.png"
+         },
+         {
+          "tag": "Particle2",
+          "name": "Pandora",
+          "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_anglepatch/variants/particle/particle2.png"
+         }
+        ]
+       }
+      ],
+      "added": "2024-09-04T14:57:46Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 300,
+    "finalPrice": 300,
+    "devName": "[VIRTUAL]1 x Doctor Doom’s Book of Spells for 300 MtxCurrency",
+    "offerId": "v2:/8273acd28f11c0c6a31a7db47944e31debe7f0e81d841e19ed9cebc3e47571d3",
+    "inDate": "2026-12-18T00:00:00Z",
+    "outDate": "2027-01-01T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -3,
+    "layoutId": "marvel122926.98",
+    "layout": {
+     "id": "marvel122926",
+     "name": "Marvel",
+     "index": 3,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "013e25ff",
+     "color2": "020f05ff",
+     "color3": "0e3c16ff",
+     "textBackgroundColor": "16553dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_CornerGradient",
+    "tileSize": "Size_1_x_1",
+    "displayAssetPath": "/OfferCatalog/DisplayAssets/DA_Featured_backpack_dashcrumpled",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_backpack_dashcrumpled",
+    "newDisplayAsset": {
+     "id": "DAv2_Backpack_DashCrumpled",
+     "cosmeticId": "Backpack_DashCrumpled",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__3a884cd933bb8fe0_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3a884cd933bb8fe0/renderimage_0.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Backpack_DashCrumpled",
+      "name": "Libro de hechizos de Doctor Doom",
+      "description": "Lleno de hechizos prohibidos.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_dashcrumpled/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_dashcrumpled/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_dashcrumpled/featured.png"
+      },
+      "dynamicPakId": "1017",
+      "added": "2026-12-18T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "regularPrice": 1500,
+    "finalPrice": 1500,
+    "devName": "[VIRTUAL]1 x Cyclops (Avengers: Doomsday), 1 x Scorched Sentinel Head for -1 MtxCurrency",
+    "offerId": "v2:/79775a3a3584aafd75f43efe3d67231f05196a7b87a7f5d73024fe11e087cf6c",
+    "inDate": "2026-12-18T00:00:00Z",
+    "outDate": "2027-01-01T23:59:59.999Z",
+    "giftable": true,
+    "refundable": false,
+    "sortPriority": -1,
+    "layoutId": "marvel122926.97",
+    "layout": {
+     "id": "marvel122926",
+     "name": "Marvel",
+     "index": 3,
+     "rank": 191,
+     "showIneligibleOffers": "always",
+     "useWidePreview": false,
+     "displayType": "tileGrid"
+    },
+    "colors": {
+     "color1": "013e25ff",
+     "color2": "020f05ff",
+     "color3": "0e3c16ff",
+     "textBackgroundColor": "16553dff"
+    },
+    "tileBackgroundMaterial": "ShopTile_CornerGradient",
+    "tileSize": "Size_1_x_1",
+    "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S44/DAv2_Character_yachtapricot",
+    "newDisplayAsset": {
+     "id": "DAv2_Character_YachtApricot",
+     "cosmeticId": "Character_YachtApricot",
+     "materialInstances": [],
+     "renderImages": [
+      {
+       "productTag": "Product.BR",
+       "fileName": "cosmo__4599f988e7564271_29c0c4191e61fb71.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4599f988e7564271/renderimage_0.png"
+      },
+      {
+       "productTag": "Product.Juno",
+       "fileName": "cosmo__4599f988e7564271_5aff8d0c456b1e98.png",
+       "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4599f988e7564271/renderimage_1.png"
+      }
+     ]
+    },
+    "brItems": [
+     {
+      "id": "Character_YachtApricot",
+      "name": "Cíclope (Avengers: Doomsday)",
+      "description": "¡A mí, mis X-Men!",
+      "type": {
+       "value": "outfit",
+       "displayValue": "Atuendo",
+       "backendValue": "AthenaCharacter"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Epic"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_yachtapricot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/character_yachtapricot/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/character_yachtapricot/featured.png",
+       "lego": {
+        "small": "https://fortnite-api.com/images/cosmetics/lego/character_yachtapricot/small.png",
+        "large": "https://fortnite-api.com/images/cosmetics/lego/character_yachtapricot/large.png",
+        "wide": "https://fortnite-api.com/images/cosmetics/lego/character_yachtapricot/wide.png"
+       }
+      },
+      "dynamicPakId": "1017",
+      "added": "2026-12-18T00:00:00Z"
+     },
+     {
+      "id": "Backpack_YachtApricot",
+      "name": "Cabeza de centinela chamuscada",
+      "description": "Alguien enfadó a Scott.",
+      "type": {
+       "value": "backpack",
+       "displayValue": "Mochila retro",
+       "backendValue": "AthenaBackpack"
+      },
+      "rarity": {
+       "value": "marvel",
+       "displayValue": "SERIE DE MARVEL",
+       "backendValue": "EFortRarity::Rare"
+      },
+      "series": {
+       "value": "SERIE DE MARVEL",
+       "colors": [
+        "ed1c24ff",
+        "d60203ff",
+        "b30102ff",
+        "610709ff",
+        "280102ff"
+       ],
+       "backendValue": "MarvelSeries"
+      },
+      "introduction": {
+       "chapter": "8",
+       "season": "1",
+       "text": "Introducido en Capítulo 8, Temporada 1.",
+       "backendValue": 44
+      },
+      "images": {
+       "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_yachtapricot/smallicon.png",
+       "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_yachtapricot/icon.png",
+       "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_yachtapricot/featured.png"
+      },
+      "dynamicPakId": "1017",
+      "added": "2026-12-18T00:00:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}

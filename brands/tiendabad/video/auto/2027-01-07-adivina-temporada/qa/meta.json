@@ -1,0 +1,83 @@
+{
+ "duration": 26.2,
+ "caption": "Adivina la temporada 👀 Solo los verdaderos OG aciertan las 3\n¿Cuántas acertaste? 👇\nUsa el código BAD en la tienda de objetos 💛\n#fortnite #fortniteog #adivinalatemporada #EpicPartner",
+ "claims": [
+  {
+   "text": "Camille: Capítulo 3, Temporada 4",
+   "source": "Character_Mouse.json",
+   "match": [
+    "Camille",
+    "\"chapter\": \"3\"",
+    "\"season\": \"4\""
+   ]
+  },
+  {
+   "text": "Foco: Capítulo 1, Temporada 9",
+   "source": "CID_452_Athena_Commando_F_CyberFu.json",
+   "match": [
+    "Foco",
+    "\"chapter\": \"1\"",
+    "\"season\": \"9\""
+   ]
+  },
+  {
+   "text": "Riku: Capítulo 7, Temporada 4",
+   "source": "Character_VealCadet.json",
+   "match": [
+    "Riku",
+    "\"chapter\": \"7\"",
+    "\"season\": \"4\""
+   ]
+  }
+ ],
+ "text": [
+  "CAMILLE",
+  "FOCO",
+  "RIKU",
+  "?",
+  "ADIVINA LA TEMPORADA / 3 SKINS · SIN TRAMPA",
+  "1 / 3",
+  "CUENTA",
+  "CAPÍTULO 3 · TEMPORADA 4",
+  "¿QUÉ TEMPORADA?",
+  "2 / 3",
+  "CAPÍTULO 1 · TEMPORADA 9",
+  "3 / 3",
+  "CAPÍTULO 7 · TEMPORADA 4",
+  "¿CUÁNTAS / ACERTASTE?",
+  "¡ADIVINA LA",
+  "TEMPORADA!",
+  "SOLO LOS",
+  "VERDADEROS OG",
+  "ACIERTAN LAS",
+  "TRES.",
+  "CAMILLE.",
+  "¡CAPÍTULO 3,",
+  "TEMPORADA 4!",
+  "FOCO.",
+  "¡CAPÍTULO 1,",
+  "TEMPORADA 9!",
+  "RIKU.",
+  "¡CAPÍTULO 7,",
+  "¿CUÁNTAS",
+  "ACERTASTE?",
+  "DÍMELO EN LOS",
+  "COMENTARIOS.",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "TIENDA DE",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "Character_Mouse.json",
+   "source": "Epic cosmetics data for Camille (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_Mouse?language=es-419",
+   "fetched_utc": "2026-12-31T17:30:00Z"
+  },
+  {
+   "file": "CID_452_Athena_Commando_F_CyberFu.json",
+   "source": "Epic cosmetics data for Foco (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_452_Athena_Commando_F_CyberFu?language=es-419",
+   "fetched_utc": "2026-12-31T17:30:00Z"
+  },
+  {
+   "file": "Character_VealCadet.json",
+   "source": "Epic cosmetics data for Riku (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_VealCadet?language=es-419",
+   "fetched_utc": "2026-12-31T17:30:00Z"
+  }
+ ]
+}
