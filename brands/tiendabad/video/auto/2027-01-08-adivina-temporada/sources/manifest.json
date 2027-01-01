@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data, es-419)",
+ "files": [
+  {
+   "file": "Character_RankedSpeeder.json",
+   "source": "Epic cosmetics data for Piloto de acero dracónico (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_RankedSpeeder?language=es-419",
+   "fetched_utc": "2027-01-01T17:15:56Z"
+  },
+  {
+   "file": "CID_715_Athena_Commando_F_TwinDark.json",
+   "source": "Epic cosmetics data for Eco (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/CID_715_Athena_Commando_F_TwinDark?language=es-419",
+   "fetched_utc": "2027-01-01T17:15:56Z"
+  },
+  {
+   "file": "Character_SummitReedMolt.json",
+   "source": "Epic cosmetics data for Carti King Vamp (es-419)",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/Character_SummitReedMolt?language=es-419",
+   "fetched_utc": "2027-01-01T17:15:56Z"
+  }
+ ]
+}

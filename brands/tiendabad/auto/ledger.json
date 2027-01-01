@@ -1498,6 +1498,27 @@
    ],
    "folder": "video/auto/2027-01-07-adivina-temporada",
    "note": "Still no unused named map place except the two edge places held for the owner's map-edge decision, so the evergreen stays a quiz. Metricool 496562968, 496563006, 496563037, 496563081."
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "13:00",
+   "format": "Noticia del juego",
+   "topic": "Horas infinitas este sábado (nueva en el feed es-419 del 1 ene, en español): Horas infinitas el sábado 2 de enero en Batalla campal y Batalla campal en primera persona, de 1 a 3 PM y de 8 a 10 PM hora de México; entras con tres granadas de choque y salen más variantes de espíritu congelado en todos los cofres",
+   "folder": "video/auto/2027-01-01-noticia-horas-infinitas",
+   "note": "The same kind of weekly tile as Dec 11, Dec 18 and Dec 25 (those were for Dec 12, Dec 19-20 and Dec 26-27); this one is for Sat Jan 2, with frozen sprite variants instead of infinite ones, and its title and id are in no earlier feed. Only the Mexico times are used and the times stay out of the on-screen quote: the tile's '22:00 a 1:00 AR' doesn't match its own '20:00 a 22:00 MX'; the English copy (sources/news-en.json: 2-4 PM and 9-11 PM ET) confirms them. Rebuilt once: the first hook repeated the tile title word for word on frame 1 and the cover, now '¡3 GRANADAS DE CHOQUE!'. Metricool 498061167 (TikTok), 498061206 (Instagram), 498061244 (Facebook), 498061281 (YouTube), 498061321 (Threads)."
+  },
+  {
+   "date": "2027-01-08",
+   "slot": "20:30",
+   "format": "Adivina la temporada",
+   "topic": "Piloto de acero dracónico (Cap. 5 T3), Eco (Cap. 2 T2), Carti King Vamp (Cap. 7 T1)",
+   "ids": [
+    "Character_RankedSpeeder",
+    "CID_715_Athena_Commando_F_TwinDark",
+    "Character_SummitReedMolt"
+   ],
+   "folder": "video/auto/2027-01-08-adivina-temporada",
+   "note": "Still no unused named map place except the two edge places held for the owner's map-edge decision, so the evergreen stays a quiz. Metricool 498056556, 498056607, 498056646, 498056691."
   }
  ]
 }

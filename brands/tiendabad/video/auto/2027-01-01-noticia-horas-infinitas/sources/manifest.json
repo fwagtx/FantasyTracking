@@ -1,0 +1,17 @@
+{
+ "via": "fortnite-api.com, which mirrors Epic's own data",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "In-game news feed, Battle Royale (es-419)",
+   "url": "https://fortnite-api.com/v2/news/br?language=es-419",
+   "fetched_utc": "2027-01-01T17:10:33Z"
+  },
+  {
+   "file": "news-en.json",
+   "source": "In-game news feed, Battle Royale (en): the same tile in English, to check the times",
+   "url": "https://fortnite-api.com/v2/news/br?language=en",
+   "fetched_utc": "2027-01-01T17:11:43Z"
+  }
+ ]
+}
