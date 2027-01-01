@@ -1,0 +1,119 @@
+{
+ "duration": 26.3,
+ "caption": "Tienda de objetos de Fortnite, 1 de enero: el Lote Five Nights at Freddy's cuesta 4500 V-Bucks en vez de 11 000 (ahorras 6500), Bujía y DJ Bop están en la tienda (Capítulo 1, Temporada 7) y 17 skins se van el 1 de enero a las 6 PM (CDMX).\n¿Vas a comprar hoy? Usa el código BAD en la tienda de objetos.\n#Fortnite #TiendaFortnite #FortniteTienda #EpicPartner",
+ "claims": [
+  {
+   "text": "Lote Five Nights at Freddy's: 4500 V-Bucks, regular 11000",
+   "source": "shop.json",
+   "match": [
+    "Lote Five Nights at Freddy's",
+    "\"finalPrice\": 4500",
+    "\"regularPrice\": 11000"
+   ]
+  },
+  {
+   "text": "Bujía: Capítulo 1, Temporada 7",
+   "source": "history.json",
+   "match": [
+    "Bujía",
+    "\"chapter\": 1",
+    "\"season\": 7"
+   ]
+  },
+  {
+   "text": "DJ Bop: Capítulo 1, Temporada 7",
+   "source": "history.json",
+   "match": [
+    "DJ Bop",
+    "\"chapter\": 1",
+    "\"season\": 7"
+   ]
+  },
+  {
+   "text": "1 days since last in the shop",
+   "source": "history.json",
+   "match": [
+    "\"gapDays\": 1"
+   ]
+  },
+  {
+   "text": "17 outfits leave at the next reset",
+   "source": "plan.json",
+   "match": [
+    "\"count\": 17"
+   ]
+  }
+ ],
+ "text": [
+  "FREDDY FAZBEAR",
+  "DJ BOP",
+  "DEADPOOL (A PLUMA Y TINTA)",
+  "OFERTA",
+  "OG",
+  "ÚLTIMO DÍA",
+  "TIENDA DE HOY / 1 ENE",
+  "1 · MEJOR OFERTA",
+  "FOXY THE PIRATE",
+  "CHICA THE CHICKEN",
+  "BONNIE THE RABBIT",
+  "4500",
+  "11 000",
+  "LOTE FIVE NIGHTS AT FREDDY'S · SE VA EL 7 ENE",
+  "-59% / AHORRAS 6500",
+  "2 · SKINS OG",
+  "BUJÍA",
+  "CAPÍTULO 1 · TEMPORADA 7",
+  "3 · ÚLTIMO DÍA",
+  "WOLVERINE (A PLUMA Y TINTA)",
+  "CÍCLOPE (AVENGERS: DOOMSDAY)",
+  "DOCTOR DOOM (AVENGERS: DOOMSDAY)",
+  "DOOM",
+  "HULK",
+  "+11 MÁS",
+  "SE VAN EL 1 ENE, 6 PM",
+  "CÓDIGO / BAD / TIENDA DE OBJETOS → APOYA A UN CREADOR / DURA 14 DÍAS · ¡RENUÉVALO! / #EPICPARTNER",
+  "¡GRACIAS POR VER! / SÍGUENOS PARA MÁS CONTENIDO DIARIO",
+  "ESTA ES LA",
+  "TIENDA DE",
+  "OBJETOS DE HOY,",
+  "1 DE ENERO.",
+  "¡TRES COSAS",
+  "ANTES DE GASTAR",
+  "UN SOLO PAVO!",
+  "EL LOTE FIVE",
+  "NIGHTS AT",
+  "FREDDY'S:",
+  "4500 PAVOS,",
+  "EN VEZ DE",
+  "11 000.",
+  "¡TE AHORRAS",
+  "6500!",
+  "BUJÍA Y DJ",
+  "BOP ESTÁN EN",
+  "LA TIENDA.",
+  "LAS DOS SON",
+  "DEL CAPÍTULO 1,",
+  "TEMPORADA 7.",
+  "Y 17 SKINS",
+  "ESTÁN EN SU",
+  "ÚLTIMO DÍA,",
+  "DIEZ DE ELLAS",
+  "DE SERIE DE",
+  "MARVEL.",
+  "¿VAS A COMPRAR",
+  "ALGO HOY?",
+  "USA EL CÓDIGO",
+  "BAD EN LA",
+  "OBJETOS.",
+  "LE AYUDA",
+  "MUCHÍSIMO AL",
+  "CANAL.",
+  "¡GRACIAS POR",
+  "VER!",
+  "SÍGUENOS PARA",
+  "MÁS CONTENIDO",
+  "DIARIO.",
+  "#EPICPARTNER",
+  "LA TIENDITA BAD"
+ ]
+}

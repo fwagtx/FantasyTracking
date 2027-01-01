@@ -1,0 +1,60 @@
+{
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow",
+ "phrases": [
+  {
+   "text": "Esta es la tienda de objetos de hoy, 1 de enero.",
+   "pause": 0.08,
+   "say": "Esta es la tienda de objetos de hoy, primero de enero."
+  },
+  {
+   "text": "¡Tres cosas antes de gastar un solo pavo!",
+   "pause": 0.22
+  },
+  {
+   "text": "El Lote Five Nights at Freddy's:",
+   "pause": 0.06,
+   "say": "El Lote Fáiv Náits at Frédis:"
+  },
+  {
+   "text": "4500 pavos, en vez de 11 000.",
+   "pause": 0.1,
+   "say": "4500 pavos, en vez de 11000."
+  },
+  {
+   "text": "¡Te ahorras 6500!",
+   "pause": 0.26,
+   "say": "¡Te ahorras 6500!"
+  },
+  {
+   "text": "Bujía y DJ Bop están en la tienda.",
+   "pause": 0.06,
+   "say": "Bujía y Di Yei Bop están en la tienda."
+  },
+  {
+   "text": "Las dos son del Capítulo 1, Temporada 7.",
+   "pause": 0.26
+  },
+  {
+   "text": "Y 17 skins están en su último día, diez de ellas de SERIE DE MARVEL.",
+   "pause": 0.3,
+   "say": "Y 17 skins están en su último día, diez de ellas de Serie de Márvel."
+  },
+  {
+   "text": "¿Vas a comprar algo hoy?",
+   "pause": 0.06
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.25,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.3
+  }
+ ]
+}

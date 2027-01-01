@@ -99,7 +99,10 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        "Madison Beer": "Mádison Bir", "Make You Mine": "Méik Yu Máin", "Madison": "Mádison",   # the longer names first
        "Ackermann": "Ákerman", "Capitán Levi": "Capitán Lívai", "Mikasa y Levi": "Mikasa y Lívai",   # "Levi" alone could match "Levitar"
        "Camille": "Kamíl", "Gollum": "Gólum", "touchdown": "táchdaun", "Sr. Elegantementa": "Señor Elegantementa",
-       "Jill Valentine": "Yil Válentain"}     # 2026-12-29: read "Jiy Balentine" (jota, ll) in the Jan 5 quiz
+       "Jill Valentine": "Yil Válentain",     # 2026-12-29: read "Jiy Balentine" (jota, ll) in the Jan 5 quiz
+       # 2027-01-01 (the Jan 1 shop, checked with the phonemizer): left alone they came out as "Fí-ve Nigts at Frédis", "de jota Bop"
+       # and, for Epic's all-caps series label, "Serie de-e mar-VÉL" (DE read as letters; "Marvel" above only matches that case)
+       "Five Nights at Freddy's": "Fáiv Náits at Frédis", "DJ Bop": "Di Yei Bop", "SERIE DE MARVEL": "Serie de Márvel"}
 
 
 def say_names(s):
