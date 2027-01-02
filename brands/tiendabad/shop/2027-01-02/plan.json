@@ -1,0 +1,161 @@
+{
+ "date": "2027-01-02",
+ "dateLabel": "2 ENE",
+ "dateLong": "2 de enero",
+ "resetLabel": "6 PM",
+ "resetZone": "CDMX",
+ "dealOutLabel": "6 ENE",
+ "dealOutTime": "6 PM",
+ "deal": {
+  "name": "Lote Hotel Hazbin",
+  "final": 4000,
+  "regular": 10900,
+  "out": "2027-01-06T23:59:59.999Z",
+  "in": "2027-01-02",
+  "outfits": [
+   {
+    "id": "Character_AcidWhale",
+    "name": "Alastor",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_acidwhale/featured.png",
+    "price": null,
+    "out": null
+   },
+   {
+    "id": "Character_SmoothGriffin",
+    "name": "Princesa Charlie Morningstar",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_smoothgriffin/featured.png",
+    "price": 1500,
+    "out": "2027-01-06"
+   },
+   {
+    "id": "Character_WidowFoam",
+    "name": "Vagatha",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_widowfoam/featured.png",
+    "price": 1500,
+    "out": "2027-01-06"
+   }
+  ],
+  "saving": 6900,
+  "pct": 63
+ },
+ "dealBest": true,
+ "og": {
+  "chapter": 1,
+  "season": 1,
+  "gapDays": 1,
+  "gapName": null,
+  "outfits": [
+   {
+    "id": "CID_041_Athena_Commando_F_District",
+    "name": "Dominadora",
+    "rarity": "Poco común",
+    "rarityKey": "uncommon",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_041_athena_commando_f_district/featured.png",
+    "price": 800,
+    "out": "2027-01-04",
+    "gapDays": 1
+   }
+  ]
+ },
+ "last": {
+  "count": 19,
+  "outfits": [
+   {
+    "id": "Character_SandedFerry",
+    "name": "Designación serial N",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_sandedferry/featured.png",
+    "price": 1600,
+    "out": null
+   },
+   {
+    "id": "CID_038_Athena_Commando_M_Disco",
+    "name": "Operación funk",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_038_athena_commando_m_disco/featured.png",
+    "price": 1500,
+    "out": "2027-01-02"
+   },
+   {
+    "id": "Character_ShorterShrubs",
+    "name": "Uzi",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_shortershrubs/featured.png",
+    "price": 1500,
+    "out": "2027-01-02"
+   },
+   {
+    "id": "Character_SteelyKendama",
+    "name": "Kozaru",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_steelykendama/featured.png",
+    "price": 1200,
+    "out": "2027-01-02"
+   },
+   {
+    "id": "Character_GalaMaiden",
+    "name": "Destello deslumbrante",
+    "rarity": "Épico",
+    "rarityKey": "epic",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/character_galamaiden/featured.png",
+    "price": 800,
+    "out": "2027-01-02"
+   },
+   {
+    "id": "CID_308_Athena_Commando_F_FortniteDJ",
+    "name": "DJ Bop",
+    "rarity": "Legendario",
+    "rarityKey": "legendary",
+    "series": null,
+    "img": "https://fortnite-api.com/images/cosmetics/br/cid_308_athena_commando_f_fortnitedj/featured.png",
+    "price": 2000,
+    "out": "2027-01-02"
+   }
+  ]
+ },
+ "roles": [
+  "intro",
+  "hook",
+  "deal_name",
+  "deal_price",
+  "saving",
+  "og_name",
+  "og_era",
+  "last",
+  "ask",
+  "code",
+  "thanks"
+ ],
+ "phrases": [
+  "Esta es la tienda de objetos de hoy, 2 de enero.",
+  "¡Tres cosas antes de gastar un solo pavo!",
+  "El Lote Hotel Hazbin:",
+  "4000 pavos, en vez de 10 900.",
+  "¡Te ahorras 6900!",
+  "Dominadora está en la tienda.",
+  "Es del Capítulo 1, Temporada 1.",
+  "Y 19 skins están en su último día, cinco de ellas épicas.",
+  "¿Vas a comprar algo hoy?",
+  "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+  "¡Gracias por ver! Síguenos para más contenido diario."
+ ]
+}
