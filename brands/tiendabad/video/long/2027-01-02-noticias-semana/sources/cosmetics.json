@@ -1,0 +1,1830 @@
+{
+ "Character_AcidWhale": {
+  "id": "Character_AcidWhale",
+  "name": "Alastor",
+  "description": "También conocido como el Demonio de la radio.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Hotel Hazbin",
+   "text": "Pieza del conjunto Hotel Hazbin.",
+   "backendValue": "CrowdOrganic"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "4",
+   "text": "Introducido en Capítulo 7, Temporada 4.",
+   "backendValue": 42
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_acidwhale/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_acidwhale/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_acidwhale/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Alastor",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_acidwhale/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Forma demoníaca",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_acidwhale/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "6zlcqbyt6fY",
+  "added": "2026-10-16T13:01:19Z",
+  "shopHistory": [
+   "2026-10-17T00:00:00Z",
+   "2026-10-18T00:00:00Z",
+   "2026-10-19T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-10-24T00:00:00Z",
+   "2026-10-25T00:00:00Z",
+   "2026-10-26T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_SmoothGriffin": {
+  "id": "Character_SmoothGriffin",
+  "name": "Princesa Charlie Morningstar",
+  "description": "La princesa del Infierno. Fundadora del Hotel Hazbin.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Hotel Hazbin",
+   "text": "Pieza del conjunto Hotel Hazbin.",
+   "backendValue": "CrowdOrganic"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "4",
+   "text": "Introducido en Capítulo 7, Temporada 4.",
+   "backendValue": 42
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_smoothgriffin/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_smoothgriffin/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_smoothgriffin/featured.png"
+  },
+  "showcaseVideo": "H9qhJGfv2Lg",
+  "added": "2026-10-16T13:01:19Z",
+  "shopHistory": [
+   "2026-10-17T00:00:00Z",
+   "2026-10-18T00:00:00Z",
+   "2026-10-19T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-10-24T00:00:00Z",
+   "2026-10-25T00:00:00Z",
+   "2026-10-26T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_WidowFoam": {
+  "id": "Character_WidowFoam",
+  "name": "Vagatha",
+  "description": "Un ángel caído que se convirtió en la administradora de un hotel.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Hotel Hazbin",
+   "text": "Pieza del conjunto Hotel Hazbin.",
+   "backendValue": "CrowdOrganic"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "4",
+   "text": "Introducido en Capítulo 7, Temporada 4.",
+   "backendValue": 42
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_widowfoam/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_widowfoam/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_widowfoam/featured.png"
+  },
+  "showcaseVideo": "sVmrHaeggkM",
+  "added": "2026-10-16T13:01:19Z",
+  "shopHistory": [
+   "2026-10-17T00:00:00Z",
+   "2026-10-18T00:00:00Z",
+   "2026-10-19T00:00:00Z",
+   "2026-10-20T00:00:00Z",
+   "2026-10-21T00:00:00Z",
+   "2026-10-22T00:00:00Z",
+   "2026-10-23T00:00:00Z",
+   "2026-10-24T00:00:00Z",
+   "2026-10-25T00:00:00Z",
+   "2026-10-26T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_HaikuHeron": {
+  "id": "Character_HaikuHeron",
+  "name": "Kim K festiva",
+  "description": "Es la época más maravillosa del año. Y yo soy la protagonista.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "introduction": {
+   "chapter": "8",
+   "season": "1",
+   "text": "Introducido en Capítulo 8, Temporada 1.",
+   "backendValue": 44
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "MaterialParamSets5",
+    "type": "Torso",
+    "options": [
+     {
+      "tag": "Stage3",
+      "name": "pijama",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/variants/materialparamsets5/stage3.png"
+     },
+     {
+      "tag": "Stage4",
+      "name": "camiseta sin mangas",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/variants/materialparamsets5/stage4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Parts",
+    "type": "Piernas",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "pijama",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "pantalones cortos",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/variants/parts/stage2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Material",
+    "type": "color de atuendo",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "Rosa",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "Negro",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/variants/material/mat2.png"
+     },
+     {
+      "tag": "Mat3",
+      "name": "Marrón",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/variants/material/mat3.png"
+     },
+     {
+      "tag": "Mat4",
+      "name": "Blanco",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/variants/material/mat4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "Gorro",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/variants/particle/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/variants/particle/mat2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Emissive",
+    "type": "Botas",
+    "options": [
+     {
+      "tag": "Emissive1",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/variants/emissive/emissive1.png"
+     },
+     {
+      "tag": "Emissive2",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_haikuheron/variants/emissive/emissive2.png"
+     }
+    ]
+   }
+  ],
+  "dynamicPakId": "1043",
+  "added": "2026-12-21T19:00:46Z",
+  "shopHistory": [
+   "2026-12-22T00:00:00Z",
+   "2026-12-23T00:00:00Z",
+   "2026-12-24T00:00:00Z",
+   "2026-12-25T00:00:00Z",
+   "2026-12-26T00:00:00Z",
+   "2026-12-27T00:00:00Z",
+   "2026-12-28T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_QuicheLorraineCrisp": {
+  "id": "Character_QuicheLorraineCrisp",
+  "name": "Kim Kardashian",
+  "description": "Una ídolo impasible y superior.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainecrisp/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainecrisp/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainecrisp/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "Abrigo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainecrisp/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "No",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainecrisp/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "added": "2025-12-12T10:05:30Z",
+  "shopHistory": [
+   "2025-12-14T00:00:00Z",
+   "2025-12-15T00:00:00Z",
+   "2025-12-16T00:00:00Z",
+   "2025-12-17T00:00:00Z",
+   "2025-12-18T00:00:00Z",
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2025-12-21T00:00:00Z",
+   "2025-12-22T00:00:00Z",
+   "2025-12-23T00:00:00Z",
+   "2025-12-24T00:00:00Z",
+   "2025-12-25T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2026-02-15T00:00:00Z",
+   "2026-02-16T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-02-21T00:00:00Z",
+   "2026-02-22T00:00:00Z",
+   "2026-02-23T00:00:00Z",
+   "2026-02-24T00:00:00Z",
+   "2026-02-25T00:00:00Z",
+   "2026-02-26T00:00:00Z",
+   "2026-02-27T00:00:00Z",
+   "2026-02-28T00:00:00Z",
+   "2026-04-26T00:00:00Z",
+   "2026-04-27T00:00:00Z",
+   "2026-04-28T00:00:00Z",
+   "2026-04-29T00:00:00Z",
+   "2026-04-30T00:00:00Z",
+   "2026-05-21T00:00:00Z",
+   "2026-05-22T00:00:00Z",
+   "2026-05-23T00:00:00Z",
+   "2026-05-24T00:00:00Z",
+   "2026-05-25T00:00:00Z",
+   "2026-05-26T00:00:00Z",
+   "2026-05-27T00:00:00Z",
+   "2026-05-28T00:00:00Z",
+   "2026-05-29T00:00:00Z",
+   "2026-05-30T00:00:00Z",
+   "2026-07-06T00:00:00Z",
+   "2026-07-07T00:00:00Z",
+   "2026-07-08T00:00:00Z",
+   "2026-07-09T00:00:00Z",
+   "2026-07-10T00:00:00Z",
+   "2026-08-20T00:00:00Z",
+   "2026-08-21T00:00:00Z",
+   "2026-08-22T00:00:00Z",
+   "2026-08-23T00:00:00Z",
+   "2026-10-08T00:00:00Z",
+   "2026-10-09T00:00:00Z",
+   "2026-10-10T00:00:00Z",
+   "2026-10-11T00:00:00Z",
+   "2026-10-12T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-12-23T00:00:00Z",
+   "2026-12-24T00:00:00Z",
+   "2026-12-25T00:00:00Z",
+   "2026-12-26T00:00:00Z",
+   "2026-12-27T00:00:00Z",
+   "2026-12-28T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_QuicheLorraineLime": {
+  "id": "Character_QuicheLorraineLime",
+  "name": "Kim Kardashian icónica",
+  "description": "Mamá, millonaria e ídolo.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Escote redondo",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Cuello alto",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/variants/parts/stage2.png"
+     },
+     {
+      "tag": "Stage3",
+      "name": "Halter",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/variants/parts/stage3.png"
+     },
+     {
+      "tag": "Stage4",
+      "name": "Corset",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/variants/parts/stage4.png"
+     }
+    ]
+   },
+   {
+    "channel": "Material",
+    "type": "guantes",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/variants/material/mat2.png"
+     }
+    ]
+   },
+   {
+    "channel": "Particle",
+    "type": "cabello",
+    "options": [
+     {
+      "tag": "Particle1",
+      "name": "Peinado casual",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "Castaño revuelto",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/variants/particle/particle2.png"
+     },
+     {
+      "tag": "Particle3",
+      "name": "Rubio veraniego",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/variants/particle/particle3.png"
+     }
+    ]
+   },
+   {
+    "channel": "Emissive",
+    "type": "gafas",
+    "options": [
+     {
+      "tag": "Emissive1",
+      "name": "no",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/variants/emissive/emissive1.png"
+     },
+     {
+      "tag": "Emissive2",
+      "name": "sí",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_quichelorrainelime/variants/emissive/emissive2.png"
+     }
+    ]
+   }
+  ],
+  "added": "2025-12-12T10:05:30Z",
+  "shopHistory": [
+   "2025-12-14T00:00:00Z",
+   "2025-12-15T00:00:00Z",
+   "2025-12-16T00:00:00Z",
+   "2025-12-17T00:00:00Z",
+   "2025-12-18T00:00:00Z",
+   "2025-12-19T00:00:00Z",
+   "2025-12-20T00:00:00Z",
+   "2025-12-21T00:00:00Z",
+   "2025-12-22T00:00:00Z",
+   "2025-12-23T00:00:00Z",
+   "2025-12-24T00:00:00Z",
+   "2025-12-25T00:00:00Z",
+   "2025-12-26T00:00:00Z",
+   "2025-12-27T00:00:00Z",
+   "2025-12-28T00:00:00Z",
+   "2026-02-15T00:00:00Z",
+   "2026-02-16T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-02-20T00:00:00Z",
+   "2026-02-21T00:00:00Z",
+   "2026-02-22T00:00:00Z",
+   "2026-02-23T00:00:00Z",
+   "2026-02-24T00:00:00Z",
+   "2026-02-25T00:00:00Z",
+   "2026-02-26T00:00:00Z",
+   "2026-02-27T00:00:00Z",
+   "2026-02-28T00:00:00Z",
+   "2026-04-26T00:00:00Z",
+   "2026-04-27T00:00:00Z",
+   "2026-04-28T00:00:00Z",
+   "2026-04-29T00:00:00Z",
+   "2026-04-30T00:00:00Z",
+   "2026-05-21T00:00:00Z",
+   "2026-05-22T00:00:00Z",
+   "2026-05-23T00:00:00Z",
+   "2026-05-24T00:00:00Z",
+   "2026-05-25T00:00:00Z",
+   "2026-05-26T00:00:00Z",
+   "2026-05-27T00:00:00Z",
+   "2026-05-28T00:00:00Z",
+   "2026-05-29T00:00:00Z",
+   "2026-05-30T00:00:00Z",
+   "2026-07-06T00:00:00Z",
+   "2026-07-07T00:00:00Z",
+   "2026-07-08T00:00:00Z",
+   "2026-07-09T00:00:00Z",
+   "2026-07-10T00:00:00Z",
+   "2026-08-20T00:00:00Z",
+   "2026-08-21T00:00:00Z",
+   "2026-08-22T00:00:00Z",
+   "2026-08-23T00:00:00Z",
+   "2026-10-08T00:00:00Z",
+   "2026-10-09T00:00:00Z",
+   "2026-10-10T00:00:00Z",
+   "2026-10-11T00:00:00Z",
+   "2026-10-12T00:00:00Z",
+   "2026-11-20T00:00:00Z",
+   "2026-11-21T00:00:00Z",
+   "2026-11-22T00:00:00Z",
+   "2026-11-23T00:00:00Z",
+   "2026-11-24T00:00:00Z",
+   "2026-12-23T00:00:00Z",
+   "2026-12-24T00:00:00Z",
+   "2026-12-25T00:00:00Z",
+   "2026-12-26T00:00:00Z",
+   "2026-12-27T00:00:00Z",
+   "2026-12-28T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_PlotTwist": {
+  "id": "Character_PlotTwist",
+  "name": "Anakin Skywalker",
+  "description": "El Elegido.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "starwars",
+   "displayValue": "Saga Star Wars",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Saga Star Wars",
+   "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+   "colors": [
+    "ffd800ff",
+    "2555b2ff",
+    "0a1833ff",
+    "040a14ff",
+    "050500ff"
+   ],
+   "backendValue": "ColumbusSeries"
+  },
+  "set": {
+   "value": "La trilogía de las precuelas",
+   "text": "Pieza del conjunto La trilogía de las precuelas.",
+   "backendValue": "AppealDistant"
+  },
+  "introduction": {
+   "chapter": "4",
+   "season": "2",
+   "text": "Introducido en Capítulo 4, Temporada 2.",
+   "backendValue": 24
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_plottwist/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_plottwist/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_plottwist/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_plottwist/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_plottwist/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_plottwist/wide.png"
+   }
+  },
+  "showcaseVideo": "ENa5zxCWBrY",
+  "added": "2023-05-02T08:00:00Z",
+  "shopHistory": [
+   "2023-05-02T00:00:00Z",
+   "2023-05-03T00:00:00Z",
+   "2023-05-04T00:00:00Z",
+   "2023-05-05T00:00:00Z",
+   "2023-05-06T00:00:00Z",
+   "2023-05-07T00:00:00Z",
+   "2023-05-08T00:00:00Z",
+   "2023-05-09T00:00:00Z",
+   "2023-05-10T00:00:00Z",
+   "2023-05-11T00:00:00Z",
+   "2023-05-12T00:00:00Z",
+   "2023-05-13T00:00:00Z",
+   "2023-05-14T00:00:00Z",
+   "2023-05-15T00:00:00Z",
+   "2023-05-16T00:00:00Z",
+   "2023-05-17T00:00:00Z",
+   "2023-05-18T00:00:00Z",
+   "2023-05-19T00:00:00Z",
+   "2023-05-20T00:00:00Z",
+   "2023-05-21T00:00:00Z",
+   "2023-05-22T00:00:00Z",
+   "2023-05-23T00:00:00Z",
+   "2023-09-02T00:00:00Z",
+   "2023-09-03T00:00:00Z",
+   "2023-09-04T00:00:00Z",
+   "2023-09-05T00:00:00Z",
+   "2023-09-06T00:00:00Z",
+   "2023-09-07T00:00:00Z",
+   "2023-09-08T00:00:00Z",
+   "2023-10-08T00:00:00Z",
+   "2023-10-09T00:00:00Z",
+   "2023-10-10T00:00:00Z",
+   "2023-10-11T00:00:00Z",
+   "2023-11-26T00:00:00Z",
+   "2023-12-05T00:00:00Z",
+   "2023-12-06T00:00:00Z",
+   "2023-12-07T00:00:00Z",
+   "2023-12-23T00:00:00Z",
+   "2023-12-24T00:00:00Z",
+   "2023-12-25T00:00:00Z",
+   "2024-03-16T00:00:00Z",
+   "2024-06-03T00:00:00Z",
+   "2024-06-04T00:00:00Z",
+   "2024-06-05T00:00:00Z",
+   "2025-05-16T00:00:00Z",
+   "2025-05-17T00:00:00Z",
+   "2025-05-18T00:00:00Z",
+   "2025-05-19T00:00:00Z",
+   "2025-05-20T00:00:00Z",
+   "2025-06-07T00:00:00Z",
+   "2025-06-08T00:00:00Z",
+   "2026-05-08T00:00:00Z",
+   "2026-05-09T00:00:00Z",
+   "2026-05-10T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_CirrusVine": {
+  "id": "Character_CirrusVine",
+  "name": "Darth Maul",
+  "description": "Un poderoso guerrero Sith entrenado por Darth Sidious.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "starwars",
+   "displayValue": "Saga Star Wars",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Saga Star Wars",
+   "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+   "colors": [
+    "ffd800ff",
+    "2555b2ff",
+    "0a1833ff",
+    "040a14ff",
+    "050500ff"
+   ],
+   "backendValue": "ColumbusSeries"
+  },
+  "set": {
+   "value": "La trilogía de las precuelas",
+   "text": "Pieza del conjunto La trilogía de las precuelas.",
+   "backendValue": "AppealDistant"
+  },
+  "introduction": {
+   "chapter": "4",
+   "season": "2",
+   "text": "Introducido en Capítulo 4, Temporada 2.",
+   "backendValue": 24
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_cirrusvine/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_cirrusvine/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_cirrusvine/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_cirrusvine/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_cirrusvine/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_cirrusvine/wide.png"
+   }
+  },
+  "showcaseVideo": "gc_NdD7TGM8",
+  "added": "2023-05-02T12:59:13Z",
+  "shopHistory": [
+   "2023-09-02T00:00:00Z",
+   "2023-09-03T00:00:00Z",
+   "2023-09-04T00:00:00Z",
+   "2023-09-05T00:00:00Z",
+   "2023-09-06T00:00:00Z",
+   "2023-09-07T00:00:00Z",
+   "2023-09-08T00:00:00Z",
+   "2023-10-08T00:00:00Z",
+   "2023-10-09T00:00:00Z",
+   "2023-10-10T00:00:00Z",
+   "2023-10-11T00:00:00Z",
+   "2023-11-26T00:00:00Z",
+   "2023-12-05T00:00:00Z",
+   "2023-12-06T00:00:00Z",
+   "2023-12-07T00:00:00Z",
+   "2023-12-23T00:00:00Z",
+   "2023-12-24T00:00:00Z",
+   "2023-12-25T00:00:00Z",
+   "2024-03-16T00:00:00Z",
+   "2024-06-03T00:00:00Z",
+   "2024-06-04T00:00:00Z",
+   "2024-06-05T00:00:00Z",
+   "2025-05-08T00:00:00Z",
+   "2025-05-09T00:00:00Z",
+   "2025-05-10T00:00:00Z",
+   "2025-05-11T00:00:00Z",
+   "2025-05-12T00:00:00Z",
+   "2025-06-07T00:00:00Z",
+   "2025-06-08T00:00:00Z",
+   "2026-05-02T00:00:00Z",
+   "2026-05-03T00:00:00Z",
+   "2026-05-04T00:00:00Z",
+   "2026-05-05T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_IronBlaze": {
+  "id": "Character_IronBlaze",
+  "name": "Padmé Amidala",
+  "description": "La senadora más valiente de Naboo.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "starwars",
+   "displayValue": "Saga Star Wars",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Saga Star Wars",
+   "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+   "colors": [
+    "ffd800ff",
+    "2555b2ff",
+    "0a1833ff",
+    "040a14ff",
+    "050500ff"
+   ],
+   "backendValue": "ColumbusSeries"
+  },
+  "set": {
+   "value": "La trilogía de las precuelas",
+   "text": "Pieza del conjunto La trilogía de las precuelas.",
+   "backendValue": "AppealDistant"
+  },
+  "introduction": {
+   "chapter": "4",
+   "season": "2",
+   "text": "Introducido en Capítulo 4, Temporada 2.",
+   "backendValue": 24
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_ironblaze/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_ironblaze/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_ironblaze/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_ironblaze/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_ironblaze/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_ironblaze/wide.png"
+   }
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "estilo",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Padmé Amidala",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_ironblaze/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Batalla de Geonosis",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_ironblaze/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "Fzf_bsTrUbg",
+  "added": "2023-05-02T08:00:00Z",
+  "shopHistory": [
+   "2023-05-02T00:00:00Z",
+   "2023-05-03T00:00:00Z",
+   "2023-05-04T00:00:00Z",
+   "2023-05-05T00:00:00Z",
+   "2023-05-06T00:00:00Z",
+   "2023-05-07T00:00:00Z",
+   "2023-05-08T00:00:00Z",
+   "2023-05-09T00:00:00Z",
+   "2023-05-10T00:00:00Z",
+   "2023-05-11T00:00:00Z",
+   "2023-05-12T00:00:00Z",
+   "2023-05-13T00:00:00Z",
+   "2023-05-14T00:00:00Z",
+   "2023-05-15T00:00:00Z",
+   "2023-05-16T00:00:00Z",
+   "2023-05-17T00:00:00Z",
+   "2023-05-18T00:00:00Z",
+   "2023-05-19T00:00:00Z",
+   "2023-05-20T00:00:00Z",
+   "2023-05-21T00:00:00Z",
+   "2023-05-22T00:00:00Z",
+   "2023-05-23T00:00:00Z",
+   "2023-09-02T00:00:00Z",
+   "2023-09-03T00:00:00Z",
+   "2023-09-04T00:00:00Z",
+   "2023-09-05T00:00:00Z",
+   "2023-09-06T00:00:00Z",
+   "2023-09-07T00:00:00Z",
+   "2023-09-08T00:00:00Z",
+   "2023-10-08T00:00:00Z",
+   "2023-10-09T00:00:00Z",
+   "2023-10-10T00:00:00Z",
+   "2023-10-11T00:00:00Z",
+   "2023-11-26T00:00:00Z",
+   "2023-12-05T00:00:00Z",
+   "2023-12-06T00:00:00Z",
+   "2023-12-07T00:00:00Z",
+   "2023-12-23T00:00:00Z",
+   "2023-12-24T00:00:00Z",
+   "2023-12-25T00:00:00Z",
+   "2024-03-16T00:00:00Z",
+   "2024-06-03T00:00:00Z",
+   "2024-06-04T00:00:00Z",
+   "2024-06-05T00:00:00Z",
+   "2025-05-16T00:00:00Z",
+   "2025-05-17T00:00:00Z",
+   "2025-05-18T00:00:00Z",
+   "2025-05-19T00:00:00Z",
+   "2025-05-20T00:00:00Z",
+   "2025-06-07T00:00:00Z",
+   "2025-06-08T00:00:00Z",
+   "2026-05-08T00:00:00Z",
+   "2026-05-09T00:00:00Z",
+   "2026-05-10T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_RinkHat_Trick": {
+  "id": "Character_RinkHat_Trick",
+  "name": "Capitana Lana",
+  "description": "No te metas con la número 11.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "¡Vamos, Sasclash!",
+   "text": "Pieza del conjunto ¡Vamos, Sasclash!.",
+   "backendValue": "CombatCloth"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_rinkhat_trick/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_rinkhat_trick/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_rinkhat_trick/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_rinkhat_trick/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_rinkhat_trick/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_rinkhat_trick/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_rinkhat_trick/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_rinkhat_trick/large.png"
+   }
+  },
+  "metaTags": [
+   "Cosmetics.Emote.CharacterGroup.SkateLift"
+  ],
+  "added": "2026-02-05T15:01:36Z",
+  "shopHistory": [
+   "2026-02-15T00:00:00Z",
+   "2026-02-16T00:00:00Z",
+   "2026-02-17T00:00:00Z",
+   "2026-02-18T00:00:00Z",
+   "2026-02-19T00:00:00Z",
+   "2026-04-06T00:00:00Z",
+   "2026-04-07T00:00:00Z",
+   "2026-04-08T00:00:00Z",
+   "2026-10-13T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_SandedFerry": {
+  "id": "Character_SandedFerry",
+  "name": "Designación serial N",
+  "description": "¡Le gusta hacer lo que sea!",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Matadrones",
+   "text": "Pieza del conjunto Matadrones.",
+   "backendValue": "PaleDynamo"
+  },
+  "introduction": {
+   "chapter": "8",
+   "season": "1",
+   "text": "Introducido en Capítulo 8, Temporada 1.",
+   "backendValue": 44
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_sandedferry/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_sandedferry/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_sandedferry/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "Face",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "Animated",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_sandedferry/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "Static",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_sandedferry/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "pMbUX7A23p8",
+  "dynamicPakId": "1052",
+  "added": "2026-12-23T14:00:41Z",
+  "shopHistory": [
+   "2026-12-24T00:00:00Z",
+   "2026-12-25T00:00:00Z",
+   "2026-12-26T00:00:00Z",
+   "2026-12-27T00:00:00Z",
+   "2026-12-28T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_ShorterShrubs": {
+  "id": "Character_ShorterShrubs",
+  "name": "Uzi",
+  "description": "¡Bite me!",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Matadrones",
+   "text": "Pieza del conjunto Matadrones.",
+   "backendValue": "PaleDynamo"
+  },
+  "introduction": {
+   "chapter": "8",
+   "season": "1",
+   "text": "Introducido en Capítulo 8, Temporada 1.",
+   "backendValue": 44
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_shortershrubs/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_shortershrubs/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_shortershrubs/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Material",
+    "type": "Face",
+    "options": [
+     {
+      "tag": "Mat1",
+      "name": "Animated",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_shortershrubs/variants/material/mat1.png"
+     },
+     {
+      "tag": "Mat2",
+      "name": "Static",
+      "image": "https://fortnite-api.com/images/cosmetics/br/character_shortershrubs/variants/material/mat2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "V7EWJPqj6YQ",
+  "dynamicPakId": "1052",
+  "added": "2026-12-23T14:00:41Z",
+  "shopHistory": [
+   "2026-12-24T00:00:00Z",
+   "2026-12-25T00:00:00Z",
+   "2026-12-26T00:00:00Z",
+   "2026-12-27T00:00:00Z",
+   "2026-12-28T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "CID_A_221_Athena_Commando_M_Relish_8364H": {
+  "id": "CID_A_221_Athena_Commando_M_Relish_8364H",
+  "name": "Chris Redfield",
+  "description": "Sobreviviente del incidente de la mansión y entusiasta de las rocas.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Equipo S.T.A.R.S.",
+   "text": "Pieza del conjunto Equipo S.T.A.R.S..",
+   "backendValue": "SaladInsure"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "8",
+   "text": "Introducido en Capítulo 2, Temporada 8.",
+   "backendValue": 18
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_221_athena_commando_m_relish_8364h/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_221_athena_commando_m_relish_8364h/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_221_athena_commando_m_relish_8364h/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "ESTILO",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Chris Redfield",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_221_athena_commando_m_relish_8364h/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Chris Redfield escuadrón Hound Wolf",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_221_athena_commando_m_relish_8364h/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "metaTags": [
+   "Cosmetics.MetaTags.Special.BodySwap.Medium"
+  ],
+  "showcaseVideo": "pK-pfEH4HqY",
+  "added": "2021-10-24T00:00:00Z",
+  "shopHistory": [
+   "2021-10-24T00:00:00Z",
+   "2021-10-25T00:00:00Z",
+   "2021-10-26T00:00:00Z",
+   "2021-10-27T00:00:00Z",
+   "2021-10-28T00:00:00Z",
+   "2021-10-29T00:00:00Z",
+   "2021-10-30T00:00:00Z",
+   "2021-10-31T00:00:00Z",
+   "2021-11-01T00:00:00Z",
+   "2021-12-26T00:00:00Z",
+   "2021-12-27T00:00:00Z",
+   "2021-12-28T00:00:00Z",
+   "2022-04-23T00:00:00Z",
+   "2022-04-24T00:00:00Z",
+   "2022-04-25T00:00:00Z",
+   "2023-04-12T00:00:00Z",
+   "2023-04-13T00:00:00Z",
+   "2023-04-14T00:00:00Z",
+   "2023-04-15T00:00:00Z",
+   "2023-04-16T00:00:00Z",
+   "2023-04-17T00:00:00Z",
+   "2023-04-18T00:00:00Z",
+   "2023-04-19T00:00:00Z",
+   "2023-04-20T00:00:00Z",
+   "2023-04-21T00:00:00Z",
+   "2023-04-22T00:00:00Z",
+   "2023-04-23T00:00:00Z",
+   "2023-04-24T00:00:00Z",
+   "2026-09-26T00:00:00Z",
+   "2026-09-27T00:00:00Z",
+   "2026-09-28T00:00:00Z",
+   "2026-09-29T00:00:00Z",
+   "2026-09-30T00:00:00Z",
+   "2026-10-01T00:00:00Z",
+   "2026-10-02T00:00:00Z",
+   "2026-10-03T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "CID_A_222_Athena_Commando_F_Relish_G6S5T": {
+  "id": "CID_A_222_Athena_Commando_F_Relish_G6S5T",
+  "name": "Jill Valentine",
+  "description": "La Corporación Umbrella no tiene ninguna posibilidad.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Equipo S.T.A.R.S.",
+   "text": "Pieza del conjunto Equipo S.T.A.R.S..",
+   "backendValue": "SaladInsure"
+  },
+  "introduction": {
+   "chapter": "2",
+   "season": "8",
+   "text": "Introducido en Capítulo 2, Temporada 8.",
+   "backendValue": 18
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_222_athena_commando_f_relish_g6s5t/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_222_athena_commando_f_relish_g6s5t/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_222_athena_commando_f_relish_g6s5t/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Parts",
+    "type": "ESTILO",
+    "options": [
+     {
+      "tag": "Stage1",
+      "name": "Jill Valentine",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_222_athena_commando_f_relish_g6s5t/variants/parts/stage1.png"
+     },
+     {
+      "tag": "Stage2",
+      "name": "Jill Valentine Raccoon City",
+      "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_222_athena_commando_f_relish_g6s5t/variants/parts/stage2.png"
+     }
+    ]
+   }
+  ],
+  "showcaseVideo": "mjpVX9BbANU",
+  "added": "2021-10-24T00:00:00Z",
+  "shopHistory": [
+   "2021-10-24T00:00:00Z",
+   "2021-10-25T00:00:00Z",
+   "2021-10-26T00:00:00Z",
+   "2021-10-27T00:00:00Z",
+   "2021-10-28T00:00:00Z",
+   "2021-10-29T00:00:00Z",
+   "2021-10-30T00:00:00Z",
+   "2021-10-31T00:00:00Z",
+   "2021-11-01T00:00:00Z",
+   "2021-12-26T00:00:00Z",
+   "2021-12-27T00:00:00Z",
+   "2021-12-28T00:00:00Z",
+   "2022-04-23T00:00:00Z",
+   "2022-04-24T00:00:00Z",
+   "2022-04-25T00:00:00Z",
+   "2023-04-12T00:00:00Z",
+   "2023-04-13T00:00:00Z",
+   "2023-04-14T00:00:00Z",
+   "2023-04-15T00:00:00Z",
+   "2023-04-16T00:00:00Z",
+   "2023-04-17T00:00:00Z",
+   "2023-04-18T00:00:00Z",
+   "2023-04-19T00:00:00Z",
+   "2023-04-20T00:00:00Z",
+   "2023-04-21T00:00:00Z",
+   "2023-04-22T00:00:00Z",
+   "2023-04-23T00:00:00Z",
+   "2023-04-24T00:00:00Z",
+   "2026-09-26T00:00:00Z",
+   "2026-09-27T00:00:00Z",
+   "2026-09-28T00:00:00Z",
+   "2026-09-29T00:00:00Z",
+   "2026-09-30T00:00:00Z",
+   "2026-10-01T00:00:00Z",
+   "2026-10-02T00:00:00Z",
+   "2026-10-03T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_FallValleyCharge": {
+  "id": "Character_FallValleyCharge",
+  "name": "Claire Redfield",
+  "description": "Una valiente joven en busca de su hermano.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Supervivientes de Raccoon City",
+   "text": "Pieza del conjunto Supervivientes de Raccoon City.",
+   "backendValue": "SeverMap"
+  },
+  "introduction": {
+   "chapter": "4",
+   "season": "2",
+   "text": "Introducido en Capítulo 4, Temporada 2.",
+   "backendValue": 24
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_fallvalleycharge/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_fallvalleycharge/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_fallvalleycharge/featured.png"
+  },
+  "added": "2023-03-17T00:00:00Z",
+  "shopHistory": [
+   "2023-03-17T00:00:00Z",
+   "2023-03-18T00:00:00Z",
+   "2023-03-19T00:00:00Z",
+   "2023-03-20T00:00:00Z",
+   "2023-03-21T00:00:00Z",
+   "2023-03-22T00:00:00Z",
+   "2023-03-23T00:00:00Z",
+   "2023-03-24T00:00:00Z",
+   "2023-03-25T00:00:00Z",
+   "2023-03-26T00:00:00Z",
+   "2023-03-27T00:00:00Z",
+   "2023-03-28T00:00:00Z",
+   "2023-03-29T00:00:00Z",
+   "2023-03-30T00:00:00Z",
+   "2023-04-18T00:00:00Z",
+   "2023-04-19T00:00:00Z",
+   "2023-04-20T00:00:00Z",
+   "2023-04-21T00:00:00Z",
+   "2023-04-22T00:00:00Z",
+   "2023-04-23T00:00:00Z",
+   "2023-04-24T00:00:00Z",
+   "2026-09-26T00:00:00Z",
+   "2026-09-27T00:00:00Z",
+   "2026-09-28T00:00:00Z",
+   "2026-09-29T00:00:00Z",
+   "2026-09-30T00:00:00Z",
+   "2026-10-01T00:00:00Z",
+   "2026-10-02T00:00:00Z",
+   "2026-10-03T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_FallValleyBlink": {
+  "id": "Character_FallValleyBlink",
+  "name": "Leon S. Kennedy",
+  "description": "Un oficial de policía novato de Raccoon City que se convirtió en un agente de élite.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Supervivientes de Raccoon City",
+   "text": "Pieza del conjunto Supervivientes de Raccoon City.",
+   "backendValue": "SeverMap"
+  },
+  "introduction": {
+   "chapter": "4",
+   "season": "2",
+   "text": "Introducido en Capítulo 4, Temporada 2.",
+   "backendValue": 24
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_fallvalleyblink/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_fallvalleyblink/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_fallvalleyblink/featured.png"
+  },
+  "added": "2023-03-17T00:00:00Z",
+  "shopHistory": [
+   "2023-03-17T00:00:00Z",
+   "2023-03-18T00:00:00Z",
+   "2023-03-19T00:00:00Z",
+   "2023-03-20T00:00:00Z",
+   "2023-03-21T00:00:00Z",
+   "2023-03-22T00:00:00Z",
+   "2023-03-23T00:00:00Z",
+   "2023-03-24T00:00:00Z",
+   "2023-03-25T00:00:00Z",
+   "2023-03-26T00:00:00Z",
+   "2023-03-27T00:00:00Z",
+   "2023-03-28T00:00:00Z",
+   "2023-03-29T00:00:00Z",
+   "2023-03-30T00:00:00Z",
+   "2023-04-18T00:00:00Z",
+   "2023-04-19T00:00:00Z",
+   "2023-04-20T00:00:00Z",
+   "2023-04-21T00:00:00Z",
+   "2023-04-22T00:00:00Z",
+   "2023-04-23T00:00:00Z",
+   "2023-04-24T00:00:00Z",
+   "2026-09-26T00:00:00Z",
+   "2026-09-27T00:00:00Z",
+   "2026-09-28T00:00:00Z",
+   "2026-09-29T00:00:00Z",
+   "2026-09-30T00:00:00Z",
+   "2026-10-01T00:00:00Z",
+   "2026-10-02T00:00:00Z",
+   "2026-10-03T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_GongFiddle": {
+  "id": "Character_GongFiddle",
+  "name": "Grace Ashcroft",
+  "description": "Una analista de inteligencia atrapada en una pesadilla.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "gaminglegends",
+   "displayValue": "Leyendas de videojuegos",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "series": {
+   "value": "Leyendas de videojuegos",
+   "colors": [
+    "8078ffff",
+    "5328d6ff",
+    "3e1398ff",
+    "28085fff",
+    "0d0027ff"
+   ],
+   "backendValue": "PlatformSeries"
+  },
+  "set": {
+   "value": "Réquiem por el pasado",
+   "text": "Pieza del conjunto Réquiem por el pasado.",
+   "backendValue": "BackForget"
+  },
+  "introduction": {
+   "chapter": "7",
+   "season": "1",
+   "text": "Introducido en Capítulo 7, Temporada 1.",
+   "backendValue": 39
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_gongfiddle/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_gongfiddle/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_gongfiddle/featured.png"
+  },
+  "added": "2026-02-27T05:01:16Z",
+  "shopHistory": [
+   "2026-03-01T00:00:00Z",
+   "2026-03-02T00:00:00Z",
+   "2026-03-03T00:00:00Z",
+   "2026-03-04T00:00:00Z",
+   "2026-03-05T00:00:00Z",
+   "2026-03-06T00:00:00Z",
+   "2026-03-07T00:00:00Z",
+   "2026-09-26T00:00:00Z",
+   "2026-09-27T00:00:00Z",
+   "2026-09-28T00:00:00Z",
+   "2026-09-29T00:00:00Z",
+   "2026-09-30T00:00:00Z",
+   "2026-10-01T00:00:00Z",
+   "2026-10-02T00:00:00Z",
+   "2026-10-03T00:00:00Z",
+   "2026-12-10T00:00:00Z",
+   "2026-12-11T00:00:00Z",
+   "2026-12-12T00:00:00Z",
+   "2026-12-13T00:00:00Z",
+   "2026-12-14T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Character_PointyTemper": {
+  "id": "Character_PointyTemper",
+  "name": "Tormento",
+  "description": "El mejor basquetbolista del reino espiritual.",
+  "type": {
+   "value": "outfit",
+   "displayValue": "Atuendo",
+   "backendValue": "AthenaCharacter"
+  },
+  "rarity": {
+   "value": "epic",
+   "displayValue": "Épico",
+   "backendValue": "EFortRarity::Epic"
+  },
+  "set": {
+   "value": "Rebotes ruines",
+   "text": "Pieza del conjunto Rebotes ruines.",
+   "backendValue": "WingedSlam"
+  },
+  "introduction": {
+   "chapter": "6",
+   "season": "1",
+   "text": "Introducido en Capítulo 6, Temporada 1.",
+   "backendValue": 33
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_pointytemper/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/character_pointytemper/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/character_pointytemper/featured.png",
+   "lego": {
+    "small": "https://fortnite-api.com/images/cosmetics/lego/character_pointytemper/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/lego/character_pointytemper/large.png",
+    "wide": "https://fortnite-api.com/images/cosmetics/lego/character_pointytemper/wide.png"
+   },
+   "bean": {
+    "small": "https://fortnite-api.com/images/cosmetics/beans/bean_pointytemper/small.png",
+    "large": "https://fortnite-api.com/images/cosmetics/beans/bean_pointytemper/large.png"
+   }
+  },
+  "showcaseVideo": "-QD0BeGV3W4",
+  "added": "2025-01-14T09:36:24Z",
+  "shopHistory": [
+   "2025-01-15T00:00:00Z",
+   "2025-01-16T00:00:00Z",
+   "2025-01-17T00:00:00Z",
+   "2025-03-03T00:00:00Z",
+   "2025-05-03T00:00:00Z",
+   "2025-05-04T00:00:00Z",
+   "2025-05-05T00:00:00Z",
+   "2025-05-19T00:00:00Z",
+   "2025-08-26T00:00:00Z",
+   "2025-12-16T00:00:00Z",
+   "2025-12-17T00:00:00Z",
+   "2026-01-22T00:00:00Z",
+   "2026-01-23T00:00:00Z",
+   "2026-01-24T00:00:00Z",
+   "2026-03-14T00:00:00Z",
+   "2026-03-24T00:00:00Z",
+   "2026-05-03T00:00:00Z",
+   "2026-05-04T00:00:00Z",
+   "2026-05-05T00:00:00Z",
+   "2026-05-29T00:00:00Z",
+   "2026-10-10T00:00:00Z",
+   "2026-10-11T00:00:00Z",
+   "2026-10-12T00:00:00Z",
+   "2026-10-13T00:00:00Z",
+   "2026-10-14T00:00:00Z",
+   "2026-10-15T00:00:00Z",
+   "2026-10-16T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Pickaxe_HaikuHeron": {
+  "id": "Pickaxe_HaikuHeron",
+  "name": "Bolso suavecito de Kim",
+  "description": "TBD",
+  "type": {
+   "value": "pickaxe",
+   "displayValue": "Pico",
+   "backendValue": "AthenaPickaxe"
+  },
+  "rarity": {
+   "value": "rare",
+   "displayValue": "Raro",
+   "backendValue": "EFortRarity::Rare"
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_haikuheron/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_haikuheron/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_haikuheron/featured.png"
+  },
+  "variants": [
+   {
+    "channel": "Particle",
+    "type": "Partícula",
+    "options": [
+     {
+      "tag": "Particle0",
+      "name": "Bolso suavecito de Kim",
+      "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_haikuheron/variants/particle/particle0.png"
+     },
+     {
+      "tag": "Particle1",
+      "name": "Rosa",
+      "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_haikuheron/variants/particle/particle1.png"
+     },
+     {
+      "tag": "Particle2",
+      "name": "Negro",
+      "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_haikuheron/variants/particle/particle2.png"
+     },
+     {
+      "tag": "Particle3",
+      "name": "Marrón",
+      "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_haikuheron/variants/particle/particle3.png"
+     }
+    ]
+   }
+  ],
+  "dynamicPakId": "1043",
+  "added": "2026-12-21T19:00:46Z",
+  "shopHistory": [
+   "2026-12-22T00:00:00Z",
+   "2026-12-23T00:00:00Z",
+   "2026-12-24T00:00:00Z",
+   "2026-12-25T00:00:00Z",
+   "2026-12-26T00:00:00Z",
+   "2026-12-27T00:00:00Z",
+   "2026-12-28T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "EID_HaikuHeron": {
+  "id": "EID_HaikuHeron",
+  "name": "Selfie sin excusas",
+  "description": "Mal momento, nada de arrepentimiento.",
+  "type": {
+   "value": "emote",
+   "displayValue": "Gesto",
+   "backendValue": "AthenaDance"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Uncommon"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "Kim Kardashian",
+   "text": "Pieza del conjunto Kim Kardashian.",
+   "backendValue": "LightRest"
+  },
+  "introduction": {
+   "chapter": "8",
+   "season": "1",
+   "text": "Introducido en Capítulo 8, Temporada 1.",
+   "backendValue": 44
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_haikuheron/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/eid_haikuheron/icon.png"
+  },
+  "showcaseVideo": "mQWnra-Wzuk",
+  "dynamicPakId": "1043",
+  "added": "2026-12-21T19:00:46Z",
+  "shopHistory": [
+   "2026-12-22T00:00:00Z",
+   "2026-12-23T00:00:00Z",
+   "2026-12-24T00:00:00Z",
+   "2026-12-25T00:00:00Z",
+   "2026-12-26T00:00:00Z",
+   "2026-12-27T00:00:00Z",
+   "2026-12-28T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ },
+ "Backpack_HaikuHeron": {
+  "id": "Backpack_HaikuHeron",
+  "name": "Copito de nieve",
+  "description": "Lo estás haciendo increíble, cariño.",
+  "type": {
+   "value": "backpack",
+   "displayValue": "Mochila retro",
+   "backendValue": "AthenaBackpack"
+  },
+  "rarity": {
+   "value": "icon",
+   "displayValue": "Serie de ídolos",
+   "backendValue": "EFortRarity::Rare"
+  },
+  "series": {
+   "value": "Serie de ídolos",
+   "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+   "colors": [
+    "5cf2f3ff",
+    "2bc9caff",
+    "004c71ff",
+    "025253ff",
+    "000f2bff"
+   ],
+   "backendValue": "CreatorCollabSeries"
+  },
+  "set": {
+   "value": "Kim Kardashian",
+   "text": "Pieza del conjunto Kim Kardashian.",
+   "backendValue": "LightRest"
+  },
+  "introduction": {
+   "chapter": "8",
+   "season": "1",
+   "text": "Introducido en Capítulo 8, Temporada 1.",
+   "backendValue": 44
+  },
+  "images": {
+   "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_haikuheron/smallicon.png",
+   "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_haikuheron/icon.png",
+   "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_haikuheron/featured.png"
+  },
+  "dynamicPakId": "1043",
+  "added": "2026-12-21T19:00:46Z",
+  "shopHistory": [
+   "2026-12-22T00:00:00Z",
+   "2026-12-23T00:00:00Z",
+   "2026-12-24T00:00:00Z",
+   "2026-12-25T00:00:00Z",
+   "2026-12-26T00:00:00Z",
+   "2026-12-27T00:00:00Z",
+   "2026-12-28T00:00:00Z",
+   "2026-12-29T00:00:00Z",
+   "2026-12-30T00:00:00Z",
+   "2026-12-31T00:00:00Z",
+   "2027-01-01T00:00:00Z",
+   "2027-01-02T00:00:00Z"
+  ]
+ }
+}

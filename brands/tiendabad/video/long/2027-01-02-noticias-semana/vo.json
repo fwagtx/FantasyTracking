@@ -1,0 +1,303 @@
+{
+ "voice": "ef_dora",
+ "speed": 1.2,
+ "lang": "es-419",
+ "lead": 0.2,
+ "mode": "flow",
+ "phrases": [
+  {
+   "text": "¡Estas son las noticias de Fortnite de la semana! Hoy es sábado 2 de enero.",
+   "pause": 0.4,
+   "say": "¡Estas son las noticias de Fortnite de la semana! Hoy es sábado dos de enero."
+  },
+  {
+   "text": "En las noticias del juego: las fiestas al estilo Kim, y las Horas infinitas de hoy.",
+   "pause": 0.4
+  },
+  {
+   "text": "Y al final, la tienda: el Hotel Hazbin, Star Wars, y lo que se va hoy: Murder Drones y Resident Evil.",
+   "pause": 0.5,
+   "say": "Y al final, la tienda: el Hotel Jásbin, Estar Guars, y lo que se va hoy: Mérder Dróuns y Résident Ívil."
+  },
+  {
+   "text": "Empecemos con las noticias del juego. La primera es nueva, y dice así.",
+   "pause": 0.4,
+   "take_end": true
+  },
+  {
+   "text": "¡Estilo festivo mejorado!",
+   "pause": 0.25
+  },
+  {
+   "text": "El atuendo muy personalizable Kim K festiva, el gesto Selfie sin excusas, el pico Bolso suavecito de Kim y más recuerdos de Kim K harán que tu estilo siga estando de moda toda la temporada.",
+   "pause": 0.5,
+   "say": "El atuendo muy personalizable Kim Kéi festiva, el gesto Sélfi sin excusas, el pico Bolso suavecito de Kim y más recuerdos de Kim Kéi harán que tu estilo siga estando de moda toda la temporada."
+  },
+  {
+   "text": "En la tienda, el atuendo Kim K festiva llegó por primera vez el 22 de diciembre, y cuesta 1800 pavos.",
+   "pause": 0.3,
+   "say": "En la tienda, el atuendo Kim Kéi festiva llegó por primera vez el veintidós de diciembre, y cuesta mil ochocientos pavos."
+  },
+  {
+   "text": "Y el Lote Kim K festiva trae el atuendo, la mochila Copito de nieve, el pico Bolso suavecito de Kim y el gesto Selfie sin excusas, por 2200 pavos en vez de 3500.",
+   "pause": 0.3,
+   "say": "Y el Lote Kim Kéi festiva trae el atuendo, la mochila Copito de nieve, el pico Bolso suavecito de Kim y el gesto Sélfi sin excusas, por dos mil doscientos pavos en vez de tres mil quinientos."
+  },
+  {
+   "text": "Por separado, el gesto cuesta 500 pavos, el pico 800, y la mochila 400.",
+   "pause": 0.4,
+   "say": "Por separado, el gesto cuesta quinientos pavos, el pico ochocientos, y la mochila cuatrocientos."
+  },
+  {
+   "text": "Y en el juego, sus descripciones dicen así:",
+   "pause": 0.25
+  },
+  {
+   "text": "Kim K festiva: Es la época más maravillosa del año. Y yo soy la protagonista.",
+   "pause": 0.25,
+   "say": "Kim Kéi festiva: Es la época más maravillosa del año. Y yo soy la protagonista."
+  },
+  {
+   "text": "Copito de nieve: Lo estás haciendo increíble, cariño.",
+   "pause": 0.25
+  },
+  {
+   "text": "Y Selfie sin excusas: Mal momento, nada de arrepentimiento.",
+   "pause": 0.5,
+   "say": "Y Sélfi sin excusas: Mal momento, nada de arrepentimiento."
+  },
+  {
+   "text": "En la misma sección siguen Kim Kardashian, por 1500 pavos con su mochila, y Kim Kardashian icónica, por 1800, también con su mochila.",
+   "pause": 0.3,
+   "say": "En la misma sección siguen Kim Kardáshhian, por mil quinientos pavos con su mochila, y Kim Kardáshhian icónica, por mil ochocientos, también con su mochila."
+  },
+  {
+   "text": "Sus descripciones:",
+   "pause": 0.2
+  },
+  {
+   "text": "Kim Kardashian: Una ídolo impasible y superior.",
+   "pause": 0.25,
+   "say": "Kim Kardáshhian: Una ídolo impasible y superior."
+  },
+  {
+   "text": "Kim Kardashian icónica: Mamá, millonaria e ídolo.",
+   "pause": 0.4,
+   "say": "Kim Kardáshhian icónica: Mamá, millonaria e ídolo."
+  },
+  {
+   "text": "El Lote Kim Kardashian trae a las dos, con sus mochilas, dos picos, dos gestos y un ala delta, por 3000 pavos en vez de 5900.",
+   "pause": 0.3,
+   "say": "El Lote Kim Kardáshhian trae a las dos, con sus mochilas, dos picos, dos gestos y un ala delta, por tres mil pavos en vez de cinco mil novecientos."
+  },
+  {
+   "text": "Todo lo de Kim se queda hasta el lunes 4 de enero, a las 6 de la tarde, hora de México.",
+   "pause": 0.5,
+   "say": "Todo lo de Kim se queda hasta el lunes cuatro de enero, a las seis de la tarde, hora de México."
+  },
+  {
+   "text": "La segunda noticia es para hoy: las Horas infinitas. Y dice así.",
+   "pause": 0.4,
+   "take_end": true
+  },
+  {
+   "text": "Entra en acción con tres granadas de choque y encuentra variantes de espíritu congelado con tasas de aparición aumentadas en todos los cofres.",
+   "pause": 0.5
+  },
+  {
+   "text": "Son hoy, en Batalla campal y en Batalla campal en primera persona: de 1 a 3 de la tarde, y de 8 a 10 de la noche, hora de México.",
+   "pause": 0.3,
+   "say": "Son hoy, en Batalla campal y en Batalla campal en primera persona: de una a tres de la tarde, y de ocho a diez de la noche, hora de México."
+  },
+  {
+   "text": "Si ves esto hoy, todavía alcanzas la de la noche.",
+   "pause": 0.5
+  },
+  {
+   "text": "O sea: entras con tres granadas de choque, y en todos los cofres salen más variantes de espíritu congelado.",
+   "pause": 0.5
+  },
+  {
+   "text": "Si este resumen te sirve, usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.5,
+   "say": "Si este resumen te sirve, usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "Y ahora, la tienda. Hoy volvió el Hotel Hazbin, con su propia sección.",
+   "pause": 0.3,
+   "say": "Y ahora, la tienda. Hoy volvió el Hotel Jásbin, con su propia sección."
+  },
+  {
+   "text": "Alastor cuesta 1800 pavos, con su mochila y su pico; y la Princesa Charlie Morningstar y Vagatha, 1500 cada una, con su mochila.",
+   "pause": 0.3,
+   "say": "Alastor cuesta mil ochocientos pavos, con su mochila y su pico; y la Princesa Chárli Mórningstar y Vagatha, mil quinientos cada una, con su mochila."
+  },
+  {
+   "text": "No estaban en la tienda desde el 26 de octubre: ¡fueron 68 días!",
+   "pause": 0.4,
+   "say": "No estaban en la tienda desde el veintiséis de octubre: ¡fueron sesenta y ocho días!"
+  },
+  {
+   "text": "Sus descripciones en el juego:",
+   "pause": 0.2
+  },
+  {
+   "text": "Alastor: También conocido como el Demonio de la radio.",
+   "pause": 0.25
+  },
+  {
+   "text": "Princesa Charlie Morningstar: La princesa del Infierno. Fundadora del Hotel Hazbin.",
+   "pause": 0.25,
+   "say": "Princesa Chárli Mórningstar: La princesa del Infierno. Fundadora del Hotel Jásbin."
+  },
+  {
+   "text": "Y Vagatha: Un ángel caído que se convirtió en la administradora de un hotel.",
+   "pause": 0.5
+  },
+  {
+   "text": "Y el Lote Hotel Hazbin trae a los tres, con catorce objetos más, por 4000 pavos en vez de 10 900.",
+   "pause": 0.3,
+   "say": "Y el Lote Hotel Jásbin trae a los tres, con catorce objetos más, por cuatro mil pavos en vez de diez mil novecientos."
+  },
+  {
+   "text": "Se quedan hasta el miércoles 6 de enero.",
+   "pause": 0.5,
+   "say": "Se quedan hasta el miércoles seis de enero."
+  },
+  {
+   "text": "En la sección de Star Wars volvieron Anakin Skywalker, Padmé Amidala y Darth Maul, de la trilogía de las precuelas, por 1500 pavos cada uno, con su mochila.",
+   "pause": 0.3,
+   "say": "En la sección de Estar Guars volvieron Ánakin Skáiuoker, Padmé Amidala y Dart Mol, de la trilogía de las precuelas, por mil quinientos pavos cada uno, con su mochila."
+  },
+  {
+   "text": "Anakin y Padmé no estaban desde el 10 de mayo: ¡237 días! Y Darth Maul, desde el 5 de mayo: 242.",
+   "pause": 0.4,
+   "say": "Ánakin y Padmé no estaban desde el diez de mayo: ¡doscientos treinta y siete días! Y Dart Mol, desde el cinco de mayo: doscientos cuarenta y dos."
+  },
+  {
+   "text": "Sus descripciones:",
+   "pause": 0.2
+  },
+  {
+   "text": "Anakin Skywalker: El Elegido.",
+   "pause": 0.25,
+   "say": "Ánakin Skáiuoker: El Elegido."
+  },
+  {
+   "text": "Padmé Amidala: La senadora más valiente de Naboo.",
+   "pause": 0.25,
+   "say": "Padmé Amidala: La senadora más valiente de Nabú."
+  },
+  {
+   "text": "Y Darth Maul: Un poderoso guerrero Sith entrenado por Darth Sidious.",
+   "pause": 0.5,
+   "say": "Y Dart Mol: Un poderoso guerrero Sit entrenado por Dart Sídius."
+  },
+  {
+   "text": "Y cada uno tiene su lote: el de Anakin, 2300 en vez de 3600; el de Darth Maul, 2200 en vez de 3100; y el de Padmé, 2100 en vez de 2800.",
+   "pause": 0.3,
+   "say": "Y cada uno tiene su lote: el de Ánakin, dos mil trescientos en vez de tres mil seiscientos; el de Dart Mol, dos mil doscientos en vez de tres mil cien; y el de Padmé, dos mil cien en vez de dos mil ochocientos."
+  },
+  {
+   "text": "También se quedan hasta el 6 de enero.",
+   "pause": 0.5,
+   "say": "También se quedan hasta el seis de enero."
+  },
+  {
+   "text": "En el Festival de invierno volvió Capitana Lana, después de 81 días, por 1200 pavos con su mochila.",
+   "pause": 0.3,
+   "say": "En el Festival de invierno volvió Capitana Lana, después de ochenta y un días, por mil doscientos pavos con su mochila."
+  },
+  {
+   "text": "Su descripción: No te metas con la número 11.",
+   "pause": 0.4,
+   "say": "Su descripción: No te metas con la número once."
+  },
+  {
+   "text": "Su lote, ¡Vamos, Sasclash!, cuesta 1500 en vez de 2700, hasta el 4 de enero.",
+   "pause": 0.5,
+   "say": "Su lote, ¡Vamos, Sásclash!, cuesta mil quinientos en vez de dos mil setecientos, hasta el cuatro de enero."
+  },
+  {
+   "text": "Y en el Look del día volvió Tormento, después de 78 días, por 1200 pavos con su mochila.",
+   "pause": 0.3,
+   "say": "Y en el Luk del día volvió Tormento, después de setenta y ocho días, por mil doscientos pavos con su mochila."
+  },
+  {
+   "text": "Su descripción: El mejor basquetbolista del reino espiritual.",
+   "pause": 0.4
+  },
+  {
+   "text": "Su lote, Rebotes ruines, cuesta 1500 en vez de 2000, pero solo hasta mañana.",
+   "pause": 0.5,
+   "say": "Su lote, Rebotes ruines, cuesta mil quinientos en vez de dos mil, pero solo hasta mañana."
+  },
+  {
+   "text": "Y antes de terminar, lo que se va hoy. Primero, Murder Drones, que llegó por primera vez el 24 de diciembre: Designación serial N, por 1600 pavos con su pico y su mochila, y Uzi, por 1500 con su mochila.",
+   "pause": 0.3,
+   "say": "Y antes de terminar, lo que se va hoy. Primero, Mérder Dróuns, que llegó por primera vez el veinticuatro de diciembre: Designación serial Ene, por mil seiscientos pavos con su pico y su mochila, y Uzi, por mil quinientos con su mochila."
+  },
+  {
+   "text": "O el Lote Murder Drones, con los dos: 3000 en vez de 6800.",
+   "pause": 0.4,
+   "say": "O el Lote Mérder Dróuns, con los dos: tres mil en vez de seis mil ochocientos."
+  },
+  {
+   "text": "Luego, Resident Evil: Chris Redfield, Jill Valentine, Claire Redfield y Leon S. Kennedy, por 1500 pavos cada uno, con su mochila, y Grace Ashcroft, también por 1500.",
+   "pause": 0.3,
+   "say": "Luego, Résident Ívil: Cris Rédfild, Yil Válentain, Cler Rédfild y León Es Kénedi, por mil quinientos pavos cada uno, con su mochila, y Greis Áshcroft, también por mil quinientos."
+  },
+  {
+   "text": "Sus descripciones:",
+   "pause": 0.2
+  },
+  {
+   "text": "Chris Redfield: Sobreviviente del incidente de la mansión y entusiasta de las rocas.",
+   "pause": 0.25,
+   "say": "Cris Rédfild: Sobreviviente del incidente de la mansión y entusiasta de las rocas."
+  },
+  {
+   "text": "Jill Valentine: La Corporación Umbrella no tiene ninguna posibilidad.",
+   "pause": 0.25,
+   "say": "Yil Válentain: La Corporación Ambrela no tiene ninguna posibilidad."
+  },
+  {
+   "text": "Claire Redfield: Una valiente joven en busca de su hermano.",
+   "pause": 0.25,
+   "say": "Cler Rédfild: Una valiente joven en busca de su hermano."
+  },
+  {
+   "text": "Y Leon S. Kennedy: Un oficial de policía novato de Raccoon City que se convirtió en un agente de élite.",
+   "pause": 0.5,
+   "say": "Y León Es Kénedi: Un oficial de policía novato de Racún Siti que se convirtió en un agente de élite."
+  },
+  {
+   "text": "O sus lotes: Equipo S.T.A.R.S., con Chris y Jill, 2100 en vez de 3000; y Supervivientes de Raccoon City, con Leon y Claire, 2100 en vez de 4000.",
+   "pause": 0.3,
+   "say": "O sus lotes: Equipo Stars, con Cris y Yil, dos mil cien en vez de tres mil; y Supervivientes de Racún Siti, con León y Cler, dos mil cien en vez de cuatro mil."
+  },
+  {
+   "text": "Todo esto se va hoy a las 6 de la tarde, hora de México.",
+   "pause": 0.5,
+   "say": "Todo esto se va hoy a las seis de la tarde, hora de México."
+  },
+  {
+   "text": "Y esas fueron las noticias de la semana. ¿Qué te gustó más? ¿Alastor, Anakin o Kim K festiva?",
+   "pause": 0.3,
+   "say": "Y esas fueron las noticias de la semana. ¿Qué te gustó más? ¿Alastor, Ánakin o Kim Kéi festiva?"
+  },
+  {
+   "text": "¡Cuéntame en los comentarios!",
+   "pause": 0.5
+  },
+  {
+   "text": "Usa el código BAD en la tienda de objetos. Le ayuda muchísimo al canal.",
+   "pause": 0.4,
+   "say": "Usa el código bad, en la tienda de objetos. Le ayuda muchísimo al canal."
+  },
+  {
+   "text": "¡Gracias por ver! Síguenos para más contenido diario.",
+   "pause": 0.4
+  }
+ ]
+}

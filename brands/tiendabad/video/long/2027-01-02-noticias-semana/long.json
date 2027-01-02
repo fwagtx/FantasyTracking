@@ -1,0 +1,786 @@
+{
+ "title": "Noticias de la semana: 2 de enero",
+ "caption": "Las noticias de Fortnite de la semana ⚡ Las fiestas al estilo Kim, las Horas infinitas de hoy y la tienda: el Hotel Hazbin, Anakin, Padmé y Darth Maul de Star Wars, Capitana Lana, Tormento, y lo que se va hoy: Murder Drones y Resident Evil.\n¿Qué te gustó más? 👇\nUsa el código BAD en la tienda de objetos 💛\n#Fortnite #NoticiasFortnite #FortniteEspañol #EpicPartner",
+ "claims": [
+  {
+   "text": "Noticia del juego: «Fiestas al estilo Kim» (cita textual)",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Fiestas al estilo Kim\"",
+    "¡Estilo festivo mejorado! El atuendo muy personalizable Kim K festiva , el gesto Selfie sin excusas, el pico Bolso suavecito de Kim y más recuerdos de Kim K harán que tu estilo siga estando de moda toda la temporada."
+   ],
+   "visual": "new in the es-419 feed dated 2027-01-01T23:59:51Z (it replaced 'Atuendo Doctor Doom', still there in the Jan 1 DAY run's copy); English 'A Very Kim Holiday'. On screen the feed's stray space before the comma after 'Kim K festiva' is left out; the words are the feed's"
+  },
+  {
+   "text": "Kim K festiva llegó a la tienda por primera vez el 22 de diciembre",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Kim K festiva\"",
+    "\"shopHistory\": [\"2026-12-22T00:00:00Z\""
+   ],
+   "visual": "Kim K festiva's shopHistory starts 2026-12-22 and runs every day to 2027-01-02 (12 days)"
+  },
+  {
+   "text": "Kim K festiva 1800; Lote Kim K festiva (el atuendo, la mochila Copito de nieve, el pico Bolso suavecito de Kim y el gesto Selfie sin excusas) 2200 en vez de 3500; por separado el gesto 500, el pico 800 y la mochila 400; hasta el 4 de enero",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Holiday Kim K for 1800 MtxCurrency\", \"offerId\": \"v2:/fb7c080b2ce48cc5b89cee59fd4480c4c886a3ed7bd6b978d96c5a31f570daef\", \"inDate\": \"2026-12-22T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 3500, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x Holiday Kim K, 1 x Snowflake, 1 x Kim’s Cozy Tote, 1 x Selfie Control for -1 MtxCurrency\", \"offerId\": \"v2:/79a3b1ae2dbc605df696b6ab794a96b8aa3f7268ae59264d144c1a98cfe7eb2a\", \"inDate\": \"2026-12-22T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 500, \"finalPrice\": 500, \"devName\": \"[VIRTUAL]1 x Selfie Control for 500 MtxCurrency\", \"offerId\": \"v2:/38c753be8b08ff90cfacbcd33eff14630efb66c6c92c127ae45b9d5766712758\", \"inDate\": \"2026-12-22T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 800, \"finalPrice\": 800, \"devName\": \"[VIRTUAL]1 x Kim’s Cozy Tote for 800 MtxCurrency\", \"offerId\": \"v2:/529e6c11cfc06d644bdc72ded49beb81bcf51acfa3e6016ab9b2743b0a42d1ef\", \"inDate\": \"2026-12-22T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 400, \"finalPrice\": 400, \"devName\": \"[VIRTUAL]1 x Snowflake for 400 MtxCurrency\", \"offerId\": \"v2:/d45ffed773bb4518b3af2f90c4898112218944ab1ecac47632477a8cb17c4b0c\", \"inDate\": \"2026-12-22T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"name\": \"Kim Kardashian\", \"index\""
+   ],
+   "visual": "all five outDate 2027-01-04T23:59:59.999Z (Monday Jan 4, 5:59 PM CDMX)"
+  },
+  {
+   "text": "Sus descripciones en el juego",
+   "source": "cosmetics.json",
+   "match": [
+    "\"description\": \"Es la época más maravillosa del año. Y yo soy la protagonista.\"",
+    "\"description\": \"Lo estás haciendo increíble, cariño.\"",
+    "\"description\": \"Mal momento, nada de arrepentimiento.\""
+   ]
+  },
+  {
+   "text": "En la misma sección: Kim Kardashian 1500 con su mochila, Kim Kardashian icónica 1800 con su mochila; Lote Kim Kardashian (las dos, sus mochilas, dos picos, dos gestos y un ala delta) 3000 en vez de 5900; hasta el 4 de enero",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Kim Kardashian, 1 x Kim's Kit for -1 MtxCurrency\", \"offerId\": \"v2:/2eabf862d4a3698efc65d79c7279ac0af60c22fd3dc612c389242818e39ee364\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Iconic Kim Kardashian, 1 x Ring Light To Go for -1 MtxCurrency\", \"offerId\": \"v2:/43884f83fe93b6ef19389d38beaad1087c7d48919cda36fb75377b4d48ea0e71\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 5900, \"finalPrice\": 3000, \"devName\": \"[VIRTUAL]1 x Iconic Kim Kardashian, 1 x Ring Light To Go, 1 x Kim Kardashian, 1 x Kim's Kit, 1 x Full Beat Brush, 1 x Bag Basher, 1 x Slurp the Internet, 1 x Diamond Drop, 1 x Private Jet for -1 MtxCurrency\", \"offerId\": \"v2:/157b1df898f498ad48f6607a8bc65afddd16f382b9f890e7b281a6cb80438dca\", \"inDate\": \"2026-12-23T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"name\": \"Kit de Kim\"",
+    "\"name\": \"Aro de luz portátil\"",
+    "\"name\": \"Jet privado\""
+   ],
+   "visual": "outDate 2027-01-04T23:59:59.999Z; the bundle's brItems: 2 outfits, 2 backpacks, 2 pickaxes, 2 emotes, 1 glider"
+  },
+  {
+   "text": "Sus descripciones en el juego",
+   "source": "cosmetics.json",
+   "match": [
+    "\"description\": \"Una ídolo impasible y superior.\"",
+    "\"description\": \"Mamá, millonaria e ídolo.\""
+   ]
+  },
+  {
+   "text": "Noticia del juego: «Horas infinitas este sábado» (la segunda frase, cita textual): hoy en Batalla campal y Batalla campal en primera persona, de 1 a 3 PM y de 8 a 10 PM hora de México",
+   "source": "news.json",
+   "match": [
+    "\"title\": \"Horas infinitas este sábado\"",
+    "Entra en acción con tres granadas de choque y encuentra variantes de espíritu congelado con tasas de aparición aumentadas en todos los cofres.",
+    "Batalla campal y Batalla campal en primera persona este sábado",
+    "de 13:00 a 15:00 MX",
+    "20:00 a 22:00 MX"
+   ],
+   "visual": "the feed (dated Friday 2027-01-01T23:59:51Z) says 'este sábado' = today; the MX times 13:00-15:00 and 20:00-22:00 match the English tile's 2-4 PM ET and 9-11 PM ET. The tile's first sentence is not quoted: its second Argentina time (22:00 a 1:00 AR) does not match 20:00 MX, so only the Mexico times are said"
+  },
+  {
+   "text": "The English tile: the same times in ET",
+   "source": "news-en.json",
+   "match": [
+    "Infinite Hours arrive this Saturday, 2-4 PM ET and 9-11 PM ET, in Battle Royale and Battle Royale First-Person!"
+   ]
+  },
+  {
+   "text": "Hotel Hazbin, su propia sección, nueva hoy: Alastor 1800 con su mochila y su pico; la Princesa Charlie Morningstar y Vagatha 1500 cada una con su mochila; Lote Hotel Hazbin (los tres y 14 objetos más) 4000 en vez de 10 900; hasta el 6 de enero",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1800, \"finalPrice\": 1800, \"devName\": \"[VIRTUAL]1 x Alastor, 1 x Alastor's Radio, 1 x Alastor's Staff for -1 MtxCurrency\", \"offerId\": \"v2:/797b6116a2d5ab071eecfa75a6a5f546a160853117f26de62b75b870b03447e0\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-06T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Princess Charlie Morningstar, 1 x KeeKee for -1 MtxCurrency\", \"offerId\": \"v2:/6dea4e17ef94333e418e00d946fad45c525a44046ce59cd584f32cea4066aeb4\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-06T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Vagatha, 1 x Vagatha's Wings for -1 MtxCurrency\", \"offerId\": \"v2:/6b784249db804fe1ccef3a221acf1726215f53dbf27dca63d1e48d435cd776f1\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-06T23:59:59.999Z\"",
+    "\"regularPrice\": 10900, \"finalPrice\": 4000, \"devName\": \"[VIRTUAL]1 x Alastor, 1 x Alastor's Radio, 1 x Alastor's Staff, 1 x Princess Charlie Morningstar, 1 x KeeKee, 1 x Vagatha, 1 x Vagatha's Wings, 1 x Alastor's Scheme, 1 x A Happy Day..., 1 x Alastor's Smile Slippers, 1 x Vagatha's Spear, 1 x Charlie's Trident, 1 x Hazbin Grin, 1 x Alastor's Ivories, 1 x Morningstar's Mic, 1 x TBD (SID_Placeholder_939), 1 x TBD (SID_Placeholder_940), 1 x Morningstar's Mic, 1 x Morningstar's Mic, 1 x Alastor's Ivories, 1 x Alastor's Ivories for -1 MtxCurrency\", \"offerId\": \"v2:/de4febb484faf0d4bd7b62f1f27c5658735ccaf7b91de8b2818aee263f4a813d\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-06T23:59:59.999Z\"",
+    "\"name\": \"Hotel Hazbin\", \"index\"",
+    "\"name\": \"Radio de Alastor\"",
+    "\"name\": \"Bastón de Alastor\"",
+    "\"name\": \"KeeKee\"",
+    "\"name\": \"Alas de Vagatha\""
+   ],
+   "visual": "inDate 2027-01-02, outDate 2027-01-06T23:59:59Z (Wednesday Jan 6, 5:59 PM CDMX); the bundle holds 17 items, 3 of them outfits"
+  },
+  {
+   "text": "No estaban en la tienda desde el 26 de octubre: 68 días",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Alastor\"",
+    "\"name\": \"Princesa Charlie Morningstar\"",
+    "\"name\": \"Vagatha\"",
+    "2026-10-26T00:00:00Z",
+    "2027-01-02T00:00:00Z"
+   ],
+   "visual": "all three shopHistory lists: ... 2026-10-25, 2026-10-26, then 2027-01-02; Oct 26 to Jan 2 is 68 days (checked one by one)"
+  },
+  {
+   "text": "Sus descripciones en el juego",
+   "source": "cosmetics.json",
+   "match": [
+    "\"description\": \"También conocido como el Demonio de la radio.\"",
+    "\"description\": \"La princesa del Infierno. Fundadora del Hotel Hazbin.\"",
+    "\"description\": \"Un ángel caído que se convirtió en la administradora de un hotel.\""
+   ]
+  },
+  {
+   "text": "Star Wars: Anakin Skywalker, Padmé Amidala y Darth Maul, 1500 cada uno con su mochila; sus lotes 2300 en vez de 3600, 2200 en vez de 3100 y 2100 en vez de 2800; hasta el 6 de enero",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Anakin Skywalker, 1 x Jedi Holocron for -1 MtxCurrency\", \"offerId\": \"v2:/81128e5050c30e13ab2896d0885a430ee2eae0833730c3379d31155a18cef6b0\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-06T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Padmé Amidala, 1 x Japor Snippet for -1 MtxCurrency\", \"offerId\": \"v2:/ae75176d2b205c83fa450dd08de91d95a02336bcaeaf8ff17a93f6b0d81fb1a5\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-06T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Darth Maul, 1 x Sith Probe Droid for -1 MtxCurrency\", \"offerId\": \"v2:/c292270e0b1badf6cde097f70d96cc21b2a8ba170370b63f029b101174a4b664\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-06T23:59:59.999Z\"",
+    "\"regularPrice\": 3600, \"finalPrice\": 2300, \"devName\": \"[VIRTUAL]1 x Anakin Skywalker, 1 x Jedi Holocron, 1 x Fusion Cutter, 1 x Anakin's Jedi Interceptor, 1 x Actis-Class, 1 x Lightspeed Interceptor, 1 x Lil' Podracer for -1 MtxCurrency\", \"offerId\": \"v2:/4170b55c2a1cca23dbaad15cf08c749981265e90b876c25b6e44bd8c4f508bae\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-06T23:59:59.999Z\"",
+    "\"regularPrice\": 3100, \"finalPrice\": 2200, \"devName\": \"[VIRTUAL]1 x Darth Maul, 1 x Sith Probe Droid, 1 x Maul's Poleaxe, 1 x Sith Infiltrator, 1 x Menacing Presence for -1 MtxCurrency\", \"offerId\": \"v2:/f9ca7f9d7e39fc282b4d4dd19752831732cedce5828c147e84bec48d2c8ae08f\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-06T23:59:59.999Z\"",
+    "\"regularPrice\": 2800, \"finalPrice\": 2100, \"devName\": \"[VIRTUAL]1 x Padmé Amidala, 1 x Japor Snippet, 1 x Royal Naboo Staff, 1 x Naboo Yacht for -1 MtxCurrency\", \"offerId\": \"v2:/cc3e619cac8240eaa6ff2ef0f5c5f78cd1ef41fec554c04ce9e98ffb551d940e\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-06T23:59:59.999Z\"",
+    "\"name\": \"Star Wars\", \"index\""
+   ],
+   "visual": "inDate 2027-01-02, outDate 2027-01-06T23:59:59.999Z"
+  },
+  {
+   "text": "De la trilogía de las precuelas; Anakin y Padmé volvieron después de 237 días (desde el 10 de mayo), Darth Maul después de 242 (desde el 5 de mayo)",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Anakin Skywalker\"",
+    "\"name\": \"Padmé Amidala\"",
+    "\"name\": \"Darth Maul\"",
+    "\"value\": \"La trilogía de las precuelas\"",
+    "2026-05-10T00:00:00Z",
+    "2026-05-05T00:00:00Z"
+   ],
+   "visual": "Anakin and Padmé: ... 2026-05-09, 2026-05-10, then 2027-01-02 (237 days); Darth Maul: ... 2026-05-04, 2026-05-05, then 2027-01-02 (242 days)"
+  },
+  {
+   "text": "Sus descripciones en el juego",
+   "source": "cosmetics.json",
+   "match": [
+    "\"description\": \"El Elegido.\"",
+    "\"description\": \"La senadora más valiente de Naboo.\"",
+    "\"description\": \"Un poderoso guerrero Sith entrenado por Darth Sidious.\""
+   ]
+  },
+  {
+   "text": "Festival de invierno: Capitana Lana 1200 con su mochila; Lote ¡Vamos, Sasclash! 1500 en vez de 2700, hasta el 4 de enero",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Hattie Chirps, 1 x Sasclash Stuffie for -1 MtxCurrency\", \"offerId\": \"v2:/4bbce0be1029c5e755905ab2e768f7a7d1d320a46f732aeca5d2ea29e0865882\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"regularPrice\": 2700, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Hattie Chirps, 1 x Sasclash Stuffie, 1 x Slapshot Scorer, 1 x Sasclash Soarer, 1 x Sasclash Shutout for -1 MtxCurrency\", \"offerId\": \"v2:/c01f39e28317619c66f2ac9664e5246f8497241389f97c7603f7cea879fb758e\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-04T23:59:59.999Z\"",
+    "\"name\": \"Peluche de Sasclash\""
+   ],
+   "visual": "inDate 2027-01-02, outDate 2027-01-04T23:59:59.999Z"
+  },
+  {
+   "text": "Capitana Lana volvió después de 81 días; su descripción",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Capitana Lana\"",
+    "2026-10-13T00:00:00Z",
+    "\"description\": \"No te metas con la número 11.\""
+   ],
+   "visual": "shopHistory: ... 2026-04-08, 2026-10-13, then 2027-01-02; Oct 13 to Jan 2 is 81 days"
+  },
+  {
+   "text": "Look del día: Tormento 1200 con su mochila; Lote Rebotes ruines 1500 en vez de 2000, hasta mañana",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1200, \"finalPrice\": 1200, \"devName\": \"[VIRTUAL]1 x Torment, 1 x Demonic Dunker for -1 MtxCurrency\", \"offerId\": \"v2:/33a438b962927195fa80b44128a8ca9d1796ea2eb31f8c086e627d9eca232395\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-03T23:59:59.999Z\"",
+    "\"regularPrice\": 2000, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Torment, 1 x The Hand of Torment, 1 x Demonic Dunker for -1 MtxCurrency\", \"offerId\": \"v2:/fcd5a961e40bf215315e276ee8160c3553905f11df01dae566c6b064b8f875cd\", \"inDate\": \"2027-01-02T00:00:00Z\", \"outDate\": \"2027-01-03T23:59:59.999Z\"",
+    "\"name\": \"Canasta catastrófica\"",
+    "\"name\": \"Look del día\", \"index\""
+   ],
+   "visual": "inDate 2027-01-02, outDate 2027-01-03T23:59:59.999Z"
+  },
+  {
+   "text": "Tormento volvió después de 78 días; su descripción",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Tormento\"",
+    "2026-10-16T00:00:00Z",
+    "\"description\": \"El mejor basquetbolista del reino espiritual.\""
+   ],
+   "visual": "shopHistory: ... 2026-10-15, 2026-10-16, then 2027-01-02; 78 days"
+  },
+  {
+   "text": "Murder Drones llegó por primera vez el 24 de diciembre",
+   "source": "cosmetics.json",
+   "match": [
+    "\"name\": \"Designación serial N\"",
+    "\"name\": \"Uzi\"",
+    "\"shopHistory\": [\"2026-12-24T00:00:00Z\""
+   ],
+   "visual": "both shopHistory lists start 2026-12-24 and run every day to 2027-01-02"
+  },
+  {
+   "text": "Último día de Murder Drones: Designación serial N 1600 con su pico y su mochila, Uzi 1500 con su mochila; Lote Murder Drones 3000 en vez de 6800",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1600, \"finalPrice\": 1600, \"devName\": \"[VIRTUAL]1 x Serial Designation N, 1 x Disassembly Claws, 1 x Murder Drone Wings for -1 MtxCurrency\", \"offerId\": \"v2:/7f2e5d676b6ba3f975211926ba1de4d06297695f5887682e47f182bd0c45cfa3\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Uzi, 1 x Solver Wings for -1 MtxCurrency\", \"offerId\": \"v2:/a86e48beae16d198b75e49da753e1fbbdd82576cc7069430df9357058fa8e56e\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 6800, \"finalPrice\": 3000, \"devName\": \"[VIRTUAL]1 x Serial Designation N, 1 x Disassembly Claws, 1 x Murder Drone Wings, 1 x Sneaky Drones, 1 x Solver Slide, 1 x Uzi, 1 x Solver Wings, 1 x Solver Pickaxe, 1 x Drone Special, 1 x TBD (SID_Placeholder_1013), 1 x TBD (SID_Placeholder_1012) for -1 MtxCurrency\", \"offerId\": \"v2:/23b622be27264e647a482c0f072c511f12a61bdddd2589fd286f0e3292ab1e3c\", \"inDate\": \"2026-12-24T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"name\": \"Matadrones\", \"index\"",
+    "\"name\": \"Garras de desmontaje\"",
+    "\"name\": \"Alas de matadrones\"",
+    "\"name\": \"Alas de remediador\""
+   ],
+   "visual": "outDate 2027-01-02T23:59:59.999Z"
+  },
+  {
+   "text": "Último día de Resident Evil: Chris Redfield, Jill Valentine, Claire Redfield y Leon S. Kennedy 1500 cada uno con su mochila, Grace Ashcroft 1500; Lote Equipo S.T.A.R.S. 2100 en vez de 3000 y Lote Supervivientes de Raccoon City 2100 en vez de 4000",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Chris Redfield, 1 x Green Herb for -1 MtxCurrency\", \"offerId\": \"v2:/ccc2348aba7beccf8a4caeace423f3b489c2a30a838e111ef6c1607f3f9878e8\", \"inDate\": \"2026-12-29T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Jill Valentine, 1 x Saving Keystroke for -1 MtxCurrency\", \"offerId\": \"v2:/bf190e34091c672ea3804c6c53c186f0a710f341f57e5b246a3182249d406b59\", \"inDate\": \"2026-12-29T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Claire Redfield, 1 x R.P.D. Keys for -1 MtxCurrency\", \"offerId\": \"v2:/d128ee91ebac6c30168e0a762e74a86fe6ee3a8f3391a7c947b248c32ee6121e\", \"inDate\": \"2026-12-29T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Leon S. Kennedy, 1 x Attaché Case for -1 MtxCurrency\", \"offerId\": \"v2:/9ee32c0dad8e4b9381edf32998ac2873c4b036657d555f737fa60786d0a19cd6\", \"inDate\": \"2026-12-29T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 1500, \"finalPrice\": 1500, \"devName\": \"[VIRTUAL]1 x Grace Ashcroft for 1500 MtxCurrency\", \"offerId\": \"v2:/82c1c8fd33cc377737f115456148215fdcfbb50c65d05fefbdbc453cc83f707b\", \"inDate\": \"2026-12-29T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 3000, \"finalPrice\": 2100, \"devName\": \"[VIRTUAL]1 x Chris Redfield, 1 x Green Herb, 1 x Jill Valentine, 1 x Saving Keystroke, 1 x Survival for -1 MtxCurrency\", \"offerId\": \"v2:/043150fd78693158bcacaafb3ade2b3924186587f0dfe96bd37ef33218010084\", \"inDate\": \"2026-12-29T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"regularPrice\": 4000, \"finalPrice\": 2100, \"devName\": \"[VIRTUAL]1 x Leon S. Kennedy, 1 x Attaché Case, 1 x Claire Redfield, 1 x R.P.D. Keys, 1 x Leon's Combat Knife, 1 x Umbrella Parasol for -1 MtxCurrency\", \"offerId\": \"v2:/7cef34c6eb89af4cbcd71a2fa0cf3c330c11e4627b565c9e6cdf84c92b8963f7\", \"inDate\": \"2026-12-29T00:00:00Z\", \"outDate\": \"2027-01-02T23:59:59.999Z\"",
+    "\"name\": \"Resident Evil\", \"index\""
+   ],
+   "visual": "outDate 2027-01-02T23:59:59.999Z; the five outfits are every outfit in the Resident Evil section"
+  },
+  {
+   "text": "Sus descripciones en el juego",
+   "source": "cosmetics.json",
+   "match": [
+    "\"description\": \"Sobreviviente del incidente de la mansión y entusiasta de las rocas.\"",
+    "\"description\": \"La Corporación Umbrella no tiene ninguna posibilidad.\"",
+    "\"description\": \"Una valiente joven en busca de su hermano.\"",
+    "\"description\": \"Un oficial de policía novato de Raccoon City que se convirtió en un agente de élite.\""
+   ]
+  },
+  {
+   "text": "Lo que se va hoy se va a las 6 PM hora de México",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2027-01-02T23:59:59.999Z\""
+   ],
+   "visual": "23:59:59 UTC is 5:59:59 PM in Mexico City (UTC-6)"
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "chapter": "Intro",
+   "kicker": "SÁBADO 2 DE ENERO",
+   "lines": [
+    "Noticias de",
+    "la semana"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 1,
+   "title": "Noticias del juego",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_HaikuHeron.png",
+     "name": "Kim K festiva",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 2,
+   "title": "Y al final: la tienda",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_AcidWhale.png",
+     "name": "Alastor",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_PlotTwist.png",
+     "name": "Anakin Skywalker",
+     "rarity": "starwars"
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_SandedFerry.png",
+     "name": "Designación serial N",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_FallValleyBlink.png",
+     "name": "Leon S. Kennedy",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 3,
+   "chapter": "Fiestas al estilo Kim",
+   "kicker": "NOTICIAS DEL JUEGO",
+   "title": "Fiestas al estilo Kim",
+   "lines": [
+    {
+     "p": 4,
+     "text": "¡Estilo festivo mejorado!"
+    },
+    {
+     "p": 5,
+     "text": "El atuendo muy personalizable Kim K festiva, el gesto Selfie sin excusas, el pico Bolso suavecito de Kim y más recuerdos de Kim K harán que tu estilo siga estando de moda toda la temporada."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 6,
+   "title": "Kim K festiva · en la tienda",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_HaikuHeron.png",
+     "name": "Kim K festiva",
+     "rarity": "icon",
+     "price": 1800
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 7,
+   "big": "2200 pavos",
+   "label": "el lote, en vez de 3500"
+  },
+  {
+   "type": "items",
+   "p": 8,
+   "title": "Por separado",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/EID_HaikuHeron.png",
+     "name": "Selfie sin excusas",
+     "rarity": "icon",
+     "price": 500
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Pickaxe_HaikuHeron.png",
+     "name": "Bolso suavecito de Kim",
+     "rarity": "rare",
+     "price": 800
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Backpack_HaikuHeron.png",
+     "name": "Copito de nieve",
+     "rarity": "icon",
+     "price": 400
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 9,
+   "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
+   "title": "Kim K festiva",
+   "lines": [
+    {
+     "p": 10,
+     "text": "Kim K festiva: Es la época más maravillosa del año. Y yo soy la protagonista."
+    },
+    {
+     "p": 11,
+     "text": "Copito de nieve: Lo estás haciendo increíble, cariño."
+    },
+    {
+     "p": 12,
+     "text": "Selfie sin excusas: Mal momento, nada de arrepentimiento."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 13,
+   "title": "Kim Kardashian",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_QuicheLorraineCrisp.png",
+     "name": "Kim Kardashian",
+     "rarity": "icon",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_QuicheLorraineLime.png",
+     "name": "Kim Kardashian icónica",
+     "rarity": "icon",
+     "price": 1800
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 14,
+   "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
+   "title": "Kim Kardashian",
+   "lines": [
+    {
+     "p": 15,
+     "text": "Kim Kardashian: Una ídolo impasible y superior."
+    },
+    {
+     "p": 16,
+     "text": "Kim Kardashian icónica: Mamá, millonaria e ídolo."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 17,
+   "big": "3000 pavos",
+   "label": "Lote Kim Kardashian, en vez de 5900"
+  },
+  {
+   "type": "stat",
+   "p": 18,
+   "big": "Hasta el lunes 4",
+   "label": "todo lo de Kim · 6 PM, hora de México"
+  },
+  {
+   "type": "quote",
+   "p": 19,
+   "chapter": "Horas infinitas: hoy",
+   "kicker": "NOTICIAS DEL JUEGO",
+   "title": "Horas infinitas este sábado",
+   "lines": [
+    {
+     "p": 20,
+     "text": "Entra en acción con tres granadas de choque y encuentra variantes de espíritu congelado con tasas de aparición aumentadas en todos los cofres."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 21,
+   "big": "1 a 3 PM · 8 a 10 PM",
+   "label": "hoy, sábado · hora de México"
+  },
+  {
+   "type": "stat",
+   "p": 23,
+   "big": "3 granadas de choque",
+   "label": "más variantes de espíritu congelado"
+  },
+  {
+   "type": "code",
+   "p": 24,
+   "chapter": "Código BAD"
+  },
+  {
+   "type": "title",
+   "p": 25,
+   "chapter": "La tienda: Hotel Hazbin",
+   "kicker": "LA TIENDA DE HOY",
+   "lines": [
+    "¿Qué hay",
+    "en la tienda?"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 26,
+   "title": "Hotel Hazbin",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_AcidWhale.png",
+     "name": "Alastor",
+     "rarity": "epic",
+     "price": 1800
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_SmoothGriffin.png",
+     "name": "Charlie Morningstar",
+     "rarity": "epic",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_WidowFoam.png",
+     "name": "Vagatha",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 27,
+   "big": "68 días",
+   "label": "desde el 26 de octubre"
+  },
+  {
+   "type": "quote",
+   "p": 28,
+   "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
+   "title": "Hotel Hazbin",
+   "lines": [
+    {
+     "p": 29,
+     "text": "Alastor: También conocido como el Demonio de la radio."
+    },
+    {
+     "p": 30,
+     "text": "Princesa Charlie Morningstar: La princesa del Infierno. Fundadora del Hotel Hazbin."
+    },
+    {
+     "p": 31,
+     "text": "Vagatha: Un ángel caído que se convirtió en la administradora de un hotel."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 32,
+   "big": "4000 pavos",
+   "label": "Lote Hotel Hazbin, en vez de 10 900"
+  },
+  {
+   "type": "items",
+   "p": 34,
+   "chapter": "Star Wars: las precuelas",
+   "title": "Star Wars",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_PlotTwist.png",
+     "name": "Anakin Skywalker",
+     "rarity": "starwars",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_IronBlaze.png",
+     "name": "Padmé Amidala",
+     "rarity": "starwars",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_CirrusVine.png",
+     "name": "Darth Maul",
+     "rarity": "starwars",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 35,
+   "big": "237 días",
+   "label": "Anakin y Padmé, desde el 10 de mayo"
+  },
+  {
+   "type": "quote",
+   "p": 36,
+   "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
+   "title": "Star Wars",
+   "lines": [
+    {
+     "p": 37,
+     "text": "Anakin Skywalker: El Elegido."
+    },
+    {
+     "p": 38,
+     "text": "Padmé Amidala: La senadora más valiente de Naboo."
+    },
+    {
+     "p": 39,
+     "text": "Darth Maul: Un poderoso guerrero Sith entrenado por Darth Sidious."
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 40,
+   "title": "Sus lotes",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_PlotTwist.png",
+     "name": "Lote Anakin",
+     "rarity": "starwars",
+     "price": 2300
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_CirrusVine.png",
+     "name": "Lote Darth Maul",
+     "rarity": "starwars",
+     "price": 2200
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_IronBlaze.png",
+     "name": "Lote Padmé",
+     "rarity": "starwars",
+     "price": 2100
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 42,
+   "chapter": "Más regresos",
+   "title": "Festival de invierno",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_RinkHat_Trick.png",
+     "name": "Capitana Lana",
+     "rarity": "epic",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 43,
+   "kicker": "EN EL JUEGO · SU DESCRIPCIÓN",
+   "title": "Capitana Lana",
+   "lines": [
+    {
+     "p": 43,
+     "text": "No te metas con la número 11."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 44,
+   "big": "1500 pavos",
+   "label": "Lote ¡Vamos, Sasclash!, en vez de 2700"
+  },
+  {
+   "type": "items",
+   "p": 45,
+   "title": "Look del día",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_PointyTemper.png",
+     "name": "Tormento",
+     "rarity": "epic",
+     "price": 1200
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 46,
+   "kicker": "EN EL JUEGO · SU DESCRIPCIÓN",
+   "title": "Tormento",
+   "lines": [
+    {
+     "p": 46,
+     "text": "El mejor basquetbolista del reino espiritual."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 47,
+   "big": "1500 pavos",
+   "label": "Lote Rebotes ruines, en vez de 2000"
+  },
+  {
+   "type": "items",
+   "p": 48,
+   "chapter": "Último día",
+   "title": "Murder Drones · último día",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_SandedFerry.png",
+     "name": "Designación serial N",
+     "rarity": "epic",
+     "price": 1600
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_ShorterShrubs.png",
+     "name": "Uzi",
+     "rarity": "epic",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 49,
+   "big": "3000 pavos",
+   "label": "Lote Murder Drones, en vez de 6800"
+  },
+  {
+   "type": "items",
+   "p": 50,
+   "title": "Resident Evil · último día",
+   "items": [
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/CID_A_221_Athena_Commando_M_Relish_8364H.png",
+     "name": "Chris Redfield",
+     "rarity": "gaminglegends",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/CID_A_222_Athena_Commando_F_Relish_G6S5T.png",
+     "name": "Jill Valentine",
+     "rarity": "gaminglegends",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_FallValleyCharge.png",
+     "name": "Claire Redfield",
+     "rarity": "gaminglegends",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_FallValleyBlink.png",
+     "name": "Leon S. Kennedy",
+     "rarity": "gaminglegends",
+     "price": 1500
+    },
+    {
+     "img": "../../tiendabad/video/long/2027-01-02-noticias-semana/img/Character_GongFiddle.png",
+     "name": "Grace Ashcroft",
+     "rarity": "gaminglegends",
+     "price": 1500
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 51,
+   "kicker": "EN EL JUEGO · SUS DESCRIPCIONES",
+   "title": "Resident Evil",
+   "lines": [
+    {
+     "p": 52,
+     "text": "Chris Redfield: Sobreviviente del incidente de la mansión y entusiasta de las rocas."
+    },
+    {
+     "p": 53,
+     "text": "Jill Valentine: La Corporación Umbrella no tiene ninguna posibilidad."
+    },
+    {
+     "p": 54,
+     "text": "Claire Redfield: Una valiente joven en busca de su hermano."
+    },
+    {
+     "p": 55,
+     "text": "Leon S. Kennedy: Un oficial de policía novato de Raccoon City que se convirtió en un agente de élite."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 56,
+   "big": "2100 pavos",
+   "label": "cada lote, en vez de 3000 y de 4000"
+  },
+  {
+   "type": "stat",
+   "p": 57,
+   "big": "Hoy, hasta las 6 PM",
+   "label": "hora de la Ciudad de México"
+  },
+  {
+   "type": "title",
+   "p": 58,
+   "chapter": "Final",
+   "kicker": "TU TURNO",
+   "lines": [
+    "¿Qué te gustó más",
+    "de la semana?"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 60
+  }
+ ]
+}

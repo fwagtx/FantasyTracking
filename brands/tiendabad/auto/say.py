@@ -103,7 +103,12 @@ SAY = {"A$AP Rocky": "Éisap Róqui",            # before "$": the voice read "A
        # 2027-01-01 (the Jan 1 shop, checked with the phonemizer): left alone they came out as "Fí-ve Nigts at Frédis", "de jota Bop"
        # and, for Epic's all-caps series label, "Serie de-e mar-VÉL" (DE read as letters; "Marvel" above only matches that case)
        "Five Nights at Freddy's": "Fáiv Náits at Frédis", "DJ Bop": "Di Yei Bop", "SERIE DE MARVEL": "Serie de Márvel",
-       "Hazbin": "Jásbin"}                     # 2027-01-02: Lote Hotel Hazbin was read with a silent h ("ás-bin"); English h as a jota
+       "Hazbin": "Jásbin",                     # 2027-01-02: Lote Hotel Hazbin was read with a silent h ("ás-bin"); English h as a jota
+       # 2027-01-02 (the Saturday news video, checked with the phonemizer): as fans say them; whole names only ("Leon" alone would hit "Leonardo")
+       "DARTH MAUL": "Dart Mol", "ANAKIN SKYWALKER": "Ánakin Skáiuoker",   # in caps as Epic writes "LOTE DARTH MAUL"
+       "Darth Maul": "Dart Mol", "Darth Sidious": "Dart Sídius", "Sith": "Sit", "Naboo": "Nabú", "Morningstar": "Mórningstar", "Selfie": "Sélfi",
+       "Sasclash": "Sásclash", "Resident Evil": "Résident Ívil", "Chris Redfield": "Cris Rédfild", "Claire Redfield": "Cler Rédfild",
+       "Leon S. Kennedy": "León Es Kénedi", "Grace Ashcroft": "Greis Áshcroft", "Raccoon City": "Racún Siti", "Umbrella": "Ambrela"}
 
 
 def say_names(s):
